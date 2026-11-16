@@ -175,7 +175,7 @@
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 
   <!-- Custom Design System Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=2.20">
+  <link rel="stylesheet" href="styles.css?v=2.21">
 
   <!-- Konfigurasi Terpusat PortalKimia Suite -->
   <script src="../config.js?v=2.13"></script>
@@ -214,7 +214,7 @@
                 <span class="px-2 py-0.5 rounded-full bg-violet-500/15 border border-violet-500/30 text-violet-300 text-[10px] font-black tracking-wider uppercase">
                   Generator Soal AI
                 </span>
-                <span id="appVersionBadge" class="px-1.5 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-mono font-bold tracking-tight shadow-sm" title="Versi Rilis Terpasang (Terupdate Otomatis)">v2.20</span>
+                <span id="appVersionBadge" class="px-1.5 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-[10px] font-mono font-bold tracking-tight shadow-sm" title="Versi Rilis Terpasang (Terupdate Otomatis)">v2.21</span>
               </div>
               <p class="text-[10px] text-zinc-400 font-medium hidden sm:block">Otomatisasi Asesmen &amp; Bank Soal Kimia</p>
             </div>
@@ -336,8 +336,9 @@
           <div>
             <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Format Tipe Soal:</label>
             <select id="questionTypeSelect" class="w-full px-3 py-2 rounded-xl bg-zinc-900/90 border border-zinc-700/80 text-zinc-100 text-xs focus:ring-2 focus:ring-violet-500 outline-none">
+              <option value="Paket Standar SAS (Campuran PG, PG Kompleks Multi-Jawaban, &amp; Uraian)">📋 Paket Standar SAS (Campuran PG, PG Kompleks Multi-Jawaban, &amp; Uraian)</option>
               <option value="Pilihan Ganda Biasa (A-E)">🔘 Pilihan Ganda Biasa (5 Opsi: A s.d. E)</option>
-              <option value="PG Multi-Jawaban (Centang Opsi Benar - AKM)">☑️ PG Multi-Jawaban (Centang Semua Pilihan Benar - AKM)</option>
+              <option value="PG Multi-Jawaban (Centang Opsi Benar - AKM)">☑️ PG Multi-Jawaban / PG Kompleks SAS (Centang Semua Pilihan Benar)</option>
               <option value="TKA Model Standar (Campuran Tipe 1 PG, Tipe 2 Asosiasi 1-2-3-4, Tipe 3 Sebab-Akibat)" selected>🎯 TKA Standar (Campuran PG, Asosiasi 1-2-3-4, &amp; Sebab-Akibat)</option>
               <option value="Campuran Semua Bentuk Soal (PG Biasa, PG Kompleks 1-2-3-4, Sebab-Akibat, Esai/Tabel)">🎲 Campuran Multi-Bentuk (PG, Kompleks, Sebab-Akibat, &amp; Esai)</option>
               <option value="Uraian Biasa (Jawaban Tertulis Non-Bertingkat)">✍️ Uraian Biasa (Pertanyaan Tunggal &amp; Jawaban Tertulis Non-Bertingkat)</option>
@@ -415,6 +416,7 @@
           <div>
             <label class="block text-xs font-semibold text-zinc-300 mb-1.5">Tingkat Kognitif / Kesulitan:</label>
             <select id="difficultySelect" class="w-full px-3 py-2 rounded-xl bg-zinc-900/90 border border-zinc-700/80 text-zinc-100 text-xs focus:ring-2 focus:ring-violet-500 outline-none">
+              <option value="Standar Paket SAS (30% Mudah, 40% Sedang, 30% Sulit)">📊 Standar Paket SAS (30% Mudah, 40% Sedang, 30% Sulit)</option>
               <option value="Campuran Proporsional (L1 Pemahaman ~20%, L2 Aplikasi ~50%, L3 Penalaran HOTS ~30%)" selected>⚖️ Campuran Proporsional (L1 Pemahaman ~20%, L2 Aplikasi ~50%, L3 Penalaran ~30%)</option>
               <option value="Campuran HOTS Dominan (L2 Aplikasi ~40%, L3 Penalaran HOTS ~60%)">🔥 Campuran HOTS Dominan (L2 Aplikasi ~40%, L3 Penalaran ~60%)</option>
               <option value="Mudah">Mudah (L1: C1-C2 - Konseptual &amp; Pemahaman)</option>
@@ -432,7 +434,9 @@
               <option value="5" selected>5 Butir Soal (1 Kuota - Rekomendasi Cepat)</option>
               <option value="10">10 Butir Soal (1 Kuota)</option>
               <option value="15">15 Butir Soal (2 Kuota)</option>
-              <option value="20">20 Butir Soal (2 Kuota - Maksimal)</option>
+              <option value="20">20 Butir Soal (2 Kuota)</option>
+              <option value="25">25 Butir Soal (3 Kuota)</option>
+              <option value="30">30 Butir Soal (3 Kuota - Standar Paket SAS)</option>
             </select>
           </div>
 
@@ -553,13 +557,18 @@
             <h3 id="resPackageTitle" class="text-lg sm:text-xl font-extrabold text-white">Judul Paket Soal</h3>
           </div>
 
-          <!-- Export Buttons (Termasuk Excel Quizizz Opsi 5) -->
+          <!-- Export Buttons (Termasuk Format SAS Excel & Quizizz Excel) -->
           <div class="flex flex-wrap items-center gap-2">
             <div id="autoBackupBadge" class="hidden"></div>
             <button id="btnExportWord" type="button" onclick="openWordExportModal()" title="Unduh Naskah Soal Format Microsoft Word (Standar Kertas A4 &amp; Font Times New Roman 12pt)"
                     class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 border border-zinc-700 hover:border-violet-500/50 text-xs font-semibold transition-all cursor-pointer">
               <i data-lucide="file-text" class="w-3.5 h-3.5 text-violet-400"></i>
               <span>Word A4 (.doc)</span>
+            </button>
+            <button id="btnExportExcelSAS" type="button" title="Unduh File Excel Format Soal SAS (Sheet Soal &amp; Petunjuk Resmi - Umum Semua Kelas)"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-teal-950/60 hover:bg-teal-900/70 text-teal-300 border border-teal-500/40 text-xs font-bold transition-all shadow-sm cursor-pointer">
+              <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5 text-teal-400"></i>
+              <span>Format SAS Excel (.xlsx)</span>
             </button>
             <button id="btnExportExcelQuizizz" type="button" title="Unduh File Excel Template Impor Quizizz / LMS (.xlsx)"
                     class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-950/50 hover:bg-emerald-900/60 text-emerald-300 border border-emerald-500/40 text-xs font-bold transition-all shadow-sm">
@@ -1162,14 +1171,22 @@
           <textarea id="editOptionsText" rows="6" class="mt-1 w-full px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-100 text-xs"></textarea>
         </label>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <label class="block text-xs font-semibold text-zinc-300">Kunci jawaban
+          <label class="block text-xs font-semibold text-zinc-300">Kunci jawaban (PG: A / PG Kompleks: A,C,E / Uraian: teks)
             <input id="editAnswerKey" class="mt-1 w-full px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-100 text-xs">
           </label>
           <label class="block text-xs font-semibold text-zinc-300">Tips / miskonsepsi
             <input id="editQuestionTip" class="mt-1 w-full px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-100 text-xs">
           </label>
         </div>
-        <label class="block text-xs font-semibold text-zinc-300">Pembahasan (satu langkah per baris)
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <label class="block text-xs font-semibold text-zinc-300">Kode Bacaan SAS (opsional, mis. B1)
+            <input id="editKodeBacaan" placeholder="Misal: B1" class="mt-1 w-full px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-100 text-xs">
+          </label>
+          <label class="block text-xs font-semibold text-zinc-300 sm:col-span-2">Teks Bacaan SAS (opsional, cukup diisi pada soal pertama berkode sama)
+            <textarea id="editTeksBacaan" rows="2" placeholder="Wacana/teks bacaan bersama untuk Format Soal SAS..." class="mt-1 w-full px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-100 text-xs"></textarea>
+          </label>
+        </div>
+        <label class="block text-xs font-semibold text-zinc-300">Pembahasan / Pedoman Penskoran (satu langkah per baris)
           <textarea id="editExplanationText" rows="4" class="mt-1 w-full px-3 py-2 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-100 text-xs"></textarea>
         </label>
       </div>
@@ -1226,7 +1243,7 @@
         <span>Generator Soal AI — Tito Vanzal, S.Pd.</span>
       </div>
       <div class="flex items-center gap-3 text-zinc-400">
-        <span id="footerVersionBadge" class="font-mono text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">v2.15</span>
+        <span id="footerVersionBadge" class="font-mono text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">v2.21</span>
         <span>•</span>
         <a href="../" class="hover:text-violet-300 transition-colors">Kembali ke Suite Hub</a>
         <span>•</span>
@@ -1236,6 +1253,6 @@
   </footer>
 
   <!-- Application Logic -->
-  <script src="app.js?v=2.20"></script>
+  <script src="app.js?v=2.21"></script>
 </body>
 </html>

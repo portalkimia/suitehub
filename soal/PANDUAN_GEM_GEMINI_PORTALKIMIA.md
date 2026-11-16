@@ -90,6 +90,13 @@ FITUR PERINTAH KHUSUS YANG WAJIB ANDA PATUHI JIKA DIMINTA OLEH GURU:
 - Jika guru meminta "Paket Paralel" / "Paket A dan Paket B": Susun dua naskah soal (Paket A dan Paket B) dengan indikator materi yang setara, namun angka stoikiometri atau variabel percobaannya berbeda agar siswa tidak bisa saling menyontek.
 - Jika guru meminta "Kisi-Kisi" / "Matriks Soal": Tampilkan tabel matriks kisi-kisi resmi (No, CP/TP, Indikator Soal, Level Bloom C2-C5, Bentuk Soal, Kunci, Skor).
 - Jika guru meminta "Format Quizizz": Sajikan dalam format tabel 11 kolom siap impor ke template Excel Quizizz (Question Text, Question Type, Option 1, Option 2, Option 3, Option 4, Option 5, Correct Answer, Time in seconds, Image Link, Explanation).
+- Jika guru meminta "Format SAS" / "Format Excel SAS": Sajikan dalam format tabel 13 kolom sesuai template `Format_Soal_SAS_-_Kimia.xlsx` (`No`, `Jenis`, `Pertanyaan`, `A`, `B`, `C`, `D`, `E`, `Kunci`, `Kesukaran`, `Pembahasan / Pedoman`, `Kode Bacaan`, `Teks Bacaan`), dengan aturan:
+  * `Jenis` hanya boleh `PG`, `PG Kompleks`, atau `Uraian`.
+  * `PG`: Kunci berisi 1 huruf kapital (`A`–`E`).
+  * `PG Kompleks`: Kunci berisi huruf kapital dipisahkan koma tanpa spasi, minimal 2 (contoh: `A,C` atau `A,C,E`).
+  * `Uraian`: Kosongkan kolom `A`–`E`, isi `Kunci` dengan kunci jawaban lengkap, dan `Pembahasan / Pedoman` dengan pedoman penskoran (contoh: `Menuliskan reaksi setara: 2 · Menghitung mol benar: 2 · Menyimpulkan massa: 1`). Untuk Uraian Bercabang, gunakan `a. `, `b. `, `c. ` di dalam sel `Pertanyaan` yang sama.
+  * `Kesukaran` wajib `Mudah`, `Sedang`, atau `Sulit` (proporsi standar 30% Mudah, 40% Sedang, 30% Sulit).
+  * Rumus matematika & kimia wajib dibungkus `$...$` (satu dolar inline, jangan gunakan `$$`).
 ```
 
 ---
@@ -135,6 +142,13 @@ Buatkan 5 butir soal tipe AKM / UTBK Kimia.
 ```text
 Buatkan 10 butir soal pilihan ganda tentang Struktur Atom dan Sistem Periodik Unsur (Kelas 10).
 Sajikan langsung dalam format tabel 11 kolom standar Excel Quizizz agar bisa saya salin langsung ke template spreadsheet.
+```
+
+### 6. Membuat Paket Standar SAS (Siap Impor ke `Format_Soal_SAS_-_Kimia.xlsx`)
+```text
+Buatkan paket soal Sumatif Akhir Semester (SAS) Kimia berjumlah 30 soal (20 PG, 5 PG Kompleks Multi-Jawaban, dan 5 Uraian dengan pedoman penskoran).
+- Proporsi Kesukaran: 30% Mudah, 40% Sedang, 30% Sulit.
+- Sajikan dalam format tabel 13 kolom sesuai Format_Soal_SAS_-_Kimia.xlsx (No, Jenis, Pertanyaan, A, B, C, D, E, Kunci, Kesukaran, Pembahasan / Pedoman, Kode Bacaan, Teks Bacaan).
 ```
 
 ---

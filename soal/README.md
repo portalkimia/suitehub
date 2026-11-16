@@ -18,6 +18,8 @@ Aplikasi web modern berbasis peramban (*client-side web application*) untuk meny
 6. **Ekspor Serbaguna:**
    - 🖨️ **Cetak / Simpan PDF**: Dilengkapi layout naskah ujian resmi (Kop ujian sekolah, identitas siswa, dan pemisah halaman untuk lembar pembahasan).
    - 📄 **Microsoft Word (.doc / .docx)**: Format dokumen yang siap dicetak/diedit guru.
+   - 📊 **Format SAS Excel (.xlsx)**: Ekspor langsung ke format resmi Sumatif Akhir Semester (`Format_Soal_SAS_-_Kimia.xlsx` — 2 sheet `Soal` 13 kolom & `Petunjuk` 17 aturan, mendukung `PG`, `PG Kompleks` kunci `A,C,E`, `Uraian` & `Uraian Bercabang`, proporsi `Mudah`/`Sedang`/`Sulit`, rumus `$...$`, serta `Kode Bacaan` & `Teks Bacaan`).
+   - 📊 **Quizizz Excel (.xlsx)**: Template 11 kolom siap impor ke Quizizz.
    - 📝 **Markdown**: Untuk dokumentasi teks dengan rumus matematika.
    - 🗄️ **JSON**: Format data terstruktur untuk LMS (Moodle / Quizizz / Google Forms).
 
@@ -59,12 +61,13 @@ Simpan properti, lalu deploy ulang Web App GAS sebagai versi baru. Gemini tetap 
 
 ```
 Generator-Soal-Kimia/
-├── index.html        # Halaman antarmuka web (Obsidian Dark Theme & KaTeX)
-├── app.js            # Engine JavaScript, integrasi Gemini 3.6/3.7 Flash, & kuis interaktif
-├── styles.css        # Desain CSS Obsidian Dark & Stylesheet Cetak Ujian
-├── Code.gs           # Backend Google Apps Script opsional (integrasi Google Docs & Drive)
-├── Buka-Aplikasi.bat # Peluncur cepat 1-klik di Windows
-└── README.md         # Dokumentasi panduan penggunaan
+├── index.html                    # Halaman antarmuka web (Obsidian Dark Theme & KaTeX)
+├── app.js                        # Engine JavaScript, integrasi Gemini 3.6/3.7 Flash, & Ekspor SAS/Word
+├── styles.css                    # Desain CSS Obsidian Dark & Stylesheet Cetak Ujian
+├── Format_Soal_SAS_-_Kimia.xlsx  # Template Excel Resmi Format Soal SAS Kimia (Umum / Lintas Kelas)
+├── Code.gs                       # Backend Google Apps Script opsional (integrasi Google Docs & Drive)
+├── Buka-Aplikasi.bat             # Peluncur cepat 1-klik di Windows
+└── README.md                     # Dokumentasi panduan penggunaan
 ```
 
 ## Simpan paket ke Google Docs lintas perangkat

@@ -8,7 +8,7 @@
  */
 
 // Versioning & Cache Busting
-const APP_VERSION = "2.15";
+const APP_VERSION = "2.21";
 
 // Migration Purge Token Lawas (Satu Kali Reset untuk Seluruh Klien)
 (function jalankanPembersihanTokenLama() {
@@ -1408,8 +1408,9 @@ const PEARSON_TYPES_LIST = [
 ];
 
 const INDONESIA_TYPES_LIST = [
+  { value: "Paket Standar SAS (Campuran PG, PG Kompleks Multi-Jawaban, & Uraian)", label: "📋 Paket Standar SAS (Campuran PG, PG Kompleks Multi-Jawaban, & Uraian)" },
   { value: "Pilihan Ganda Biasa (A-E)", label: "🔘 Pilihan Ganda Biasa (5 Opsi: A s.d. E)" },
-  { value: "PG Multi-Jawaban (Centang Opsi Benar - AKM)", label: "☑️ PG Multi-Jawaban (Centang Semua Pilihan Benar - AKM)" },
+  { value: "PG Multi-Jawaban (Centang Opsi Benar - AKM)", label: "☑️ PG Multi-Jawaban / PG Kompleks SAS (Centang Semua Pilihan Benar)" },
   { value: "TKA Model Standar (Campuran Tipe 1 PG, Tipe 2 Asosiasi 1-2-3-4, Tipe 3 Sebab-Akibat)", label: "🎯 TKA Standar (Campuran PG, Asosiasi 1-2-3-4, & Sebab-Akibat)" },
   { value: "Campuran Semua Bentuk Soal (PG Biasa, PG Kompleks 1-2-3-4, Sebab-Akibat, Esai/Tabel)", label: "🎲 Campuran Multi-Bentuk (PG, Kompleks, Sebab-Akibat, & Esai)" },
   { value: "Uraian Biasa (Jawaban Tertulis Non-Bertingkat)", label: "✍️ Uraian Biasa (Pertanyaan Tunggal & Jawaban Tertulis Non-Bertingkat)" },
@@ -1493,7 +1494,7 @@ function updateCurriculumFormUI() {
       `<option value="${item.value}" ${item.value === prevType ? "selected" : ""}>${item.label}</option>`
     ).join("");
     if (!INDONESIA_TYPES_LIST.some(item => item.value === prevType)) {
-      typeElem.selectedIndex = 1; // Default TKA Standar
+      typeElem.selectedIndex = 3; // Default TKA Standar
     }
 
     topicElem.innerHTML = INDONESIA_TOPIC_LIST.map(item =>
@@ -1523,7 +1524,8 @@ function hitungBobotKuotaSoalClient(numQuestions, includeParallel) {
   const n = parseInt(numQuestions || 5, 10);
   let bobot = 1;
   if (n <= 10) bobot = 1;
-  else bobot = 2; // n <= 20 (Maksimal 20 butir)
+  else if (n <= 20) bobot = 2;
+  else bobot = 3;
 
   if (includeParallel) bobot += 1;
   return bobot;
@@ -2847,6 +2849,10 @@ function normalizeAndValidateQuizPackage(rawInput, defaults = {}) {
       // 7e. Tips atau Jebakan
       soal.tips_atau_jebakan = String(soal.tips_atau_jebakan || soal.tips || soal.miskonsepsi || soal.common_mistakes || soal.guidance || "").trim();
 
+      // 7f. Kode Bacaan & Teks Bacaan (Format Soal SAS)
+      soal.kode_bacaan = String(soal.kode_bacaan || soal.kodeBacaan || soal.reading_code || "").trim();
+      soal.teks_bacaan = String(soal.teks_bacaan || soal.teksBacaan || soal.reading_text || soal.wacana || "").trim();
+
       return soal;
     });
   };
@@ -2904,6 +2910,9 @@ function sanitizeQuizPackage(pkg) {
       }
       if (soal.tips_atau_jebakan) {
         soal.tips_atau_jebakan = isTts ? formatChemistryForWebHtml(soal.tips_atau_jebakan) : formatChemistryText(soal.tips_atau_jebakan);
+      }
+      if (soal.teks_bacaan) {
+        soal.teks_bacaan = formatChemistryText(soal.teks_bacaan);
       }
     });
   };
@@ -3055,7 +3064,9 @@ async function generateQuiz() {
           ? "Langkah penyelesaian terperinci tahap demi tahap" 
           : "Kosongkan atau berikan catatan 1 kalimat ringkas agar kuota token fokus 100% pada penyusunan butir soal"
       },
-      tips_atau_jebakan: { type: "STRING", description: "Tips cepat atau miskonsepsi umum siswa (opsional)" }
+      tips_atau_jebakan: { type: "STRING", description: "Tips cepat atau miskonsepsi umum siswa (opsional)" },
+      kode_bacaan: { type: "STRING", description: "Opsional (Format SAS). Kode bacaan singkat (mis. B1, B2) bila beberapa soal berbagi teks bacaan/wacana yang sama." },
+      teks_bacaan: { type: "STRING", description: "Opsional (Format SAS). Isi teks bacaan/wacana bersama (cukup ditulis sekali pada butir soal pertama yang memakai kode_bacaan tersebut)." }
     }
   };
 
@@ -3111,7 +3122,21 @@ async function generateQuiz() {
 
   // Distribusi Level Kognitif
   let difficultyInstruction = `Tingkat Kesulitan: ${difficulty}`;
-  if (difficulty.includes("Campuran")) {
+  if (difficulty.includes("Standar Paket SAS") || difficulty.includes("30% Mudah")) {
+    let l1Count = Math.max(1, Math.round(numQuestions * 0.30));
+    let l3Count = Math.max(1, Math.round(numQuestions * 0.30));
+    let l2Count = Math.max(0, numQuestions - l1Count - l3Count);
+    const diffSum = l1Count + l2Count + l3Count;
+    if (diffSum !== numQuestions) {
+      l2Count += (numQuestions - diffSum);
+    }
+    difficultyInstruction = `DISTRIBUSI KESUKARAN STANDAR PAKET SAS (30% MUDAH, 40% SEDANG, 30% SULIT - TOTAL ${numQuestions} BUTIR SOAL):
+- Mudah (Konsep Dasar & Pemahaman C1/C2): Tepat ${l1Count} butir soal.
+- Sedang (Aplikasi & Perhitungan Standar C3): Tepat ${l2Count} butir soal.
+- Sulit (Penalaran Analitis & HOTS C4/C5): Tepat ${l3Count} butir soal.
+ATURAN WAJIB KESUKARAN SAS:
+Pada properti 'tingkat_kesulitan' di SETIAP butir soal, WAJIB tuliskan hanya salah satu dari tiga kata baku ini: 'Mudah', 'Sedang', atau 'Sulit'.`;
+  } else if (difficulty.includes("Campuran")) {
     let l1Count, l3Count, l2Count;
     if (difficulty.includes("HOTS")) {
       l1Count = Math.max(0, Math.round(numQuestions * 0.10));
@@ -3214,13 +3239,37 @@ This paper consists of TWO sections:
   A1: (Accuracy mark - final numerical answer with units or precise formula)
   Additional Guidance: ALLOW..., IGNORE..., DO NOT ALLOW..., TE (Error Carried Forward).`;
     }
+  } else if (qType.includes("Paket Standar SAS")) {
+    const uraianCount = Math.max(1, Math.round(numQuestions * (5 / 30)));
+    const pgKompleksCount = numQuestions >= 3 ? Math.max(1, Math.round(numQuestions * (5 / 30))) : 0;
+    const pgCount = Math.max(1, numQuestions - uraianCount - pgKompleksCount);
+    typeInstruction = `FORMAT KHUSUS PAKET STANDAR SAS (SUMATIF AKHIR SEMESTER - PG, PG KOMPLEKS, & URAIAN):
+Susun tepat ${numQuestions} butir soal berurutan mengikuti komposisi baku Format Soal SAS berikut:
+1. SOAL PILIHAN GANDA TUNGGAL (Nomor 1 s.d. ${pgCount} — Total ${pgCount} butir):
+   - Pada properti 'tipe_soal' WAJIB tuliskan tepat: 'PG'.
+   - Berikan tepat 5 pilihan jawaban ('A', 'B', 'C', 'D', 'E') pada 'pilihan_jawaban'.
+   - Pada 'kunci_jawaban', tuliskan SATU huruf kapital saja ('A', 'B', 'C', 'D', atau 'E').
+2. SOAL PILIHAN GANDA KOMPLEKS (Nomor ${pgCount + 1} s.d. ${pgCount + pgKompleksCount} — Total ${pgKompleksCount} butir):
+   - Pada properti 'tipe_soal' WAJIB tuliskan tepat: 'PG Kompleks'.
+   - Di akhir kalimat pertanyaan, tambahkan keterangan '(jawaban lebih dari satu)'.
+   - Berikan tepat 5 pilihan jawaban ('A', 'B', 'C', 'D', 'E') pada 'pilihan_jawaban'.
+   - Pada 'kunci_jawaban', WAJIB tuliskan beberapa huruf kapital yang benar dipisah koma TANPA spasi, minimal dua huruf (contoh: 'A,C' atau 'A,C,E' atau 'B,D').
+3. SOAL URAIAN (Nomor ${pgCount + pgKompleksCount + 1} s.d. ${numQuestions} — Total ${uraianCount} butir):
+   - Pada properti 'tipe_soal' WAJIB tuliskan tepat: 'Uraian'.
+   - WAJIB kosongkan 'pilihan_jawaban' (berikan array kosong []).
+   - Jika soal berupa Uraian Bercabang, tulis kalimat pengantar lalu pisahkan tiap sub-pertanyaan di baris baru (\\n) berawalan 'a. ', 'b. ', 'c. ' (JANGAN menulis tag [Skor: ...] di dalam teks pertanyaan).
+   - Pada 'kunci_jawaban', tuliskan kunci jawaban lengkap (gunakan pola baris baru 'a. ...\\nb. ...' jika soalnya bercabang).
+   - Pada 'pembahasan_langkah', tuliskan rincian pedoman penskoran (skor total uraian = 5 per nomor), misalnya: ['Menuliskan persamaan reaksi setara: 2', 'Menghitung mol zat: 2', 'Menentukan hasil akhir beserta satuan: 1'].
+4. ATURAN PEMFORMATAN TEKS SAS:
+   - Semua rumus matematika dan kimia ditulis di antara tanda dollar tunggal $...$ (contoh: $\\text{H}_2\\text{SO}_4$, $1s^2\\ 2s^2\\ 2p^6$, $\\Delta H = -285,8\\text{ kJ/mol}$).
+   - Huruf tebal diapit dua bintang **teks** (misal **KECUALI**), huruf miring diapit dua garis miring //teks//, garis bawah __teks__ (di luar persamaan $...$).`;
   } else if (qType.includes("Multi-Jawaban") || qType.includes("Centang")) {
-    typeInstruction = `FORMAT KHUSUS PILIHAN GANDA MULTI-JAWABAN (MODEL KOTAK CENTANG / MULTIPLE SELECT AKM):
-- Susun butir soal model Asesmen Kompetensi Minimum (AKM) di mana siswa dapat memilih LEBIH DARI SATU jawaban yang benar dari 5 pilihan opsi (A, B, C, D, E).
-- Pada narasi stimulus / pertanyaan, WAJIB cantumkan instruksi tegas: "Pilihlah semua pernyataan yang benar dengan memberi tanda centang (✓) pada kotak yang tersedia!" (biasanya 2 atau 3 opsi benar).
+    typeInstruction = `FORMAT KHUSUS PILIHAN GANDA MULTI-JAWABAN / PG KOMPLEKS SAS (MODEL KOTAK CENTANG / MULTIPLE SELECT):
+- Susun butir soal di mana siswa memilih LEBIH DARI SATU jawaban yang benar dari 5 pilihan opsi (A, B, C, D, E).
+- Pada narasi pertanyaan, cantumkan keterangan "(jawaban lebih dari satu)" atau instruksi memilih semua pernyataan yang benar (2 atau 3 opsi benar).
 - Properti 'pilihan_jawaban': Berikan tepat 5 pilihan objek { label: 'A', teks: '...' } s.d. 'E'.
-- Pada 'tipe_soal', tuliskan 'PG Multi-Jawaban (Centang)'.
-- Pada 'kunci_jawaban', tuliskan seluruh huruf opsi yang benar dipisahkan koma (contoh: 'A, C, D' atau 'B, E').
+- Pada 'tipe_soal', tuliskan 'PG Kompleks'.
+- Pada 'kunci_jawaban', tuliskan seluruh huruf opsi yang benar dipisahkan koma tanpa spasi, minimal dua huruf (contoh: 'A,C,D' atau 'B,E').
 - Pada 'pembahasan_langkah', jelaskan secara ilmiah mengapa setiap opsi yang benar bernilai benar, dan di mana letak kekeliruan opsi distraktor lainnya.`;
   } else if (qType.includes("CER") || qType.includes("Argumen Ilmiah")) {
     typeInstruction = `FORMAT KHUSUS ARGUMEN ILMIAH CER (CLAIM, EVIDENCE, REASONING - LITERASI SAINS PISA):
@@ -3485,7 +3534,7 @@ ${typeInstruction}
         generationConfig: {
           responseMimeType: "application/json",
           responseSchema: quizJsonSchema,
-          maxOutputTokens: 8192,
+          maxOutputTokens: numQuestions > 15 ? 16384 : 8192,
           temperature: 0.7
         }
       };
@@ -3559,7 +3608,7 @@ ${typeInstruction}
         schema: quizJsonSchema,
         numQuestions: numQuestions,
         includeParallel: includeParallel,
-        maxOutputTokens: model === "deepseek-flash" ? deepSeekOutputTokenBudget : 8192
+        maxOutputTokens: model === "deepseek-flash" ? deepSeekOutputTokenBudget : (numQuestions > 15 ? 16384 : 8192)
       };
 
       let response = await fetch(gasUrl, {
@@ -4665,11 +4714,17 @@ function renderTeacherQuestions(questions) {
     card.className = `question-item ${isPinned ? 'pinned-active' : ''}`;
 
     let optionsHtml = "";
+    const rawKeyStr = String(soal.kunci_jawaban || "").trim().toUpperCase();
+    const isMultiKey = /^[A-E](\s*,\s*[A-E])+$/i.test(rawKeyStr);
+    const isMultiType = (soal.tipe_soal || "").toLowerCase().includes("multi") || (soal.tipe_soal || "").toLowerCase().includes("centang") || (((soal.tipe_soal || "").toLowerCase() === "pg kompleks" || (soal.tipe_soal || "").toLowerCase().includes("pg kompleks")) && isMultiKey);
+    const isMulti = isMultiType || isMultiKey;
+    const multiKeySet = isMulti ? new Set(rawKeyStr.split(",").map(s => s.trim().replace(/[^A-E]/g, "")).filter(Boolean)) : null;
+
     if (soal.pilihan_jawaban && soal.pilihan_jawaban.length > 0) {
       const isPearsonCurriculum = (typeof currentPackage !== "undefined" && currentPackage && currentPackage.jenjang && ((currentPackage.jenjang.toLowerCase().includes("pearson")) || (currentPackage.jenjang.toLowerCase().includes("edexcel")))) || (document.getElementById("gradeSelect")?.value?.toLowerCase().includes("pearson")) || false;
       optionsHtml = soal.pilihan_jawaban.map((opt) => {
-        const isMulti = (soal.tipe_soal || "").toLowerCase().includes("multi") || (soal.tipe_soal || "").toLowerCase().includes("centang");
-          const isCorrect = isMulti ? String(soal.kunci_jawaban || "").toUpperCase().includes(String(opt.label || "").toUpperCase()) : (String(opt.label || "").toUpperCase() === String(soal.kunci_jawaban || "").toUpperCase());
+          const optLabelUpper = String(opt.label || "").trim().toUpperCase();
+          const isCorrect = isMulti ? (multiKeySet.has(optLabelUpper) || rawKeyStr.includes(optLabelUpper)) : (optLabelUpper === rawKeyStr);
         return `
           <div class="option-row ${isCorrect ? 'correct-answer' : ''}">
             ${isPearsonCurriculum ? '<span class="inline-block w-4 h-4 border border-zinc-500 rounded-sm mr-1.5 shrink-0 text-center text-[10px] leading-4 text-zinc-400"></span>' : ''}
@@ -4795,6 +4850,15 @@ function renderTeacherQuestions(questions) {
 
     const formattedQuestion = renderQuestionContentForWeb(soal);
     const svgHtml = soal.ilustrasi_svg ? renderSvgIllustration(soal.ilustrasi_svg, soal.caption_ilustrasi) : "";
+    const bacaanHtml = (soal.kode_bacaan || soal.teks_bacaan) ? `
+      <div class="mb-3 p-3 rounded-xl bg-amber-950/25 border border-amber-500/30 text-xs text-amber-100">
+        <div class="flex items-center gap-2 font-bold text-amber-300 mb-1">
+          <span>📖 Wacana Berseri SAS</span>
+          ${soal.kode_bacaan ? `<span class="px-2 py-0.5 rounded bg-amber-500/20 border border-amber-500/40 font-mono text-[10px]">Kode: ${soal.kode_bacaan}</span>` : ''}
+        </div>
+        ${soal.teks_bacaan ? `<div class="text-zinc-200 leading-relaxed">${formatChemistryForWebHtml(soal.teks_bacaan)}</div>` : `<div class="text-zinc-400 italic text-[11px]">Merujuk pada teks bacaan dengan Kode Bacaan <b>${soal.kode_bacaan}</b> pada soal sebelumnya.</div>`}
+      </div>
+    ` : "";
 
     const stepsList = Array.isArray(soal.pembahasan_langkah) 
       ? soal.pembahasan_langkah.filter(s => s && !s.toLowerCase().includes("mode fokus"))
@@ -4810,6 +4874,7 @@ function renderTeacherQuestions(questions) {
         <div class="flex items-center gap-2">
           <span class="px-2 py-0.5 rounded bg-violet-600/30 text-violet-300 text-xs font-mono font-bold">Paket ${activeParallelTab}</span>
           <h5 class="font-bold text-white text-sm sm:text-base">Soal Nomor ${soal.nomor}</h5>
+          ${soal.tipe_soal ? `<span class="px-2 py-0.5 rounded bg-zinc-800 border border-zinc-700 text-zinc-300 text-[10px] font-mono">${soal.tipe_soal}</span>` : ''}
           ${isPinned ? '<span class="pinned-badge"><i data-lucide="star" class="w-2.5 h-2.5 fill-violet-300 inline mr-0.5"></i>Ditandai</span>' : ''}
         </div>
         <div class="flex items-center gap-2">
@@ -4824,6 +4889,7 @@ function renderTeacherQuestions(questions) {
         </div>
       </div>
 
+      ${bacaanHtml}
       <div class="mb-3">${formattedQuestion}</div>
       ${svgHtml}
       <div class="space-y-1 mb-3">${optionsHtml}</div>
@@ -4881,11 +4947,17 @@ function renderStudentQuestions(questions) {
     const card = document.createElement("div");
     card.className = "question-item";
 
+    const rawKeyStr = String(soal.kunci_jawaban || "").trim().toUpperCase();
+    const isMultiKey = /^[A-E](\s*,\s*[A-E])+$/i.test(rawKeyStr);
+    const isMulti = (soal.tipe_soal || "").toLowerCase().includes("multi") || (soal.tipe_soal || "").toLowerCase().includes("centang") || (((soal.tipe_soal || "").toLowerCase() === "pg kompleks" || (soal.tipe_soal || "").toLowerCase().includes("pg kompleks")) && isMultiKey) || isMultiKey;
+
     let inputHtml = "";
     if (soal.pilihan_jawaban && soal.pilihan_jawaban.length > 0) {
-      inputHtml = soal.pilihan_jawaban.map((opt) => `
+      const inputType = isMulti ? "checkbox" : "radio";
+      const multiHint = isMulti ? `<div class="text-[11px] text-amber-300 font-semibold mb-1.5">☑️ PG Kompleks (Multi-Jawaban): Pilih lebih dari satu jawaban yang benar.</div>` : "";
+      inputHtml = multiHint + soal.pilihan_jawaban.map((opt) => `
         <label class="option-row cursor-pointer hover:bg-zinc-800/60 block rounded-xl p-3 border border-zinc-800 transition-colors">
-          <input type="radio" name="q_${soal.nomor}" value="${opt.label}" class="w-4 h-4 text-violet-600 focus:ring-violet-500 bg-zinc-950 border-zinc-700">
+          <input type="${inputType}" name="q_${soal.nomor}" value="${opt.label}" class="w-4 h-4 text-violet-600 focus:ring-violet-500 bg-zinc-950 border-zinc-700">
           <span class="option-label ml-2 font-bold text-violet-300">${opt.label}.</span>
           <span class="text-zinc-200 text-sm ml-1">${formatChemistryForWebHtml(opt.teks)}</span>
         </label>
@@ -4951,12 +5023,22 @@ function renderStudentQuestions(questions) {
 
     const formattedQuestion = renderQuestionContentForWeb(soal);
     const svgHtml = soal.ilustrasi_svg ? renderSvgIllustration(soal.ilustrasi_svg, soal.caption_ilustrasi) : "";
+    const bacaanHtml = (soal.kode_bacaan || soal.teks_bacaan) ? `
+      <div class="mb-3 p-3 rounded-xl bg-amber-950/25 border border-amber-500/30 text-xs text-amber-100">
+        <div class="flex items-center gap-2 font-bold text-amber-300 mb-1">
+          <span>📖 Wacana Berseri</span>
+          ${soal.kode_bacaan ? `<span class="px-2 py-0.5 rounded bg-amber-500/20 border border-amber-500/40 font-mono text-[10px]">Kode: ${soal.kode_bacaan}</span>` : ''}
+        </div>
+        ${soal.teks_bacaan ? `<div class="text-zinc-200 leading-relaxed">${formatChemistryForWebHtml(soal.teks_bacaan)}</div>` : `<div class="text-zinc-400 italic text-[11px]">Gunakan wacana dengan Kode Bacaan <b>${soal.kode_bacaan}</b> di atas.</div>`}
+      </div>
+    ` : "";
 
     card.innerHTML = `
       <div class="flex justify-between items-center mb-2">
         <h5 class="font-bold text-white text-sm sm:text-base">Soal Nomor ${soal.nomor}</h5>
         <span class="px-2 py-0.5 rounded-full bg-violet-500/15 border border-violet-500/30 text-violet-300 text-[10px] font-bold">${soal.tingkat_kesulitan}</span>
       </div>
+      ${bacaanHtml}
       <div class="mb-3">${formattedQuestion}</div>
       ${svgHtml}
       <div class="space-y-1">${inputHtml}</div>
@@ -5018,7 +5100,9 @@ function evaluateStudentQuiz(questions) {
 
     if (soal.pilihan_jawaban && soal.pilihan_jawaban.length > 0) {
       totalPG++;
-      const isMulti = (soal.tipe_soal || "").toLowerCase().includes("multi") || (soal.tipe_soal || "").toLowerCase().includes("centang");
+      const rawKeyStr = String(soal.kunci_jawaban || "").trim().toUpperCase();
+      const isMultiKey = /^[A-E](\s*,\s*[A-E])+$/i.test(rawKeyStr);
+      const isMulti = (soal.tipe_soal || "").toLowerCase().includes("multi") || (soal.tipe_soal || "").toLowerCase().includes("centang") || (((soal.tipe_soal || "").toLowerCase() === "pg kompleks" || (soal.tipe_soal || "").toLowerCase().includes("pg kompleks")) && isMultiKey) || isMultiKey;
       const feedbackDiv = document.getElementById(`feedback-${soal.nomor}`);
       if (feedbackDiv) {
         feedbackDiv.classList.remove("hidden");
@@ -5569,6 +5653,17 @@ function initExportListeners() {
     });
   }
 
+  const btnExportExcelSAS = document.getElementById("btnExportExcelSAS");
+  if (btnExportExcelSAS) {
+    btnExportExcelSAS.addEventListener("click", () => {
+      if (!currentPackage) {
+        alert("⚠️ Data paket soal belum tersedia. Silakan buat soal terlebih dahulu.");
+        return;
+      }
+      exportToSasExcel(currentPackage);
+    });
+  }
+
   document.getElementById("btnExportExcelQuizizz").addEventListener("click", () => {
     if (!currentPackage) {
       alert("⚠️ Data paket soal belum tersedia. Silakan buat soal terlebih dahulu.");
@@ -5778,6 +5873,276 @@ function initExportListeners() {
       updateSavedCountBadge();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
+  }
+}
+
+// HELPER PEMFORMAT TEKS KHUSUS EXCEL FORMAT SAS (Mempertahankan LaTeX $...$ dan konvensi **tebal**, //miring//, __garis bawah__)
+function formatTextForSasExcel(text, isUraian = false) {
+  if (!text) return "";
+  let s = String(text)
+    .replace(/\r\n/g, "\n")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/p>\s*<p[^>]*>/gi, "\n")
+    .replace(/<(?:b|strong)\b[^>]*>(.*?)<\/(?:b|strong)>/gis, "**$1**")
+    .replace(/<(?:i|em)\b[^>]*>(.*?)<\/(?:i|em)>/gis, "//$1//")
+    .replace(/<u\b[^>]*>(.*?)<\/u>/gis, "__$1__")
+    .replace(/<[^>]+>/g, "");
+
+  // Normalisasi blok $$...$$ menjadi inline $...$ sesuai Petunjuk SAS No. 11
+  s = s.replace(/\$\$([\s\S]*?)\$\$/g, (_, mathContent) => `$${mathContent.trim()}$`);
+
+  // Untuk Uraian Bercabang (Petunjuk SAS No. 6): pastikan sub-pertanyaan menggunakan format a. , b. , c. di baris baru
+  if (isUraian) {
+    s = s.replace(/(^|\n)\s*\(([a-f])\)\s+/gi, (_, prefix, letter) => `${prefix}${letter.toLowerCase()}. `);
+    s = s.replace(/(^|\n)\s*([a-f])\)\s+/gi, (_, prefix, letter) => `${prefix}${letter.toLowerCase()}. `);
+  }
+
+  return s.trim();
+}
+
+function mapDifficultyToSas(rawDiff) {
+  const d = String(rawDiff || "").toLowerCase();
+  if (d === "mudah" || d.includes("mudah") || d.includes("lots") || d.includes("c1") || d.includes("c2") || d.includes("easy")) {
+    return "Mudah";
+  }
+  if (d === "sulit" || d.includes("sulit") || d.includes("sukar") || d.includes("hots") || d.includes("c5") || d.includes("c6") || d.includes("olimpiade") || d.includes("hard")) {
+    return "Sulit";
+  }
+  return "Sedang";
+}
+
+// EXCEL FORMAT SAS EXPORTER (.xlsx via SheetJS - Sesuai Template Format_Soal_SAS_-_Kimia.xlsx)
+function exportToSasExcel(pkg) {
+  if (!window.XLSX) {
+    alert("Library SheetJS (XLSX) sedang dimuat. Silakan coba lagi sesaat lagi.");
+    return;
+  }
+
+  if (!pkg) {
+    alert("⚠️ Data paket soal belum tersedia. Silakan buat soal terlebih dahulu.");
+    return;
+  }
+
+  try {
+    const exportSavedOnly = document.getElementById("chkExportSavedOnly")?.checked;
+    const isPaketBActive = activeParallelTab === "B" && Array.isArray(pkg.daftar_soal_paket_b) && pkg.daftar_soal_paket_b.length > 0;
+    let sourceQuestions = isPaketBActive ? pkg.daftar_soal_paket_b : (pkg.daftar_soal || []);
+
+    if (exportSavedOnly) {
+      if (savedQuestions && savedQuestions.length > 0) {
+        const pinned = sourceQuestions.filter(q => q && q.is_pinned === true);
+        sourceQuestions = pinned.length > 0 ? pinned : savedQuestions;
+      } else {
+        const chk = document.getElementById("chkExportSavedOnly");
+        if (chk) chk.checked = false;
+        alert("ℹ️ Catatan: Belum ada butir soal yang ditandai bintang (📌).\n\nSeluruh butir soal diekspor ke Format SAS Excel agar file tidak kosong.");
+      }
+    }
+
+    if (!sourceQuestions || sourceQuestions.length === 0) {
+      sourceQuestions = pkg.daftar_soal || [];
+    }
+
+    if (!sourceQuestions || sourceQuestions.length === 0) {
+      alert("⚠️ Naskah soal tidak memiliki butir soal yang dapat diekspor. Silakan generate soal terlebih dahulu.");
+      return;
+    }
+
+    const wb = XLSX.utils.book_new();
+
+    // Header 13 Kolom Persis Sesuai Sheet 'Soal' pada Format_Soal_SAS_-_Kimia.xlsx
+    const soalRows = [
+      [
+        "No",
+        "Jenis",
+        "Pertanyaan",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "Kunci",
+        "Kesukaran",
+        "Pembahasan / Pedoman",
+        "Kode Bacaan",
+        "Teks Bacaan"
+      ]
+    ];
+
+    const seenKodeBacaan = new Set();
+
+    sourceQuestions.forEach((q, idx) => {
+      if (!q) return;
+      const no = idx + 1;
+      const tSoalRaw = String(q.tipe_soal || "").trim();
+      const tSoalLower = tSoalRaw.toLowerCase();
+      const hasOptions = Array.isArray(q.pilihan_jawaban) && q.pilihan_jawaban.length >= 2;
+      const rawKey = String(q.kunci_jawaban || "").trim();
+
+      // Ekstrak huruf A-E dari kunci jawaban untuk deteksi PG vs PG Kompleks
+      const keyLetters = rawKey
+        .toUpperCase()
+        .split(/[,;/\s]+/)
+        .map(token => token.trim())
+        .filter(token => /^[A-E]$/.test(token));
+      const uniqueKeyLetters = Array.from(new Set(keyLetters)).sort();
+
+      let jenis = "PG";
+      if (!hasOptions || /uraian|esai|essay|cer|claim|kasus|case|kesalahan|error|rumpang|cloze|isian|tts|silang|jodoh|scramble/i.test(tSoalLower)) {
+        jenis = "Uraian";
+      } else if (
+        tSoalLower === "pg kompleks" ||
+        tSoalLower.includes("pg kompleks") ||
+        tSoalLower.includes("multi") ||
+        tSoalLower.includes("centang") ||
+        uniqueKeyLetters.length >= 2
+      ) {
+        jenis = uniqueKeyLetters.length >= 2 ? "PG Kompleks" : "PG";
+      } else {
+        jenis = "PG";
+      }
+
+      const isUraian = jenis === "Uraian";
+      const pertanyaan = formatTextForSasExcel(q.pertanyaan, isUraian);
+
+      // Kolom Opsi A-E (Wajib kosong untuk Uraian, berurutan A-E untuk PG / PG Kompleks sesuai Petunjuk No. 2 & 5)
+      let optA = "", optB = "", optC = "", optD = "", optE = "";
+      if (!isUraian && Array.isArray(q.pilihan_jawaban)) {
+        const byLabel = {};
+        const sequentialOpts = [];
+        q.pilihan_jawaban.forEach(o => {
+          if (!o) return;
+          const lbl = String(o.label || "").trim().toUpperCase();
+          const cleanedTxt = formatTextForSasExcel(o.teks, false);
+          if (cleanedTxt) {
+            byLabel[lbl] = cleanedTxt;
+            sequentialOpts.push(cleanedTxt);
+          }
+        });
+        optA = byLabel["A"] || sequentialOpts[0] || "";
+        optB = byLabel["B"] || sequentialOpts[1] || "";
+        optC = byLabel["C"] || sequentialOpts[2] || "";
+        optD = byLabel["D"] || sequentialOpts[3] || "";
+        optE = byLabel["E"] || sequentialOpts[4] || "";
+      }
+
+      // Kolom Kunci (Petunjuk No. 3, 4, 5, 6)
+      let kunci = "";
+      if (jenis === "PG") {
+        kunci = uniqueKeyLetters[0] || (rawKey.toUpperCase().replace(/[^A-E]/g, "").charAt(0)) || "A";
+      } else if (jenis === "PG Kompleks") {
+        if (uniqueKeyLetters.length >= 2) {
+          kunci = uniqueKeyLetters.join(",");
+        } else {
+          const fallbackLetters = Array.from(new Set(rawKey.toUpperCase().replace(/[^A-E]/g, "").split(""))).sort();
+          kunci = fallbackLetters.length >= 2 ? fallbackLetters.join(",") : "A,C";
+        }
+      } else {
+        // Uraian: kunci jawaban lengkap / terstruktur a., b., c.
+        kunci = formatTextForSasExcel(rawKey, true);
+        if (!kunci && Array.isArray(q.pembahasan_langkah) && q.pembahasan_langkah.length > 0) {
+          kunci = formatTextForSasExcel(q.pembahasan_langkah[0], true);
+        }
+      }
+
+      // Kolom Kesukaran: Mudah, Sedang, atau Sulit (Petunjuk No. 8)
+      const kesukaran = mapDifficultyToSas(q.tingkat_kesulitan);
+
+      // Kolom Pembahasan / Pedoman (Petunjuk No. 5: pedoman penskoran untuk Uraian atau pembahasan singkat untuk PG)
+      let pembahasan = "";
+      if (Array.isArray(q.pembahasan_langkah) && q.pembahasan_langkah.length > 0) {
+        const validSteps = q.pembahasan_langkah
+          .map(st => formatTextForSasExcel(st, isUraian))
+          .filter(st => st && !st.toLowerCase().includes("mode fokus"));
+        pembahasan = validSteps.join(isUraian ? " · " : "\n");
+      }
+
+      // Kolom Kode Bacaan & Teks Bacaan (Petunjuk No. 13 & 14: Teks Bacaan hanya diisi SEKALI pada baris pertama kode tersebut)
+      const kodeBacaan = String(q.kode_bacaan || "").trim();
+      let teksBacaan = String(q.teks_bacaan || "").trim();
+      if (kodeBacaan) {
+        const kodeUpper = kodeBacaan.toUpperCase();
+        if (seenKodeBacaan.has(kodeUpper)) {
+          teksBacaan = "";
+        } else if (teksBacaan) {
+          seenKodeBacaan.add(kodeUpper);
+          teksBacaan = formatTextForSasExcel(teksBacaan, false);
+        }
+      } else {
+        teksBacaan = "";
+      }
+
+      soalRows.push([
+        no,
+        jenis,
+        pertanyaan,
+        optA,
+        optB,
+        optC,
+        optD,
+        optE,
+        kunci,
+        kesukaran,
+        pembahasan,
+        kodeBacaan,
+        teksBacaan
+      ]);
+    });
+
+    const wsSoal = XLSX.utils.aoa_to_sheet(soalRows);
+    wsSoal["!cols"] = [
+      { wch: 5.83 },  // A: No
+      { wch: 13.83 }, // B: Jenis
+      { wch: 60.83 }, // C: Pertanyaan
+      { wch: 16.83 }, // D: A
+      { wch: 16.83 }, // E: B
+      { wch: 16.83 }, // F: C
+      { wch: 16.83 }, // G: D
+      { wch: 16.83 }, // H: E
+      { wch: 22.83 }, // I: Kunci
+      { wch: 11.83 }, // J: Kesukaran
+      { wch: 50.83 }, // K: Pembahasan / Pedoman
+      { wch: 12.83 }, // L: Kode Bacaan
+      { wch: 60.83 }  // M: Teks Bacaan
+    ];
+    XLSX.utils.book_append_sheet(wb, wsSoal, "Soal");
+
+    // Sheet 2: 'Petunjuk' Persis Sesuai Format_Soal_SAS_-_Kimia.xlsx (17 Poin Petunjuk Resmi)
+    const petunjukRows = [
+      ["PETUNJUK MENGISI FORMAT SOAL SAS", null],
+      [null, null],
+      ["1", "Jangan mengubah nama kolom di baris 1 sheet 'Soal'."],
+      ["2", "Kolom Jenis hanya boleh diisi: PG, PG Kompleks, atau Uraian. Opsi A dan B wajib diisi; opsi C–E opsional tetapi harus berurutan (tidak boleh mengisi D jika C kosong). Bentuk Isian Singkat tidak digunakan lagi."],
+      ["3", "PG (Pilihan Ganda): isi kolom A–E untuk pilihan jawaban, dan Kunci dengan 1 huruf kapital (A/B/C/D/E)."],
+      ["4", "PG Kompleks: jawaban benar lebih dari satu. Kolom Kunci diisi huruf kapital dipisahkan koma tanpa spasi, minimal 2 (contoh: A,C atau A,C,E)."],
+      ["5", "Uraian: kosongkan kolom A–E. Isi Kunci dengan kunci jawaban lengkap, dan Pembahasan / Pedoman dengan pedoman penskoran (contoh: 'Memfaktorkan benar: 2 · Menemukan kedua akar: 2 · Menuliskan himpunan penyelesaian: 1')."],
+      ["6", "Uraian Bercabang (opsional): jika 1 soal Uraian memiliki sub-pertanyaan a, b, c, tulis di sel Pertanyaan yang SAMA — kalimat pengantar dulu, lalu tekan Alt+Enter untuk baris baru dan awali tiap sub-pertanyaan dengan 'a. ', 'b. ', 'c. ' (huruf kecil a–f diikuti titik dan spasi). Kolom Kunci boleh mengikuti pola yang sama per baris."],
+      ["7", "Skor tiap soal ditentukan otomatis oleh sistem (paket 30 soal: PG & PG Kompleks = 3 poin, Uraian = 5 poin, total 100). Bapak/Ibu tidak perlu mengisi kolom skor."],
+      ["8", "Kolom Kesukaran diisi: Mudah, Sedang, atau Sulit (target proporsi paket: 30% Mudah, 40% Sedang, 30% Sulit)."],
+      ["9", "Rumus matematika & kimia: bungkus dengan tanda dolar $...$ menggunakan format LaTeX. Contoh: $x^2 + 2x - 15 = 0$, $\\frac{a}{b}$, $\\sqrt{x}$, $H_2SO_4$, $Fe^{3+}$, $\\rightarrow$."],
+      ["10", "Gaya teks (di luar rumus $...$): gunakan **teks** untuk tebal, //teks// untuk miring, dan __teks__ untuk garis bawah. Untuk baris baru di dalam sel tekan Alt+Enter."],
+      ["11", "Jangan gunakan $$ (dua dolar), cukup satu $ di awal dan satu $ di akhir rumus."],
+      ["12", "Gambar belum bisa ditempel langsung di Excel. Bapak/Ibu cukup menuliskan teks & rumus di Excel ini, lalu gambar disisipkan lewat tombol gambar di aplikasi setelah file di-impor."],
+      ["13", "Teks Bacaan (opsional): jika beberapa soal berbagi satu wacana/bacaan panjang (mis. 1 teks untuk 3 soal), beri kode singkat yang sama di kolom 'Kode Bacaan' (contoh: B1, B2, WACANA-1) pada semua soal tersebut, lalu tulis isi wacananya CUKUP SEKALI di kolom 'Teks Bacaan' pada baris soal pertama yang memakai kode itu. Baris berikutnya dengan kode yang sama boleh mengosongkan kolom Teks Bacaan."],
+      ["14", "Soal yang berdiri sendiri (tidak punya wacana bersama) cukup mengosongkan kolom Kode Bacaan dan Teks Bacaan."],
+      ["15", "Jika di aplikasi Bapak/Ibu menambahkan gambar atau mengedit soal, gunakan tombol 'Ekspor (.xlsx)' di aplikasi untuk menyimpan cadangan lengkap beserta gambarnya."],
+      ["16", "Hapus baris contoh sebelum mengimpor jika tidak ingin contoh ikut masuk. Baris yang kolom Pertanyaan-nya kosong akan dilewati."],
+      ["17", "Di aplikasi: klik tombol 'Impor File' lalu pilih file .xlsx ini."]
+    ];
+    const wsPetunjuk = XLSX.utils.aoa_to_sheet(petunjukRows);
+    wsPetunjuk["!cols"] = [
+      { wch: 4.83 },
+      { wch: 120.83 }
+    ];
+    XLSX.utils.book_append_sheet(wb, wsPetunjuk, "Petunjuk");
+
+    // Gunakan nama file umum tanpa kelas sesuai permintaan guru agar fleksibel untuk Kelas X, XI, XII
+    const suffixPaket = isPaketBActive ? "_Paket_B" : "";
+    const suffixPilihan = exportSavedOnly ? "_Pilihan" : "";
+    const fileName = `Format_Soal_SAS_-_Kimia${suffixPaket}${suffixPilihan}.xlsx`;
+    XLSX.writeFile(wb, fileName);
+  } catch (err) {
+    alert("❌ Gagal mengekspor file Format SAS Excel: " + err.message);
   }
 }
 
@@ -7203,7 +7568,8 @@ function auditQuestionList(list, label, expectedCount, requireSolutions, isPears
         issues.push({ tone: "error", text: label + " nomor " + number + ": label opsi berulang." });
       }
       const key = String(q.kunci_jawaban || "").trim().toUpperCase();
-      const isMulti = tSoal.includes("multi") || tSoal.includes("centang");
+      const isMultiKey = /^[A-E](\s*,\s*[A-E])+$/i.test(key);
+      const isMulti = tSoal.includes("multi") || tSoal.includes("centang") || ((tSoal === "pg kompleks" || tSoal.includes("pg kompleks")) && isMultiKey) || isMultiKey;
       if (!isMulti && (!key || options.filter(function(opt) { return String(opt.label || "").trim().toUpperCase() === key; }).length !== 1)) {
         issues.push({ tone: "error", text: label + " nomor " + number + ": kunci tidak cocok dengan tepat satu opsi." });
       }
@@ -7280,6 +7646,7 @@ function buildQuestionSchema() {
     properties: {
       nomor: { type: "INTEGER" }, tipe_soal: { type: "STRING" }, topik: { type: "STRING" },
       subtopik: { type: "STRING" }, tingkat_kesulitan: { type: "STRING" }, pertanyaan: { type: "STRING" },
+      kode_bacaan: { type: "STRING" }, teks_bacaan: { type: "STRING" },
       ilustrasi_svg: { type: "STRING" }, caption_ilustrasi: { type: "STRING" },
       pilihan_jawaban: { type: "ARRAY", items: { type: "OBJECT", required: ["label", "teks"], properties: { label: { type: "STRING" }, teks: { type: "STRING" } } } },
       kunci_jawaban: { type: "STRING" }, pembahasan_langkah: { type: "ARRAY", items: { type: "STRING" } },
@@ -7350,6 +7717,10 @@ function editQuestionByNumber(number) {
   document.getElementById("editAnswerKey").value = q.kunci_jawaban || "";
   document.getElementById("editQuestionTip").value = q.tips_atau_jebakan || "";
   document.getElementById("editExplanationText").value = (q.pembahasan_langkah || []).join("\n");
+  const kodeEl = document.getElementById("editKodeBacaan");
+  if (kodeEl) kodeEl.value = q.kode_bacaan || "";
+  const teksEl = document.getElementById("editTeksBacaan");
+  if (teksEl) teksEl.value = q.teks_bacaan || "";
   document.getElementById("questionEditorModal").classList.remove("hidden");
 }
 function closeQuestionEditor() {
@@ -7361,21 +7732,33 @@ function saveEditedQuestion() {
   if (!editingQuestionRef || !currentPackage) return;
   const stem = document.getElementById("editQuestionText").value.trim();
   const optionsText = document.getElementById("editOptionsText").value.trim();
-  const key = document.getElementById("editAnswerKey").value.trim().toUpperCase();
+  const rawKeyInput = document.getElementById("editAnswerKey").value.trim();
   if (!stem) { alert("Pertanyaan tidak boleh kosong."); return; }
   const options = optionsText ? optionsText.split(/\r?\n/).map(function(line, index) {
     const match = line.trim().match(/^([A-E])[\s.):\-]+(.*)$/i);
     return { label: match ? match[1].toUpperCase() : String.fromCharCode(65 + index), teks: match ? match[2].trim() : line.trim() };
   }).filter(function(opt) { return opt.teks; }) : [];
-  if (options.length && !options.some(function(opt) { return opt.label === key; })) {
-    alert("Kunci jawaban harus cocok dengan salah satu opsi.");
-    return;
+  let key = options.length ? rawKeyInput.toUpperCase() : rawKeyInput;
+  if (options.length) {
+    const keyTokens = key.split(",").map(function(k) { return k.trim(); }).filter(Boolean);
+    const allMatch = keyTokens.length > 0 && keyTokens.every(function(k) {
+      return options.some(function(opt) { return opt.label === k; });
+    });
+    if (!allMatch) {
+      alert("Kunci jawaban harus cocok dengan salah satu opsi (misal: A) atau kombinasi opsi dipisahkan koma untuk PG Kompleks (misal: A,C,E).");
+      return;
+    }
+    key = keyTokens.join(",");
   }
   editingQuestionRef.pertanyaan = stem;
   editingQuestionRef.pilihan_jawaban = options;
   editingQuestionRef.kunci_jawaban = key;
   editingQuestionRef.tips_atau_jebakan = document.getElementById("editQuestionTip").value.trim();
   editingQuestionRef.pembahasan_langkah = document.getElementById("editExplanationText").value.split(/\r?\n/).map(function(line) { return line.trim(); }).filter(Boolean);
+  const kodeEl = document.getElementById("editKodeBacaan");
+  if (kodeEl) editingQuestionRef.kode_bacaan = kodeEl.value.trim();
+  const teksEl = document.getElementById("editTeksBacaan");
+  if (teksEl) editingQuestionRef.teks_bacaan = teksEl.value.trim();
   sanitizeQuizPackage(currentPackage);
   closeQuestionEditor();
   renderResults(currentPackage);
