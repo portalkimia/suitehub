@@ -48,7 +48,7 @@
     ]
   },
   "ringkasanRumus": [
-    { "label": "Penurunan Tekanan Uap (Hukum Raoult)", "rumus": "ΔP = P° · X(terlarut) · i || P = P° · X(pelarut)", "keterangan": "Untuk elektrolit: X(terlarut) efektif memakai mol partikel = i × n(terlarut)." },
+    { "label": "Penurunan Tekanan Uap (Hukum Raoult)", "rumus": "ΔP = P° · X(terlarut) || P = P° · X(pelarut)", "keterangan": "Untuk elektrolit: X(terlarut) efektif memakai mol partikel = i × n(terlarut)." },
     { "label": "Kenaikan Titik Didih", "rumus": "ΔTb = m · Kb · i || Tb = Tb° + ΔTb", "keterangan": "Air murni: Tb° = 100 °C, Kb = 0,52 °C·kg/mol." },
     { "label": "Penurunan Titik Beku", "rumus": "ΔTf = m · Kf · i || Tf = Tf° − ΔTf", "keterangan": "Air murni: Tf° = 0 °C, Kf = 1,86 °C·kg/mol." },
     { "label": "Tekanan Osmotik", "rumus": "π = M · R · T · i", "keterangan": "R = 0,082 L·atm/(mol·K); T wajib dalam kelvin (T = t°C + 273)." },
@@ -217,7 +217,7 @@
     {
       "id": "cs-1",
       "kategori": "perhitungan",
-      "judul": "Penurunan Titik Beku Larutan Nonelektrolit (Urea)",
+      "judul": "Penurunan Titik Beku Larutan Nonelektrolit (Glukosa)",
       "soal": "Sebanyak 18 g glukosa (Mr = 180) dilarutkan dalam 500 g air (Kf = 1,86 °C·kg/mol). Tentukan titik beku larutan.",
       "diketahui": ["n = 18/180 = 0,1 mol", "p = 0,5 kg", "i = 1 (nonelektrolit)"],
       "strategi": "Hitung molalitas m, lalu ΔTf = m · Kf · i dan Tf = 0 − ΔTf.",

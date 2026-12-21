@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "hukum-faraday-elektrolisis-12",
+  "meta": {
+    "judul": "Hukum Faraday I & II: Stoikiometri Sel Elektrolisis",
+    "subjudul": "Menghitung massa endapan logam, volume gas, muatan listrik (Q = i·t), dan rasio dua sel seri (w₁/e₁ = w₂/e₂) untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Redoks & Elektrokimia",
+    "estimasiMenit": 55,
+    "prasyarat": ["Konsep mol dan massa molar", "Reaksi katoda dan anoda sel elektrolisis"],
+    "kataKunci": ["Hukum Faraday I", "Hukum Faraday II", "coulomb", "massa ekuivalen", "elektrolisis seri"],
+    "tujuanPembelajaran": [
+      "Menghitung massa endapan dan volume gas menggunakan Hukum Faraday I (w = e·i·t / 96.500).",
+      "Menerapkan Hukum Faraday II (w₁/e₁ = w₂/e₂) untuk dua atau lebih sel elektrolisis yang dirangkai seri."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+    "arti": "Barangsiapa yang mengerjakan kebaikan seberat dzarrah pun, niscaya dia akan melihat (balasan)nya. Dan barangsiapa yang mengerjakan kejahatan seberat dzarrah pun, niscaya dia akan melihat (balasan)nya pula.",
+    "sumber": "QS. Az-Zalzalah (99): 7–8",
+    "tadabbur": "Tidak ada satu coulomb muatan listrik pun yang terbuang sia-sia pada sel elektrolisis: massa logam yang mengendap berbanding lurus secara presisi dengan jumlah elektron yang dialirkan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Hukum Faraday I & II",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "hf-1", "label": "Hukum Faraday I", "ringkasan": "w = e·i·t / 96.500; waktu t wajib dalam detik!", "targetStepIndex": 0 },
+      { "id": "hf-e", "label": "Massa Ekuivalen (e)", "ringkasan": "e = Ar / n (n = jumlah elektron terlibat, bukan selalu nomor golongan!).", "targetStepIndex": 1 },
+      { "id": "hf-2", "label": "Hukum Faraday II", "ringkasan": "Sel seri dialiri Q sama → w₁ / e₁ = w₂ / e₂.", "targetStepIndex": 2 },
+      { "id": "hf-gas", "label": "Volume Gas (STP)", "ringkasan": "Hitung mol gas dari rasio mol e⁻ (F = i·t/96.500), lalu V = n × 22,4 L.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Hukum Faraday I", "rumus": "w = [[e · i · t|96.500]] = e · F", "keterangan": "w (g), i (ampere), t (detik!), F = mol elektron." },
+    { "label": "Massa Ekuivalen Logam", "rumus": "e = [[Ar|n]]", "keterangan": "n = jumlah mol e⁻ yang diterima/dilepas per mol logam (Ag⁺: 1, Cu²⁺: 2, Al³⁺: 3)." },
+    { "label": "Hukum Faraday II (Seri)", "rumus": "[[w₁|e₁]] = [[w₂|e₂]]", "keterangan": "Berlaku saat arus listrik yang sama melewati beberapa sel seri." }
+  ],
+  "konstanta": [
+    { "simbol": "1 Faraday (F)", "nilai": "96.500 C/mol e⁻", "catatan": "Muatan 1 mol elektron" },
+    { "simbol": "Ar Umum", "nilai": "Ag=108 · Cu=63,5 · Al=27 · Zn=65", "catatan": "Valensi: Ag⁺(1), Cu²⁺(2), Al³⁺(3)" },
+    { "simbol": "Vm STP", "nilai": "22,4 L/mol", "catatan": "O₂ butuh 4 F/mol; H₂ & Cl₂ butuh 2 F/mol" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Berapa gram lapisan emas atau tembaga yang menempel pada sendok bila arus 2 ampere dialirkan selama 30 menit?",
+    "narasi": [
+      "Michael Faraday membuktikan secara kuantitatif bahwa ==massa zat yang mengendap di elektroda berbanding lurus dengan total muatan listrik (Q = i × t)==. Arus yang lebih besar atau waktu penyepuhan yang lebih lama menghasilkan lapisan logam yang lebih tebal."
+    ],
+    "gambar": {
+      "src": "./assets/img/hukum-faraday-elektrolisis-12/fenomena.webp",
+      "alt": "Sumber arus searah terhubung ke anoda emas dan sendok perak di bak larutan di samping timbangan analitik.",
+      "caption": "Keterkaitan langsung antara arus listrik (Q = i·t) dan pertambahan massa endapan logam hasil penyepuhan.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "hf-hs-dc", "x": 10, "y": 56, "label": "Sumber Arus DC (Q = i·t)", "penjelasan": "Menentukan jumlah mol elektron F = (i × t) / 96.500." },
+        { "id": "hf-hs-an", "x": 38, "y": 32, "label": "Anoda Pelapis", "penjelasan": "Melepas ion logam ke larutan dengan laju setara arus listrik." },
+        { "id": "hf-hs-sp", "x": 62, "y": 32, "label": "Sendok di Katoda (−)", "penjelasan": "Menerima endapan logam w = e × F." },
+        { "id": "hf-hs-bal", "x": 88, "y": 52, "label": "Timbangan Massa Endapan", "penjelasan": "Mengukur massa aktual logam yang dapat dibandingkan dengan prediksi Faraday." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Hukum Faraday I & Simulasi Endapan",
+      "layout": "split",
+      "paragraf": [
+        "==1 Faraday = 96.500 coulomb = 1 mol elektron==. Pastikan satuan waktu ==selalu dikonversi ke detik (s)==: 1 menit = 60 s, 1 jam = 3.600 s."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Hukum Faraday I",
+          "syarat": "Arus i dalam ampere (A), waktu t wajib dalam detik (s)",
+          "rumus": "w = [[(Ar / n) · i · t|96.500]]",
+          "kapanDipakai": "Menghitung massa endapan logam, waktu, atau arus listrik",
+          "keterangan": [
+            { "simbol": "w", "arti": "massa zat dihasilkan/larut", "satuan": "gram (g)" },
+            { "simbol": "Ar", "arti": "massa atom relatif unsur", "satuan": "g/mol" },
+            { "simbol": "n", "arti": "jumlah mol elektron per mol logam", "satuan": "bilangan bulat" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "faraday-redox" },
+        "caption": "Uji logam Cu²⁺, Ag⁺, dan Al³⁺ dengan mengubah arus (i) dan waktu (t)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Hukum Faraday II (Rangkaian Seri)",
+      "layout": "wide",
+      "paragraf": [
+        "Ketika dua atau lebih sel elektrolisis dirangkai ==seri==, muatan listrik Q yang melewati setiap sel ==sama persis==. Karena itu, massa zat yang diendapkan berbanding lurus dengan massa ekuivalennya (==w₁ / e₁ = w₂ / e₂==)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Hukum Faraday II",
+          "syarat": "Dua sel elektrolisis dialiri arus seri yang sama (F₁ = F₂)",
+          "rumus": "[[w₁|e₁]] = [[w₂|e₂]]  dengan  e = [[Ar|n]]",
+          "kapanDipakai": "Menghitung massa logam di sel kedua tanpa perlu mengetahui i dan t",
+          "keterangan": [
+            { "simbol": "w₁, w₂", "arti": "massa zat di sel 1 dan sel 2", "satuan": "gram (g)" },
+            { "simbol": "e₁, e₂", "arti": "massa ekuivalen (Ar/n) zat 1 dan 2", "satuan": "g/mol e⁻" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Menghitung Volume Gas (H₂, O₂, Cl₂)",
+      "layout": "wide",
+      "paragraf": [
+        "Jangan menghafal banyak rumus untuk gas! Cukup hitung mol elektron ==F = i·t / 96.500==, gunakan perbandingan koefisien setengah reaksi (==1 mol O₂ butuh 4 F; 1 mol H₂ atau Cl₂ butuh 2 F==), lalu kalikan dengan 22,4 L/mol (STP)."
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi Faraday",
+      "layout": "wide",
+      "paragraf": ["Selalu periksa satuan waktu t dan muatan kation n!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Hitungan Faraday",
+          "item": [
+            { "salah": "Memasukkan t = 10 menit langsung ke rumus tanpa dikalikan 60.", "benar": "t = 10 × 60 = 600 detik.", "alasan": "1 ampere = 1 coulomb per DETIK." },
+            { "salah": "Menyamakan mol gas O₂ dengan ½ × mol elektron.", "benar": "n(O₂) = ¼ × mol elektron (4 e⁻ per O₂).", "alasan": "2 H₂O → O₂ + 4 H⁺ + 4 e⁻ melibatkan 4 elektron." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Massa Perak dari Arus 5 A", "soal": "Arus 5 A dialirkan ke larutan AgNO₃ selama 1.930 detik (Ar Ag = 108). Hitung massa Ag mengendap.", "diketahui": ["e Ag = 108/1 = 108", "i = 5 A, t = 1.930 s"], "strategi": "Substitusi ke w = e·i·t/96.500.", "langkahPenyelesaian": ["w = (108 × 5 × 1.930) / 96.500 = 108 × 0,1 = 10,8 g."], "jawabanAkhir": "w(Ag) = 10,8 g." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Hukum Faraday II Sel Seri Cu–Ag", "soal": "Sel CuSO₄ (Ar Cu = 63,5) dan AgNO₃ (Ar Ag = 108) dirangkai seri. Jika Ag mengendap 21,6 g, hitung massa Cu mengendap.", "diketahui": ["e Ag = 108/1 = 108", "e Cu = 63,5/2 = 31,75"], "strategi": "w₁/e₁ = w₂/e₂.", "langkahPenyelesaian": ["F = 21,6 / 108 = 0,2 F", "w(Cu) = 0,2 × 31,75 = 6,35 g."], "jawabanAkhir": "w(Cu) = 6,35 g." },
+    { "id": "cs-3", "kategori": "perhitungan", "judul": "Volume Gas O₂ pada STP", "soal": "Elektrolisis air memakai 0,4 F listrik. Berapa liter gas O₂ (STP) terbentuk di anoda?", "diketahui": ["2 H₂O → O₂ + 4 H⁺ + 4 e⁻", "F = 0,4 mol e⁻"], "strategi": "n(O₂) = F / 4.", "langkahPenyelesaian": ["n(O₂) = 0,4 / 4 = 0,1 mol → V = 0,1 × 22,4 = 2,24 L."], "jawabanAkhir": "V(O₂) = 2,24 L (STP)." },
+    { "id": "cs-4", "kategori": "penerapan", "judul": "Waktu Penyepuhan Nikel", "soal": "Jika 0,1 mol e⁻ cukup melapisi suatu komponen, berapa lama arus 10 A diperlukan?", "diketahui": ["Q = 0,1 × 96.500 = 9.650 C"], "strategi": "t = Q / i.", "langkahPenyelesaian": ["t = 9.650 / 10 = 965 detik (≈ 16,1 menit)."], "jawabanAkhir": "965 detik." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Faraday I", "tipe": "hitungan", "soal": "Arus sebesar 2 A dialirkan ke dalam larutan CuSO₄ (Ar Cu = 63,5) selama 9.650 detik. Hitung massa tembaga yang mengendap di katoda." },
+    { "id": "latihan-mandiri-2", "kategori": "Faraday II (Seri)", "tipe": "hitungan", "soal": "Dua sel elektrolisis berisi larutan AgNO₃ (Ar Ag = 108) dan AlCl₃ (Ar Al = 27) dirangkai seri. Bila terbentuk 10,8 g perak, berapa gram aluminium yang dihasilkan?" },
+    { "id": "latihan-mandiri-3", "kategori": "Volume Gas Cl₂", "tipe": "hitungan", "soal": "Elektrolisis lelehan NaCl memakai arus 10 A selama 1.930 detik. Hitung volume gas Cl₂ yang terbentuk di anoda pada keadaan STP (22,4 L/mol)." },
+    { "id": "latihan-mandiri-4", "kategori": "Massa Ekuivalen", "tipe": "konsep", "soal": "Mengapa dengan muatan listrik (1 Faraday) yang sama, massa Ag yang mengendap (108 g) jauh lebih besar daripada Al (9 g)?" },
+    { "id": "latihan-mandiri-5", "kategori": "Kesalahan Umum Gas O₂", "tipe": "konsep", "soal": "Jelaskan mengapa 1 mol elektron hanya menghasilkan 0,25 mol gas O₂ tetapi menghasilkan 0,5 mol gas H₂." }
+  ],
+  "evaluasi": [
+    { "q": "Muatan listrik sebesar 1 Faraday setara dengan ....", "options": ["9.650 C", "19.300 C", "96.500 C", "193.000 C", "6,02 × 10²³ C"], "answer": 2 },
+    { "q": "Massa ekuivalen (e) logam tembaga (Ar = 63,5) dalam larutan CuSO₄ adalah ....", "options": ["15,88", "21,17", "31,75", "63,5", "127"], "answer": 2 },
+    { "q": "Elektrolisis larutan AgNO₃ (Ar Ag = 108) dengan muatan 0,5 F menghasilkan endapan Ag sebanyak ....", "options": ["27 g", "54 g", "108 g", "216 g", "10,8 g"], "answer": 1 },
+    { "q": "Arus 5 A yang mengalir selama 1.930 detik sama dengan ... Faraday.", "options": ["0,05 F", "0,10 F", "0,20 F", "0,50 F", "1,00 F"], "answer": 1 },
+    { "q": "Volume gas H₂ (STP) yang dihasilkan oleh muatan listrik 0,2 Faraday adalah ....", "options": ["1,12 L", "2,24 L", "4,48 L", "5,60 L", "11,2 L"], "answer": 1 },
+    { "q": "Volume gas O₂ (STP) yang dihasilkan oleh muatan listrik 0,8 Faraday adalah ....", "options": ["2,24 L", "4,48 L", "5,60 L", "8,96 L", "17,92 L"], "answer": 1 },
+    { "q": "Dua sel AgNO₃ (e=108) dan FeSO₄ (e=28) dirangkai seri. Jika Fe mengendap 5,6 g, maka massa Ag yang mengendap adalah ....", "options": ["10,8 g", "21,6 g", "32,4 g", "43,2 g", "54,0 g"], "answer": 1 },
+    { "q": "Untuk mengendapkan 9 g Al (Ar = 27) dari Al³⁺ diperlukan muatan sebesar ....", "options": ["0,33 F", "0,5 F", "1 F", "2 F", "3 F"], "answer": 2 },
+    { "q": "Dalam rumus w = e·i·t/96.500, satuan waktu (t) WAJIB dinyatakan dalam ....", "options": ["Jam", "Menit", "Detik (s)", "Milidetik", "Hari"], "answer": 2 },
+    { "q": "Massa ekuivalen (e) logam besi dalam larutan FeCl₃ (Ar Fe = 56) adalah ....", "options": ["56", "28", "18,67", "14", "9,33"], "answer": 2 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana konsep mol elektron (F) menyederhanakan soal elektrolisis logam maupun gas?" },
+    { "id": "refleksi-2", "pertanyaan": "Perhitungan mana yang paling sering menjebakmu (satuan menit, valensi n, atau rasio 4 e⁻ untuk O₂)?" }
+  ]
+}

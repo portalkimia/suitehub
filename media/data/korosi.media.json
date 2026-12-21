@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "korosi",
+  "meta": {
+    "judul": "Korosi Logam: Mekanisme Elektrokimia & Cara Pencegahannya",
+    "subjudul": "Menjelaskan reaksi elektrokimia perkaratan besi, faktor pemicu korosi, serta proteksi katodik, galvanisasi, dan pelapisan untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Redoks & Elektrokimia",
+    "estimasiMenit": 45,
+    "prasyarat": ["Konsep redoks dan deret Volta", "Potensial reduksi standar (E°)"],
+    "kataKunci": ["korosi", "karat besi", "proteksi katodik", "anoda korban", "galvanisasi", "elektrolit"],
+    "tujuanPembelajaran": [
+      "Menuliskan setengah reaksi anoda dan katoda pada proses perkaratan besi (Fe₂O₃·xH₂O).",
+      "Menganalisis faktor lingkungan yang mempercepat korosi (O₂, H₂O, garam/elektrolit, pH asam, kontak logam).",
+      "Memilih metode pencegahan korosi yang tepat termasuk anoda korban berdasarkan deret Volta."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ وَلِيَعْلَمَ اللَّهُ مَن يَنصُرُهُ وَرُسُلَهُ بِالْغَيْبِ ۚ إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ",
+    "arti": "Dan Kami ciptakan besi yang padanya terdapat kekuatan yang hebat dan berbagai manfaat bagi manusia, dan agar Allah mengetahui siapa yang menolong (agama)-Nya dan rasul-rasul-Nya padahal Allah tidak dilihatnya. Sesungguhnya Allah Mahakuat lagi Mahaperkasa.",
+    "sumber": "QS. Al-Hadid (57): 25",
+    "tadabbur": "Kekuatan besi perlu dirawat dari kerusakan korosi melalui pengetahuan elektrokimia — bagian dari ikhtiar menjaga amanah sumber daya agar tahan lama dan aman bagi manusia."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Korosi & Proteksi Logam",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "ko-mek", "label": "Mekanisme Karat", "ringkasan": "Besi menjadi anoda (Fe → Fe²⁺); O₂ & H₂O tereduksi di katoda → Fe₂O₃·xH₂O.", "targetStepIndex": 0 },
+      { "id": "ko-fak", "label": "Faktor Pemicu", "ringkasan": "O₂, air, garam/elektrolit, suasana asam, dan kontak dengan logam E° lebih besar.", "targetStepIndex": 1 },
+      { "id": "ko-kat", "label": "Proteksi Katodik", "ringkasan": "Logam anoda korban (Mg, Zn) dengan E° lebih kecil dikorbankan agar Fe utuh.", "targetStepIndex": 2 },
+      { "id": "ko-lap", "label": "Pelapisan & Paduan", "ringkasan": "Cat, oli, galvanisasi (Zn), pelapisan Sn (kaleng), dan baja tahan karat (Cr/Ni).", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Anoda Korosi Besi", "rumus": "Fe(s) → Fe²⁺(aq) + 2 e⁻", "keterangan": "Oksidasi besi membentuk ion Fe²⁺ yang larut." },
+    { "label": "Katoda Korosi (Netral/Basah)", "rumus": "O₂(g) + 2 H₂O(l) + 4 e⁻ → 4 OH⁻(aq)", "keterangan": "Fe²⁺ + OH⁻ teroksidasi lanjut menjadi karat Fe₂O₃·xH₂O." },
+    { "label": "Syarat Anoda Korban", "rumus": "E°(logam pelindung) < E°(besi = −0,44 V)", "keterangan": "Contoh efektif: Mg (−2,37 V) dan Zn (−0,76 V)." }
+  ],
+  "konstanta": [
+    { "simbol": "E° Mg²⁺/Mg", "nilai": "−2,37 V", "catatan": "Anoda korban pipa bawah tanah & kapal" },
+    { "simbol": "E° Zn²⁺/Zn", "nilai": "−0,76 V", "catatan": "Lapisan galvanisasi (tahan gores)" },
+    { "simbol": "E° Fe²⁺/Fe", "nilai": "−0,44 V", "catatan": "Logam inti yang dilindungi" },
+    { "simbol": "E° Sn²⁺/Sn", "nilai": "−0,14 V", "catatan": "Timah (kaleng) — mempercepat karat bila tergores!" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa baut besi biasa cepat hancur oleh karat merah kecokelatan di daerah pesisir pantai, sedangkan baut bergalvanis (lapis seng) tetap mengilap?",
+    "narasi": [
+      "Korosi adalah ==sel Volta alami yang merugikan==: besi bertindak sebagai anoda yang larut, sementara oksigen dan air bertindak sebagai katoda. Di pesisir pantai, ==ion garam NaCl mempercepat hantaran listrik== sehingga laju karat melonjak.",
+      "Baut yang dilindungi cincin seng (==galvanisasi / anoda korban==) tetap awet karena ==seng lebih mudah teroksidasi (E° = −0,76 V < Fe = −0,44 V)==."
+    ],
+    "gambar": {
+      "src": "./assets/img/korosi/fenomena.webp",
+      "alt": "Perbandingan baut besi berkarat parah dengan tetesan air di kiri melawan baut besi berlapis seng mengilap dengan cincin pelindung di kanan.",
+      "caption": "Kontras korosi tak terlindungi (kiri) dengan proteksi logam galvanis/anoda korban (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "ko-hs-rust", "x": 9, "y": 36, "label": "Karat Besi (Fe₂O₃·xH₂O)", "penjelasan": "Lapisan berpori yang rapuh sehingga tidak mampu melindungi besi bagian dalam." },
+        { "id": "ko-hs-h2o", "x": 36, "y": 72, "label": "Air & Elektrolit", "penjelasan": "Media penghantar ion sekaligus reaktan pada katoda korosi." },
+        { "id": "ko-hs-zn", "x": 64, "y": 34, "label": "Cincin Seng (Anoda Korban)", "penjelasan": "E° Zn (−0,76 V) < E° Fe (−0,44 V) sehingga seng yang teroksidasi terlebih dahulu." },
+        { "id": "ko-hs-fe", "x": 92, "y": 36, "label": "Besi Terlindungi (Katoda)", "penjelasan": "Tetap utuh dan mengilap karena dipaksa menjadi katoda." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mekanisme Elektrokimia Perkaratan Besi",
+      "layout": "wide",
+      "paragraf": [
+        "Perkaratan besi membutuhkan ==dua syarat mutlak sekaligus: oksigen (O₂) dan air (H₂O)==. Tanpa salah satunya (misal paku di air matang tertutup bebas O₂ atau di udara sangat kering dengan CaCl₂ anhidrat), besi praktis tidak berkarat."
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Membandingkan Seng (Zn) vs Timah (Sn) Bila Tergores",
+      "layout": "split",
+      "paragraf": [
+        "Besi dilapisi ==seng (galvanisasi)== tetap aman meski tergores karena ==seng lebih mudah berkarat (E° Zn = −0,76 V < Fe)==. Sebaliknya, besi berlapis ==timah (kaleng makanan)== akan ==berkarat jauh lebih cepat bila tergores== karena E° Sn (−0,14 V) > E° Fe (−0,44 V) sehingga besi justru menjadi anoda!"
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Efek Goresan pada Pelapisan Logam",
+          "kolom": ["Pelapis", "Nilai E°", "Peran Saat Tergores", "Dampak pada Besi"],
+          "baris": [
+            ["Seng (Zn)", "−0,76 V", "Zn = Anoda korban", "Besi terlindungi (lambat berkarat)"],
+            ["Timah (Sn)", "−0,14 V", "Sn = Katoda", "Besi jadi anoda (karat makin cepat!)"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "electrochemCell",
+        "config": { "anode": "Zn", "cathode": "Cu", "eCell": 1.1 },
+        "caption": "Analogi proteksi katodik: logam ber-E° lebih kecil selalu berkorban sebagai anoda."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi & Proteksi Nyata",
+      "layout": "wide",
+      "paragraf": ["Pilih metode proteksi sesuai lingkungan: pipa bawah tanah, lambung kapal, pagar rumah, atau peralatan makan."],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Korosi",
+          "item": [
+            { "salah": "Memasang tembaga (Cu) pada pipa besi akan mencegah karat.", "benar": "Justru mempercepat karat besi drastis!", "alasan": "E° Cu (+0,34 V) > E° Fe (−0,44 V), sehingga besi menjadi anoda." },
+            { "salah": "Semua logam yang teroksidasi menghasilkan karat rapuh seperti besi.", "benar": "Aluminium membentuk lapisan Al₂O₃ tipis dan rapat (pasivasi).", "alasan": "Lapisan Al₂O₃ justru melindungi logam aluminium di bawahnya." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Proteksi Korosi di Indonesia",
+          "item": [
+            { "tag": "Maritim", "konteks": "Lambung Kapal & Dermaga Baja", "penjelasan": "Ditempeli balok logam seng/magnesium sebagai anoda korban yang diganti berkala." },
+            { "tag": "Infrastruktur", "konteks": "Pipa Gas & Jembatan", "penjelasan": "Menggunakan proteksi katodik arus paksa (ICCP) dan cat dasar antipengeratan." },
+            { "tag": "Dapur", "konteks": "Baja Tahan Karat (Stainless Steel)", "penjelasan": "Paduan Fe dengan Cr dan Ni membentuk lapisan oksida kromium transparan yang tahan korosi." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "teori", "judul": "Memilih Anoda Korban", "soal": "Dari logam Cu (+0,34 V), Sn (−0,14 V), dan Mg (−2,37 V), mana yang melindungi pipa besi (−0,44 V)?", "diketahui": ["Syarat: E° < −0,44 V"], "strategi": "Pilih logam di sebelah kiri Fe pada deret Volta.", "langkahPenyelesaian": ["Hanya Mg (−2,37 V) yang lebih negatif daripada Fe (−0,44 V)."], "jawabanAkhir": "Magnesium (Mg)." },
+    { "id": "cs-2", "kategori": "penerapan", "judul": "Kaleng Makanan Penyok/Tergores", "soal": "Mengapa kaleng besi berlapis timah (Sn) cepat berkarat saat penyok?", "diketahui": ["E° Sn = −0,14 V > E° Fe = −0,44 V"], "strategi": "Bandingkan kecenderungan oksidasi.", "langkahPenyelesaian": ["Saat lapisan Sn pecah dan terpapar udara lembap, besi menjadi anoda dan teroksidasi cepat."], "jawabanAkhir": "Karena E° Fe lebih kecil dari E° Sn." },
+    { "id": "cs-3", "kategori": "penerapan", "judul": "Peran Garam di Pesisir Pantai", "soal": "Mengapa pagar besi di tepi pantai lebih cepat berkarat daripada di pegunungan?", "diketahui": ["Udara pantai mengandung aerosol garam NaCl"], "strategi": "Kaitkan garam dengan daya hantar elektrolit.", "langkahPenyelesaian": ["Ion Na⁺ dan Cl⁻ meningkatkan konduktivitas lapisan air di permukaan besi sehingga reaksi redoks berjalan lebih cepat."], "jawabanAkhir": "Karena ion garam mempercepat hantaran listrik korosi." },
+    { "id": "cs-4", "kategori": "teori", "judul": "Tabung Berisi Air Mendidih & Minyak", "soal": "Apakah paku besi dalam tabung berisi air mendidih bertutup lapisan minyak akan berkarat?", "diketahui": ["Pendidihan mengusir O₂; minyak mencegah O₂ masuk"], "strategi": "Cek dua syarat mutlak korosi (O₂ + H₂O).", "langkahPenyelesaian": ["Tanpa O₂ terlarut, setengah reaksi katoda tidak dapat berlangsung."], "jawabanAkhir": "Tidak berkarat." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Reaksi Korosi", "tipe": "hitungan", "soal": "Tuliskan setengah reaksi anoda, katoda (netral), dan hitung E°sel pembentukan Fe²⁺/O₂ (E° Fe²⁺/Fe = −0,44 V; E° O₂/OH⁻ = +0,40 V)." },
+    { "id": "latihan-mandiri-2", "kategori": "Pemilihan Anoda Korban", "tipe": "hitungan", "soal": "Diketahui E°: Mg (−2,37 V), Zn (−0,76 V), Fe (−0,44 V), Pb (−0,13 V), Ag (+0,80 V). Hitung E°sel pasangan Mg–Fe dan Pb–Fe lalu tentukan mana yang melindungi besi." },
+    { "id": "latihan-mandiri-3", "kategori": "Efisiensi Galvanisasi", "tipe": "hitungan", "soal": "Jika 65 g lapisan seng (Ar Zn = 65) habis teroksidasi sebagai anoda korban, berapa mol elektron yang dilepaskan untuk melindungi besi?" },
+    { "id": "latihan-mandiri-4", "kategori": "Zn vs Sn", "tipe": "konsep", "soal": "Jelaskan perbedaan akibat goresan pada atap seng galvanis dibandingkan kaleng besi berlapis timah (Sn)." },
+    { "id": "latihan-mandiri-5", "kategori": "Pasivasi Aluminium", "tipe": "konsep", "soal": "Mengapa kusen aluminium tahan bertahun-tahun di luar ruangan meski E° Al (−1,66 V) jauh lebih negatif daripada Fe?" }
+  ],
+  "evaluasi": [
+    { "q": "Dua faktor lingkungan mutlak yang diperlukan agar besi mengalami perkaratan adalah ....", "options": ["Nitrogen dan panas", "Oksigen dan air", "Karbon dioksida dan cahaya", "Garam kering saja", "Minyak dan udara"], "answer": 1 },
+    { "q": "Rumus kimia karat besi umumnya dituliskan sebagai ....", "options": ["FeO", "FeS", "Fe₂O₃·xH₂O", "FeCl₃", "Fe(NO₃)₂"], "answer": 2 },
+    { "q": "Logam yang PALING tepat dipasang sebagai anoda korban untuk melindungi pipa besi (E° = −0,44 V) adalah ....", "options": ["Cu (+0,34 V)", "Ag (+0,80 V)", "Sn (−0,14 V)", "Mg (−2,37 V)", "Pb (−0,13 V)"], "answer": 3 },
+    { "q": "Pagar besi yang dicat dapat mencegah karat terutama karena ....", "options": ["Cat bertindak sebagai anoda korban", "Mencegah kontak langsung besi dengan O₂ dan air", "Menaikkan E° besi menjadi positif", "Melarutkan oksigen menjadi gas N₂", "Menurunkan pH udara"], "answer": 1 },
+    { "q": "Besi berlapis timah (Sn, E° = −0,14 V) apabila tergores akan berkarat lebih cepat karena ....", "options": ["Timah menjadi anoda korban", "Besi berperan sebagai anoda sehingga teroksidasi lebih cepat", "Timah bereaksi membentuk karat merah", "Air tidak bisa menyentuh besi", "Oksigen berubah menjadi hidrogen"], "answer": 1 },
+    { "q": "Mengapa paku besi di dalam wadah tertutup berisi kristal CaCl₂ anhidrat tidak berkarat?", "options": ["CaCl₂ menghilangkan oksigen", "CaCl₂ menyerap uap air sehingga udara kering", "CaCl₂ melapisi paku dengan seng", "Suhu menjadi 0 °C", "pH udara menjadi basa kuat"], "answer": 1 },
+    { "q": "Di antara lingkungan berikut, paku besi akan berkarat PALING CEPAT jika direndam dalam ....", "options": ["Minyak tanah", "Air matang tertutup", "Larutan garam NaCl terbuka", "Udara kering", "Alkohol murni"], "answer": 2 },
+    { "q": "Alasan utama aluminium tahan korosi meski sangat reaktif adalah ....", "options": ["E° aluminium sangat positif", "Membentuk lapisan tipis Al₂O₃ yang rapat (pasivasi)", "Tidak pernah bereaksi dengan oksigen", "Berwujud cair pada suhu ruang", "Selalu dicampur emas"], "answer": 1 },
+    { "q": "Pelapisan baja dengan logam seng (Zn) disebut ....", "options": ["Tin plating", "Galvanisasi", "Esterifikasi", "Saponifikasi", "Distilasi"], "answer": 1 },
+    { "q": "Logam paduan utama pada baja tahan karat (stainless steel) yang membentuk lapisan pelindung pasif adalah ....", "options": ["Natrium dan kalium", "Kromium (Cr) dan nikel (Ni)", "Timbal dan raksa", "Kalsium dan magnesium", "Raksa dan perak"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Contoh pencegahan korosi apa saja yang pernah kamu lihat langsung di rumah, sekolah, atau pelabuhan?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa perbandingan nilai E° selalu menjadi kunci memilih logam pelindung?" }
+  ]
+}

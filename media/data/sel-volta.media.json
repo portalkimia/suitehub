@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "sel-volta",
+  "meta": {
+    "judul": "Sel Volta (Sel Galvani): Energi Listrik dari Redoks Spontan",
+    "subjudul": "Memahami anoda-katoda (KPAN), jembatan garam, notasi sel, deret Volta, dan perhitungan potensial sel standar E°sel untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Redoks & Elektrokimia",
+    "estimasiMenit": 55,
+    "prasyarat": ["Setengah reaksi oksidasi dan reduksi", "Konsep energi kimia dan arus listrik searah"],
+    "kataKunci": ["sel Volta", "sel Galvani", "anoda", "katoda", "jembatan garam", "notasi sel", "deret Volta", "potensial sel"],
+    "tujuanPembelajaran": [
+      "Menentukan anoda (oksidasi, −), katoda (reduksi, +), arah aliran elektron, serta peran jembatan garam pada sel Volta.",
+      "Menuliskan notasi sel Volta sesuai konvensi IUPAC.",
+      "Menghitung potensial sel standar E°sel = E°katoda − E°anoda dan memprediksi kespontanan reaksi redoks."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "آتُونِي زُبَرَ الْحَدِيدِ ۖ حَتَّىٰ إِذَا سَاوَىٰ بَيْنَ الصَّدَفَيْنَ قَالَ انفُخُوا ۖ حَتَّىٰ إِذَا جَعَلَهُ نَارًا قَالَ آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا",
+    "arti": "Berilah aku potongan-potongan besi. Hingga ketika (besi) itu telah sama rata dengan kedua (puncak) gunung itu, berkatalah ia: Tiuplah (api itu). Hingga ketika besi itu sudah menjadi (merah seperti) api, dia pun berkata: Berilah aku tembaga (yang mendidih) agar aku tuangkan ke atasnya.",
+    "sumber": "QS. Al-Kahfi (18): 96",
+    "tadabbur": "Perpaduan sifat logam yang berbeda seperti besi dan tembaga menyimpan potensi luar biasa — pada sel Volta, selisih potensial reduksi dua logam menghasilkan arus listrik spontan yang menggerakkan teknologi modern."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Sel Volta (Galvani)",
+    "deskripsi": "Klik simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "sv-kpan", "label": "Anoda & Katoda (KPAN)", "ringkasan": "Sel Volta: Katoda (+) reduksi, Anoda (−) oksidasi; e⁻ mengalir Anoda → Katoda.", "targetStepIndex": 0 },
+      { "id": "sv-jemb", "label": "Jembatan Garam", "ringkasan": "Menjaga kenetralan muatan larutan dengan migrasi ion (bukan aliran e⁻!).", "targetStepIndex": 1 },
+      { "id": "sv-esel", "label": "Potensial Sel (E°sel)", "ringkasan": "E°sel = E°katoda − E°anoda; spontan bila E°sel > 0.", "targetStepIndex": 2 },
+      { "id": "sv-notasi", "label": "Notasi & Deret Volta", "ringkasan": "Anoda | ion anoda || ion katoda | Katoda; logam kiri mereduksi ion kanan.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Potensial Sel Standar", "rumus": "E°sel = E°red(katoda) − E°red(anoda)", "keterangan": "JANGAN mengalikan nilai E° saat menyetarakan koefisien elektron!" },
+    { "label": "Notasi Sel IUPAC", "rumus": "Anoda | Ion anoda (M) || Ion katoda (M) | Katoda", "keterangan": "Garis tunggal (|) batas fasa; garis ganda (||) jembatan garam." },
+    { "label": "Energi Bebas Gibbs", "rumus": "ΔG° = −n · F · E°sel", "keterangan": "Jika E°sel > 0 maka ΔG° < 0 (reaksi berlangsung spontan)." }
+  ],
+  "konstanta": [
+    { "simbol": "E° Zn²⁺/Zn", "nilai": "−0,76 V", "catatan": "Bertindak sebagai anoda terhadap Cu" },
+    { "simbol": "E° Cu²⁺/Cu", "nilai": "+0,34 V", "catatan": "Bertindak sebagai katoda terhadap Zn" },
+    { "simbol": "E° Ag⁺/Ag", "nilai": "+0,80 V", "catatan": "Oksidator kuat" },
+    { "simbol": "F", "nilai": "96.500 C/mol e⁻", "catatan": "Tetapan Faraday" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana dua gelas berisi logam seng dan tembaga dapat menyalakan jarum voltmeter sebesar +1,10 V tanpa dihubungkan ke stopkontak?",
+    "narasi": [
+      "Sel Daniell adalah contoh klasik ==sel Volta (Galvani)== yang mengubah ==energi kimia menjadi energi listrik secara spontan==. Seng (E° = −0,76 V) lebih mudah teroksidasi sehingga berperan sebagai ==anoda (−)==, melepas elektron menuju ==katoda (+)== tembaga (E° = +0,34 V).",
+      "Sementara elektron mengalir lewat kabel luar, ==jembatan garam mengalirkan ion K⁺ dan NO₃⁻== agar kedua gelas tetap netral secara listrik."
+    ],
+    "gambar": {
+      "src": "./assets/img/sel-volta/fenomena.webp",
+      "alt": "Sel Volta Daniell: dua gelas elektroda seng dan tembaga dihubungkan jembatan garam U dan voltmeter jarum analog.",
+      "caption": "Rangkaian Sel Daniell: selisih potensial Zn dan Cu menghasilkan tegangan standar +1,10 V.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "sv-hs-vm", "x": 39, "y": 14, "label": "Voltmeter (E°sel = +1,10 V)", "penjelasan": "Mengukur selisih potensial listrik antara katoda (+0,34 V) dan anoda (−0,76 V)." },
+        { "id": "sv-hs-an", "x": 24, "y": 52, "label": "Anoda Seng (Zn, Kutub −)", "penjelasan": "Oksidasi: Zn(s) → Zn²⁺(aq) + 2 e⁻; massa pelat Zn berkurang seiring waktu." },
+        { "id": "sv-hs-sb", "x": 50, "y": 42, "label": "Jembatan Garam (KNO₃/KCl)", "penjelasan": "Menyeimbangkan muatan ion kedua setengah sel (anion → anoda, kation → katoda)." },
+        { "id": "sv-hs-cat", "x": 76, "y": 52, "label": "Katoda Tembaga (Cu, Kutub +)", "penjelasan": "Reduksi: Cu²⁺(aq) + 2 e⁻ → Cu(s); massa pelat Cu bertambah dan warna biru memudar." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Kaidah KPAN, Kutub Elektroda, & Aliran Elektron",
+      "layout": "split",
+      "paragraf": [
+        "Pada ==sel Volta== selalu berlaku ==KPAN: Katoda Positif, Anoda Negatif==. Di ==anoda== selalu terjadi ==oksidasi== (pelepasan elektron), sedangkan di ==katoda== selalu terjadi ==reduksi== (penerimaan elektron). Elektron di rangkaian luar selalu mengalir dari ==anoda ke katoda==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Komponen Sel Volta",
+          "kolom": ["Komponen", "Kutub", "Reaksi / Peran", "Perubahan Massa"],
+          "baris": [
+            ["Anoda (E° kecil)", "Negatif (−)", "Oksidasi (lepas e⁻)", "Berkurang (larut)"],
+            ["Katoda (E° besar)", "Positif (+)", "Reduksi (terima e⁻)", "Bertambah (mengendap)"],
+            ["Jembatan Garam", "Netral", "Migrasi ion (anion→anoda, kation→katoda)", "—"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "electrochemCell",
+        "config": { "anode": "Zn", "cathode": "Cu", "eCell": 1.1 },
+        "caption": "Simulasi Sel Daniell interaktif: amati arah aliran elektron di kawat luar dan perubahan elektroda."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Perhitungan E°sel & Aturan Tidak Mengalikan E°",
+      "layout": "wide",
+      "paragraf": [
+        "Nilai ==potensial reduksi standar (E°)== adalah ==sifat intensif== — sama seperti suhu atau massa jenis. Karena itu, ==ketika kamu mengalikan suatu setengah reaksi dengan 2 atau 3 untuk menyetarakan elektron, nilai E° TIDAK BOLEH ikut dikalikan!=="
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Potensial Sel Standar (E°sel)",
+          "syarat": "Gunakan tabel E° reduksi standar (25 °C, 1 atm, 1 M)",
+          "rumus": "E°sel = E°red(katoda) − E°red(anoda)",
+          "kapanDipakai": "Menghitung tegangan baterai dan menguji kespontanan reaksi",
+          "keterangan": [
+            { "simbol": "E°red(katoda)", "arti": "nilai E° lebih besar (positif)", "satuan": "volt (V)" },
+            { "simbol": "E°red(anoda)", "arti": "nilai E° lebih kecil (negatif)", "satuan": "volt (V)" }
+          ],
+          "catatan": "Jika E°sel > 0 → reaksi spontan; jika E°sel < 0 → tidak spontan."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Notasi Sel IUPAC & Deret Volta",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam ==deret Volta== (Li–K–Ba–Ca–Na–Mg–Al–Mn–Zn–Cr–Fe–Cd–Co–Ni–Sn–Pb–**(H)**–Cu–Hg–Ag–Pt–Au), ==logam di sebelah kiri memiliki E° lebih kecil== sehingga lebih mudah teroksidasi dan sanggup mereduksi ion logam di sebelah kanannya.",
+        "Notasi sel selalu ditulis dari ==oksidasi (kiri) ke reduksi (kanan)==: Anoda | Ion anoda || Ion katoda | Katoda."
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi & Baterai di Sekitar Kita",
+      "layout": "wide",
+      "paragraf": ["Ingat perbedaan kutub sel Volta vs elektrolisis serta fungsi sejati jembatan garam."],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Sel Volta",
+          "item": [
+            { "salah": "Elektron mengalir menembus jembatan garam dari katoda ke anoda.", "benar": "Yang bergerak di jembatan garam adalah ION, bukan elektron.", "alasan": "Elektron hanya mengalir melalui kabel logam di rangkaian luar." },
+            { "salah": "Mengalikan koefisien 2 pada Ag⁺ + e⁻ → Ag membuat E° menjadi 2 × (+0,80) = +1,60 V.", "benar": "E° tetap +0,80 V.", "alasan": "Potensial listrik adalah besaran intensif (energi per coulomb)." },
+            { "salah": "Tanda negatif E°sel berarti baterai bekerja dua kali lebih cepat.", "benar": "Reaksi pada arah yang ditulis TIDAK berlangsung spontan.", "alasan": "Hanya reaksi dengan E°sel > 0 yang spontan." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Baterai Modern",
+          "item": [
+            { "tag": "Otomotif", "konteks": "Aki Timbal (Pb / PbO₂)", "penjelasan": "Baterai sekunder yang dapat diisi ulang dengan elektrolit H₂SO₄." },
+            { "tag": "Gadget", "konteks": "Baterai Litium-Ion", "penjelasan": "Tegangan tinggi dan bobot ringan untuk ponsel dan kendaraan listrik." },
+            { "tag": "Rumah Tangga", "konteks": "Baterai Alkalin (Zn / MnO₂)", "penjelasan": "Baterai primer 1,5 V tahan lama untuk jam dinding dan remote." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Potensial Sel Zn–Cu", "soal": "Diketahui E° Zn²⁺/Zn = −0,76 V dan E° Cu²⁺/Cu = +0,34 V. Hitung E°sel dan tulis notasi sel.", "diketahui": ["E° katoda (Cu) = +0,34 V", "E° anoda (Zn) = −0,76 V"], "strategi": "E°sel = E°katoda − E°anoda.", "langkahPenyelesaian": ["E°sel = (+0,34) − (−0,76) = +1,10 V."], "jawabanAkhir": "E°sel = +1,10 V; Zn | Zn²⁺ || Cu²⁺ | Cu." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Sel Cu–Ag (E° Tidak Dikalikan)", "soal": "Diketahui E° Cu²⁺/Cu = +0,34 V dan E° Ag⁺/Ag = +0,80 V. Hitung E°sel reaksi Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag.", "diketahui": ["Koefisien Ag = 2, E° tetap +0,80 V"], "strategi": "Jangan mengalikan E° dengan 2.", "langkahPenyelesaian": ["E°sel = 0,80 − 0,34 = +0,46 V."], "jawabanAkhir": "E°sel = +0,46 V (spontan)." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Prediksi Kespontanan dari Deret Volta", "soal": "Apakah logam Ag bereaksi dengan larutan ZnSO₄?", "diketahui": ["Ag di kanan Zn dalam deret Volta"], "strategi": "Logam kiri mereduksi ion kanan.", "langkahPenyelesaian": ["Ag tidak mampu mereduksi Zn²⁺ (E°sel = −1,56 V < 0)."], "jawabanAkhir": "Tidak bereaksi (tidak spontan)." },
+    { "id": "cs-4", "kategori": "penerapan", "judul": "Fungsi Jembatan Garam", "soal": "Apa yang terjadi bila jembatan garam pada sel Daniell dicabut?", "diketahui": ["Rangkaian ion dalam terputus"], "strategi": "Evaluasi kenetralan muatan larutan.", "langkahPenyelesaian": ["Muatan positif menumpuk di anoda dan negatif di katoda → arus langsung berhenti (0 V)."], "jawabanAkhir": "Tegangan dan arus listrik segera berhenti." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Hitung E°sel & Notasi", "tipe": "hitungan", "soal": "Diketahui E° Mg²⁺/Mg = −2,37 V dan E° Fe²⁺/Fe = −0,44 V. Tentukan anoda, katoda, E°sel, reaksi total, dan notasi selnya." },
+    { "id": "latihan-mandiri-2", "kategori": "Uji Kespontanan", "tipe": "hitungan", "soal": "Diketahui E° Ni²⁺/Ni = −0,25 V dan E° Ag⁺/Ag = +0,80 V. Hitung E°sel reaksi 2 Ag + Ni²⁺ → 2 Ag⁺ + Ni dan simpulkan kespontanannya." },
+    { "id": "latihan-mandiri-3", "kategori": "Energi Bebas Gibbs", "tipe": "hitungan", "soal": "Hitung ΔG° (dalam kJ/mol) untuk sel Daniell (E°sel = +1,10 V, n = 2, F = 96.500 C/mol)." },
+    { "id": "latihan-mandiri-4", "kategori": "Jembatan Garam", "tipe": "konsep", "soal": "Jelaskan arah migrasi ion K⁺ dan NO₃⁻ dari jembatan garam KNO₃ pada sel Zn | Zn²⁺ || Cu²⁺ | Cu." },
+    { "id": "latihan-mandiri-5", "kategori": "Sifat Intensif E°", "tipe": "konsep", "soal": "Mengapa nilai E° setengah reaksi reduksi tidak ikut dikalikan dua ketika koefisien persamaannya dikalikan dua?" }
+  ],
+  "evaluasi": [
+    { "q": "Pada sel Volta berlaku kaidah kutub KPAN, artinya katoda bermuatan ... dan mengalami reaksi ....", "options": ["Negatif, oksidasi", "Positif, reduksi", "Positif, oksidasi", "Negatif, reduksi", "Netral, netralisasi"], "answer": 1 },
+    { "q": "Diketahui E° Zn²⁺/Zn = −0,76 V dan E° Cu²⁺/Cu = +0,34 V. Harga E°sel Zn–Cu adalah ....", "options": ["−1,10 V", "−0,42 V", "+0,42 V", "+1,10 V", "+1,52 V"], "answer": 3 },
+    { "q": "Di dalam rangkaian luar (kabel) sel Volta, elektron mengalir dari ....", "options": ["Katoda ke anoda", "Anoda ke katoda", "Jembatan garam ke voltmeter", "Larutan ke udara", "Ion positif ke negatif"], "answer": 1 },
+    { "q": "Fungsi utama jembatan garam dalam sel Volta adalah ....", "options": ["Mengalirkan elektron antargelas", "Menjaga kenetralan muatan ion kedua larutan", "Menurunkan suhu larutan", "Menaikkan E° menjadi 2 kali lipat", "Melarutkan katoda"], "answer": 1 },
+    { "q": "Notasi sel yang benar untuk reaksi Mg + Cu²⁺ → Mg²⁺ + Cu adalah ....", "options": ["Cu | Cu²⁺ || Mg²⁺ | Mg", "Mg²⁺ | Mg || Cu | Cu²⁺", "Mg | Mg²⁺ || Cu²⁺ | Cu", "Mg || Cu | Mg²⁺ || Cu²⁺", "Cu²⁺ | Cu || Mg | Mg²⁺"], "answer": 2 },
+    { "q": "Jika diketahui E°sel suatu reaksi bernilai negatif (−0,46 V), maka reaksi tersebut ....", "options": ["Berlangsung sangat cepat", "Tidak berlangsung spontan", "Menghasilkan listrik besar", "Melepas kalor tinggi", "Selalu membentuk endapan"], "answer": 1 },
+    { "q": "Pada sel Daniell Zn–Cu, pernyataan yang benar mengenai massa kedua elektroda adalah ....", "options": ["Massa Zn bertambah, Cu berkurang", "Massa Zn berkurang, Cu bertambah", "Keduanya bertambah", "Keduanya berkurang", "Tidak berubah"], "answer": 1 },
+    { "q": "Diketahui E° Al³⁺/Al = −1,66 V dan E° Fe²⁺/Fe = −0,44 V. Logam yang bertindak sebagai anoda adalah ....", "options": ["Fe", "Al", "Keduanya anoda", "Keduanya katoda", "Tidak ada"], "answer": 1 },
+    { "q": "Dalam deret Volta, logam yang terletak paling kiri dibandingkan logam di kanannya bersifat ....", "options": ["Lebih sulit teroksidasi", "Lebih mudah tereduksi", "Lebih mudah teroksidasi (reduktor lebih kuat)", "Oksidator lebih kuat", "Tidak dapat bereaksi dengan asam"], "answer": 2 },
+    { "q": "Jika E° Ag⁺/Ag = +0,80 V, maka nilai E° untuk 2 Ag⁺ + 2 e⁻ → 2 Ag adalah ....", "options": ["+0,40 V", "+0,80 V", "+1,60 V", "−0,80 V", "−1,60 V"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana cara termudah bagimu mengingat perbedaan peran anoda dan katoda pada sel Volta?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa penggunaan jembatan garam membuat baterai dapat bertahan menyala hingga reaktannya habis?" }
+  ]
+}

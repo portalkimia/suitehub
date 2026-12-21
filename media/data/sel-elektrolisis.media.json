@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "sel-elektrolisis",
+  "meta": {
+    "judul": "Sel Elektrolisis: Listrik Memicu Reaksi Kimia Non-Spontan",
+    "subjudul": "Menguasai kaidah KNAP, aturan reaksi katoda dan anoda (inert vs aktif), serta pemurnian dan penyepuhan logam untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Redoks & Elektrokimia",
+    "estimasiMenit": 55,
+    "prasyarat": ["Konsep redoks dan sel Volta", "Perbedaan lelehan (l) dan larutan berair (aq)"],
+    "kataKunci": ["elektrolisis", "KNAP", "elektroda inert", "elektroda aktif", "electroplating", "pemurnian tembaga"],
+    "tujuanPembelajaran": [
+      "Membedakan kutub katoda (−) dan anoda (+) pada sel elektrolisis (KNAP) dari sel Volta (KPAN).",
+      "Memprediksi reaksi di katoda dan anoda untuk lelehan maupun larutan berair dengan elektroda inert (C, Pt, Au) atau aktif.",
+      "Menjelaskan prinsip penyepuhan logam (electroplating) dan pemurnian tembaga."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَأَنزَلْنَا الْحَدِيدَ فِيْهِ بَأْسً شَدِيدً وَمَنَافِعُ لِلنَّاسِ",
+    "arti": "Dan Kami ciptakan besi yang padanya terdapat kekuatan yang hebat dan berbagai manfaat bagi manusia.",
+    "sumber": "QS. Al-Hadid (57): 25",
+    "tadabbur": "Pengolahan logam murni seperti aluminium dan tembaga melalui elektrolisis adalah bentuk memaksimalkan potensi kekuatan dan manfaat logam untuk kemaslahatan peradaban."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Sel Elektrolisis",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "se-knap", "label": "Kaidah KNAP", "ringkasan": "Katoda (−) tetap reduksi, Anoda (+) tetap oksidasi; didorong arus DC.", "targetStepIndex": 0 },
+      { "id": "se-kat", "label": "Aturan Katoda (−)", "ringkasan": "Lelehan: kation logam. Larutan IA/IIA/Al/Mn: air (2 H₂O + 2 e⁻ → H₂ + 2 OH⁻).", "targetStepIndex": 1 },
+      { "id": "se-an", "label": "Aturan Anoda (+)", "ringkasan": "Elektroda aktif ikut teroksidasi; inert: halida→X₂, oksi→O₂ dari air.", "targetStepIndex": 2 },
+      { "id": "se-ind", "label": "Aplikasi Industri", "ringkasan": "Electroplating (benda yang disepuh dipasang di katoda) & proses Hall–Héroult.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Reduksi Air di Katoda (aq)", "rumus": "2 H₂O(l) + 2 e⁻ → H₂(g) + 2 OH⁻(aq)", "keterangan": "Terjadi bila kation berasal dari Gol. IA, IIA, Al³⁺, atau Mn²⁺." },
+    { "label": "Oksidasi Air di Anoda (inert)", "rumus": "2 H₂O(l) → O₂(g) + 4 H⁺(aq) + 4 e⁻", "keterangan": "Terjadi bila anion adalah sisa asam oksi (SO₄²⁻, NO₃⁻, PO₄³⁻)." },
+    { "label": "Oksidasi Anion OH⁻ (Basa)", "rumus": "4 OH⁻(aq) → 2 H₂O(l) + O₂(g) + 4 e⁻", "keterangan": "Menghasilkan gas O₂ di anoda." }
+  ],
+  "konstanta": [
+    { "simbol": "Elektroda Inert", "nilai": "C (grafit), Pt, Au", "catatan": "Tidak ikut bereaksi di anoda" },
+    { "simbol": "Proses Hall–Héroult", "nilai": "Lelehan Al₂O₃ + kriolit", "catatan": "Produksi aluminium murni industri" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana arus listrik searah dari baterai dapat memaksa air terurai menjadi gas H₂/O₂ dan melapisi sendok besi dengan tembaga atau emas?",
+    "narasi": [
+      "Berbeda dari sel Volta yang spontan, ==sel elektrolisis mengubah energi listrik menjadi reaksi kimia non-spontan (ΔG > 0)==. Sumber arus searah (DC) memompa elektron menuju ==katoda (−)== tempat terjadinya ==reduksi==, dan menarik elektron dari ==anoda (+)== tempat terjadinya ==oksidasi==."
+    ],
+    "gambar": {
+      "src": "./assets/img/sel-elektrolisis/fenomena.webp",
+      "alt": "Tangki kaca elektrolisis berisi larutan biru-teal dengan dua elektroda dihubungkan baterai silinder di atas, gelembung gas di kiri dan lapisan tembaga di kanan.",
+      "caption": "Sel elektrolisis: baterai DC memicu reaksi kimia non-spontan berupa gas di satu elektroda dan endapan logam di elektroda lain.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "se-hs-bat", "x": 50, "y": 14, "label": "Sumber Arus Searah (DC)", "penjelasan": "Memaksa aliran elektron menuju katoda (−) agar reaksi non-spontan dapat berjalan." },
+        { "id": "se-hs-gas", "x": 25, "y": 46, "label": "Pembentukan Gelembung Gas", "penjelasan": "Misal gas O₂ dari oksidasi air (anoda inert) atau gas Cl₂ dari halida." },
+        { "id": "se-hs-cu", "x": 75, "y": 46, "label": "Endapan Logam di Katoda", "penjelasan": "Kation Cu²⁺ direduksi menjadi padatan tembaga kemerahan di katoda (−)." },
+        { "id": "se-hs-liq", "x": 72, "y": 80, "label": "Larutan Elektrolit", "penjelasan": "Menghantarkan arus di dalam tangki melalui pergerakan bebas kation dan anion." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Perbandingan Sel Volta (KPAN) vs Sel Elektrolisis (KNAP)",
+      "layout": "wide",
+      "paragraf": [
+        "Satu hal yang ==tidak pernah berubah== baik di sel Volta maupun elektrolisis: ==Katoda selalu REDUKSI, Anoda selalu OKSIDASI==. Yang berubah hanyalah tanda kutubnya: ==Volta (KPAN)== vs ==Elektrolisis (KNAP)==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbedaan Kunci Volta vs Elektrolisis",
+          "kolom": ["Aspek", "Sel Volta (KPAN)", "Sel Elektrolisis (KNAP)"],
+          "baris": [
+            ["Konversi energi", "Kimia → Listrik", "Listrik → Kimia"],
+            ["Kespontanan", "Spontan (ΔG < 0, E°sel > 0)", "Non-spontan (ΔG > 0)"],
+            ["Kutub Katoda (Reduksi)", "Positif (+)", "Negatif (−)"],
+            ["Kutub Anoda (Oksidasi)", "Negatif (−)", "Positif (+)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Aturan Reaksi Katoda (−) & Anoda (+)",
+      "layout": "split",
+      "paragraf": [
+        "Pada ==larutan berair (aq)==, selalu cek kompetisi dengan air! Ion Gol. IA, IIA, Al³⁺, dan Mn²⁺ lebih sulit direduksi daripada H₂O, sehingga ==yang tereduksi di katoda adalah air menghasilkan H₂ dan OH⁻ (basa)==. Di anoda, cek dulu apakah elektrodanya ==inert (C, Pt, Au)== atau aktif!"
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Peta Reaksi Katoda & Anoda",
+          "kolom": ["Elektroda", "Kondisi", "Reaksi yang Terjadi"],
+          "baris": [
+            ["Katoda (−)", "Lelehan (l) garam", "Mⁿ⁺ + n e⁻ → M(s)"],
+            ["Katoda (−)", "Larutan IA/IIA/Al³⁺/Mn²⁺", "2 H₂O + 2 e⁻ → H₂(g) + 2 OH⁻"],
+            ["Katoda (−)", "Larutan logam lain (Cu²⁺, Ag⁺)", "Mⁿ⁺ + n e⁻ → M(s)"],
+            ["Anoda (+)", "Elektroda aktif (misal Cu, Ag)", "M(s) → Mⁿ⁺ + n e⁻"],
+            ["Anoda (+)", "Inert + Halida (Cl⁻, Br⁻, I⁻)", "2 X⁻ → X₂ + 2 e⁻"],
+            ["Anoda (+)", "Inert + Oksi (SO₄²⁻, NO₃⁻)", "2 H₂O → O₂(g) + 4 H⁺ + 4 e⁻"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "faraday-redox" },
+        "caption": "Simulasi jumlah massa endapan logam di katoda berdasarkan arus (i) dan waktu (t)."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Penyepuhan Logam (Electroplating) & Pemurnian",
+      "layout": "wide",
+      "paragraf": [
+        "Pada ==penyepuhan (electroplating)==, benda yang akan dilapisi (misal sendok besi) dipasang di ==katoda (−)==, logam pelapis (Ag/Cu/Au) di ==anoda (+)==, dan elektrolitnya mengandung ion logam pelapis."
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi Elektrolisis",
+      "layout": "wide",
+      "paragraf": ["Perhatikan wujud fasa (l vs aq) dan jenis elektroda sebelum menulis reaksi!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Elektrolisis",
+          "item": [
+            { "salah": "Elektrolisis larutan NaCl(aq) menghasilkan logam Na di katoda.", "benar": "Menghasilkan gas H₂ dan ion OH⁻.", "alasan": "Na⁺ jauh lebih sulit direduksi daripada air (logam Na hanya diperoleh dari lelehan NaCl)." },
+            { "salah": "Pada elektrolisis CuSO₄ dengan elektroda Cu, di anoda terbentuk O₂.", "benar": "Elektroda Cu ikut larut (Cu → Cu²⁺ + 2 e⁻).", "alasan": "Cu adalah elektroda aktif, bukan inert (C, Pt, Au)." },
+            { "salah": "Katoda selalu bermuatan positif.", "benar": "Pada elektrolisis, katoda bermuatan NEGATIF (KNAP).", "alasan": "Yang selalu tetap adalah jenis reaksinya (katoda = reduksi)." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "teori", "judul": "Elektrolisis Larutan NaCl (Inert)", "soal": "Tulis reaksi katoda dan anoda elektrolisis NaCl(aq) dengan elektroda grafit (C).", "diketahui": ["Kation Na⁺ (IA), anion Cl⁻ (halida), elektroda inert C"], "strategi": "Terapkan aturan larutan IA dan halida.", "langkahPenyelesaian": ["Katoda (−): 2 H₂O + 2 e⁻ → H₂(g) + 2 OH⁻", "Anoda (+): 2 Cl⁻ → Cl₂(g) + 2 e⁻"], "jawabanAkhir": "Katoda: H₂ & OH⁻; Anoda: Cl₂." },
+    { "id": "cs-2", "kategori": "teori", "judul": "Elektrolisis Lelehan NaCl", "soal": "Bandingkan produk katoda lelehan NaCl(l) dengan larutan NaCl(aq).", "diketahui": ["Lelehan tidak mengandung air (H₂O)"], "strategi": "Tanpa air, Na⁺ langsung tereduksi.", "langkahPenyelesaian": ["Katoda: Na⁺ + e⁻ → Na(l); Anoda: 2 Cl⁻ → Cl₂(g) + 2 e⁻."], "jawabanAkhir": "Menghasilkan logam Na dan gas Cl₂." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Elektrolisis CuSO₄ Elektroda Cu", "soal": "Apa reaksi katoda dan anoda pada elektrolisis CuSO₄(aq) dengan elektroda tembaga?", "diketahui": ["Cu adalah elektroda aktif"], "strategi": "Anoda aktif teroksidasi sendiri.", "langkahPenyelesaian": ["Katoda: Cu²⁺ + 2 e⁻ → Cu(s); Anoda: Cu(s) → Cu²⁺ + 2 e⁻."], "jawabanAkhir": "Pemindahan Cu dari anoda ke katoda (pemurnian)." },
+    { "id": "cs-4", "kategori": "penerapan", "judul": "Merancang Penyepuhan Perak", "soal": "Sendok besi akan disepuh perak. Tentukan katoda, anoda, dan elektrolitnya.", "diketahui": ["Benda disepuh selalu di katoda"], "strategi": "Pasang sendok di (−), Ag di (+), AgNO₃ sebagai elektrolit.", "langkahPenyelesaian": ["Ag larut di anoda menjadi Ag⁺ lalu mengendap merata di sendok besi (katoda)."], "jawabanAkhir": "Katoda: sendok; Anoda: Ag; Elektrolit: AgNO₃(aq)." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Prediksi Reaksi", "tipe": "konsep", "soal": "Tuliskan reaksi di katoda dan anoda elektrolisis larutan K₂SO₄(aq) dengan elektroda platina (Pt)." },
+    { "id": "latihan-mandiri-2", "kategori": "Lelehan vs Larutan", "tipe": "konsep", "soal": "Jelaskan mengapa produksi logam aluminium (Al) industri wajib memakai lelehan Al₂O₃, bukan larutan garam Al³⁺ dalam air." },
+    { "id": "latihan-mandiri-3", "kategori": "Elektroda Aktif", "tipe": "konsep", "soal": "Tuliskan reaksi elektrolisis larutan NiSO₄(aq) menggunakan anoda nikel (Ni) dan katoda besi (Fe)." },
+    { "id": "latihan-mandiri-4", "kategori": "Perubahan pH Larutan", "tipe": "hitungan", "soal": "Pada elektrolisis NaCl(aq) inert dengan arus menghasilkan 0,02 mol elektron, hitung mol ion OH⁻ yang terbentuk di katoda (2 H₂O + 2 e⁻ → H₂ + 2 OH⁻)." },
+    { "id": "latihan-mandiri-5", "kategori": "Electroplating", "tipe": "konsep", "soal": "Jelaskan susunan katoda, anoda, dan larutan elektrolit bila kamu ingin melapisi kunci besi dengan logam emas (Au)." }
+  ],
+  "evaluasi": [
+    { "q": "Pada sel elektrolisis berlaku kaidah KNAP, artinya anoda bermuatan ... dan mengalami reaksi ....", "options": ["Negatif, reduksi", "Positif, oksidasi", "Positif, reduksi", "Negatif, oksidasi", "Netral, netralisasi"], "answer": 1 },
+    { "q": "Elektroda berikut yang tergolong elektroda INERT adalah ....", "options": ["Fe, Cu, Zn", "C (grafit), Pt, Au", "Ag, Ni, Fe", "Mg, Al, Zn", "Cu, Pb, Sn"], "answer": 1 },
+    { "q": "Produk di katoda pada elektrolisis larutan NaCl(aq) dengan elektroda grafit adalah ....", "options": ["Logam Na", "Gas Cl₂", "Gas H₂ dan ion OH⁻", "Gas O₂ dan ion H⁺", "Endapan NaOH"], "answer": 2 },
+    { "q": "Produk di anoda pada elektrolisis larutan Na₂SO₄(aq) dengan elektroda Pt adalah ....", "options": ["Logam Na", "Gas H₂", "Gas O₂ dan ion H⁺", "Gas SO₂", "Endapan S"], "answer": 2 },
+    { "q": "Pada proses penyepuhan sendok besi dengan perak, sendok besi harus dihubungkan ke kutub ....", "options": ["Positif (anoda)", "Negatif (katoda)", "Jembatan garam", "Voltmeter", "Arus AC"], "answer": 1 },
+    { "q": "Pada elektrolisis lelehan MgCl₂(l) dengan elektroda karbon, produk di katoda adalah ....", "options": ["Gas H₂", "Logam Mg", "Gas O₂", "Gas Cl₂", "Ion OH⁻"], "answer": 1 },
+    { "q": "Elektrolisis CuSO₄(aq) dengan anoda tembaga (Cu) menyebabkan reaksi di anoda berupa ....", "options": ["2 H₂O → O₂ + 4 H⁺ + 4 e⁻", "Cu(s) → Cu²⁺(aq) + 2 e⁻", "Cu²⁺ + 2 e⁻ → Cu(s)", "2 SO₄²⁻ → S₂O₈²⁻ + 2 e⁻", "4 OH⁻ → O₂ + 2 H₂O + 4 e⁻"], "answer": 1 },
+    { "q": "Pengolahan aluminium industri dari lelehan bauksit (Al₂O₃) dengan kriolit dikenal sebagai proses ....", "options": ["Haber–Bosch", "Kontak", "Hall–Héroult", "Ostwald", "Frasch"], "answer": 2 },
+    { "q": "Di sekitar katoda saat elektrolisis larutan KI(aq) inert, lakmus merah akan berubah menjadi biru karena terbentuk ....", "options": ["I₂", "H⁺", "OH⁻", "O₂", "K(s)"], "answer": 2 },
+    { "q": "Sama seperti pada sel Volta, reaksi yang terjadi di katoda sel elektrolisis selalu ....", "options": ["Oksidasi", "Reduksi", "Netralisasi", "Hidrolisis", "Pengendapan"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana cara cepatmu membedakan kapan air ikut bereaksi vs kapan ion yang bereaksi?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa arus yang dipakai pada electroplating wajib arus searah (DC) dan bukan arus bolak-balik (AC)?" }
+  ]
+}

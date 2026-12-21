@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "redoks-setengah-reaksi",
+  "meta": {
+    "judul": "Penyetaraan Reaksi Redoks Metode Setengah Reaksi (Ion–Elektron)",
+    "subjudul": "Memecah reaksi redoks menjadi setengah reaksi oksidasi dan reduksi, menyetarakan H₂O/H⁺/OH⁻ dan elektron (e⁻) untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Redoks & Elektrokimia",
+    "estimasiMenit": 50,
+    "prasyarat": ["Konsep oksidasi-reduksi", "Reaksi ion dalam larutan air"],
+    "kataKunci": ["ion-elektron", "setengah reaksi", "oksidasi", "reduksi", "eliminasi elektron"],
+    "tujuanPembelajaran": [
+      "Memecah persamaan redoks ionik menjadi dua setengah reaksi terpisah (oksidasi dan reduksi).",
+      "Menyetarakan atom, O (dengan H₂O), H (dengan H⁺), dan muatan (dengan e⁻) lalu menjumlahkannya tanpa sisa elektron.",
+      "Mengonversi persamaan suasana asam menjadi suasana basa dengan menetralkan H⁺ menggunakan OH⁻."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَمِنْ كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُوْنَ",
+    "arti": "Dan segala sesuatu Kami ciptakan berpasang-pasangan agar kamu mengingat (kebesaran Allah).",
+    "sumber": "QS. Az-Zariyat (51): 49",
+    "tadabbur": "Setengah reaksi oksidasi dan reduksi selalu hadir berpasangan: tidak ada yang melepaskan elektron tanpa ada pasangan yang menerimanya."
+  },
+  "petaKonsep": {
+    "judul": "Peta Alur Metode Setengah Reaksi",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "sr-split", "label": "1. Pisahkan 2 Setengah", "ringkasan": "Satu jalur oksidasi (e⁻ di kanan) dan satu jalur reduksi (e⁻ di kiri).", "targetStepIndex": 0 },
+      { "id": "sr-oh", "label": "2. Atom → O → H → e⁻", "ringkasan": "O disetarakan H₂O, H disetarakan H⁺, muatan disetarakan elektron e⁻.", "targetStepIndex": 1 },
+      { "id": "sr-sum", "label": "3. Samakan & Jumlah", "ringkasan": "Kalikan kedua persamaan agar jumlah e⁻ hilang saat dijumlahkan.", "targetStepIndex": 2 },
+      { "id": "sr-basa", "label": "4. Konversi ke Basa", "ringkasan": "Tambah OH⁻ sejumlah H⁺ di KEDUA ruas, gabung H⁺+OH⁻ → H₂O.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Urutan Baku Setengah Reaksi (Asam)", "rumus": "Atom utama → O (+H₂O) → H (+H⁺) → Muatan (+e⁻)", "keterangan": "Elektron e⁻ di kanan = oksidasi; e⁻ di kiri = reduksi." },
+    { "label": "Trik Cepat Suasana Basa", "rumus": "H⁺ + OH⁻ → H₂O (tambahkan di KEDUA ruas)", "keterangan": "Coret H₂O yang sama di kiri dan kanan setelah digabung." }
+  ],
+  "konstanta": [
+    { "simbol": "Setengah Reduksi MnO₄⁻", "nilai": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O", "catatan": "Suasana asam" },
+    { "simbol": "Setengah Oksidasi H₂O₂", "nilai": "H₂O₂ → O₂ + 2 H⁺ + 2 e⁻", "catatan": "Suasana asam" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa metode setengah reaksi (ion–elektron) sangat disukai dalam elektrokimia baterai dan elektrolisis dibanding metode biloks biasa?",
+    "narasi": [
+      "Di dalam baterai, ==setengah reaksi oksidasi dan reduksi benar-benar terjadi di dua gelas/elektroda yang terpisah==. Metode ion–elektron memperlihatkan secara langsung ==berapa banyak elektron (e⁻) yang mengalir melalui kabel== untuk setiap mol reaksi.",
+      "Elektron harus dicoret habis saat kedua setengah reaksi dijumlahkan sehingga ==tidak ada elektron bebas tersisa di persamaan bersih==."
+    ],
+    "gambar": {
+      "src": "./assets/img/redoks-setengah-reaksi/fenomena.webp",
+      "alt": "Dua gelas kimia terpisah: kiri berisi pelat seng abu-abu bergelembung, kanan berisi pelat tembaga kemerahan dalam larutan biru.",
+      "caption": "Visualisasi dua setengah reaksi terpisah sebelum digabungkan menjadi reaksi redoks total.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "sr-hs-zn", "x": 22, "y": 22, "label": "Setengah Oksidasi (Zn)", "penjelasan": "Zn(s) → Zn²⁺(aq) + 2 e⁻ (elektron dilepas di ruas kanan)." },
+        { "id": "sr-hs-bub", "x": 19, "y": 64, "label": "Larutan Ion Hasil Oksidasi", "penjelasan": "Jumlah elektron keluar ditentukan tepat oleh perubahan muatan ion." },
+        { "id": "sr-hs-cu", "x": 76, "y": 22, "label": "Setengah Reduksi (Cu)", "penjelasan": "Cu²⁺(aq) + 2 e⁻ → Cu(s) (elektron ditangkap di ruas kiri)." },
+        { "id": "sr-hs-sol", "x": 80, "y": 64, "label": "Larutan Ion Biru (Cu²⁺)", "penjelasan": "Saat jumlah e⁻ kedua wadah disamakan, kedua persamaan dapat dijumlahkan utuh." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Urutan Emas: Atom → O → H → Muatan (e⁻)",
+      "layout": "wide",
+      "paragraf": [
+        "Kelebihan terbesar metode ion–elektron adalah ==kamu tidak wajib menghitung biloks satu per satu==! Cukup ikuti urutan mekanis: ==atom selain O dan H → atom O (tambah H₂O) → atom H (tambah H⁺) → muatan listrik (tambah e⁻)==."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Contoh Setengah Reaksi: NO₃⁻ → NO (Suasana Asam)",
+          "langkah": [
+            "Atom N sudah sama (1 = 1).",
+            "Kiri punya 3 O, kanan 1 O → tambah 2 H₂O di kanan.",
+            "Kanan kini punya 4 H → tambah 4 H⁺ di kiri.",
+            "Muatan kiri = −1 + 4 = +3; kanan = 0 → tambah 3 e⁻ di kiri."
+          ],
+          "kesimpulan": "NO₃⁻ + 4 H⁺ + 3 e⁻ → NO + 2 H₂O (setengah reduksi)."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Menyatukan Dua Setengah Reaksi & Eliminasi Elektron",
+      "layout": "split",
+      "paragraf": [
+        "Kalikan masing-masing setengah reaksi dengan faktor bulat agar ==jumlah e⁻ yang dilepas = jumlah e⁻ yang diterima==. Setelah dijumlahkan, coret elektron serta spesi kembar (H⁺, H₂O) yang muncul di kedua ruas."
+      ],
+      "visual": {
+        "tipe": "electrochemCell",
+        "config": { "anode": "Zn", "cathode": "Cu", "eCell": 1.1 },
+        "caption": "Aliran 2 mol elektron dari setengah oksidasi Zn menuju setengah reduksi Cu²⁺."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Mengubah Suasana Asam ke Suasana Basa",
+      "layout": "wide",
+      "paragraf": [
+        "Cara paling bebas salah untuk suasana basa: ==setarakan dulu seperti suasana asam==, lalu tambahkan ==OH⁻ sejumlah H⁺ di KEDUA ruas==. Pasangan H⁺ + OH⁻ akan bergabung menjadi H₂O; kemudian sederhanakan jumlah H₂O di kiri dan kanan."
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi Metode Setengah Reaksi",
+      "layout": "wide",
+      "paragraf": ["Pastikan tidak ada satu pun elektron e⁻ tersisa pada persamaan reaksi bersih."],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Ion–Elektron",
+          "item": [
+            { "salah": "Menambahkan e⁻ di ruas yang sama pada kedua setengah reaksi.", "benar": "Satu di kanan (oksidasi), satu di kiri (reduksi).", "alasan": "Bila sama-sama di kiri, elektron tidak bisa dicoret habis saat dijumlahkan." },
+            { "salah": "Menambahkan OH⁻ hanya di satu ruas saat mengonversi dari asam ke basa.", "benar": "Tambahkan OH⁻ dalam jumlah sama di KEDUA ruas.", "alasan": "Menambah hanya satu ruas akan merusak kesetaraan atom dan muatan." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Setengah Reaksi Cr₂O₇²⁻ → Cr³⁺", "soal": "Tulis setengah reaksi reduksi setara Cr₂O₇²⁻ → Cr³⁺ dalam suasana asam.", "diketahui": ["Atom Cr: 2 di kiri → 2 Cr³⁺ di kanan"], "strategi": "O→H₂O, H→H⁺, muatan→e⁻.", "langkahPenyelesaian": ["Cr₂O₇²⁻ → 2 Cr³⁺ + 7 H₂O", "Tambah 14 H⁺ di kiri (muatan kiri +12, kanan +6)", "Tambah 6 e⁻ di kiri."], "jawabanAkhir": "Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O" },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Penggabungan Cu + NO₃⁻ (Asam)", "soal": "Gabungkan Cu → Cu²⁺ dan NO₃⁻ → NO dalam suasana asam.", "diketahui": ["Cu: lepas 2 e⁻", "NO₃⁻: terima 3 e⁻"], "strategi": "KPK(2,3) = 6 → kali 3 dan kali 2.", "langkahPenyelesaian": ["3 Cu → 3 Cu²⁺ + 6 e⁻", "2 NO₃⁻ + 8 H⁺ + 6 e⁻ → 2 NO + 4 H₂O", "Jumlahkan & coret 6 e⁻."], "jawabanAkhir": "3 Cu + 2 NO₃⁻ + 8 H⁺ → 3 Cu²⁺ + 2 NO + 4 H₂O" },
+    { "id": "cs-3", "kategori": "perhitungan", "judul": "Konversi Asam ke Basa", "soal": "Ubah MnO₄⁻ + 4 H⁺ + 3 e⁻ → MnO₂ + 2 H₂O menjadi suasana basa.", "diketahui": ["Ada 4 H⁺ di kiri"], "strategi": "Tambah 4 OH⁻ di kedua ruas.", "langkahPenyelesaian": ["4 H⁺ + 4 OH⁻ = 4 H₂O di kiri; kurangi 2 H₂O di kedua ruas → 2 H₂O di kiri."], "jawabanAkhir": "MnO₄⁻ + 2 H₂O + 3 e⁻ → MnO₂ + 4 OH⁻" },
+    { "id": "cs-4", "kategori": "teori", "judul": "Mengenali Setengah Oksidasi", "soal": "Dari 2 Cl⁻ → Cl₂ + 2 e⁻, apakah ini oksidasi atau reduksi?", "diketahui": ["Elektron di kanan (+2 e⁻)"], "strategi": "Cek posisi elektron.", "langkahPenyelesaian": ["Elektron dilepas di kanan → reaksi oksidasi."], "jawabanAkhir": "Oksidasi." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Setengah Reaksi Asam", "tipe": "hitungan", "soal": "Tuliskan setengah reaksi setara untuk BrO₃⁻ → Br⁻ dalam suasana asam." },
+    { "id": "latihan-mandiri-2", "kategori": "Penggabungan Setengah Reaksi", "tipe": "hitungan", "soal": "Setarakan dengan metode ion–elektron: MnO₄⁻ + H₂O₂ → Mn²⁺ + O₂ (suasana asam)." },
+    { "id": "latihan-mandiri-3", "kategori": "Konversi ke Suasana Basa", "tipe": "hitungan", "soal": "Setarakan dalam suasana basa: Al + NO₃⁻ → Al(OH)₄⁻ + NH₃." },
+    { "id": "latihan-mandiri-4", "kategori": "Posisi Elektron", "tipe": "konsep", "soal": "Mengapa pada persamaan reaksi redoks bersih tidak boleh ada lambang elektron (e⁻) yang tersisa?" },
+    { "id": "latihan-mandiri-5", "kategori": "Pilihan Metode", "tipe": "konsep", "soal": "Sebutkan keunggulan metode setengah reaksi dibanding metode biloks ketika menganalisis sel Volta atau sel elektrolisis." }
+  ],
+  "evaluasi": [
+    { "q": "Dalam setengah reaksi suasana asam, kekurangan atom oksigen disetarakan dengan menambahkan ....", "options": ["O₂", "OH⁻", "H₂O", "H⁺", "e⁻"], "answer": 2 },
+    { "q": "Jumlah elektron pada setengah reaksi setara MnO₄⁻ + 8 H⁺ + n e⁻ → Mn²⁺ + 4 H₂O adalah ....", "options": ["2", "3", "4", "5", "7"], "answer": 3 },
+    { "q": "Posisi elektron (e⁻) pada setengah reaksi oksidasi selalu berada di ruas ....", "options": ["Kiri", "Kanan", "Kedua ruas", "Atas panah", "Tidak ada elektron"], "answer": 1 },
+    { "q": "Setengah reaksi 2 I⁻ → I₂ + 2 e⁻ merupakan proses ....", "options": ["Reduksi", "Oksidasi", "Netralisasi", "Hidrolisis", "Pengendapan"], "answer": 1 },
+    { "q": "Untuk mengonversi 4 H⁺ di ruas kiri menjadi suasana basa, yang harus dilakukan adalah ....", "options": ["Menghapus H⁺ begitu saja", "Menambah 4 OH⁻ di kedua ruas", "Menambah 4 H₂O di kanan", "Menambah 4 e⁻ di kanan", "Mengganti H⁺ dengan 4 Na⁺"], "answer": 1 },
+    { "q": "Pada penggabungan Cu → Cu²⁺ + 2 e⁻ dan Ag⁺ + e⁻ → Ag, faktor pengali untuk setengah reaksi perak adalah ....", "options": ["1", "2", "3", "4", "5"], "answer": 1 },
+    { "q": "Pada persamaan setara 3 Cu + 2 NO₃⁻ + 8 H⁺ → 3 Cu²⁺ + 2 NO + 4 H₂O, jumlah mol elektron yang berpindah adalah ....", "options": ["2 mol", "3 mol", "4 mol", "6 mol", "8 mol"], "answer": 3 },
+    { "q": "Dalam setengah reaksi Cl₂ + 2 e⁻ → 2 Cl⁻, spesi Cl₂ mengalami ....", "options": ["Oksidasi", "Reduksi", "Ionisasi termal", "Esterifikasi", "Polimerisasi"], "answer": 1 },
+    { "q": "Pada reaksi suasana basa MnO₄⁻ + 2 H₂O + 3 e⁻ → MnO₂ + 4 OH⁻, total muatan kedua ruas adalah ....", "options": ["0", "−1", "−2", "−4", "+3"], "answer": 3 },
+    { "q": "Urutan penyetaraan paling aman dalam metode setengah reaksi suasana asam adalah ....", "options": ["e⁻ → H → O → Atom utama", "O → e⁻ → H → Atom utama", "Atom utama → O → H → e⁻", "H → O → Atom utama → e⁻", "Muatan → Atom utama → O → H"], "answer": 2 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Di antara metode biloks dan metode setengah reaksi, mana yang lebih nyaman kamu gunakan untuk soal ionik kompleks?" },
+    { "id": "refleksi-2", "pertanyaan": "Bagian mana yang paling sering memicu selisih koefisien ketika kamu menjumlahkan dua setengah reaksi?" }
+  ]
+}
