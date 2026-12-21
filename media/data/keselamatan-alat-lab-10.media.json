@@ -3,31 +3,31 @@
   "id": "keselamatan-alat-lab-10",
   "meta": {
     "judul": "Keselamatan Kerja di Laboratorium & Pengenalan Alat Kimia",
-    "subjudul": "Menguasai tata tertib K3 laboratorium, arti piktogram bahaya GHS, alat pelindung diri (APD), prosedur pengenceran asam aman, fungsi alat gelas dan ukur, serta ketidakpastian pengukuran.",
+    "subjudul": "Menguasai tata tertib K3 laboratorium, arti 9 piktogram bahaya GHS bergambar, alat pelindung diri (APD), prosedur pengenceran asam aman, serta pengenalan visual 10 alat laboratorium dan cara baca meniskus.",
     "kelas": "10",
     "fase": "E",
     "semester": "1",
     "topik": "Bab 1: Hakikat Ilmu Kimia & Metode Ilmiah",
     "estimasiMenit": 50,
     "prasyarat": [
-      "Konsep dasar besaran massa, volume, dan suhu",
       "Kedisiplinan membaca petunjuk kerja sebelum bertindak",
-      "Kemampuan membaca skala garis pada mistar atau alat ukur sederhana"
+      "Pengenalan dasar volume dan suhu cairan",
+      "Kemampuan membaca garis skala sederhana pada alat ukur"
     ],
     "kataKunci": [
       "keselamatan laboratorium",
       "piktogram GHS",
       "alat pelindung diri",
-      "pengenceran asam",
+      "pengenceran asam aman",
+      "alat gelas laboratorium",
       "meniskus",
-      "ketidakpastian skala",
-      "alat ukur volumetrik"
+      "paralaks"
     ],
     "tujuanPembelajaran": [
-      "Mengidentifikasi simbol bahaya bahan kimia menurut sistem GHS serta menentukan cara penyimpanan dan penanganannya.",
-      "Menerapkan penggunaan Alat Pelindung Diri (APD) dan prosedur darurat yang benar saat terjadi tumpahan atau paparan bahan kimia.",
-      "Memilih alat laboratorium sesuai fungsinya—membedakan alat ukur presisi tinggi (labu ukur, pipet volumetrik, buret) dari wadah reaksi (gelas kimia, erlenmeyer).",
-      "Membaca meniskus cairan dengan benar serta menghitung ketidakpastian pengukuran skala analog."
+      "Mengenali bentuk dan fungsi Alat Pelindung Diri (APD) serta prosedur darurat saat terjadi tumpahan atau paparan bahan kimia.",
+      "Mengidentifikasi 9 simbol bahaya bahan kimia menurut sistem GHS serta menentukan cara penyimpanan dan penanganannya.",
+      "Menerapkan aturan emas pengenceran asam pekat (menuang asam ke dalam air, bukan sebaliknya).",
+      "Mengenali wujud dan fungsi 10 alat laboratorium utama serta mempraktikkan cara membaca meniskus cairan yang bebas paralaks."
     ]
   },
   "ayatOfTheDay": {
@@ -43,50 +43,50 @@
       {
         "id": "k3-apd",
         "label": "APD & Tata Tertib K3",
-        "ringkasan": "Jas lab, kacamata goggle, sarung tangan, sepatu tertutup, serta larangan makan/minum dan mencium gas langsung.",
+        "ringkasan": "Jas lab, kacamata goggle, sarung tangan nitril, masker, sepatu tertutup, serta lemari asam.",
         "targetStepIndex": 0
       },
       {
         "id": "k3-ghs",
-        "label": "Simbol Bahaya GHS & MSDS",
-        "ringkasan": "Mengenali piktogram korosif, mudah terbakar, oksidator, beracun, eksplosif, dan bahaya lingkungan.",
+        "label": "9 Simbol Bahaya GHS & SDS",
+        "ringkasan": "Mengenali piktogram korosif, mudah menyala, oksidator, toksik, iritan, lingkungan, eksplosif, gas bertekanan, dan bahaya kesehatan.",
         "targetStepIndex": 1
       },
       {
         "id": "k3-asam",
         "label": "Aturan Emas Pengenceran & Darurat",
-        "ringkasan": "Tuang asam pekat ke dalam air perlahan (bukan air ke asam pekat!), serta prosedur tumpahan dan bilas mata.",
+        "ringkasan": "Tuang asam pekat ke dalam air perlahan (bukan air ke asam pekat!), serta bilas air mengalir minimal 15 menit.",
         "targetStepIndex": 2
       },
       {
         "id": "k3-alat",
-        "label": "Alat Gelas & Ketelitian Ukur",
-        "ringkasan": "Membedakan alat ukur presisi (pipet gondok, buret, labu ukur) dengan wadah kasar, pembacaan meniskus, dan galat.",
+        "label": "Alat Lab & Cara Baca Meniskus",
+        "ringkasan": "Mengenal 10 alat laboratorium utama dan menghindari galat paralaks saat membaca dasar meniskus cekung.",
         "targetStepIndex": 3
       },
       {
         "id": "k3-miskonsepsi",
-        "label": "Anti-Miskonsepsi & Aplikasi K3",
-        "ringkasan": "Mengoreksi mitos pemanasan tabung, netralisasi tumpahan langsung, dan kesalahan baca meniskus.",
+        "label": "Anti-Miskonsepsi & Budaya K3",
+        "ringkasan": "Mengoreksi mitos pemanasan tabung, netralisasi tumpahan langsung di kulit, dan salah pilih gelas kimia.",
         "targetStepIndex": 4
       }
     ]
   },
   "ringkasanRumus": [
     {
-      "label": "Ketidakpastian Skala Alat Analog",
+      "label": "Aturan Emas Pengenceran Asam Pekat",
+      "rumus": "Asam Pekat → Air Dingin (A-ke-A) | DILARANG: Air → Asam Pekat",
+      "keterangan": "Tuang perlahan melalui dinding gelas sambil diaduk agar kalor pelarutan terserap merata oleh air."
+    },
+    {
+      "label": "Aturan Baca Meniskus Larutan Bening",
+      "rumus": "Posisi Mata = Sejajar Dasar Cekungan Meniskus",
+      "keterangan": "Melihat terlalu tinggi membuat angka terbaca terlalu kecil; terlalu rendah membuat terbaca terlalu besar (galat paralaks)."
+    },
+    {
+      "label": "Ketidakpastian Skala Alat Ukur Analog",
       "rumus": "Δx = [[1|2]] × skala terkecil",
-      "keterangan": "Pelaporan pengukuran tunggal ditulis x ± Δx (misalnya gelas ukur berskala 1 mL memiliki Δx = ±0,5 mL)."
-    },
-    {
-      "label": "Persamaan Pengenceran Larutan Aman",
-      "rumus": "M₁ · V₁ = M₂ · V₂",
-      "keterangan": "M₁, V₁ = konsentrasi dan volume larutan pekat awal; M₂, V₂ = konsentrasi dan volume larutan encer akhir."
-    },
-    {
-      "label": "Persen Kesalahan Pembacaan Paralaks",
-      "rumus": "% Kesalahan = [[|V(terbaca) − V(sebenarnya)||V(sebenarnya)]] × 100%",
-      "keterangan": "Terjadi bila posisi mata tidak sejajar dengan dasar meniskus cekung."
+      "keterangan": "Misalnya gelas ukur berskala 1 mL memiliki ketidakpastian ±0,5 mL; buret berskala 0,1 mL memiliki ±0,05 mL."
     }
   ],
   "konstanta": [
@@ -96,19 +96,19 @@
       "catatan": "Pertolongan pertama terkena percikan asam/basa pada kulit atau mata"
     },
     {
-      "simbol": "Labu Ukur 100 mL",
-      "nilai": "Toleransi ±0,10 mL (Kelas A)",
-      "catatan": "Jauh lebih teliti daripada gelas kimia (±5%)"
+      "simbol": "Labu Ukur",
+      "nilai": "Presisi tinggi (1 tanda batas)",
+      "catatan": "Untuk membuat & mengencerkan larutan dengan volume akurat"
     },
     {
-      "simbol": "Buret 50 mL",
-      "nilai": "Skala terkecil 0,1 mL (Δx = ±0,05 mL)",
-      "catatan": "Dipakai untuk titrasi volume terukur"
+      "simbol": "Gelas Kimia",
+      "nilai": "Wadah kasar (bukan ukur presisi)",
+      "catatan": "Skala dinding hanya perkiraan volume sekitar ±5%"
     },
     {
-      "simbol": "Meniskus Bening",
+      "simbol": "Meniskus Air",
       "nilai": "Baca dasar cekungan sejajar mata",
-      "catatan": "Untuk air dan larutan encer tidak berwarna; raksa dibaca puncaknya"
+      "catatan": "Untuk air dan larutan encer bening; raksa dibaca puncaknya"
     }
   ],
   "fenomena": {
@@ -158,7 +158,7 @@
     {
       "id": "k1",
       "judul": "Alat Pelindung Diri (APD) & Tata Tertib Dasar Laboratorium",
-      "layout": "wide",
+      "layout": "visual-top",
       "paragraf": [
         "Prinsip utama K3 adalah ==pencegahan paparan (barrier protection)==. Sebelum memasuki area kerja basah, praktikan wajib memakai ==jas laboratorium berlengan panjang, kacamata pelindung (goggles), sarung tangan nitril/lateks sesuai bahan, serta sepatu tertutup==.",
         "Di dalam laboratorium, dilarang keras makan, minum, memakai sandal terbuka, berlarian, atau mencicipi bahan kimia. Untuk memeriksa bau uap zat, gunakan teknik ==mengibaskan tangan (wafting)== ke arah hidung dari jarak aman, bukan menghirup langsung di mulut tabung."
@@ -166,40 +166,44 @@
       "blok": [
         {
           "tipe": "comparisonTable",
-          "judul": "Perlengkapan Pelindung Diri & Aturan Perilaku Aman",
-          "kolom": ["APD / Aturan", "Fungsi Keselamatan Utama", "Kesalahan yang Harus Dihindari"],
+          "judul": "Ringkasan Perlengkapan Pelindung Diri & Aturan Perilaku Aman",
+          "kolom": ["APD / Fasilitas", "Fungsi Keselamatan Utama", "Kesalahan yang Harus Dihindari"],
           "baris": [
             ["Jas Laboratorium Katun", "Melindungi kulit & pakaian dari percikan bahan kimia dan api ringan", "Membiarkan kancing terbuka atau memakai bahan sintetis mudah meleleh"],
             ["Safety Goggles", "Mencegah percikan asam/basa dan serpihan kaca mengenai mata", "Mengganti goggle dengan kacamata minus biasa tanpa pelindung samping"],
+            ["Sarung Tangan Nitril", "Mencegah kontak langsung zat korosif/toksik pada kulit tangan", "Menyentuh wajah atau ponsel saat sarung tangan masih kotor"],
             ["Sepatu Tertutup", "Melindungi punggung kaki dari tumpahan zat korosif dan pecahan gelas", "Memakai sandal jepit atau sepatu berlubang di laboratorium"],
             ["Lemari Asam (Fume Hood)", "Menyedot uap beracun, asam pekat berasap, atau gas berbau tajam", "Mereaksikan HCl pekat atau HNO₃ pekat di meja terbuka"]
           ]
         }
-      ]
+      ],
+      "visual": {
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "apd-gallery" },
+        "caption": "Klik setiap gambar APD dan fasilitas K3 untuk mengenal bentuk, fungsi perlindungan, dan kesalahan pemakaian yang harus dihindari."
+      }
     },
     {
       "id": "k2",
-      "judul": "Simbol Bahaya Bahan Kimia (GHS) & Lembar Data Keselamatan (SDS)",
-      "layout": "wide",
+      "judul": "9 Simbol Bahaya Bahan Kimia (GHS) & Lembar Data Keselamatan (SDS)",
+      "layout": "visual-top",
       "paragraf": [
-        "Setiap botol reagen kimia modern dilengkapi label ==GHS (Globally Harmonized System)== berupa belah ketupat berbingkai merah serta dokumen ==SDS (Safety Data Sheet)== yang memuat sifat fisis, risiko kesehatan, alat pemadam, dan penanganan limbahnya.",
-        "Mengenali piktogram GHS menghindarkan kesalahan fatal seperti menyimpan ==zat pengoksidasi (oxidizer)== berdekatan dengan pelarut mudah terbakar."
+        "Setiap botol reagen kimia modern dilengkapi label ==GHS (Globally Harmonized System)== berupa ==belah ketupat berbingkai merah== serta dokumen ==SDS (Safety Data Sheet)== yang memuat sifat fisis, risiko kesehatan, alat pemadam, dan penanganan limbahnya.",
+        "Mengenali piktogram GHS menghindarkan kesalahan fatal seperti menyimpan ==zat pengoksidasi (oxidizer)== berdekatan dengan pelarut mudah terbakar, atau membuang limbah ==berbahaya bagi lingkungan== langsung ke wastafel."
       ],
       "blok": [
         {
-          "tipe": "comparisonTable",
-          "judul": "Piktogram Bahaya GHS & Cara Penanganannya",
-          "kolom": ["Nama Piktogram GHS", "Arti Bahaya & Contoh Bahan", "Tindakan Pengamanan Wajib"],
-          "baris": [
-            ["Korosif (Corrosive)", "Merusak jaringan kulit/mata & mengikis logam (H₂SO₄, HCl, NaOH pekat)", "Pakai goggles & sarung tangan tahan kimia; encerkan di lemari asam"],
-            ["Mudah Menyala (Flammable)", "Cairan/gas mudah terbakar pada suhu rendah (etanol, aseton, heksana)", "Jauhkan dari nyala api bunsen, percikan listrik, dan oksidator"],
-            ["Pengoksidasi (Oxidizing)", "Melepas oksigen & memperhebat kebakaran (KMnO₄, H₂O₂ pekat, HNO₃)", "Simpan terpisah dari bahan mudah terbakar dan reduktor"],
-            ["Toksik Akut (Skull & Crossbones)", "Mematikan/beracun meski dosis kecil (sianida, metanol, garam raksa)", "Tangani di lemari asam, jangan sampai tertelan atau terserap kulit"],
-            ["Iritan / Tanda Seru (Exclamation)", "Iritasi kulit, mata, atau saluran napas (amonia encer, aseton, Na₂CO₃)", "Hindari kontak langsung kulit dan uap berlebih"],
-            ["Berbahaya bagi Lingkungan", "Meracuni biota perairan (garam logam berat Pb²⁺, CuSO₄, limbah pelarut)", "Kumpulkan dalam jeriken limbah khusus, JANGAN dibuang ke wastafel"]
-          ]
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Aturan Simpan Bahan Berdasarkan Label GHS",
+          "isi": "Pisahkan bahan Mudah Menyala (etanol, aseton) dari bahan Pengoksidasi (KMnO₄, HNO₃) dan sumber api. Asam kuat disimpan terpisah dari basa kuat di rak bawah yang kokoh."
         }
-      ]
+      ],
+      "visual": {
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "ghs-pictograms" },
+        "caption": "Klik kesembilan piktogram belah ketupat merah standar GHS di atas untuk membaca arti simbol, contoh bahan di laboratorium, dan tindakan pengamanan wajibnya."
+      }
     },
     {
       "id": "k3",
@@ -217,8 +221,8 @@
             "Siapkan gelas kimia berisi air suling dingin sekitar separuh hingga dua pertiga volume target di dalam lemari asam.",
             "Kenakan jas lab tertutup, kacamata goggle, dan sarung tangan tahan asam.",
             "Tuangkan asam pekat secara perlahan melalui batang pengaduk atau dinding dalam gelas kimia ke dalam air (Acid into Water).",
-            "Aduk perlahan agar kalor tersebar merata ke seluruh massa air yang kapasitas panasnya besar.",
-            "Tunggu larutan mendingin hingga suhu ruang sebelum memindahkannya ke labu ukur untuk ditepatkan hingga tanda batas."
+            "Aduk perlahan agar kalor tersebar merata ke seluruh massa air yang menyerap panas dengan baik.",
+            "Tunggu larutan mendingin hingga suhu ruang sebelum memindahkannya ke labu ukur dan menepatkan tanda batas."
           ],
           "kesimpulan": "Ingat kaidah keselamatan: 'Tuang Asam ke Air (A-ke-A)' — JANGAN pernah tuang Air ke Asam pekat!"
         },
@@ -232,46 +236,37 @@
     },
     {
       "id": "k4",
-      "judul": "Pengelompokan Alat Laboratorium, Meniskus, & Ketelitian Pengukuran",
-      "layout": "wide",
+      "judul": "Pengenalan 10 Alat Laboratorium & Cara Membaca Meniskus",
+      "layout": "visual-top",
       "paragraf": [
         "Tidak semua alat gelas memiliki tingkat ketelitian sama. ==Gelas kimia (beaker) dan labu Erlenmeyer== hanya berfungsi sebagai wadah reaksi, pemanasan, atau titrasi—skala pada dindingnya bersifat perkiraan kasar (~±5%). Sebaliknya, ==pipet volumetrik (gondok), buret, dan labu ukur== dirancang khusus untuk pengukuran volume akurat.",
         "Saat membaca volume cairan pada gelas ukur atau buret, ==mata harus sejajar dengan permukaan cairan== untuk menghindari kesalahan paralaks. Untuk air dan larutan encer bening (membasahi kaca), baca ==bagian terbawah meniskus cekung==."
       ],
       "blok": [
         {
-          "tipe": "comparisonTable",
-          "judul": "Fungsi & Ketelitian Alat Laboratorium Kimia Umum",
-          "kolom": ["Nama Alat", "Fungsi Utama", "Tingkat Ketelitian"],
-          "baris": [
-            ["Labu Ukur (Volumetric Flask)", "Membuat & mengencerkan larutan dengan volume tepat hingga tanda batas", "Sangat tinggi (satu garis tanda batas tunggal)"],
-            ["Pipet Volumetrik / Gondok", "Memindahkan satu volume tetap larutan secara sangat akurat (mis. 10 mL atau 25 mL)", "Sangat tinggi (standar analisis kuantitatif)"],
-            ["Buret", "Mengeluarkan volume titran terukur secara bertahap tetes demi tetes saat titrasi", "Tinggi (umumnya skala terkecil 0,1 mL)"],
-            ["Gelas Ukur (Graduated Cylinder)", "Mengukur volume cairan untuk keperluan persiapan umum yang tidak menuntut akurasi ekstrem", "Sedang (umumnya skala 0,5–1 mL)"],
-            ["Gelas Kimia (Beaker) & Erlenmeyer", "Wadah melarutkan, memanaskan, mereaksikan, atau menampung titrat", "Kasar (bukan alat ukur presisi)"],
-            ["Neraca Analitik Digital", "Menimbang massa zat padat/padatan kimia dengan ketelitian hingga 0,0001 g (0,1 mg)", "Sangat tinggi (gunakan kaca arloji & tombol tare)"]
-          ]
-        },
-        {
           "tipe": "formulaBox",
-          "judul": "Ketidakpastian Alat Ukur Analog & Persen Kesalahan Pengukuran",
-          "syarat": "Berlaku untuk pembacaan skala alat analog seperti gelas ukur, buret, atau termometer",
-          "rumus": "Δx = [[1|2]] × skala terkecil || % Kesalahan = [[|x(ukur) − x(benar)||x(benar)]] × 100%",
-          "kapanDipakai": "Menuliskan hasil pengukuran disertai ketidakpastian serta menghitung galat paralaks",
+          "judul": "Ketidakpastian Alat Ukur Analog (Pengenalan Dasar)",
+          "syarat": "Berlaku untuk skala garis tunggal pada alat ukur analog seperti gelas ukur atau buret",
+          "rumus": "Δx = [[1|2]] × skala terkecil",
+          "kapanDipakai": "Menuliskan batas ketelitian pembacaan alat ukur sederhana di laporan praktikum",
           "keterangan": [
-            { "simbol": "Δx", "arti": "ketidakpastian mutlak alat ukur analog", "satuan": "sesuai skala" },
-            { "simbol": "x(ukur)", "arti": "nilai hasil pembacaan skala oleh praktikan", "satuan": "mL / g / °C" },
-            { "simbol": "x(benar)", "arti": "nilai volume/massa sebenarnya", "satuan": "mL / g / °C" }
+            { "simbol": "Δx", "arti": "ketidakpastian mutlak alat ukur analog", "satuan": "sesuai skala (mL)" },
+            { "simbol": "skala terkecil", "arti": "jarak nilai antar dua garis terdekat pada alat", "satuan": "mL" }
           ]
         }
-      ]
+      ],
+      "visual": {
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "lab-apparatus" },
+        "caption": "Klik setiap gambar dari 10 alat laboratorium untuk melihat fungsi & ketelitiannya. Lalu uji simulator posisi mata pada bagian bawah untuk memahami galat paralaks saat membaca meniskus."
+      }
     },
     {
       "id": "k5",
       "judul": "Miskonsepsi Umum di Lab & Aplikasi Budaya K3",
       "layout": "wide",
       "paragraf": [
-        "Banyak kecelakaan laboratorium terjadi bukan karena ketidaktahuan total, melainkan karena ==meremehkan hal sepele== seperti mengarahkan mulut tabung reaksi ke wajah teman saat memanaskan larutan atau menyangka sarung tangan membuat tangan kebal terhadap api.",
+        "Banyak kecelakaan laboratorium terjadi bukan karena ketidaktahuan total, melainkan karena ==meremehkan hal sepele== seperti mengarahkan mulut tabung reaksi ke wajah teman saat memanaskan larutan atau menyedot pipet menggunakan mulut.",
         "Selain prosedur teknis, budaya K3 melatih ==tanggung jawab kolektif==: membersihkan meja setelah praktikum, memberi label jelas pada setiap botol larutan, dan memilah limbah agar lingkungan sekolah tetap aman."
       ],
       "blok": [
@@ -285,8 +280,8 @@
               "alasan": "Air di atas asam pekat langsung mendidih lokal akibat kalor pelarutan tinggi sehingga memicu letupan dan percikan asam."
             },
             {
-              "salah": "Mengukur 25,00 mL larutan standar titrasi menggunakan skala pada gelas kimia (beaker).",
-              "benar": "Gunakan pipet volumetrik 25 mL atau buret agar volume benar-benar akurat.",
+              "salah": "Mengukur 25,0 mL larutan akurat cukup menggunakan skala pada gelas kimia (beaker).",
+              "benar": "Gunakan pipet volumetrik 25 mL atau labu ukur agar volume benar-benar akurat.",
               "alasan": "Skala pada gelas kimia memiliki galat hingga ±5% dan hanya bersifat perkiraan volume."
             },
             {
@@ -307,13 +302,13 @@
             },
             {
               "tag": "Kesehatan",
-              "konteks": "Penggunaan Mikropipet & Pipet Volumetrik di Lab Klinik",
-              "penjelasan": "Analisis kadar gula darah atau kolesterol mensyaratkan ketelitian mikroliter agar hasil diagnosis medis tidak meleset."
+              "konteks": "Penggunaan Pipet Akurat di Lab Klinik",
+              "penjelasan": "Analisis kadar gula darah atau kolesterol mensyaratkan ketelitian tinggi agar hasil diagnosis medis tidak meleset."
             },
             {
               "tag": "Lingkungan",
               "konteks": "Pemilahan Limbah B3 Cair",
-              "penjelasan": "Larutan logam berat (seperti Pb²⁺ atau Cr⁶⁺) dipisahkan ke wadah khusus limbah B3 agar tidak mencemari saluran air umum."
+              "penjelasan": "Larutan logam berat (seperti Pb²⁺ atau Cu²⁺) dipisahkan ke jeriken khusus limbah B3 agar tidak mencemari saluran air umum."
             }
           ]
         }
@@ -325,82 +320,84 @@
       "id": "cs-1",
       "kategori": "teori",
       "judul": "Alasan Keselamatan Prosedur Pengenceran Asam Pekat",
-      "soal": "Seorang siswa diminta menyiapkan larutan H₂SO₄ encer dari H₂SO₄ pekat (98%). Jelaskan urutan pencampuran yang benar beserta alasan ilmiahnya apabila dilakukan secara terbalik.",
+      "soal": "Seorang siswa diminta mengencerkan H₂SO₄ pekat dengan akuades. Jelaskan urutan pencampuran yang benar beserta alasan ilmiahnya apabila dilakukan secara terbalik.",
       "diketahui": [
-        "Bahan: H₂SO₄ pekat (kerapatan 1,84 g/mL) dan akuades (kerapatan 1,00 g/mL).",
+        "Bahan: H₂SO₄ pekat (lebih rapat dari air) dan akuades dingin.",
         "Pelarutan H₂SO₄ bersifat sangat eksotermik (melepas kalor tinggi)."
       ],
-      "strategi": "Bandingkan kerapatan dan kapasitas panas kedua cairan serta efek pencampuran lokal.",
+      "strategi": "Bandingkan posisi cairan (kerapatan) dan kemampuan air menyerap panas pencampuran.",
       "langkahPenyelesaian": [
         "Urutan yang benar adalah menuangkan H₂SO₄ pekat perlahan ke dalam air (Acid into Water) melalui dinding gelas sambil diaduk.",
-        "Karena massa jenis H₂SO₄ pekat lebih besar (1,84 g/mL), asam langsung tenggelam dan bercampur ke volume air yang banyak sehingga kalor diserap merata oleh air.",
-        "Jika air dituang ke asam pekat, air yang lebih ringan mengapung di permukaan asam sehingga panas lokal langsung mendidihkan air secara mendadak dan memercikkan asam pekat ke luar wadah."
+        "Asam pekat yang lebih berat langsung tenggelam dan tersebar ke volume air yang banyak sehingga panas cepat diserap merata.",
+        "Jika air dituang ke asam pekat, air mengapung di permukaan asam sehingga panas lokal langsung mendidihkan air mendadak dan memercikkan asam pekat ke luar wadah."
       ],
-      "jawabanAkhir": "Tuangkan asam pekat perlahan ke dalam air sambil diaduk; dilarang menuang air ke asam pekat karena memicu pendidihan lokal dan percikan berbahaya."
+      "jawabanAkhir": "Tuangkan asam pekat perlahan ke dalam air sambil diaduk; dilarang menuang air ke asam pekat karena memicu letupan dan percikan berbahaya."
     },
     {
       "id": "cs-2",
-      "kategori": "perhitungan",
-      "judul": "Menghitung Ketidakpastian & Persen Kesalahan Paralaks Gelas Ukur",
-      "soal": "Sebuah gelas ukur memiliki skala terkecil 1 mL. Ketika siswa melihat skala dari sudut miring (tidak sejajar mata), terbaca volume 26,0 mL padahal posisi meniskus bawah sejajar mata sebenarnya adalah 25,0 mL. Tentukan ketidakpastian alat serta persen kesalahan pembacaannya.",
+      "kategori": "penerapan",
+      "judul": "Membaca Piktogram GHS & Menentukan Penyimpanan Aman",
+      "soal": "Di lemari bahan terdapat tiga botol: etanol (simbol api / mudah menyala), KMnO₄ (simbol api di atas lingkaran / pengoksidasi), dan H₂SO₄ pekat (simbol tangan & logam terkikis / korosif). Bagaimana cara menyimpan ketiganya agar aman?",
       "diketahui": [
-        "Skala terkecil gelas ukur = 1 mL.",
-        "V(terbaca) = 26,0 mL; V(sebenarnya) = 25,0 mL."
+        "Etanol = Mudah Menyala (Flammable).",
+        "KMnO₄ = Pengoksidasi (Oxidizer).",
+        "H₂SO₄ pekat = Korosif (Corrosive)."
       ],
-      "strategi": "Hitung ketidakpastian Δx = 0,5 × skala terkecil, lalu hitung persen kesalahan relatif terhadap volume sebenarnya.",
+      "strategi": "Kelompokkan bahan berdasarkan sifat bahayanya agar tidak memicu kebakaran atau reaksi hebat bila botol pecah.",
       "langkahPenyelesaian": [
-        "Δx = (1/2) × 1 mL = ±0,5 mL.",
-        "Selisih pembacaan = |26,0 − 25,0| = 1,0 mL.",
-        "% Kesalahan = (1,0 / 25,0) × 100% = 4,0%."
+        "Pisahkan etanol dari KMnO₄ karena pengoksidasi dapat memperhebat kebakaran pelarut mudah menyala.",
+        "Simpan etanol di lemari khusus bahan mudah menyala, jauh dari nyala api bunsen dan percikan listrik.",
+        "Simpan H₂SO₄ pekat di rak bawah tahan korosi (baki penampung) terpisah dari bahan mudah menyala dan basa kuat."
       ],
-      "jawabanAkhir": "Ketidakpastian = ±0,5 mL; Persen kesalahan paralaks = 4,0%."
+      "jawabanAkhir": "Ketiga botol wajib disimpan terpisah: etanol jauh dari api, KMnO₄ terpisah dari etanol, dan H₂SO₄ di rak bawah tahan korosi."
     },
     {
       "id": "cs-3",
-      "kategori": "perhitungan",
-      "judul": "Menghitung Volume Larutan Pekat untuk Pengenceran Aman",
-      "soal": "Untuk membuat 250 mL larutan HCl 0,2 M dari larutan HCl stok 2,0 M, berapa mL larutan stok HCl yang harus dipipet ke dalam labu ukur yang sudah diberi sedikit akuades?",
+      "kategori": "penerapan",
+      "judul": "Memilih Alat Gelas yang Tepat & Menentukan Ketelitian Skala",
+      "soal": "Dina ingin mengukur tepat 25 mL air untuk membuat larutan pembanding. Ia ragu antara memakai gelas kimia 100 mL atau gelas ukur 50 mL (skala terkecil 1 mL). Alat mana yang sebaiknya dipilih, bagaimana cara membaca meniskusnya, dan berapa ketidakpastian (Δx) alat tersebut?",
       "diketahui": [
-        "M₁ = 2,0 M; M₂ = 0,2 M; V₂ = 250 mL."
+        "Pilihan alat: gelas kimia (wadah kasar) vs gelas ukur 50 mL (skala terkecil 1 mL).",
+        "Cairan berupa air bening (membentuk meniskus cekung)."
       ],
-      "strategi": "Gunakan rumus pengenceran M₁ · V₁ = M₂ · V₂, lalu ingat prosedur pengisian awal air di labu ukur.",
+      "strategi": "Pilih alat dengan fungsi pengukuran volume lebih baik, terapkan aturan baca meniskus bebas paralaks, dan hitung Δx = ½ × skala terkecil.",
       "langkahPenyelesaian": [
-        "2,0 × V₁ = 0,2 × 250",
-        "2,0 × V₁ = 50",
-        "V₁ = 50 / 2,0 = 25 mL (dipipet dengan pipet volumetrik ke labu ukur 250 mL yang telah diisi sebagian akuades)."
+        "Pilih gelas ukur 50 mL (bukan gelas kimia yang hanya berupa wadah kasar).",
+        "Letakkan gelas ukur di meja datar, posisikan mata tepat sejajar dasar cekungan meniskus air (hindari melihat dari atas atau bawah).",
+        "Ketidakpastian alat: Δx = ½ × 1 mL = ±0,5 mL."
       ],
-      "jawabanAkhir": "Volume HCl 2,0 M yang dibutuhkan = 25 mL."
+      "jawabanAkhir": "Gunakan gelas ukur 50 mL, baca dasar meniskus sejajar mata, dengan ketidakpastian ±0,5 mL."
     },
     {
       "id": "cs-4",
-      "kategori": "penerapan",
-      "judul": "Memilih Alat Gelas yang Tepat untuk Pembuatan Larutan Standar",
-      "soal": "Kelompok A membuat 100 mL larutan standar NaCl 0,10 M memakai gelas kimia dan batang pengaduk hingga garis 100 mL. Kelompok B melarutkan NaCl dalam gelas kimia dengan 40 mL akuades lalu memindahkannya secara kuantitatif ke labu ukur 100 mL dan menepatkan tanda batas dengan pipet tetes. Kelompok manakah yang prosedurnya benar?",
+      "kategori": "teori",
+      "judul": "Menangani Keadaan Darurat Percikan Asam & Limbah Logam Berat",
+      "soal": "Tangan seorang praktikan terkena percikan larutan asam kuat, dan di meja tersisa limbah larutan CuSO₄ berlabel 'Berbahaya bagi Lingkungan'. Apa tindakan yang benar untuk keduanya?",
       "diketahui": [
-        "Kelompok A: mengukur volume akhir langsung di gelas kimia.",
-        "Kelompok B: melarutkan dahulu di gelas kimia, lalu memindahkan dan menepatkan tanda di labu ukur 100 mL."
+        "Paparan kulit: larutan asam kuat.",
+        "Sisa bahan: larutan garam tembaga (Cu²⁺) berbahaya bagi perairan."
       ],
-      "strategi": "Bandingkan fungsi wadah reaksi (gelas kimia) dengan alat ukur presisi (labu ukur).",
+      "strategi": "Utamakan pengenceran & pembilasan fisik air mengalir untuk paparan kulit, serta pemisahan limbah B3 agar tidak mencemari lingkungan.",
       "langkahPenyelesaian": [
-        "Gelas kimia memiliki ketelitian kasar sehingga volume akhir 100 mL pada gelas kimia tidak akurat.",
-        "Labu ukur memiliki leher sempit dan satu tanda batas presisi yang dikalibrasi untuk volume tepat 100,00 mL pada suhu ruang.",
-        "Pelarutan awal di gelas kimia diperbolehkan agar mudah diaduk, asalkan seluruh larutan dan air bilasannya dipindahkan ke labu ukur hingga tepat tanda batas."
+        "Untuk kulit terkena asam kuat: segera bilas di bawah air keran mengalir terus-menerus minimal 15 menit (jangan mengoleskan basa!) lalu lapor ke guru.",
+        "Untuk sisa larutan CuSO₄: tuangkan ke dalam jeriken khusus limbah B3 logam berat berlabel jelas sesuai arahan guru.",
+        "Jangan pernah membuang limbah logam berat ke wastafel karena meracuni ekosistem air."
       ],
-      "jawabanAkhir": "Prosedur Kelompok B benar karena memanfaatkan labu ukur untuk volume akhir yang presisi."
+      "jawabanAkhir": "Bilas kulit dengan air mengalir ≥ 15 menit dan lapor guru; buang limbah CuSO₄ ke jeriken limbah B3 khusus."
     }
   ],
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
-      "kategori": "Ketidakpastian Alat Ukur",
-      "tipe": "hitungan",
-      "soal": "Sebuah buret 50 mL memiliki jarak garis skala terkecil sebesar 0,1 mL. Hitung ketidakpastian mutlak (Δx) buret tersebut, dan hitung pula persen kesalahan jika terjadi bias baca sebesar +0,2 mL pada volume titrasi sebenarnya 20,0 mL."
+      "kategori": "Alat Pelindung Diri & Lemari Asam",
+      "tipe": "konsep",
+      "soal": "Saat praktikum menggunakan larutan HCl pekat yang berasap dan berbau tajam, sebutkan empat APD wajib yang harus dikenakan praktikan serta jelaskan mengapa pengerjaannya wajib dilakukan di dalam lemari asam (fume hood)."
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Pengenceran Larutan Aman",
-      "tipe": "hitungan",
-      "soal": "Berapa mL larutan asam asetat stok 4,0 M yang harus diambil untuk membuat 500 mL larutan asam asetat 0,4 M di dalam labu ukur?"
+      "kategori": "Piktogram GHS & Penanganan Limbah",
+      "tipe": "konsep",
+      "soal": "Sebuah botol bahan kimia memiliki simbol GHS 'Mudah Menyala (Flammable)' dan simbol 'Berbahaya bagi Lingkungan Perairan'. Jelaskan dua aturan penyimpanan/penggunaan serta cara pembuangan sisa limbah zat tersebut."
     },
     {
       "id": "latihan-mandiri-3",
@@ -410,15 +407,15 @@
     },
     {
       "id": "latihan-mandiri-4",
-      "kategori": "Piktogram GHS & Penanganan Limbah",
+      "kategori": "Pemilihan Alat Laboratorium",
       "tipe": "konsep",
-      "soal": "Sebuah botol bahan kimia memiliki simbol GHS 'Mudah Menyala (Flammable)' dan simbol 'Berbahaya bagi Lingkungan Perairan'. Jelaskan dua aturan penyimpanan/penggunaan serta cara pembuangan sisa limbah zat tersebut."
+      "soal": "Sebutkan alat laboratorium yang paling tepat beserta alasan pemilihannya untuk tiga kegiatan berikut: (a) memindahkan tepat 25 mL larutan secara sangat akurat, (b) menggoyang larutan saat reaksi agar tidak tumpah, dan (c) memisahkan campuran air dan minyak goreng."
     },
     {
       "id": "latihan-mandiri-5",
-      "kategori": "Pemilihan Alat Laboratorium",
+      "kategori": "Pembacaan Meniskus & Paralaks",
       "tipe": "konsep",
-      "soal": "Jelaskan mengapa pipet volumetrik dan labu ukur jauh lebih tepat untuk analisis kuantitatif dibandingkan gelas kimia, serta jelaskan cara membaca meniskus bawah pada larutan bening agar bebas galat paralaks."
+      "soal": "Jelaskan cara membaca skala volume air bening di dalam gelas ukur agar terhindar dari galat paralaks. Apa akibatnya pada angka yang terbaca bila posisi mata berada terlalu tinggi di atas permukaan air?"
     }
   ],
   "evaluasi": [
@@ -522,13 +519,13 @@
       "answer": 2
     },
     {
-      "q": "Jika seorang praktikan mencatat pembacaan volume 21,0 mL pada gelas ukur padahal volume sejajar meniskus sebenarnya adalah 20,0 mL, maka persen kesalahan pembacaan paralaksnya adalah ....",
+      "q": "Piktogram GHS yang menampilkan gambar dua tabung reaksi menuangkan cairan ke atas logam dan tangan menandakan bahan bersifat ....",
       "options": [
-        "1,0%",
-        "2,0%",
-        "4,0%",
-        "4,8%",
-        "5,0%"
+        "Mudah menyala (flammable)",
+        "Gas bertekanan tinggi",
+        "Iritan ringan sementara",
+        "Pengoksidasi kuat",
+        "Korosif (merusak kulit/mata dan mengikis logam)"
       ],
       "answer": 4
     }
@@ -536,11 +533,11 @@
   "refleksi": [
     {
       "id": "refleksi-1",
-      "pertanyaan": "Aturan keselamatan laboratorium manakah yang sebelumnya sering dianggap sepele, namun kini kamu sadari sangat krusial untuk mencegah kecelakaan?"
+      "pertanyaan": "Aturan keselamatan atau piktogram GHS manakah yang sebelumnya sering dianggap sepele, namun kini kamu sadari sangat penting untuk mencegah kecelakaan?"
     },
     {
       "id": "refleksi-2",
-      "pertanyaan": "Bagaimana cara kamu memastikan alat gelas yang dipilih sudah sesuai dengan tingkat ketelitian yang dibutuhkan dalam sebuah percobaan?"
+      "pertanyaan": "Bagaimana cara kamu memastikan alat laboratorium yang dipilih sudah sesuai fungsi dan ketelitiannya saat nanti melakukan praktikum?"
     }
   ]
 }

@@ -3,28 +3,29 @@
   "id": "hakikat-kimia-metode-ilmiah-10",
   "meta": {
     "judul": "Hakikat Ilmu Kimia & Metode Ilmiah",
-    "subjudul": "Menjelajahi ruang lingkup ilmu kimia dari level makroskopik hingga submikroskopik, peran kimia lintas bidang, inovasi kimia hijau, serta tahapan metode ilmiah dan variabel eksperimen.",
+    "subjudul": "Menjelajahi ruang lingkup ilmu kimia dari level makroskopik hingga submikroskopik, peran kimia lintas bidang, serta tahapan metode ilmiah dan penentuan variabel eksperimen tanpa rumus rumit.",
     "kelas": "10",
     "fase": "E",
     "semester": "1",
     "topik": "Bab 1: Hakikat Ilmu Kimia & Metode Ilmiah",
     "estimasiMenit": 45,
     "prasyarat": [
-      "Pengamatan gejala alam dan pengukuran besaran dasar IPA",
+      "Pengamatan gejala alam menggunakan pancaindra dan alat ukur sederhana",
       "Kemampuan membedakan fakta pengamatan dan dugaan sementara",
-      "Keterampilan membaca data tabel dan grafik sederhana"
+      "Keterampilan membaca data pada tabel pengamatan sederhana"
     ],
     "kataKunci": [
       "hakikat ilmu kimia",
       "makroskopik dan submikroskopik",
+      "segitiga Johnstone",
+      "peran ilmu kimia",
       "metode ilmiah",
       "hipotesis",
       "variabel bebas dan terikat",
-      "variabel kontrol",
-      "efisiensi reaksi"
+      "variabel kontrol"
     ],
     "tujuanPembelajaran": [
-      "Menjelaskan hakikat ilmu kimia sebagai studi tentang komposisi, struktur, sifat, dan perubahan materi beserta energi yang menyertainya.",
+      "Menjelaskan hakikat ilmu kimia sebagai studi tentang susunan, struktur, sifat, dan perubahan materi beserta energi yang menyertainya.",
       "Menghubungkan tiga level representasi kimia (makroskopik, submikroskopik, dan simbolik) pada fenomena sehari-hari.",
       "Menganalisis peran ilmu kimia dalam bidang kesehatan, pangan, energi, lingkungan, dan teknologi modern.",
       "Merancang penyelidikan menggunakan langkah-langkah metode ilmiah serta menentukan variabel bebas, variabel terikat, dan variabel kontrol secara tepat."
@@ -43,13 +44,13 @@
       {
         "id": "hk-definisi",
         "label": "Hakikat & Tiga Level Kimia",
-        "ringkasan": "Kimia mengkaji struktur, susunan, sifat, dan perubahan materi pada level makroskopik, submikroskopik, dan simbolik.",
+        "ringkasan": "Kimia mengkaji susunan, struktur, sifat, dan perubahan materi pada level makroskopik, submikroskopik, dan simbolik.",
         "targetStepIndex": 0
       },
       {
         "id": "hk-peran",
-        "label": "Peran Kimia & Efisiensi",
-        "ringkasan": "Kontribusi kimia di bidang kesehatan, pertanian, energi, serta rancangan reaksi efisien minim limbah.",
+        "label": "Peran Kimia Lintas Bidang",
+        "ringkasan": "Kontribusi nyata ilmu kimia di bidang kesehatan, pangan/pertanian, energi, lingkungan, dan teknologi material.",
         "targetStepIndex": 1
       },
       {
@@ -60,8 +61,8 @@
       },
       {
         "id": "hk-variabel",
-        "label": "Variabel & Pengolahan Data",
-        "ringkasan": "Membedakan variabel bebas, terikat, dan kontrol serta menghitung nilai rata-rata dan persen selisih data uji.",
+        "label": "Variabel & Membaca Data",
+        "ringkasan": "Membedakan variabel bebas, terikat, dan kontrol serta membaca pola tabel pengamatan secara objektif.",
         "targetStepIndex": 3
       },
       {
@@ -74,48 +75,48 @@
   },
   "ringkasanRumus": [
     {
-      "label": "Nilai Rata-rata Data Pengulangan Eksperimen",
-      "rumus": "x̄ = [[x₁ + x₂ + ... + xₙ|n]]",
-      "keterangan": "x₁..xₙ = hasil tiap pengulangan eksperimen; n = jumlah pengulangan (minimal triplo / 3 kali untuk menekan galat acak)."
+      "label": "Segitiga Representasi Johnstone",
+      "rumus": "Makroskopik (terlihat) ↔ Submikroskopik (partikel) ↔ Simbolik (rumus)",
+      "keterangan": "Satu fenomena kimia selalu dijelaskan melalui ketiga sudut pandang ini agar pemahaman tidak terpotong."
     },
     {
-      "label": "Persen Ekonomi Atom (Efisiensi Kimia Modern)",
-      "rumus": "AE = [[Σ Mr(produk utama)|Σ Mr(seluruh reaktan)]] × 100%",
-      "keterangan": "Mengukur seberapa besar massa atom reaktan yang masuk ke produk target tanpa menjadi limbah samping."
+      "label": "Enam Langkah Pokok Metode Ilmiah",
+      "rumus": "Observasi → Masalah → Hipotesis → Eksperimen → Analisis → Kesimpulan",
+      "keterangan": "Jika bukti data menolak hipotesis awal, peneliti merevisi hipotesis secara jujur tanpa mengubah data."
     },
     {
-      "label": "Persen Selisih / Deviasi Hasil terhadap Teori",
-      "rumus": "% Galat = [[|Nilai Ukur − Nilai Teori||Nilai Teori]] × 100%",
-      "keterangan": "Digunakan pada tahap analisis data metode ilmiah untuk mengevaluasi ketepatan eksperimen."
+      "label": "Tiga Variabel Eksperimen Adil (Fair Test)",
+      "rumus": "Bebas (diubah) → Terikat (diukur) | Kontrol (dijaga tetap)",
+      "keterangan": "Hanya satu faktor penyebab yang sengaja dibedakan agar hubungan sebab–akibat dapat dibuktikan jelas."
     }
   ],
   "konstanta": [
     {
       "simbol": "Skala Makro",
-      "nilai": "≥ 10⁻³ m (tampak mata)",
+      "nilai": "Tampak mata / terukur alat",
       "catatan": "Perubahan warna, bau, gas, suhu, dan endapan"
     },
     {
       "simbol": "Skala Submikro",
-      "nilai": "10⁻¹⁰ – 10⁻⁹ m (atom & molekul)",
-      "catatan": "Susunan partikel, ikatan kimia, dan tumbukan antar molekul"
+      "nilai": "Tingkat atom, ion, & molekul",
+      "catatan": "Tidak terlihat mata biasa; dimodelkan dengan bola berlabel"
     },
     {
       "simbol": "Uji Triplo",
-      "nilai": "n ≥ 3 kali pengulangan",
-      "catatan": "Standar minimal pengulangan eksperimen untuk konsistensi data"
+      "nilai": "Diulang minimal 3 kali",
+      "catatan": "Memastikan data pengamatan konsisten dan tidak kebetulan"
     },
     {
-      "simbol": "AE Ideal",
-      "nilai": "100%",
-      "catatan": "Seluruh atom reaktan berubah menjadi produk yang diharapkan"
+      "simbol": "3 Variabel",
+      "nilai": "Bebas · Terikat · Kontrol",
+      "catatan": "Kunci merancang eksperimen ilmiah yang sahih"
     }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa perubahan warna larutan di dalam labu kimia bisa dijelaskan hingga ke tingkat atom yang tidak terlihat oleh mata, dan bagaimana ilmuwan membuktikan kebenaran penjelasannya?",
     "narasi": [
       "Setiap hari kita bersentuhan dengan proses kimia: nasi yang dicerna menjadi energi, besi pagar yang perlahan berkarat, hingga obat pereda demam yang bekerja di tubuh. ==Ilmu kimia adalah ilmu yang mempelajari komposisi, struktur, sifat, dan perubahan materi beserta energi yang menyertainya==.",
-      "Untuk memahami gejala tersebut, kimiawan tidak hanya melihat ==level makroskopik== (larutan biru atau kuning di gelas), tetapi juga memodelkan ==level submikroskopik== (susunan atom dan molekul di balik kaca pembesar) serta membuktikannya melalui ==metode ilmiah yang terukur==."
+      "Untuk memahami gejala tersebut, kimiawan tidak hanya melihat ==level makroskopik== (larutan biru atau kuning di gelas), tetapi juga memodelkan ==level submikroskopik== (susunan atom dan molekul di balik kaca pembesar) serta membuktikannya melalui ==metode ilmiah yang sistematis==."
     ],
     "gambar": {
       "src": "./assets/img/hakikat-kimia-metode-ilmiah-10/fenomena.webp",
@@ -135,14 +136,14 @@
           "x": 52,
           "y": 28,
           "label": "Level Submikroskopik (Model Partikel)",
-          "penjelasan": "Susunan atom, ion, dan ikatan molekul berukuran nanometer yang menjelaskan mengapa suatu zat memiliki warna, kelarutan, dan kereaktifan tertentu."
+          "penjelasan": "Susunan atom, ion, dan ikatan molekul berukuran sangat kecil yang menjelaskan mengapa suatu zat memiliki warna, kelarutan, dan sifat tertentu."
         },
         {
           "id": "hk-hs-lens-handle",
           "x": 70,
           "y": 76,
           "label": "Level Simbolik (Bahasa Kimia)",
-          "penjelasan": "Representasi rumus kimia, persamaan reaksi setara, serta grafik atau persamaan matematis untuk mengomunikasikan fenomena submikroskopik secara ringkas."
+          "penjelasan": "Representasi lambang unsur, rumus kimia, serta persamaan reaksi untuk mengomunikasikan fenomena submikroskopik secara ringkas."
         },
         {
           "id": "hk-hs-tube",
@@ -158,10 +159,10 @@
     {
       "id": "k1",
       "judul": "Hakikat Ilmu Kimia & Segitiga Representasi Johnstone",
-      "layout": "wide",
+      "layout": "visual-top",
       "paragraf": [
         "Ilmu kimia sering disebut sebagai ==ilmu pusat (central science)== karena menjadi penghubung antara fisika, biologi, geologi, farmasi, dan teknik material. Segala sesuatu yang memiliki massa dan menempati ruang—mulai dari udara yang kita hirup hingga layar ponsel—tersusun dari zat kimia.",
-        "Menurut Alex Johnstone, memahami kimia secara utuh menuntut keterkaitan tiga level representasi sekaligus: ==makroskopik== (apa yang terlihat/terukur), ==submikroskopik== (perilaku atom, molekul, dan ion), serta ==simbolik== (rumus, persamaan reaksi, dan perhitungan)."
+        "Menurut Alex Johnstone, memahami kimia secara utuh menuntut keterkaitan tiga level representasi sekaligus: ==makroskopik== (apa yang terlihat/terukur), ==submikroskopik== (perilaku atom, molekul, dan ion), serta ==simbolik== (lambang unsur, rumus kimia, dan persamaan reaksi)."
       ],
       "blok": [
         {
@@ -170,70 +171,76 @@
           "kolom": ["Level Representasi", "Fokus Kajian", "Contoh pada Pembakaran Gas LPG/Metana"],
           "baris": [
             ["Makroskopik", "Fenomena nyata yang diamati langsung atau diukur alat", "Api berwarna biru, terasa panas, dan terbentuk embun air pada panci dingin"],
-            ["Submikroskopik", "Interaksi partikel tak kasatmata (atom/molekul)", "Ikatan C−H dan O=O putus lalu membentuk molekul CO₂ dan H₂O baru"],
-            ["Simbolik", "Lambang unsur, rumus kimia, dan persamaan matematis", "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g) + kalor"]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "k2",
-      "judul": "Peran Ilmu Kimia Lintas Bidang & Inovasi Kimia Modern",
-      "layout": "split",
-      "paragraf": [
-        "Ilmu kimia menopang kemajuan ==kedokteran dan farmasi== (sintesis obat, vaksin, uji diagnostik darah), ==pertanian== (pupuk berimbang dan biopestisida), ==energi== (baterai litium dan sel surya), serta ==lingkungan== (penjernihan air dan daur ulang polimer).",
-        "Di era modern, ahli kimia merancang sintesis yang ==hemat atom dan minim limbah (prinsip kimia hijau)== dengan memaksimalkan persen ekonomi atom agar proses industri tidak mencemari bumi."
-      ],
-      "blok": [
-        {
-          "tipe": "formulaBox",
-          "judul": "Indikator Efisiensi Reaksi Kimia Modern",
-          "syarat": "Persamaan reaksi sudah setara dan seluruh Mr zat diketahui",
-          "rumus": "AE = [[Σ (koef × Mr) produk utama|Σ (koef × Mr) seluruh reaktan]] × 100%",
-          "kapanDipakai": "Menilai seberapa efisien suatu jalur reaksi memanfaatkan bahan baku",
-          "keterangan": [
-            { "simbol": "AE", "arti": "persen ekonomi atom (atom economy)", "satuan": "%" },
-            { "simbol": "Mr", "arti": "massa molekul relatif zat", "satuan": "g/mol" }
+            ["Submikroskopik", "Interaksi partikel tak kasatmata (atom/molekul/ion)", "Ikatan C−H dan O=O putus lalu membentuk molekul CO₂ dan H₂O baru"],
+            ["Simbolik", "Lambang unsur, rumus kimia, dan persamaan reaksi", "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g) + kalor"]
           ]
         }
       ],
       "visual": {
-        "tipe": "nuclearSpectroSim",
-        "config": { "mode": "lab-green-chem" },
-        "caption": "Simulasikan perbandingan massa molar produk utama terhadap total reaktan untuk melihat porsi produk berguna dan limbah reaksi."
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "three-levels" },
+        "caption": "Pilih fenomena untuk membandingkan tampilan makroskopik, animasi partikel/ion berlabel di tingkat submikroskopik, serta penulisan simboliknya. Gunakan tombol Jeda/Putar bila perlu."
       }
     },
     {
-      "id": "k3",
-      "judul": "Tahapan Metode Ilmiah secara Sistematis",
+      "id": "k2",
+      "judul": "Peran Ilmu Kimia dalam Kehidupan & Lintas Bidang",
       "layout": "wide",
       "paragraf": [
-        "Pengetahuan kimia bukan hasil tebakan semata, melainkan dibangun melalui ==metode ilmiah==: serangkaian langkah logis, objektif, dan dapat diulang oleh peneliti lain di mana pun.",
-        "Jika hasil eksperimen ternyata tidak mendukung hipotesis awal, ==peneliti tidak boleh memanipulasi data==; hipotesis harus direvisi atau ditolak secara jujur berdasarkan bukti empiris."
+        "Ilmu kimia tidak hanya ada di laboratorium sekolah, melainkan menjadi fondasi di balik ==kemajuan kesehatan, ketahanan pangan, energi bersih, perlindungan lingkungan, hingga teknologi material modern==.",
+        "Dalam memahami peran tersebut, hal terpenting di awal Kelas X adalah mengenali ==bagaimana sifat dan perubahan zat dimanfaatkan untuk memecahkan masalah nyata== secara aman dan berkelanjutan."
       ],
       "blok": [
         {
-          "tipe": "workedRule",
-          "judul": "Enam Langkah Pokok Metode Ilmiah",
-          "langkah": [
-            "Observasi & Identifikasi Masalah: mengamati fenomena secara cermat (kualitatif dan kuantitatif) hingga muncul pertanyaan ilmiah yang spesifik.",
-            "Merumuskan Masalah & Kajian Pustaka: menyusun pertanyaan berbentuk hubungan sebab-akibat dan menelusuri teori atau riset terdahulu.",
-            "Menyusun Hipotesis: merumuskan jawaban sementara yang logis dan dapat diuji melalui percobaan (bukan sekadar opini).",
-            "Merancang & Melakukan Eksperimen: menentukan alat, bahan, prosedur, pengulangan (triplo), serta mengendalikan variabel.",
-            "Mengolah & Menganalisis Data: menghitung rata-rata, membuat tabel/grafik, lalu membandingkan data terhadap hipotesis dan literatur.",
-            "Menarik Kesimpulan & Mengomunikasikan Hasil: menyatakan diterima atau ditolaknya hipotesis beserta laporan ilmiah yang transparan."
-          ],
-          "kesimpulan": "Ciri utama metode ilmiah adalah dapat diuji ulang (reproducible) dan didasarkan pada bukti empiris, bukan asumsi."
+          "tipe": "comparisonTable",
+          "judul": "Peran Nyata Ilmu Kimia di Berbagai Bidang",
+          "kolom": ["Bidang", "Kontribusi Ilmu Kimia", "Contoh Produk / Inovasi"],
+          "baris": [
+            ["Kesehatan & Farmasi", "Merancang zat aktif obat, vaksin, dan pereaksi uji laboratorium klinik", "Antibiotik, parasetamol, cairan infus steril, strip cek gula darah"],
+            ["Pangan & Pertanian", "Meningkatkan nutrisi tanaman, menjaga kesegaran pangan, dan pengendalian hama aman", "Pupuk NPK berimbang, kemasan vakum, biopestisida nabati"],
+            ["Energi", "Mengembangkan bahan bakar lebih bersih dan penyimpan listrik masa depan", "Baterai litium-ion, panel surya, biodiesel nabati, sel bahan bakar"],
+            ["Lingkungan", "Menjernihkan air limbah, memantau polusi udara, dan daur ulang bahan", "Karbon aktif filter air, tawas penjernih, plastik mudah terurai"],
+            ["Material & Teknologi", "Menciptakan bahan ringan, kuat, tahan panas, dan ramah pengguna", "Kaca layar sentuh, serat nilon, semikonduktor chip komputer"]
+          ]
         }
       ]
     },
     {
+      "id": "k3",
+      "judul": "Tahapan Metode Ilmiah secara Sistematis",
+      "layout": "visual-top",
+      "paragraf": [
+        "Pengetahuan kimia bukan hasil tebakan semata, melainkan dibangun melalui ==metode ilmiah==: serangkaian langkah logis, objektif, dan dapat diulang oleh peneliti lain di mana pun.",
+        "Jika hasil eksperimen ternyata tidak mendukung hipotesis awal, ==peneliti tidak boleh memanipulasi data==; hipotesis harus direvisi atau ditolak secara jujur berdasarkan bukti pengamatan."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Ringkasan Enam Langkah Pokok Metode Ilmiah",
+          "langkah": [
+            "Observasi & Identifikasi Masalah: mengamati fenomena secara cermat (warna, bau, suhu, waktu) hingga muncul pertanyaan ilmiah yang spesifik.",
+            "Merumuskan Masalah & Kajian Pustaka: menyusun pertanyaan berbentuk hubungan sebab-akibat dan menelusuri teori atau riset terdahulu.",
+            "Menyusun Hipotesis: merumuskan jawaban sementara yang logis dan dapat diuji melalui percobaan (bukan sekadar opini).",
+            "Merancang & Melakukan Eksperimen: menentukan alat, bahan, prosedur, pengulangan (triplo), serta mengendalikan variabel.",
+            "Mengolah & Menganalisis Data: menyusun tabel pengamatan, membaca pola perubahan, lalu membandingkannya dengan hipotesis.",
+            "Menarik Kesimpulan & Mengomunikasikan Hasil: menyatakan diterima atau ditolaknya hipotesis beserta laporan ilmiah yang transparan."
+          ],
+          "kesimpulan": "Ciri utama metode ilmiah adalah dapat diuji ulang (reproducible) dan didasarkan pada bukti empiris, bukan asumsi."
+        }
+      ],
+      "visual": {
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "scientific-method" },
+        "caption": "Klik setiap langkah (01–06) untuk melihat alur metode ilmiah pada contoh nyata pelarutan tablet vitamin C di berbagai suhu air."
+      }
+    },
+    {
       "id": "k4",
-      "judul": "Variabel Penelitian & Analisis Data Kuantitatif",
+      "judul": "Variabel Penelitian & Membaca Data Pengamatan Secara Objektif",
       "layout": "wide",
       "paragraf": [
         "Dalam eksperimen yang adil (fair test), hanya ==satu faktor penyebab yang sengaja diubah== agar pengaruhnya terhadap hasil dapat dipastikan. Faktor-faktor eksperimen dibagi menjadi ==variabel bebas, variabel terikat, dan variabel kontrol==.",
-        "Setelah data terkumpul dari beberapa kali pengulangan, peneliti menghitung nilai ==rata-rata dan persen galat== untuk memastikan ketelitian pengukuran."
+        "Pada Bab 1 ini, fokus analisis data adalah ==menyusun tabel rapi, melakukan pengulangan pengamatan agar hasilnya konsisten, dan membaca pola tren (naik, turun, atau tetap)== tanpa harus memaksakan perhitungan kimia tingkat lanjut."
       ],
       "blok": [
         {
@@ -247,16 +254,10 @@
           ]
         },
         {
-          "tipe": "formulaBox",
-          "judul": "Pengolahan Data Pengulangan & Uji Ketepatan",
-          "syarat": "Dilakukan pengulangan minimal 3 kali (triplo) pada kondisi variabel yang sama",
-          "rumus": "x̄ = [[Σ xᵢ|n]] || % Galat = [[|x̄ − x(teori)||x(teori)]] × 100%",
-          "kapanDipakai": "Menentukan nilai representatif data eksperimen dan kedekatannya dengan nilai acuan",
-          "keterangan": [
-            { "simbol": "x̄", "arti": "nilai rata-rata hasil pengulangan", "satuan": "sesuai besaran" },
-            { "simbol": "n", "arti": "banyaknya pengulangan pengukuran", "satuan": "kali" },
-            { "simbol": "x(teori)", "arti": "nilai acuan/referensi baku", "satuan": "sesuai besaran" }
-          ]
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Tips Membedakan Fakta Pengamatan vs Dugaan (Opini)",
+          "isi": "Fakta pengamatan hanya mencatat apa yang benar-benar terlihat/terukur (misal: 'larutan berubah biru dan timbul gelembung gas'). Jangan langsung mencampurnya dengan dugaan sebelum diuji (misal: 'pasti terbentuk oksigen')."
         }
       ]
     },
@@ -291,18 +292,18 @@
           "item": [
             {
               "tag": "Pangan",
-              "konteks": "Pengujian Kadar Vitamin C Buah",
-              "penjelasan": "Memvariasikan jenis buah jeruk (variabel bebas) dan mengukur volume larutan iodin yang dibutuhkan saat titrasi (variabel terikat)."
+              "konteks": "Menguji Pengawetan Buah Apel",
+              "penjelasan": "Membandingkan potongan apel tanpa perlakuan vs ditetesi air jeruk nipis (variabel bebas) dan mengamati lama munculnya warna cokelat (variabel terikat)."
             },
             {
               "tag": "Lingkungan",
               "konteks": "Uji Penjernih Air Alami Biji Kelor",
-              "penjelasan": "Membandingkan dosis serbuk biji kelor terhadap tingkat kekeruhan air sungai dengan volume sampel air yang seragam."
+              "penjelasan": "Membandingkan takaran serbuk biji kelor terhadap tingkat kejernihan air keruh dengan volume sampel air yang seragam."
             },
             {
-              "tag": "Farmasi",
-              "konteks": "Uji Stabilitas Suhu Simpan Obat",
-              "penjelasan": "Mengamati laju penurunan kadar zat aktif obat pada berbagai suhu ruang penyimpanan untuk menentukan tanggal kedaluwarsa."
+              "tag": "Kesehatan",
+              "konteks": "Uji Penyimpanan Obat",
+              "penjelasan": "Mengamati perubahan warna atau tekstur tablet saat disimpan di tempat lembap vs tempat kering tertutup rapat."
             }
           ]
         }
@@ -330,36 +331,37 @@
     },
     {
       "id": "cs-2",
-      "kategori": "perhitungan",
-      "judul": "Menghitung Rata-rata Data Triplo dan Persen Galat Eksperimen",
-      "soal": "Dalam percobaan penentuan massa jenis etanol (nilai teori = 0,79 g/mL), siswa melakukan pengukuran sebanyak 3 kali dan memperoleh hasil: 0,76 g/mL, 0,78 g/mL, dan 0,77 g/mL. Hitung nilai rata-rata dan persen galat pengukurannya.",
+      "kategori": "penerapan",
+      "judul": "Menyusun Rumusan Masalah & Hipotesis dari Pengamatan Karat Paku",
+      "soal": "Sinta mengamati bahwa paku besi yang dibiarkan di luar rumah dekat pantai lebih cepat berkarat daripada paku besi yang diletakkan di dalam kamar kering. Bantulah Sinta merumuskan satu rumusan masalah dan satu hipotesis ilmiah yang dapat diuji.",
       "diketahui": [
-        "Data pengukuran (n = 3): x₁ = 0,76; x₂ = 0,78; x₃ = 0,77 g/mL.",
-        "Nilai teori = 0,79 g/mL."
+        "Fakta pengamatan: paku di area lembap/berair garam lebih cepat berkarat dibandingkan di ruangan kering."
       ],
-      "strategi": "Hitung nilai rata-rata (x̄) terlebih dahulu, lalu substitusikan ke rumus % Galat terhadap nilai teori.",
+      "strategi": "Rumusan masalah ditulis dalam bentuk kalimat tanya sebab–akibat; hipotesis ditulis sebagai pernyataan dugaan logis yang dapat dibuktikan melalui percobaan.",
       "langkahPenyelesaian": [
-        "x̄ = (0,76 + 0,78 + 0,77) / 3 = 2,31 / 3 = 0,77 g/mL.",
-        "Selisih mutlak = |0,77 − 0,79| = 0,02 g/mL.",
-        "% Galat = (0,02 / 0,79) × 100% ≈ 2,53%."
+        "Identifikasi faktor yang berbeda: kondisi lingkungan (air biasa, air garam, atau udara kering).",
+        "Rumusan masalah: 'Apakah jenis cairan/lingkungan (air biasa, air garam, dan udara kering) memengaruhi kecepatan pengkaratan paku besi?'",
+        "Hipotesis: 'Paku besi yang terendam air garam akan lebih cepat berkarat dibandingkan paku di air biasa maupun di udara kering.'"
       ],
-      "jawabanAkhir": "Rata-rata = 0,77 g/mL; Persen galat ≈ 2,53%."
+      "jawabanAkhir": "Masalah: pertanyaan sebab–akibat tentang pengaruh air/air garam terhadap karat; Hipotesis: air garam mempercepat pengkaratan paku."
     },
     {
       "id": "cs-3",
-      "kategori": "perhitungan",
-      "judul": "Menilai Efisiensi Reaksi Kimia Modern dengan Ekonomi Atom",
-      "soal": "Pada simulasi sintesis senyawa ramah lingkungan, reaksi A + B → C + D menggunakan total reaktan bermassa molar 200 g/mol untuk menghasilkan produk utama C bermassa molar 150 g/mol dan produk samping D sebesar 50 g/mol. Hitung persen ekonomi atom reaksi tersebut.",
+      "kategori": "teori",
+      "judul": "Membaca Tabel Data Pengamatan & Menarik Kesimpulan Objektif",
+      "soal": "Pada uji kelarutan 1 sendok gula pasir dalam 100 mL air tanpa diaduk diperoleh data waktu larut: suhu 20 °C = 95 detik, suhu 40 °C = 58 detik, dan suhu 70 °C = 26 detik. Apa pola yang tampak dan kesimpulan ilmiah yang sesuai data?",
       "diketahui": [
-        "Σ Mr produk utama (C) = 150 g/mol.",
-        "Σ Mr seluruh reaktan (A + B) = 200 g/mol."
+        "20 °C → 95 detik",
+        "40 °C → 58 detik",
+        "70 °C → 26 detik"
       ],
-      "strategi": "Gunakan rumus AE = (Σ Mr produk utama / Σ Mr seluruh reaktan) × 100%.",
+      "strategi": "Bandingkan arah perubahan variabel bebas (suhu naik) dengan arah perubahan variabel terikat (waktu larut turun), lalu nyatakan kesimpulan hanya sebatas yang didukung data.",
       "langkahPenyelesaian": [
-        "AE = (150 / 200) × 100%.",
-        "AE = 0,75 × 100% = 75% (25% massa reaktan menjadi produk samping D)."
+        "Pola data: setiap kali suhu air dinaikkan, waktu yang dibutuhkan gula untuk larut menjadi semakin singkat.",
+        "Uji konsistensi: penurunan berlangsung bertahap dari 95 detik → 58 detik → 26 detik tanpa ada lonjakan aneh.",
+        "Kesimpulan objektif: dalam rentang 20–70 °C, kenaikan suhu air mempercepat pelarutan gula pasir."
       ],
-      "jawabanAkhir": "Persen ekonomi atom = 75%."
+      "jawabanAkhir": "Kenaikan suhu air mempercepat pelarutan gula pasir (waktu larut turun dari 95 detik menjadi 26 detik)."
     },
     {
       "id": "cs-4",
@@ -368,35 +370,35 @@
       "soal": "Sebuah pagar besi yang terkena hujan dan udara lembap perlahan tertutup kerak cokelat kemerahan yang rapuh. Jelaskan fenomena tersebut menggunakan level makroskopik, submikroskopik, dan simbolik.",
       "diketahui": [
         "Gejala teramati: logam besi abu-abu berubah menjadi karat cokelat kemerahan dan rapuh.",
-        "Reaktan lingkungan: besi (Fe), oksigen (O₂), dan air (H₂O) menghasilkan karat Fe₂O₃·xH₂O."
+        "Zat yang terlibat: besi (Fe), oksigen (O₂), dan air (H₂O) menghasilkan karat Fe₂O₃·xH₂O."
       ],
       "strategi": "Pisahkan deskripsi sifat yang tampak mata (makroskopik), proses penataan ulang atom/ion (submikroskopik), dan penulisan persamaan kimianya (simbolik).",
       "langkahPenyelesaian": [
         "Makroskopik: besi padat mengilap berubah warna menjadi cokelat kemerahan, permukaannya kasar, dan mudah hancur.",
-        "Submikroskopik: atom Fe melepaskan elektron teroksidasi menjadi ion Fe³⁺ lalu berikatan dengan oksigen dan molekul air membentuk kisi oksida besi terhidrasi.",
+        "Submikroskopik: atom Fe bereaksi dengan molekul oksigen (O₂) dan air (H₂O) membentuk susunan baru oksida besi terhidrasi.",
         "Simbolik: 4 Fe(s) + 3 O₂(g) + 2x H₂O(l) → 2 Fe₂O₃·xH₂O(s)."
       ],
-      "jawabanAkhir": "Ketiga level saling melengkapi: wujud karat (makro), transfer elektron & kisi ion (submikro), serta persamaan reaksi (simbolik)."
+      "jawabanAkhir": "Ketiga level saling melengkapi: wujud karat (makro), perubahan susunan atom/ion (submikro), serta persamaan reaksi (simbolik)."
     }
   ],
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
-      "kategori": "Pengolahan Data Metode Ilmiah",
-      "tipe": "hitungan",
-      "soal": "Dalam uji titik didih air murni pada tekanan 1 atm (nilai teori = 100,0 °C), seorang siswa mencatat hasil pengulangan triplo: 98,5 °C, 99,0 °C, dan 99,5 °C. Hitung suhu rata-rata dan persen galat pengukurannya."
+      "kategori": "Identifikasi Variabel Eksperimen",
+      "tipe": "konsep",
+      "soal": "Seorang siswa merancang percobaan untuk mengetahui pengaruh lingkungan terhadap munculnya karat pada paku besi. Ia menyiapkan 3 tabung reaksi: tabung A berisi air biasa, tabung B berisi air garam, dan tabung C berisi minyak goreng. Jenis paku, ukuran paku, dan waktu pengamatan (5 hari) dibuat sama. Tentukan variabel bebas, variabel terikat, dan minimal tiga variabel kontrolnya."
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Efisiensi Kimia Modern",
-      "tipe": "hitungan",
-      "soal": "Suatu jalur sintesis menghasilkan produk utama bermassa molar 138 g/mol dari total massa molar reaktan sebesar 180 g/mol. Hitung persen ekonomi atom jalur sintesis tersebut."
+      "kategori": "Rumusan Masalah & Hipotesis",
+      "tipe": "konsep",
+      "soal": "Potongan buah apel yang dibiarkan di udara terbuka cepat berubah menjadi kecokelatan, tetapi potongan yang ditetesi perasan jeruk nipis tampak tetap segar lebih lama. Tuliskan satu rumusan masalah dan satu hipotesis ilmiah yang dapat diuji dari fenomena tersebut."
     },
     {
       "id": "latihan-mandiri-3",
-      "kategori": "Perancangan Eksperimen",
+      "kategori": "Peran Ilmu Kimia Lintas Bidang",
       "tipe": "konsep",
-      "soal": "Rancang sebuah eksperimen sederhana untuk menguji hipotesis bahwa 'jenis asam (cuka vs air jeruk nipis) memengaruhi kecepatan hilangnya kerak kapur pada cangkang telur'. Sebutkan variabel bebas, variabel terikat, dan minimal tiga variabel kontrol."
+      "soal": "Berikan masing-masing satu contoh nyata peran ilmu kimia di bidang (a) kesehatan/farmasi, (b) pertanian/pangan, dan (c) pelestarian lingkungan, lalu jelaskan manfaat utamanya bagi masyarakat."
     },
     {
       "id": "latihan-mandiri-4",
@@ -446,7 +448,7 @@
       "answer": 4
     },
     {
-      "q": "Dalam penelitian 'Pengaruh konsentrasi larutan cuka terhadap laju pelarutan serbuk cangkang telur', variabel bebasnya adalah ....",
+      "q": "Dalam penelitian 'Pengaruh konsentrasi larutan cuka terhadap kecepatan pelarutan serbuk cangkang telur', variabel bebasnya adalah ....",
       "options": [
         "Massa serbuk cangkang telur",
         "Konsentrasi larutan cuka",
@@ -468,13 +470,13 @@
       "answer": 3
     },
     {
-      "q": "Jika hasil rata-rata pengukuran massa jenis suatu zat adalah 2,45 g/mL sedangkan nilai teorinya 2,50 g/mL, maka persen galat pengukuran tersebut adalah ....",
+      "q": "Manakah ciri utama dari hipotesis ilmiah yang baik dalam sebuah penelitian kimia?",
       "options": [
-        "1,0%",
-        "2,0%",
-        "2,5%",
-        "4,0%",
-        "5,0%"
+        "Berisi pendapat pribadi yang tidak perlu dibuktikan lewat percobaan",
+        "Mengungkapkan dugaan hubungan sebab–akibat yang logis dan dapat diuji eksperimen",
+        "Selalu harus terbukti benar agar penelitian dianggap berhasil",
+        "Menyalin kesimpulan kelompok lain tanpa melakukan pengamatan",
+        "Menghindari penggunaan variabel bebas maupun variabel terikat"
       ],
       "answer": 1
     },
@@ -490,7 +492,7 @@
       "answer": 4
     },
     {
-      "q": "Dalam eksperimen kimia, pengukuran dilakukan secara berulang (minimal triplo / 3 kali) dengan tujuan utama untuk ....",
+      "q": "Dalam eksperimen kimia, pengamatan dilakukan secara berulang (minimal triplo / 3 kali) dengan tujuan utama untuk ....",
       "options": [
         "Mengurangi pengaruh kesalahan acak dan meningkatkan keandalan data",
         "Menghabiskan seluruh stok bahan kimia di laboratorium",
@@ -530,7 +532,7 @@
     },
     {
       "id": "refleksi-2",
-      "pertanyaan": "Mengapa memahami level submikroskopik membantu kita menjelaskan gejala makroskopik yang terlihat dalam eksperimen kimia?"
+      "pertanyaan": "Mengapa memahami level submikroskopik (animasi atom/ion/molekul) membantu kita menjelaskan gejala makroskopik yang terlihat dalam eksperimen kimia?"
     }
   ]
 }

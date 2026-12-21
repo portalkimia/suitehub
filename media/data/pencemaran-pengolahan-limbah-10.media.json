@@ -139,7 +139,7 @@
     {
       "id": "k4",
       "judul": "Tahapan IPAL & Penjernihan Air",
-      "layout": "split",
+      "layout": "visual-top",
       "paragraf": [
         "Pengolahan air bersih maupun limbah (IPAL) menggabungkan tahapan ==fisika, kimia, dan biologi==: penyaringan kasar (screening), ==koagulasi-flokulasi dengan tawas Al₂(SO₄)₃==, sedimentasi, filtrasi pasir, adsorpsi karbon aktif, dan desinfeksi."
       ],
@@ -158,9 +158,9 @@
         }
       ],
       "visual": {
-        "tipe": "nuclearSpectroSim",
-        "config": { "mode": "lab-green-chem" },
-        "caption": "Gunakan kalkulator efisiensi atom untuk membandingkan limbah proses industri."
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "water-treatment" },
+        "caption": "Klik keempat tahap pengolahan air (Koagulasi → Sedimentasi → Filtrasi & Karbon Aktif → Disinfeksi) untuk melihat perubahan kejernihan dan mekanismenya."
       }
     },
     {
@@ -237,7 +237,7 @@
   "latihanMandiri": [
     { "id": "latihan-mandiri-1", "kategori": "Analisis Data DO/BOD", "tipe": "hitungan", "soal": "Tiga sampel air tercatat: P (DO 6,8; BOD 2,1; COD 5,0), Q (DO 1,5; BOD 28; COD 65), R (DO 4,9; BOD 7,5; COD 19) dalam mg/L. Urutkan dari air paling bersih ke paling tercemar dan hitung selisih (COD − BOD) sampel Q." },
     { "id": "latihan-mandiri-2", "kategori": "Konsentrasi & Pengenceran Limbah", "tipe": "hitungan", "soal": "Sebanyak 100 L limbah cair dengan kadar polutan 200 mg/L diencerkan menjadi 400 L. Berapa konsentrasi polutan akhirnya dalam mg/L?" },
-    { "id": "latihan-mandiri-3", "kategori": "pH Hujan Asam", "tipe": "hitungan", "soal": "Diketahui sampel hujan X memiliki [H⁺] = 10⁻⁴ M dan hujan alami memiliki [H⁺] ≈ 2,5 × 10⁻⁶ M. Hitung pH sampel hujan X dan nyatakan apakah tergolong hujan asam." },
+    { "id": "latihan-mandiri-3", "kategori": "Dampak & Mitigasi Hujan Asam", "tipe": "konsep", "soal": "Sampel air hujan di daerah industri tercatat memiliki pH 4,0, sedangkan air hujan alami memiliki pH sekitar 5,6. Tentukan apakah sampel tersebut tergolong hujan asam, sebutkan gas polutan pemicunya, dan jelaskan satu upaya nyata untuk mencegahnya." },
     { "id": "latihan-mandiri-4", "kategori": "Hujan Asam vs Ozon", "tipe": "konsep", "soal": "Jelaskan secara singkat mengapa gas CO₂ tidak dianggap sebagai penyebab utama penipisan lapisan ozon maupun hujan asam ekstrem." },
     { "id": "latihan-mandiri-5", "kategori": "Mekanisme IPAL", "tipe": "konsep", "soal": "Jelaskan perbedaan peran koagulasi (tawas), adsorpsi (karbon aktif), dan desinfeksi (kaporit/UV) pada pengolahan air bersih." }
   ],

@@ -181,7 +181,7 @@
     {
       "id": "k2",
       "judul": "Klasifikasi Materi: Unsur, Senyawa, & Campuran",
-      "layout": "split",
+      "layout": "visual-top",
       "paragraf": [
         "Secara komposisi, materi terbagi menjadi ==zat tunggal (murni)== dan ==campuran==. ==Unsur== adalah zat tunggal paling sederhana yang tidak dapat diuraikan lagi melalui reaksi kimia biasa (misalnya Fe, O₂, Au). ==Senyawa== tersusun dari dua atau lebih unsur dengan ==perbandingan massa tetap== yang berikatan kimia (misalnya H₂O, NaCl) dan sifatnya berbeda total dari unsur penyusunnya.",
         "Sebaliknya, ==campuran== terbentuk tanpa reaksi kimia dengan komposisi sembarang: ==campuran homogen (larutan)== memiliki partikel terlarut tersebar merata tanpa bidang batas (misalnya air garam), sedangkan ==campuran heterogen== masih tampak perbedaan fasenya (misalnya campuran air dan pasir)."
@@ -200,14 +200,9 @@
         }
       ],
       "visual": {
-        "tipe": "particleScene",
-        "config": {
-          "labelSolvent": "Pelarut (Air H₂O)",
-          "labelSolute": "Partikel Terlarut (Gula/Garam)",
-          "maxSolute": 24,
-          "defaultSolute": 10
-        },
-        "caption": "Geser jumlah partikel zat terlarut untuk mengamati penyebaran seragam komponen dalam campuran homogen (larutan)."
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "matter-particles" },
+        "caption": "Pilih jenis materi untuk melihat animasi partikel berwarna & berlabel (atom, molekul, maupun ion) serta perbedaannya antara zat murni, larutan homogen, dan campuran heterogen."
       }
     },
     {
@@ -234,7 +229,7 @@
     {
       "id": "k4",
       "judul": "Teknik Pemisahan Campuran Berdasarkan Sifat Fisis Komponen",
-      "layout": "wide",
+      "layout": "visual-top",
       "paragraf": [
         "Karena komponen campuran tidak terikat secara kimia, kita dapat memisahkannya menggunakan ==perbedaan sifat fisis== seperti ukuran partikel, kelarutan, titik didih, kemampuan menyublim, massa jenis, atau kecepatan rambat pada fase diam.",
         "Dalam analisis kimia dan forensik, ==kromatografi kertas== memisahkan campuran zat warna berdasarkan perbedaan kelarutannya dalam pelarut gerak (eluen) dan daya serapnya pada kertas (fase diam), yang diukur menggunakan ==nilai Rf==."
@@ -266,7 +261,12 @@
           ],
           "catatan": "Semakin besar nilai Rf suatu komponen, semakin kuat komponen tersebut terbawa oleh pelarut (fase gerak) dan semakin lemah terikat pada kertas (fase diam)."
         }
-      ]
+      ],
+      "visual": {
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "separation-apparatus" },
+        "caption": "Klik setiap ilustrasi rangkaian alat (filtrasi, distilasi, kristalisasi, sublimasi, ekstraksi, dan kromatografi) untuk melihat dasar pemisahannya."
+      }
     },
     {
       "id": "k5",
@@ -469,7 +469,7 @@
       "answer": 2
     },
     {
-      "q": "Jika 240 g gliserol memiliki volume 190 mL, atau jika 156 g suatu cairan memiliki volume 200 cm³, maka massa jenis cairan kedua tersebut adalah ....",
+      "q": "Suatu cairan tak dikenal bermassa 156 g memiliki volume 200 cm³. Massa jenis cairan tersebut adalah ....",
       "options": [
         "0,68 g/cm³",
         "0,78 g/cm³",

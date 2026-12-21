@@ -102,7 +102,7 @@
     {
       "id": "k2",
       "judul": "Sel Surya & Hidrogen Hijau",
-      "layout": "split",
+      "layout": "visual-top",
       "paragraf": [
         "==Hidrogen hijau (green hydrogen)== dihasilkan lewat ==elektrolisis air menggunakan listrik dari energi terbarukan== (surya/angin). Ketika hidrogen dipakai pada fuel cell kendaraan, satu-satunya emisi knalpotnya adalah uap air (H₂O)."
       ],
@@ -120,9 +120,9 @@
         }
       ],
       "visual": {
-        "tipe": "nuclearSpectroSim",
-        "config": { "mode": "lab-green-chem" },
-        "caption": "Bandingkan efisiensi ekonomi atom proses konversi energi bersih."
+        "tipe": "labSafetyAndMatterSim",
+        "config": { "mode": "clean-energy-nano" },
+        "caption": "Jelajahi diagram animasi elektrolisis air bertenaga panel surya (H₂, O₂, e⁻) serta perbandingan ukuran kubus nano terhadap rasio luas permukaan/volume (SA/V)."
       }
     },
     {
