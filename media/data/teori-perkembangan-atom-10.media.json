@@ -138,35 +138,35 @@
         {
           "id": "atom-hs-dalton",
           "x": 13,
-          "y": 16,
+          "y": 29,
           "label": "1. Dalton (1803)",
           "penjelasan": "Atom dibayangkan sebagai bola pejal sangat kecil, homogen, dan tidak dapat dibagi lagi menjadi partikel lebih kecil."
         },
         {
           "id": "atom-hs-thomson",
           "x": 31,
-          "y": 16,
+          "y": 29,
           "label": "2. Thomson (1897)",
           "penjelasan": "Setelah elektron ditemukan lewat tabung sinar katoda, atom digambarkan sebagai bola bermuatan positif dengan elektron tersebar merata di dalamnya."
         },
         {
           "id": "atom-hs-rutherford",
           "x": 50,
-          "y": 16,
+          "y": 29,
           "label": "3. Rutherford (1911)",
           "penjelasan": "Mayoritas sinar alfa menembus lurus lempeng emas, sebagian berbelok, dan sedikit memantul balik—bukti adanya ruang hampa luas dan inti positif kecil."
         },
         {
           "id": "atom-hs-bohr",
           "x": 69,
-          "y": 16,
+          "y": 29,
           "label": "4. Bohr (1913)",
           "penjelasan": "Elektron tersusun dalam kulit-kulit energi tertentu mengelilingi inti sehingga tidak jatuh ke inti dan mampu memancarkan warna spektrum khas."
         },
         {
           "id": "atom-hs-quantum",
           "x": 87,
-          "y": 16,
+          "y": 29,
           "label": "5. Mekanika Kuantum (1926)",
           "penjelasan": "Model paling modern: elektron tidak menempuh garis lingkaran kaku, melainkan berada dalam awan kebolehjadian tiga dimensi yang disebut orbital."
         }
