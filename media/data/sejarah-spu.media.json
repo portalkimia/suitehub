@@ -7,7 +7,7 @@
     "kelas": "10",
     "fase": "E",
     "semester": "1",
-    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "topik": "Bab 3: Struktur Atom & Sistem Periodik Unsur",
     "estimasiMenit": 50,
     "prasyarat": [
       "Pengertian unsur, nomor atom (Z), dan massa atom relatif (Ar)",
@@ -44,7 +44,7 @@
       {
         "id": "spu-awal",
         "label": "Lavoisier & Triade Dobereiner",
-        "ringkasan": "Klasifikasi logam–nonlogam (1789) hingga kelompok tiga unsur dengan Ar tengah mendekati rata-rata (1829).",
+        "ringkasan": "Klasifikasi 4 kelompok zat (gas, nonlogam, logam, tanah, 1789) hingga kelompok tiga unsur dengan Ar tengah mendekati rata-rata (1829).",
         "targetStepIndex": 0
       },
       {
@@ -79,9 +79,9 @@
       "keterangan": "Berlaku baik hanya untuk unsur ringan (hingga Z = 20, Kalsium)."
     },
     {
-      "label": "Hukum Moseley (Spektrum Sinar-X, 1913)",
-      "rumus": "√ν = a · (Z − b)",
-      "keterangan": "Akar kuadrat frekuensi sinar-X karakteristik (ν) berbanding lurus terhadap nomor atom (Z)."
+      "label": "Hukum Periodik Modern Henry Moseley (1913)",
+      "rumus": "Sifat unsur = fungsi periodik dari nomor atom (Z)",
+      "keterangan": "Frekuensi sinar-X khas unsur meningkat teratur mengikuti kenaikan jumlah proton (Z), bukan massa atom relatif (Ar)."
     }
   ],
   "konstanta": [
@@ -232,7 +232,7 @@
       "blok": [
         {
           "tipe": "comparisonTable",
-          "judul": "Cuplikan Susunan Oktaf Newlands (Unsur 1 sampai 14)",
+          "judul": "Cuplikan Susunan Oktaf Newlands (Unsur 1 sampai 17)",
           "kolom": [
             "Nada 1 (do)",
             "Nada 2 (re)",
@@ -271,7 +271,7 @@
               "..."
             ]
           ],
-          "catatan": "Perhatikan: pada deret ringan, Li–Na–K serta Be–Mg–Ca memang satu kolom! Namun setelah Ca, unsur Skandium/Titanium (blok d) merusak pola kelipatan 7."
+          "catatan": "Perhatikan: pada deret ringan, Li–Na–K serta Be–Mg–Ca memang satu kolom! Namun setelah Ca, unsur transisi (seperti Cr, Ti, Mn, Fe; kelak juga Sc) merusak pola kelipatan 7."
         }
       ]
     },
@@ -320,35 +320,31 @@
     {
       "id": "k4",
       "judul": "Revolusi Henry Moseley (1913) & Hukum Periodik Modern",
-      "layout": "split",
+      "layout": "wide",
       "paragraf": [
         "Pada 1913, fisikawan muda Inggris ==Henry Moseley== menembaki berbagai target logam dengan elektron dan mengukur frekuensi spektrum sinar-X yang dipancarkan. Ia menemukan hubungan linear antara akar frekuensi sinar-X dengan suatu bilangan bulat khas tiap unsur, yaitu ==jumlah muatan positif inti atau nomor atom (Z)==.",
-        "Penemuan ini membuktikan bahwa ==sifat unsur adalah fungsi periodik dari nomor atom (Z), bukan massa atom relatif (Ar)==. Karena Z(Te) = 52 < Z(I) = 53, posisi Telurium memang seharusnya mendahului Iodin meskipun Ar(Te) > Ar(I)! Prinsip inilah yang menjadi fondasi Sistem Periodik Modern (Bentuk Panjang)."
+        "Penemuan ini membuktikan bahwa ==sifat unsur adalah fungsi periodik dari nomor atom (Z), bukan massa atom relatif (Ar)==. Karena Z(Te) = 52 < Z(I) = 53, posisi Telurium memang seharusnya mendahului Iodin meskipun Ar(Te) > Ar(I)! Selain itu, kenaikan nomor atom yang teratur berujung pada ==pengulangan jumlah elektron valensi== setiap periode, sehingga unsur segolongan memiliki kemiripan sifat kimia. Prinsip inilah yang menjadi fondasi Sistem Periodik Modern (Bentuk Panjang)."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 2 · Hukum Moseley (Spektrum Sinar-X)",
-          "syarat": "Berlaku untuk sinar-X karakteristik garis Kα yang dipancarkan unsur target",
-          "rumus": "√ν = a · (Z − b)",
-          "kapanDipakai": "Membuktikan urutan sejati unsur ditentukan oleh nomor atom Z",
+          "judul": "Prinsip Hukum Periodik Modern Henry Moseley (1913)",
+          "syarat": "Berdasarkan pengukuran spektrum sinar-X karakteristik dari berbagai unsur logam",
+          "rumus": "Sifat periodik unsur ditentukan oleh nomor atom (Z)",
+          "kapanDipakai": "Menentukan urutan sejati unsur di dalam Sistem Periodik Modern, terutama untuk pasangan anomali Ar",
           "keterangan": [
             {
-              "simbol": "ν",
-              "arti": "frekuensi sinar-X karakteristik yang dipancarkan unsur",
-              "satuan": "Hz (s⁻¹)"
-            },
-            {
               "simbol": "Z",
-              "arti": "nomor atom unsur (jumlah proton di inti)",
-              "satuan": "bilangan bulat"
+              "arti": "nomor atom unsur (jumlah proton di inti atom)",
+              "satuan": "tak bersatuan (bilangan bulat)"
             },
             {
-              "simbol": "a, b",
-              "arti": "tetapan empiris Moseley",
-              "satuan": "tetap per seri garis"
+              "simbol": "Ar",
+              "arti": "massa atom relatif (tidak selalu sejajar dengan urutan Z, misalnya Ar–K dan Te–I)",
+              "satuan": "sma"
             }
-          ]
+          ],
+          "catatan": "Semakin besar nomor atom (Z), semakin tinggi frekuensi sinar-X khas yang dipancarkan atom tersebut."
         },
         {
           "tipe": "misconceptionCards",
@@ -362,7 +358,7 @@
             {
               "salah": "Menganggap kelemahan sistem Mendeleev adalah meninggalkan kotak kosong.",
               "benar": "Justru kotak kosong adalah KEUNGGULAN terbesar Mendeleev karena meramalkan Ga, Sc, dan Ge.",
-              "alasan": "Kelemahan sebenarnya adalah adanya anomali pasangan Ar (Ar=40, K=39; Co=58,9, Ni=58,7; Te=127,6, I=126,9) dan penempatan isotop."
+              "alasan": "Kelemahan sebenarnya adalah adanya anomali pasangan massa atom (Ar = 39,9 dan K = 39,1; Co = 58,9 dan Ni = 58,7; Te = 127,6 dan I = 126,9) dan penempatan isotop."
             },
             {
               "salah": "Mengira Newlands menamakan teorinya Oktaf karena hanya ada 8 unsur di alam.",
@@ -375,9 +371,9 @@
       "visual": {
         "tipe": "periodicTrendsSim",
         "config": {
-          "mode": "trends"
+          "mode": "spu-history"
         },
-        "caption": "Amati keteraturan sifat unsur Periode 3 (Na hingga Cl) ketika diurutkan menurut kenaikan nomor atom Z sesuai Hukum Periodik Modern Moseley."
+        "caption": "Jelajahi lima era sejarah penyusunan unsur dari Lavoisier (1789), Triade Dobereiner, Oktaf Newlands, ramalan kotak kosong Mendeleev, hingga Hukum Periodik Modern Henry Moseley (1913)."
       }
     }
   ],
@@ -433,10 +429,10 @@
     {
       "id": "cs-4",
       "kategori": "penerapan",
-      "judul": "Meramal Sifat Eka-Silikon (Germanium) Berdasarkan Tetangganya",
-      "soal": "Pada 1871 Mendeleev meramalkan adanya unsur 'eka-silikon' di bawah Silikon (Ar = 28,1) dan di atas Timah (Sn, Ar = 118,7), serta di antara Galium (Ar = 69,7) dan Arsen (Ar = 74,9). Bagaimana cara memperkirakan massa atom dan rumus oksida unsur tersebut sebelum ditemukan?",
+      "judul": "Memperkirakan Sifat Eka-Silikon (Germanium) Berdasarkan Unsur Tetangganya",
+      "soal": "Pada 1871 Mendeleev meramalkan adanya unsur 'eka-silikon' di bawah Silikon (Ar = 28,1) dan di atas Timah (Sn, Ar = 118,7). Dalam tabel periodik lengkap setelah unsur-unsur tetangga ditemukan, Germanium diapit Galium (Ar = 69,7) dan Arsen (Ar = 74,9). Bagaimana cara memperkirakan massa atom dan rumus oksida unsur tersebut dari posisi golongannya?",
       "diketahui": [
-        "Tetangga kiri = Galium (Ar = 69,7); tetangga kanan = Arsen (Ar = 74,9)",
+        "Tetangga kiri–kanan pada tabel lengkap = Galium (Ar = 69,7) dan Arsen (Ar = 74,9); catatan sejarah: pada 1871 Ga belum ditemukan sehingga Mendeleev memperkirakan dari Si, Sn, Zn, dan As",
         "Satu golongan dengan Karbon (CO₂) dan Silikon (SiO₂) di Golongan IVA"
       ],
       "strategi": "Ambil rata-rata massa atom tetangga horizontal/vertikal serta samakan rumus oksida dengan golongannya.",
@@ -463,8 +459,8 @@
     {
       "id": "latihan-mandiri-3",
       "kategori": "Selisih Nomor Atom Periode",
-      "tipe": "konsep",
-      "soal": "Diketahui nomor atom gas mulia pada Periode 1, 2, 3, dan 4 berturut-turut adalah He (2), Ne (10), Ar (18), dan Kr (36). Hitung pertambahan jumlah unsur (ΔZ) pada tiap transisi periode dari 1→2, 2→3, dan 3→4!"
+      "tipe": "hitungan",
+      "soal": "Diketahui nomor atom gas mulia pada Periode 1, 2, 3, dan 4 berturut-turut adalah He (2), Ne (10), Ar (18), dan Kr (36). Hitung selisih nomor atom (ΔZ) yang menyatakan jumlah unsur pada Periode 2 (dari He ke Ne), Periode 3 (dari Ne ke Ar), dan Periode 4 (dari Ar ke Kr)!"
     },
     {
       "id": "latihan-mandiri-4",
@@ -582,10 +578,10 @@
     {
       "q": "Urutan kronologis perkembangan pengelompokan unsur yang benar dari paling awal hingga modern adalah ....",
       "options": [
-        "Triade Dobereiner → Oktaf Newlands → Moseley → Mendeleev",
+        "Lavoisier → Triade Dobereiner → Oktaf Newlands → Moseley → Mendeleev",
         "Lavoisier → Oktaf Newlands → Triade Dobereiner → Mendeleev → Moseley",
-        "Oktaf Newlands → Triade Dobereiner → Mendeleev → Moseley",
-        "Mendeleev → Triade Dobereiner → Oktaf Newlands → Moseley",
+        "Oktaf Newlands → Lavoisier → Triade Dobereiner → Mendeleev → Moseley",
+        "Lavoisier → Mendeleev → Triade Dobereiner → Oktaf Newlands → Moseley",
         "Lavoisier → Triade Dobereiner → Oktaf Newlands → Mendeleev → Moseley"
       ],
       "answer": 4

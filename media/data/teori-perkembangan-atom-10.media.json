@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "id": "teori-perkembangan-atom-10",
+  "meta": {
+    "judul": "Teori Perkembangan Atom",
+    "subjudul": "Menjelajahi sejarah panjang pencarian manusia terhadap partikel penyusun terkecil materi: dari gagasan filosofis Demokritus, bola pejal Dalton, roti kismis Thomson, inti Rutherford, kulit energi Bohr, hingga awan orbital Mekanika Kuantum.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 3: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 45,
+    "prasyarat": [
+      "Pengertian materi, unsur, dan senyawa (Bab 1)",
+      "Peran pengamatan, eksperimen, dan penyempurnaan teori dalam metode ilmiah (Bab 1)"
+    ],
+    "kataKunci": [
+      "atom",
+      "Demokritus",
+      "John Dalton",
+      "J.J. Thomson",
+      "Ernest Rutherford",
+      "Niels Bohr",
+      "mekanika kuantum",
+      "orbital",
+      "inti atom",
+      "elektron"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan pengertian atom dan bagaimana gagasan awal tentang atom berkembang dari filsafat Yunani menuju teori ilmiah berbasis bukti eksperimen.",
+      "Membandingkan eksperimen, gambaran model, keunggulan, dan kelemahan model atom Dalton, Thomson, Rutherford, Bohr, serta Mekanika Kuantum.",
+      "Menganalisis alasan ilmiah mengapa suatu model atom perlu disempurnakan atau digantikan oleh model atom berikutnya.",
+      "Membedakan konsep lintasan tetap (orbit) pada model Bohr dan daerah kebolehjadian elektron (orbital) pada model Mekanika Kuantum."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+    "arti": "Maka barang siapa mengerjakan kebaikan seberat dzarrah, niscaya dia akan melihat (balasan)nya. Dan barang siapa mengerjakan kejahatan seberat dzarrah, niscaya dia akan melihat (balasan)nya.",
+    "sumber": "QS. Az-Zalzalah (99): 7–8",
+    "tadabbur": "Istilah dzarrah kerap digunakan untuk menggambarkan sesuatu yang luar biasa kecil. Melalui studi perkembangan teori atom, kita belajar bahwa bahkan partikel superkecil yang tidak terlihat mata pun memiliki keteraturan dan struktur yang menakjubkan. Di sisi lain, sejarah sains mengajarkan sikap rendah hati: pengetahuan manusia terus disempurnakan melalui pengamatan jujur dan bukti eksperimen."
+  },
+  "petaKonsep": {
+    "judul": "Peta Evolusi Model Atom",
+    "deskripsi": "Klik setiap simpul kronologi untuk melihat gagasan utamanya, lalu tekan Pelajari untuk berpindah ke sub-materi.",
+    "nodes": [
+      {
+        "id": "atom-dalton",
+        "label": "Apa Itu Atom & Dalton (1803)",
+        "ringkasan": "Gagasan atomos Demokritus hingga teori ilmiah pertama Dalton bahwa atom berupa bola pejal tak terbagi.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "atom-thomson",
+        "label": "Model Thomson (1897)",
+        "ringkasan": "Penemuan elektron lewat tabung sinar katoda melahirkan model bola bermuatan positif dengan elektron tersebar.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "atom-rutherford",
+        "label": "Model Rutherford (1911)",
+        "ringkasan": "Percobaan lempeng emas sinar alfa membuktikan atom sebagian besar ruang hampa dengan inti positif kecil di tengah.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "atom-bohr",
+        "label": "Model Bohr (1913)",
+        "ringkasan": "Elektron menempati lintasan kulit energi tertentu (K, L, M) dan memancarkan warna cahaya saat turun kulit.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "atom-kuantum",
+        "label": "Mekanika Kuantum (1926)",
+        "ringkasan": "Elektron bersifat gelombang–partikel dan berada dalam awan kebolehjadian yang disebut orbital.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Prinsip Kenetralan Listrik Atom",
+      "rumus": "Total muatan positif inti (+) = Total muatan negatif elektron (−)",
+      "keterangan": "Pada atom netral, muatan positif dan negatif selalu seimbang sehingga secara keseluruhan atom tidak bermuatan."
+    },
+    {
+      "label": "Perpindahan Energi Model Bohr (Kualitatif)",
+      "rumus": "Naik kulit = menyerap energi  ·  Turun kulit = memancarkan cahaya",
+      "keterangan": "Setiap lompatan elektron antarkulit melibatkan selisih energi yang khas sehingga menghasilkan warna spektrum garis tertentu."
+    },
+    {
+      "label": "Konsep Inti Mekanika Kuantum",
+      "rumus": "Orbit (garis lintasan pasti)  →  Orbital (awan kebolehjadian)",
+      "keterangan": "Posisi pasti dan lintasan kaku elektron tidak dapat ditetapkan; yang dipetakan adalah peluang terbesar menemukan elektron."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Dalton",
+      "nilai": "1803 · Bola pejal",
+      "catatan": "Teori atom ilmiah pertama berbasis hukum kimia"
+    },
+    {
+      "simbol": "Thomson",
+      "nilai": "1897 · Roti kismis",
+      "catatan": "Penemuan elektron melalui tabung sinar katoda"
+    },
+    {
+      "simbol": "Rutherford",
+      "nilai": "1911 · Inti atom",
+      "catatan": "Percobaan hamburan partikel alfa pada lempeng emas"
+    },
+    {
+      "simbol": "Bohr",
+      "nilai": "1913 · Kulit energi",
+      "catatan": "Menjelaskan spektrum garis atom hidrogen"
+    },
+    {
+      "simbol": "Schrödinger",
+      "nilai": "1926 · Awan orbital",
+      "catatan": "Didukung gagasan de Broglie dan ketidakpastian Heisenberg"
+    },
+    {
+      "simbol": "Skala ukuran",
+      "nilai": "Atom ~10⁻¹⁰ m · Inti ~10⁻¹⁵ m",
+      "catatan": "Diameter atom sekitar 100.000 kali diameter intinya"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Jika atom terlalu kecil untuk dilihat langsung bahkan dengan mikroskop cahaya biasa, bagaimana para ilmuwan bisa tahu apa yang ada di dalam atom dan mengapa kembang api memancarkan warna-warna berbeda?",
+    "narasi": [
+      "Ambil selembar kertas aluminium atau sebutir garam dapur. Jika kita terus memotongnya menjadi bagian makin kecil hingga batas terkecil yang masih mempertahankan sifat unsur itu, kita tiba pada ==atom==. Menariknya, tidak ada satu pun ilmuwan yang langsung mengetahui isi dalam atom dalam sekali tebak.",
+      "Pemahaman manusia tentang atom adalah kisah detektif sains selama lebih dari dua abad: ==setiap model lahir untuk menjawab bukti eksperimen baru==, lalu disempurnakan ketika ditemukan pengamatan yang tidak lagi mampu dijelaskan oleh model lama."
+    ],
+    "gambar": {
+      "src": "./assets/img/teori-perkembangan-atom-10/fenomena.webp",
+      "alt": "Ilustrasi perkembangan lima model atom dari kiri ke kanan: bola pejal Dalton, bola roti kismis Thomson, inti kecil dengan sinar alfa Rutherford, lintasan kulit Bohr, dan awan kebolehjadian orbital Mekanika Kuantum.",
+      "caption": "Lima tonggak utama perkembangan model atom dari tahun 1803 hingga era Mekanika Kuantum (1926–sekarang).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "atom-hs-dalton",
+          "x": 13,
+          "y": 16,
+          "label": "1. Dalton (1803)",
+          "penjelasan": "Atom dibayangkan sebagai bola pejal sangat kecil, homogen, dan tidak dapat dibagi lagi menjadi partikel lebih kecil."
+        },
+        {
+          "id": "atom-hs-thomson",
+          "x": 31,
+          "y": 16,
+          "label": "2. Thomson (1897)",
+          "penjelasan": "Setelah elektron ditemukan lewat tabung sinar katoda, atom digambarkan sebagai bola bermuatan positif dengan elektron tersebar merata di dalamnya."
+        },
+        {
+          "id": "atom-hs-rutherford",
+          "x": 50,
+          "y": 16,
+          "label": "3. Rutherford (1911)",
+          "penjelasan": "Mayoritas sinar alfa menembus lurus lempeng emas, sebagian berbelok, dan sedikit memantul balik—bukti adanya ruang hampa luas dan inti positif kecil."
+        },
+        {
+          "id": "atom-hs-bohr",
+          "x": 69,
+          "y": 16,
+          "label": "4. Bohr (1913)",
+          "penjelasan": "Elektron tersusun dalam kulit-kulit energi tertentu mengelilingi inti sehingga tidak jatuh ke inti dan mampu memancarkan warna spektrum khas."
+        },
+        {
+          "id": "atom-hs-quantum",
+          "x": 87,
+          "y": 16,
+          "label": "5. Mekanika Kuantum (1926)",
+          "penjelasan": "Model paling modern: elektron tidak menempuh garis lingkaran kaku, melainkan berada dalam awan kebolehjadian tiga dimensi yang disebut orbital."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Apa Itu Atom? Dari Demokritus hingga Teori Atom John Dalton (1803)",
+      "layout": "wide",
+      "paragraf": [
+        "==Atom adalah unit penyusun dasar materi== yang tetap mempertahankan sifat kimia suatu unsur. Jauh sebelum laboratorium modern berdiri, filsuf Yunani ==Demokritus== (sekitar 400 SM) mengajukan gagasan bahwa jika suatu benda dibagi terus-menerus, pada akhirnya akan sampai pada bagian terkecil tak terbagi yang ia sebut atomos (berarti tidak dapat dibelah). Namun, gagasan itu murni pemikiran filosofis tanpa percobaan.",
+        "Baru pada tahun ==1803==, ==John Dalton== mengubah gagasan tersebut menjadi ==teori atom ilmiah pertama== berdasarkan hasil penimbangan dan pengamatan reaksi kimia. Dalton membayangkan atom sebagai ==bola pejal homogen yang tidak dapat dibagi, diciptakan, maupun dimusnahkan==. Meski beberapa postulatnya kelak disempurnakan, teori Dalton menjadi fondasi besar lahirnya ilmu kimia modern."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Postulat Teori Atom Dalton vs Pemahaman Sains Modern",
+          "kolom": [
+            "Gagasan Utama John Dalton (1803)",
+            "Status Menurut Fakta Modern"
+          ],
+          "baris": [
+            [
+              "Setiap unsur tersusun atas partikel sangat kecil yang disebut atom.",
+              "Tetap benar sebagai konsep dasar penyusun materi."
+            ],
+            [
+              "Atom tidak dapat dibagi lagi menjadi bagian yang lebih kecil (bola pejal).",
+              "Disempurnakan: atom ternyata tersusun dari partikel subatom (elektron, proton, dan neutron)."
+            ],
+            [
+              "Atom dari unsur yang sama memiliki massa dan sifat yang benar-benar identik.",
+              "Disempurnakan: atom unsur yang sama dapat memiliki massa berbeda (akan dipelajari pada materi isotop)."
+            ],
+            [
+              "Senyawa terbentuk dari gabungan atom unsur berbeda dengan perbandingan bilangan bulat sederhana.",
+              "Tetap benar untuk sebagian besar senyawa sederhana."
+            ],
+            [
+              "Reaksi kimia hanyalah penataan ulang atom, bukan penciptaan atau pemusnahan atom.",
+              "Tetap benar untuk reaksi kimia biasa (sesuai kekekalan massa)."
+            ]
+          ],
+          "catatan": "Kelemahan utama model Dalton: belum dapat menjelaskan sifat kelistrikan materi, misalnya mengapa sisir plastik yang digosok dapat menarik potongan kertas kecil."
+        }
+      ],
+      "poinKunci": [
+        "Gagasan Demokritus bersifat filosofis, sedangkan teori Dalton bersifat ilmiah karena didukung data eksperimen kimia.",
+        "Model Dalton digambarkan sebagai bola pejal netral tanpa bagian di dalamnya."
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Model Atom J.J. Thomson (1897): Penemuan Elektron & Roti Kismis",
+      "layout": "wide",
+      "paragraf": [
+        "Pada akhir abad ke-19, percobaan ==tabung sinar katoda== oleh ==J.J. Thomson (1897)== mengungkap fakta mengejutkan: saat arus listrik bertegangan tinggi dialirkan melalui gas bertekanan sangat rendah, terpancar berkas sinar dari kutub negatif (katoda) menuju kutub positif (anoda). Berkas tersebut ==dibelokkan menuju pelat bermuatan positif== dan mampu memutar baling-baling ringan di dalam tabung.",
+        "Artinya, berkas itu tersusun dari partikel bermuatan negatif yang jauh lebih ringan daripada atom—yang kemudian disebut ==elektron (e⁻)==. Karena semua jenis logam katoda menghasilkan elektron yang sama, Thomson menyimpulkan bahwa ==elektron adalah bagian penyusun semua atom==. Namun karena atom bersifat netral secara listrik, Thomson membayangkan atom sebagai ==bola bermuatan positif yang merata dengan elektron tersebar di dalamnya==, mirip kismis yang tertanam pada roti."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Mengapa Model Dalton Harus Diperbarui?",
+          "isi": "Penemuan elektron membuktikan secara langsung bahwa atom bukanlah bola pejal tak terbagi seperti dugaan Dalton. Di dalam atom ternyata terdapat muatan listrik negatif (elektron) dan tentu harus ada muatan positif yang menyeimbangkannya agar atom tetap netral."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Ciri Utama Model Atom Roti Kismis Thomson",
+          "langkah": [
+            "Atom berbentuk bola pejal bermuatan positif yang tersebar merata di seluruh volume bola.",
+            "Elektron bermuatan negatif tersebar acak atau melingkar di dalam bola positif tersebut.",
+            "Jumlah muatan negatif seluruh elektron tepat sama dengan muatan positif bola sehingga atom bersifat netral."
+          ],
+          "kesimpulan": "Keterbatasan: model ini tidak mampu menjelaskan susunan muatan positif secara pasti dan kelak terbantahkan oleh percobaan lempeng emas Rutherford."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Model Atom Ernest Rutherford (1911): Percobaan Lempeng Emas & Inti Atom",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk menguji kebenaran model roti kismis Thomson, ==Ernest Rutherford== bersama Hans Geiger dan Ernest Marsden (eksperimen 1909; interpretasi model inti 1911) menembakkan ==berkas partikel alfa (α) bermuatan positif== ke arah lempeng emas yang amat tipis. Jika muatan positif memang tersebar merata seperti roti kismis, seharusnya semua partikel alfa menembus lurus hampir tanpa pembelokan berarti.",
+        "Hasil pengamatan justru mengguncang dunia sains: sebagian besar sinar alfa memang tembus lurus, ==sebagian kecil berbelok dengan sudut tajam, dan kira-kira 1 dari 20.000 partikel memantul balik== ke arah sumber! Rutherford menyamakan kejadian itu seperti menembakkan peluru meriam ke selembar tisu, lalu pelurunya memantul mengenai penembaknya. Dari sinilah lahir ==model atom inti==."
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": {
+          "mode": "atomic-models"
+        },
+        "caption": "Klik tab setiap era untuk membandingkan gambaran animasi 5 model atom, lalu tekan Jeda Animasi untuk mengamati bagian-bagian penting seperti berkas sinar α Rutherford."
+      },
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Menghubungkan Pengamatan Lempeng Emas dengan Kesimpulan Rutherford",
+          "kolom": [
+            "Hasil Pengamatan Eksperimen",
+            "Kesimpulan Tentang Struktur Atom"
+          ],
+          "baris": [
+            [
+              "Sebagian besar partikel α menembus lurus melewati lempeng emas.",
+              "Sebagian besar volume atom merupakan ruang hampa (kosong)."
+            ],
+            [
+              "Sebagian kecil partikel α dibelokkan dari lintasan lurusnya.",
+              "Di dalam atom ada bagian bermuatan positif yang menolak partikel α (karena muatan sejenis saling tolak)."
+            ],
+            [
+              "Sangat sedikit partikel α memantul balik hampir 180°.",
+              "Muatan positif dan hampir seluruh massa atom terpusat pada inti yang sangat kecil namun amat padat di tengah atom."
+            ]
+          ],
+          "catatan": "Kelemahan model Rutherford: menurut fisika klasik, elektron bermuatan negatif yang terus mengorbit inti bermuatan positif seharusnya memancarkan energi secara kontinu, melambat, lalu jatuh menabrak inti dalam hitungan sepersekian detik. Faktanya, atom tetap stabil!"
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Model Atom Niels Bohr (1913): Kulit Elektron & Tingkat Energi",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk menjawab kelemahan Rutherford—mengapa elektron tidak jatuh ke inti dan mengapa gas hidrogen saat dipanaskan memancarkan ==spektrum garis warna tertentu== (bukan pelangi kontinu)—==Niels Bohr (1913)== memadukan model inti atom dengan gagasan energi terkuantisasi (terpaket-paket).",
+        "Bohr mengusulkan bahwa ==elektron bergerak mengelilingi inti hanya pada lintasan-lintasan tertentu== yang disebut ==kulit energi== (K, L, M, N, dan seterusnya, dari yang terdekat hingga terjauh dari inti). Selama elektron tetap berada di kulitnya, ia ==tidak memancarkan maupun menyerap energi== sehingga atom tetap stabil. Perubahan energi hanya terjadi ketika elektron berpindah antarkulit."
+      ],
+      "blok": [
+        {
+          "tipe": "applicationCards",
+          "judul": "Perpindahan Kulit Elektron & Warna Cahaya Kembang Api",
+          "item": [
+            {
+              "tag": "Eksitasi",
+              "konteks": "Elektron menyerap energi",
+              "penjelasan": "Ketika atom dipanaskan oleh nyala api, elektron dapat meloncat dari kulit berenergi rendah (lebih dekat ke inti) menuju kulit berenergi lebih tinggi (lebih jauh dari inti). Keadaan ini tidak stabil."
+            },
+            {
+              "tag": "Deeksitasi",
+              "konteks": "Elektron kembali ke kulit lebih rendah",
+              "penjelasan": "Saat elektron turun kembali ke tingkat energi lebih rendah, selisih energi dilepaskan sebagai paket cahaya (foton) dengan warna khas yang kita lihat sebagai nyala kembang api atau spektrum garis."
+            }
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Batas Keberhasilan Model Bohr",
+          "isi": "Model Bohr berhasil menjelaskan spektrum garis atom hidrogen (yang hanya memiliki 1 elektron) dengan sangat tepat. Namun, saat diuji pada atom berelektron banyak, model lintasan lingkaran sederhana ini gagal menjelaskan garis spektrum tambahan yang muncul. Karena itulah diperlukan model yang lebih menyeluruh."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Model Atom Mekanika Kuantum (1926–Sekarang): Awan Kebolehjadian (Orbital)",
+      "layout": "wide",
+      "paragraf": [
+        "Pada dekade 1920-an, pemahaman terhadap elektron kembali mengalami lompatan besar. ==Louis de Broglie (1924)== mengemukakan bahwa elektron tidak hanya bersifat sebagai partikel, tetapi juga ==memiliki sifat gelombang==. Selanjutnya, ==Erwin Schrödinger (1926)== merumuskan persamaan gelombang elektron yang melahirkan model atom ==Mekanika Kuantum==, dan ==Werner Heisenberg (1927)== menegaskan lewat asas ketidakpastian bahwa kita ==tidak mungkin mengetahui posisi dan kecepatan elektron secara tepat pada saat yang sama==.",
+        "Dalam model modern ini, elektron ==tidak digambarkan mengitari inti di garis lintasan kaku== seperti planet. Sebaliknya, elektron berada dalam ruang tiga dimensi di sekitar inti dengan peluang keberadaan terbesar yang disebut ==orbital==—biasa divisualisasikan sebagai awan titik yang makin rapat di daerah berpeluang tinggi."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Perbandingan 5 Model Atom",
+          "kolom": [
+            "Model Atom",
+            "Dasar Eksperimen / Teori",
+            "Gambaran Utama",
+            "Keterbatasan Utama"
+          ],
+          "baris": [
+            [
+              "Dalton (1803)",
+              "Hukum kekekalan massa & perbandingan tetap",
+              "Bola pejal homogen tak terbagi",
+              "Belum mengenal muatan listrik & partikel subatom"
+            ],
+            [
+              "Thomson (1897)",
+              "Tabung sinar katoda",
+              "Bola positif dengan elektron tersebar merata",
+              "Tidak menjelaskan hamburan sinar α lempeng emas"
+            ],
+            [
+              "Rutherford (1911)",
+              "Hamburan partikel α lempeng emas",
+              "Inti positif kecil + ruang hampa + elektron mengorbit",
+              "Gagal menjelaskan kestabilan elektron agar tak jatuh ke inti"
+            ],
+            [
+              "Bohr (1913)",
+              "Spektrum garis emisi atom hidrogen",
+              "Inti + kulit energi tetap (K, L, M, ...)",
+              "Hanya akurat untuk atom berelektron tunggal (H)"
+            ],
+            [
+              "Kuantum (1926)",
+              "Sifat gelombang elektron & ketidakpastian",
+              "Inti + awan kebolehjadian (orbital 3D)",
+              "Matematika kompleks untuk perhitungan lanjutan"
+            ]
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan 3 Miskonsepsi Umum Tentang Model Atom",
+          "item": [
+            {
+              "salah": "Mengira atom benar-benar memiliki jalur rel atau cincin padat seperti sistem tata surya.",
+              "benar": "Cincin pada gambar model Bohr hanyalah alat bantu visual tingkat energi; kenyataannya elektron berada dalam awan orbital 3D.",
+              "alasan": "Elektron memiliki sifat gelombang dan tidak bergerak di sepanjang garis lingkaran tipis yang kaku."
+            },
+            {
+              "salah": "Mengira ruang di dalam atom terisi penuh oleh bahan padat.",
+              "benar": "Hampir seluruh volume atom adalah ruang kosong; hampir semua massanya terkonsentrasi di inti yang sangat kecil.",
+              "alasan": "Percobaan Rutherford membuktikan sebagian besar partikel alfa menembus lurus tanpa hambatan."
+            },
+            {
+              "salah": "Mengira gambar awan elektron berarti 1 atom memiliki ribuan elektron.",
+              "benar": "Titik-titik pada awan orbital menunjukkan peluang menemukan elektron di tempat itu pada waktu berbeda, bukan jumlah elektron.",
+              "alasan": "Makin rapat titik-titik di suatu daerah, makin besar kebolehjadian menemukan elektron tersebut."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Menafsirkan Hasil Percobaan Lempeng Emas Rutherford",
+      "soal": "Dalam percobaan penembakan partikel alfa ke lempeng emas tipis, mengapa sebagian besar partikel alfa dapat menembus lurus, sedangkan hanya sebagian amat kecil yang memantul balik?",
+      "diketahui": [
+        "Partikel alfa (α) bermuatan positif (+)",
+        "Hampir seluruh sinar α lurus, hanya ~1 dari 20.000 memantul"
+      ],
+      "strategi": "Kaitkan setiap pola lintasan partikel α dengan kerapatan ruang dan jenis muatan yang ditemuinya di dalam atom emas.",
+      "langkahPenyelesaian": [
+        "Sebagian besar partikel α melesat lurus tanpa menyentuh apa pun karena sebagian besar volume atom adalah ruang kosong.",
+        "Sebagian sangat kecil yang menabrak tepat lurus atau sangat dekat dengan pusat atom memantul balik karena pusat (inti atom) berukuran amat kecil, padat, dan bermuatan positif sehingga menolak partikel α yang sejenis muatannya."
+      ],
+      "jawabanAkhir": "Atom didominasi ruang hampa, dengan muatan positif dan hampir seluruh massanya terkonsentrasi di inti yang sangat kecil."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Alasan Ilmiah Peralihan Model Atom dari Thomson ke Rutherford hingga Bohr",
+      "soal": "Mengapa model atom J.J. Thomson digantikan oleh model Rutherford, dan mengapa model Rutherford kemudian disempurnakan oleh Niels Bohr?",
+      "diketahui": [
+        "Thomson (1897): bola positif merata dengan elektron tersebar",
+        "Rutherford (1911): inti atom positif + elektron bergerak mengelilingi inti",
+        "Bohr (1913): elektron menempati kulit energi tetap"
+      ],
+      "strategi": "Identifikasi satu bukti eksperimen utama yang tidak dapat dijelaskan oleh masing-masing model sebelumnya.",
+      "langkahPenyelesaian": [
+        "Model Thomson gagal menjelaskan adanya partikel alfa yang dibelokkan tajam dan memantul balik pada percobaan lempeng emas; distribusi muatan positif merata terlalu lemah untuk memantulkan partikel α.",
+        "Model Rutherford gagal menjelaskan kestabilan atom dan spektrum garis emisi hidrogen karena menurut fisika klasik elektron yang terus mengitari inti akan kehabisan energi lalu jatuh ke inti."
+      ],
+      "jawabanAkhir": "Thomson digantikan karena hasil hamburan sinar α menuntut adanya inti padat; Rutherford disempurnakan Bohr karena kulit energi tetap mampu menjelaskan kestabilan atom dan spektrum garis hidrogen."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "penerapan",
+      "judul": "Kembang Api Warna-Warni Menurut Gagasan Model Bohr",
+      "soal": "Saat bubuk garam logam tertentu dibakar dalam kembang api, muncul pancaran cahaya berwarna khas (seperti kuning terang atau merah). Bagaimana model atom Bohr menjelaskan asal warna cahaya tersebut?",
+      "diketahui": [
+        "Pembakaran memberikan energi panas ke atom-atom logam",
+        "Elektron dapat berpindah antar kulit energi K, L, M, dan seterusnya"
+      ],
+      "strategi": "Gunakan urutan proses eksitasi (penyerapan energi) dan deeksitasi (pelepasan cahaya).",
+      "langkahPenyelesaian": [
+        "Panas api memberi energi kepada elektron sehingga elektron menyerap energi dan meloncat ke kulit energi yang lebih tinggi (eksitasi).",
+        "Karena keadaan tersebut tidak stabil, elektron segera kembali ke kulit berenergi lebih rendah (deeksitasi) sambil memancarkan selisih energinya berupa cahaya berwarna khas."
+      ],
+      "jawabanAkhir": "Warna cahaya berasal dari energi yang dilepaskan saat elektron turun kembali dari kulit berenergi tinggi ke kulit berenergi lebih rendah."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "teori",
+      "judul": "Membedakan Istilah Orbit dan Orbital",
+      "soal": "Banyak siswa menyamakan istilah orbit pada model atom Bohr dan orbital pada model Mekanika Kuantum. Jelaskan perbedaan mendasar keduanya!",
+      "diketahui": [
+        "Orbit diperkenalkan Niels Bohr (1913)",
+        "Orbital berasal dari teori Mekanika Kuantum (Schrödinger, 1926)"
+      ],
+      "strategi": "Bandingkan dari segi bentuk geometri dan kepastian posisi elektron.",
+      "langkahPenyelesaian": [
+        "Orbit adalah lintasan dua dimensi berbentuk lingkaran pasti di sekitar inti tempat elektron dianggap bergerak secara teratur.",
+        "Orbital adalah daerah ruang tiga dimensi di sekitar inti yang memiliki kebolehjadian (peluang) terbesar untuk menemukan elektron, bukan garis lintasan padat."
+      ],
+      "jawabanAkhir": "Orbit = garis lintasan lingkaran pasti (Bohr); Orbital = ruang 3D kebolehjadian keberadaan elektron (Mekanika Kuantum)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Dalton vs Demokritus",
+      "tipe": "konsep",
+      "soal": "Mengapa gagasan atom yang diajukan John Dalton (1803) diakui sebagai teori atom ilmiah pertama, sedangkan gagasan atomos milik Demokritus (~400 SM) dianggap sebagai pemikiran filosofis?"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Penemuan Elektron Thomson",
+      "tipe": "konsep",
+      "soal": "Dalam percobaan tabung sinar katoda, berkas sinar selalu dibelokkan mendekati pelat bermuatan positif dan dapat memutar baling-baling ringan. Jelaskan dua kesimpulan tentang sifat sinar katoda (elektron) dari kedua pengamatan tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Percobaan Lempeng Emas Rutherford",
+      "tipe": "konsep",
+      "soal": "Jika atom benar-benar berbentuk seperti bola roti kismis Thomson, bagaimana seharusnya lintasan sebagian besar partikel alfa ketika menembus lempeng emas tipis? Mengapa hasil eksperimen Rutherford justru membantah dugaan itu?"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Kelemahan Model Rutherford & Solusi Bohr",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa menurut model atom Rutherford elektron seharusnya tidak stabil, serta gagasan utama apa yang ditambahkan Niels Bohr untuk menjelaskan kestabilan atom dan munculnya warna nyala khas?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Pemahaman Mekanika Kuantum",
+      "tipe": "konsep",
+      "soal": "Mengapa gambar model atom mekanika kuantum berupa awan titik-titik tidak boleh diartikan sebagai ribuan elektron yang mengitari inti, dan apa perbedaan utamanya dengan model lintasan kulit Bohr?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Gagasan awal bahwa materi tidak dapat dibagi terus-menerus dan akan mencapai bagian terkecil bernama atomos pertama kali dikemukakan oleh ....",
+      "options": [
+        "Demokritus",
+        "John Dalton",
+        "J.J. Thomson",
+        "Ernest Rutherford",
+        "Niels Bohr"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pernyataan berikut yang paling tepat menggambarkan model atom menurut John Dalton (1803) adalah ....",
+      "options": [
+        "atom terdiri dari inti positif kecil dan elektron di kulit luar",
+        "atom merupakan bola bermuatan positif dengan elektron tersebar di dalamnya",
+        "atom adalah bola pejal homogen yang tidak dapat dibagi lagi",
+        "elektron berada dalam awan kebolehjadian tiga dimensi",
+        "elektron dapat berpindah antarkulit dengan memancarkan cahaya"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Bukti eksperimen yang mendorong J.J. Thomson mengganti model atom bola pejal Dalton menjadi model roti kismis adalah ....",
+      "options": [
+        "pembelokan partikel alfa oleh lempeng emas tipis",
+        "penemuan elektron melalui percobaan tabung sinar katoda",
+        "munculnya spektrum garis emisi gas hidrogen",
+        "perubahan warna nyala logam alkali saat dipanaskan",
+        "sifat gelombang partikel elektron dalam percobaan difraksi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam percobaan tabung sinar katoda, fakta bahwa berkas sinar katoda dibelokkan ke arah pelat listrik bermuatan positif menunjukkan bahwa ....",
+      "options": [
+        "sinar katoda tidak memiliki massa",
+        "sinar katoda bersifat netral secara kelistrikan",
+        "sinar katoda adalah gelombang cahaya biasa",
+        "sinar katoda tersusun dari partikel bermuatan negatif",
+        "sinar katoda hanya berasal dari atom emas"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Sebagian besar partikel alfa dapat menembus lurus melewati lempeng emas tipis dalam percobaan Rutherford. Fakta ini membuktikan bahwa ....",
+      "options": [
+        "seluruh atom terisi padat oleh elektron",
+        "muatan positif atom tersebar merata di seluruh volume atom",
+        "atom memiliki ukuran yang sama dengan inti atomnya",
+        "elektron berada diam menempel pada inti atom",
+        "sebagian besar volume atom merupakan ruang hampa"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Hanya sekitar 1 dari 20.000 partikel alfa yang memantul balik hampir 180° saat mengenai lempeng emas. Hal tersebut terjadi karena partikel alfa ....",
+      "options": [
+        "menabrak atau sangat dekat dengan inti atom yang kecil, padat, dan bermuatan positif",
+        "terserap sepenuhnya oleh elektron-elektron di kulit terluar",
+        "kehabisan energi saat melewati ruang kosong atom",
+        "berubah sifat menjadi sinar katoda bermuatan negatif",
+        "ditarik kuat oleh awan kebolehjadian orbital"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Kelemahan utama model atom Ernest Rutherford yang kemudian disempurnakan oleh Niels Bohr adalah ....",
+      "options": [
+        "tidak mengakui keberadaan inti atom bermuatan positif",
+        "menganggap atom tidak memiliki ruang kosong sama sekali",
+        "tidak dapat menjelaskan mengapa elektron yang mengorbit tidak jatuh ke inti",
+        "tidak mampu membedakan unsur logam dengan nonlogam",
+        "menolak keberadaan partikel bermuatan negatif di dalam atom"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Menurut model atom Niels Bohr, cahaya berwarna khas dipancarkan oleh suatu atom ketika ....",
+      "options": [
+        "elektron tetap diam di kulit terdalam (kulit K)",
+        "elektron berpindah dari kulit berenergi tinggi menuju kulit berenergi lebih rendah",
+        "elektron berpindah dari kulit berenergi rendah menuju kulit berenergi lebih tinggi",
+        "inti atom pecah menjadi beberapa bagian kecil",
+        "atom kehilangan seluruh muatan positif di intinya"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Model atom paling modern yang dikembangkan pada era Mekanika Kuantum oleh Schrödinger (1926) bersama gagasan gelombang de Broglie (1924) dan asas ketidakpastian Heisenberg (1927) menyatakan bahwa elektron berada dalam ....",
+      "options": [
+        "lapisan pejal tipis yang melapisi bagian luar inti",
+        "permukaan bola positif seperti kismis di dalam roti",
+        "lintasan lingkaran kaku berjari-jari tetap seperti planet",
+        "orbital, yaitu daerah ruang dengan kebolehjadian terbesar menemukan elektron",
+        "pusat inti atom bersama muatan positif"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Urutan kronologis perkembangan model atom yang tepat dari yang paling awal hingga paling modern adalah ....",
+      "options": [
+        "Thomson → Dalton → Rutherford → Bohr → Mekanika Kuantum",
+        "Dalton → Rutherford → Thomson → Bohr → Mekanika Kuantum",
+        "Dalton → Thomson → Bohr → Rutherford → Mekanika Kuantum",
+        "Rutherford → Dalton → Thomson → Mekanika Kuantum → Bohr",
+        "Dalton → Thomson → Rutherford → Bohr → Mekanika Kuantum"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Model atom manakah yang paling membantu kamu membayangkan isi dalam atom untuk pertama kali, dan bagian mana dari peralihan model Rutherford → Bohr → Mekanika Kuantum yang paling mengejutkanmu?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Menurutmu, mengapa dalam ilmu pengetahuan kita tetap perlu mempelajari model atom lama (seperti Dalton dan Bohr) meskipun sudah ada model Mekanika Kuantum yang lebih akurat?"
+    }
+  ]
+}
