@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 1,
+  "id": "hukum-dasar-kimia-10",
+  "meta": {
+    "judul": "Hukum-Hukum Dasar Kimia & Perhitungan Stoikiometri Awal",
+    "subjudul": "Memahami lima pilar kuantitatif reaksi kimia: Lavoisier, Proust, Dalton, Gay-Lussac, dan Avogadro secara bertahap untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 4: Hukum Dasar Kimia & Stoikiometri",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Perbedaan unsur, senyawa, dan campuran",
+      "Penyetaraan persamaan reaksi kimia sederhana",
+      "Operasi perbandingan dan rasio bilangan bulat"
+    ],
+    "kataKunci": [
+      "Lavoisier",
+      "kekekalan massa",
+      "Proust",
+      "perbandingan tetap",
+      "Dalton",
+      "kelipatan berganda",
+      "Gay-Lussac",
+      "perbandingan volume",
+      "Avogadro",
+      "sistem tertutup"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan perilaku massa total reaksi pada sistem tertutup dan sistem terbuka berdasarkan Hukum Kekekalan Massa (Lavoisier).",
+      "Menentukan massa produk terbentuk dan massa pereaksi sisa menggunakan Hukum Perbandingan Tetap (Proust).",
+      "Membuktikan Hukum Kelipatan Perbandingan Berganda (Dalton) dari data massa atau persentase dua senyawa sejenis.",
+      "Menerapkan Hukum Perbandingan Volume (Gay-Lussac) dan Hipotesis Avogadro untuk menghitung volume gas reaksi serta rumus molekul hidrokarbon."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ ۝ أَلَّا تَطْغَوْا فِي الْمِيزَانِ ۝ وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ",
+    "arti": "Dan langit telah ditinggikan-Nya dan Dia ciptakan keseimbangan (neraca). Agar kamu jangan merusak keseimbangan itu, dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu.",
+    "sumber": "QS. Ar-Rahman (55): 7–9",
+    "tadabbur": "Lima hukum dasar kimia merupakan wujud nyata Al-Mizan (keseimbangan dan ketelitian takaran) di tingkat atom. Tidak ada satu pun atom yang hilang tanpa jejak, dan setiap senyawa murni tersusun dengan rasio massa yang pasti. Kejujuran saat menakar data eksperimen adalah cerminan amanah keadilan tersebut."
+  },
+  "petaKonsep": {
+    "judul": "Peta Keterkaitan Lima Hukum Dasar Kimia",
+    "deskripsi": "Klik setiap simpul untuk membaca inti hukumnya, lalu tekan Pelajari untuk melompat ke sub-materi terkait.",
+    "nodes": [
+      {
+        "id": "hd-lavoisier",
+        "label": "Lavoisier (1789)",
+        "ringkasan": "Di sistem tertutup, massa total reaktan sama dengan massa total produk (termasuk zat sisa).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "hd-proust",
+        "label": "Proust (1799)",
+        "ringkasan": "Perbandingan massa unsur dalam satu senyawa murni selalu tetap; kelebihannya bersisa.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "hd-dalton",
+        "label": "Dalton (1803)",
+        "ringkasan": "Jika massa satu unsur dibuat tetap pada dua senyawa berbeda, rasio unsur lain bulat sederhana.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "hd-gay-lussac",
+        "label": "Gay-Lussac (1808)",
+        "ringkasan": "Pada (P, T) sama, rasio volume gas yang bereaksi dan dihasilkan sama dengan rasio koefisien.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "hd-avogadro",
+        "label": "Avogadro (1811)",
+        "ringkasan": "Pada (P, T) sama, gas bervolume sama memuat jumlah molekul sama (rasio V = rasio n).",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Hukum Kekekalan Massa (Lavoisier)",
+      "rumus": "Σ m(reaktan) = Σ m(produk) + Σ m(sisa)",
+      "keterangan": "Berlaku mutlak di sistem tertutup (tidak ada gas keluar/masuk)."
+    },
+    {
+      "label": "Hukum Perbandingan Tetap (Proust)",
+      "rumus": "m(A) / m(B) = tetap   |   %A = (m(A) / m(AB)) × 100%",
+      "keterangan": "Pereaksi dengan kelipatan (m awal / rasio) terkecil habis lebih dulu."
+    },
+    {
+      "label": "Hukum Kelipatan Berganda (Dalton)",
+      "rumus": "m(B)₁ : m(B)₂ = bilangan bulat sederhana (saat m(A) tetap)",
+      "keterangan": "Samakan massa salah satu unsur (A) sebelum membandingkan massa unsur (B)."
+    },
+    {
+      "label": "Hukum Perbandingan Volume (Gay-Lussac)",
+      "rumus": "V(A) / V(B) = koef(A) / koef(B)   (P, T sama; khusus gas)",
+      "keterangan": "Hanya berlaku untuk spesi berfasa gas (g), bukan cairan (l) atau padatan (s)."
+    },
+    {
+      "label": "Hipotesis Avogadro",
+      "rumus": "V₁ / V₂ = n₁ / n₂ = N₁ / N₂   (P, T sama; khusus gas)",
+      "keterangan": "Volume gas sebanding dengan jumlah molekul (N) dan mol (n)."
+    },
+    {
+      "label": "Stoikiometri Pembakaran Hidrokarbon Gas",
+      "rumus": "CₓHᵧ(g) + (x + y/4) O₂(g) → x CO₂(g) + (y/2) H₂O(g)",
+      "keterangan": "Rasio volume gas pembakaran langsung mengungkap indeks x dan y."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "H₂O", "nilai": "H : O = 1 : 8", "catatan": "Rasio massa tetap Proust (Ar H=1, O=16)" },
+    { "simbol": "FeS", "nilai": "Fe : S = 7 : 4", "catatan": "Rasio massa tetap Proust (Ar Fe=56, S=32)" },
+    { "simbol": "CuO", "nilai": "Cu : O = 4 : 1", "catatan": "Rasio massa tetap Proust (Ar Cu=64, O=16)" },
+    { "simbol": "MgO", "nilai": "Mg : O = 3 : 2", "catatan": "Rasio massa tetap Proust (Ar Mg=24, O=16)" },
+    { "simbol": "CO₂", "nilai": "C : O = 3 : 8", "catatan": "Rasio massa tetap Proust (Ar C=12, O=16)" },
+    { "simbol": "Ar Umum", "nilai": "H=1, C=12, N=14, O=16", "catatan": "Mg=24, S=32, Fe=56, Cu=64" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa abu kayu hasil pembakaran di ruang terbuka terasa lebih ringan, sedangkan paku besi yang berkarat justru bertambah berat—padahal reaksi pembakaran dan korosi sama-sama mematuhi Hukum Kekekalan Massa?",
+    "narasi": [
+      "Dua peristiwa itu tampak bertolak belakang hanya karena kita tidak menimbang gas yang ikut terlibat. Saat kayu terbakar, gas CO₂ dan uap H₂O terbang ke udara sehingga abu yang tertinggal lebih ringan. Saat besi berkarat, gas O₂ dari udara terikat ke permukaan besi sehingga karat (Fe₂O₃·xH₂O) bertambah berat.",
+      "Tidak hanya massa yang teratur: ketika gas-gas bereaksi pada suhu dan tekanan yang sama, volumenya pun mengikuti perbandingan bilangan bulat sederhana seperti 2 : 1 : 2 pada sintesis uap air. Keteraturan inilah yang melahirkan lima hukum dasar kimia."
+    ],
+    "gambar": {
+      "src": "./assets/img/hukum-dasar-kimia-10/fenomena.webp",
+      "alt": "Ilustrasi editorial labu Erlenmeyer tertutup bersumbat balon di atas neraca analitik digital pada sisi kiri, serta tiga wadah kaca transparan rasio volume 2 : 1 : 2 berisi molekul gas pada sisi kanan.",
+      "caption": "Dua wajah keteraturan stoikiometri awal: kekekalan massa di dalam labu tertutup (kiri) dan perbandingan volume gas 2 : 1 : 2 pada suhu serta tekanan sama (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hd-hs-balloon",
+          "x": 24,
+          "y": 20,
+          "label": "Balon Penyegel (Sistem Tertutup)",
+          "penjelasan": "Balon menahan gas hasil reaksi agar tidak kabur ke udara sehingga seluruh atom tetap berada di dalam wadah saat ditimbang."
+        },
+        {
+          "id": "hd-hs-balance",
+          "x": 29,
+          "y": 76,
+          "label": "Neraca Analitik Digital",
+          "penjelasan": "Dalam sistem tertutup, angka massa sebelum dan sesudah reaksi tidak berubah (Σ m awal = Σ m akhir)."
+        },
+        {
+          "id": "hd-hs-o2",
+          "x": 69,
+          "y": 55,
+          "label": "Wadah Gas Bervolume 1 Bagian",
+          "penjelasan": "Pada suhu dan tekanan sama, setiap 1 bagian volume O₂ tepat bereaksi dengan 2 bagian volume H₂ (Gay-Lussac)."
+        },
+        {
+          "id": "hd-hs-h2o",
+          "x": 85,
+          "y": 55,
+          "label": "Wadah Produk 2 Bagian Volume",
+          "penjelasan": "Menghasilkan 2 bagian volume uap H₂O(g) dengan jumlah molekul sebanding dengan volumenya (Avogadro)."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Hukum Kekekalan Massa (Antoine Lavoisier, 1789)",
+      "layout": "split",
+      "paragraf": [
+        "Lavoisier membuktikan secara kuantitatif bahwa dalam suatu sistem tertutup, massa total zat sebelum reaksi selalu sama dengan massa total zat sesudah reaksi. Reaksi kimia tidak menciptakan atau memusnahkan atom—melainkan hanya menata ulang ikatan antaratom.",
+        "Perbedaan pembacaan timbangan di kehidupan nyata (kertas terbakar menjadi lebih ringan atau besi berkarat menjadi lebih berat) terjadi karena sistemnya terbuka terhadap pertukaran gas dengan udara."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Neraca Massa Sistem Tertutup",
+          "rumus": "Σ m(reaktan awal) = Σ m(produk terbentuk) + Σ m(pereaksi sisa)",
+          "kapanDipakai": "Menghitung massa zat hilang/terbentuk di wadah tertutup",
+          "keterangan": [
+            { "simbol": "m(reaktan)", "arti": "total massa seluruh zat sebelum reaksi", "satuan": "gram (g)" },
+            { "simbol": "m(produk)", "arti": "total massa zat hasil reaksi", "satuan": "gram (g)" },
+            { "simbol": "m(sisa)", "arti": "massa pereaksi berlebih yang tak bereaksi", "satuan": "gram (g)" }
+          ],
+          "catatan": "Jika ada gas yang lepas pada wadah terbuka, massa gas tersebut tetap harus dijumlahkan agar neraca Lavoisier seimbang."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Mengapa Abu Kayu Ringan, tetapi Besi Berkarat Berat?",
+          "langkah": [
+            "Pembakaran kayu (sistem terbuka): kayu + O₂ → abu + CO₂(g ↑) + H₂O(g ↑). Karena CO₂ dan uap air lepas, massa abu tampak lebih kecil dari kayu semula.",
+            "Perkaratan besi (sistem terbuka): besi + O₂(udara ↓) + H₂O(uap ↓) → Fe₂O₃·xH₂O(s). Karena massa gas O₂ dan uap air kini terikat pada padatannya, paku berkarat menjadi lebih berat.",
+            "Bila kedua reaksi dijalankan di dalam labu tertutup rapat, angka neraca awal dan akhir tepat sama!"
+          ],
+          "kesimpulan": "Sistem terbuka hanya menyembunyikan perpindahan gas; Hukum Lavoisier tidak pernah dilanggar."
+        }
+      ],
+      "visual": {
+        "tipe": "basicLawsSim",
+        "config": {
+          "mode": "lavoisier-proust",
+          "defaultCompound": "h2o"
+        },
+        "caption": "Bandingkan mode Sistem Tertutup dan Sistem Terbuka untuk melihat alasan pembacaan neraca berubah ketika gas terlepas."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Hukum Perbandingan Tetap (Joseph Proust, 1799)",
+      "layout": "split",
+      "paragraf": [
+        "Proust menemukan bahwa perbandingan massa unsur-unsur penyusun suatu senyawa murni selalu tetap, tidak bergantung pada asal senyawa maupun cara pembuatannya. Air dari hujan, laut, maupun laboratorium selalu tersusun atas massa H : O = 1 : 8.",
+        "Akibatnya, bila kita mencampurkan dua unsur dengan rasio yang tidak tepat, reaksi tetap memakai perbandingan tetap tersebut dan kelebihan salah satu unsur akan tertinggal sebagai pereaksi sisa."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Rasio Tetap & Kadar Persen Massa",
+          "rumus": "m(A) / m(B) = tetap      |      %A = (m(A) / m(AB)) × 100%",
+          "kapanDipakai": "Menentukan massa bereaksi, produk maksimum, dan zat sisa",
+          "keterangan": [
+            { "simbol": "m(A), m(B)", "arti": "massa unsur A dan B yang benar-benar bereaksi", "satuan": "gram (g)" },
+            { "simbol": "m(AB)", "arti": "massa senyawa murni yang terbentuk (mA + mB)", "satuan": "gram (g)" },
+            { "simbol": "%A", "arti": "persentase kadar massa unsur A dalam senyawa", "satuan": "%" }
+          ]
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Contoh Rasio Massa Tetap (Hukum Proust) Senyawa Penting",
+          "kolom": ["Senyawa", "Rasio Massa Unsur", "Kadar Persen Unsur", "Contoh 1 Paket Reaksi"],
+          "baris": [
+            ["Air (H₂O)", "H : O = 1 : 8", "11,1% H · 88,9% O", "2 g H + 16 g O → 18 g H₂O"],
+            ["Besi(II) Sulfida (FeS)", "Fe : S = 7 : 4", "63,6% Fe · 36,4% S", "7 g Fe + 4 g S → 11 g FeS"],
+            ["Tembaga(II) Oksida (CuO)", "Cu : O = 4 : 1", "80,0% Cu · 20,0% O", "16 g Cu + 4 g O → 20 g CuO"],
+            ["Magnesium Oksida (MgO)", "Mg : O = 3 : 2", "60,0% Mg · 40,0% O", "6 g Mg + 4 g O → 10 g MgO"],
+            ["Karbon Dioksida (CO₂)", "C : O = 3 : 8", "27,3% C · 72,7% O", "3 g C + 8 g O → 11 g CO₂"]
+          ]
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "3 Langkah Cepat Mencari Produk & Zat Sisa (Proust)",
+          "langkah": [
+            "Bagi masing-masing massa awal dengan angka rasio Proust-nya: k₁ = m(A) / r(A) dan k₂ = m(B) / r(B).",
+            "Pilih faktor pengali k yang PALING KECIL (itulah zat yang habis bereaksi).",
+            "Kalikan k terkecil dengan masing-masing rasio untuk memperoleh massa bereaksi, produk (jumlahkan keduanya), dan sisa (awal − bereaksi)."
+          ],
+          "kesimpulan": "Menambah pereaksi yang sudah berlebih tidak akan menambah massa produk!"
+        }
+      ],
+      "visual": {
+        "tipe": "basicLawsSim",
+        "config": {
+          "mode": "lavoisier-proust",
+          "defaultCompound": "fes"
+        },
+        "caption": "Pilih senyawa FeS, H₂O, atau CuO lalu geser massa awal untuk mengamati zat yang habis dan pereaksi sisanya."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Hukum Kelipatan Perbandingan Berganda (John Dalton, 1803)",
+      "layout": "wide",
+      "paragraf": [
+        "Dua unsur yang sama sering kali dapat membentuk lebih dari satu jenis senyawa berbeda—misalnya karbon dan oksigen membentuk CO maupun CO₂, atau belerang dan oksigen membentuk SO₂ maupun SO₃. Dalton menunjukkan bahwa ketika massa salah satu unsur disamakan (dibuat tetap), perbandingan massa unsur pasangannya selalu berupa bilangan bulat sederhana."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 3 · Pembuktian Hukum Dalton",
+          "rumus": "Jika m(A)₁ = m(A)₂, maka m(B)₁ : m(B)₂ = bilangan bulat sederhana",
+          "kapanDipakai": "Membandingkan dua senyawa yang tersusun dari pasangan unsur sama",
+          "keterangan": [
+            { "simbol": "m(A)₁, m(A)₂", "arti": "massa unsur pertama yang WAJIB disamakan terlebih dahulu", "satuan": "gram (g) atau %" },
+            { "simbol": "m(B)₁, m(B)₂", "arti": "massa unsur kedua setelah massa A disesuaikan dengan faktor skala", "satuan": "gram (g) atau %" }
+          ],
+          "catatan": "Jangan langsung membandingkan massa B jika massa A pada Senyawa I dan Senyawa II masih berbeda! Gunakan perkalian silang atau pembagian untuk menyamakan A."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Bukti Hukum Dalton pada Empat Pasangan Oksida",
+          "kolom": ["Pasangan Senyawa", "Massa Unsur Tetap (A)", "Massa Oksigen (Senyawa I vs II)", "Rasio Sederhana"],
+          "baris": [
+            ["CO vs CO₂", "C = 12 g", "16 g vs 32 g", "1 : 2"],
+            ["NO vs NO₂", "N = 14 g", "16 g vs 32 g", "1 : 2"],
+            ["SO₂ vs SO₃", "S = 32 g", "32 g vs 48 g", "2 : 3"],
+            ["FeO vs Fe₂O₃", "Fe = 112 g", "32 g vs 48 g", "2 : 3"]
+          ]
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Cara Menyamakan Massa dari Data Persen",
+          "langkah": [
+            "Anggap massa total masing-masing senyawa = 100 g sehingga persen langsung menjadi gram.",
+            "Bagi kedua unsur di Senyawa I dengan massa A₁ agar massa A₁ menjadi 1 g (atau 100 g tetap).",
+            "Lakukan hal serupa di Senyawa II terhadap A₂, lalu bandingkan rasio B₁ : B₂ dan bulatkan menjadi rasio kecil."
+          ],
+          "kesimpulan": "Rasio bulat sederhana menjadi bukti awal keberadaan atom-atom diskret yang bergabung utuh."
+        }
+      ],
+      "visual": {
+        "tipe": "basicLawsSim",
+        "config": {
+          "mode": "dalton"
+        },
+        "caption": "Pilih pasangan oksida lalu tekan 'Samakan Massa' untuk melihat rasio bilangan bulat unsur oksigen secara visual."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Hukum Perbandingan Volume (Joseph Gay-Lussac, 1808)",
+      "layout": "split",
+      "paragraf": [
+        "Gay-Lussac mengamati bahwa pada suhu dan tekanan yang sama (P, T konstan), volume gas-gas yang bereaksi dan volume gas hasil reaksi selalu berbanding sebagai bilangan bulat sederhana. Perbandingan volume tersebut tepat sama dengan perbandingan koefisien reaksi setaranya.",
+        "Sebagai contoh, pada reaksi 2 H₂(g) + O₂(g) → 2 H₂O(g), setiap 2 Liter gas hidrogen bereaksi tepat dengan 1 Liter gas oksigen menghasilkan 2 Liter uap air (bukan 3 Liter!)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 4 · Hukum Gay-Lussac (Khusus Fasa Gas)",
+          "rumus": "V(A) / V(B) = koef(A) / koef(B)      (pada P dan T sama)",
+          "kapanDipakai": "Menghitung volume gas pereaksi/produk dari persamaan setara",
+          "keterangan": [
+            { "simbol": "V(A), V(B)", "arti": "volume gas A dan gas B pada suhu & tekanan sama", "satuan": "mL atau L" },
+            { "simbol": "koef(A), koef(B)", "arti": "koefisien spesi gas dalam persamaan reaksi setara", "satuan": "bilangan bulat" }
+          ],
+          "catatan": "Jebakan utama: hukum ini TIDAK berlaku untuk cairan (l) atau padatan (s)!"
+        },
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Awas Jebakan Wujud Air: H₂O(g) vs H₂O(l)",
+          "isi": "Pada suhu tinggi (>100 °C), H₂O berwujud GAS sehingga 2 L H₂(g) + 1 L O₂(g) → 2 L H₂O(g). Namun pada suhu ruang (25 °C), H₂O mengembun menjadi CAIR sehingga volumenya menyusut drastis (~1,5 mL), bukan 2 L!"
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika 10 L gas N₂ bereaksi dengan 30 L gas H₂ membentuk NH₃(g) pada (P, T) sama, berapa liter NH₃ yang dihasilkan?",
+          "petunjuk": "Persamaan setara: N₂(g) + 3 H₂(g) → 2 NH₃(g). Rasio N₂ : H₂ : NH₃ = 1 : 3 : 2."
+        }
+      ],
+      "visual": {
+        "tipe": "basicLawsSim",
+        "config": {
+          "mode": "gay-lussac-avogadro",
+          "defaultReaction": "h2o"
+        },
+        "caption": "Perhatikan lebar wadah gas yang sebanding langsung dengan koefisien reaksi dan volumenya."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Hipotesis Avogadro (1811) & Menentukan Rumus Molekul Gas",
+      "layout": "split",
+      "paragraf": [
+        "Gay-Lussac belum mampu menjelaskan mengapa 2 volume hidrogen + 1 volume oksigen menghasilkan 2 volume uap air (bukan 1 volume). Tiga tahun kemudian, Amedeo Avogadro mengusulkan bahwa pada suhu dan tekanan sama, gas-gas bervolume sama mengandung jumlah molekul yang sama pula, serta unsur gas seperti H₂ dan O₂ berupa molekul diatomik.",
+        "Gabungan Gay-Lussac dan Avogadro sangat ampuh di laboratorium untuk menentukan rumus molekul senyawa hidrokarbon gas (CₓHᵧ) hanya dari data volume gas pembakaran."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 5 · Hipotesis Avogadro & Rasio Tiga Besaran",
+          "rumus": "V₁ / V₂ = n₁ / n₂ = N₁ / N₂      (pada P, T sama; gas)",
+          "kapanDipakai": "Menghubungkan volume gas dengan jumlah molekul dan koefisien reaksi",
+          "keterangan": [
+            { "simbol": "V₁, V₂", "arti": "volume dua gas berbeda pada P, T sama", "satuan": "mL atau L" },
+            { "simbol": "n₁, n₂", "arti": "jumlah mol gas", "satuan": "mol" },
+            { "simbol": "N₁, N₂", "arti": "jumlah molekul gas", "satuan": "molekul" }
+          ]
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Strategi Menentukan Rumus CₓHᵧ dari Data Volume Pembakaran",
+          "langkah": [
+            "Sederhanakan perbandingan volume V(CₓHᵧ) : V(O₂) : V(CO₂) : V(H₂O gas) menjadi koefisien bulat.",
+            "Setarakan atom C (ruas kiri = x, ruas kanan = koef CO₂) untuk memperoleh nilai x.",
+            "Setarakan atom O (ruas kiri = 2 × koef O₂, ruas kanan = 2 × koef CO₂ + koef H₂O) bila volume H₂O belum diketahui.",
+            "Setarakan atom H (ruas kiri = y, ruas kanan = 2 × koef H₂O) untuk memperoleh nilai y."
+          ],
+          "kesimpulan": "Untuk CₓHᵧ(g) + (x + y/4) O₂(g) → x CO₂(g) + (y/2) H₂O(g), semua koefisien gas langsung terbaca dari volume!"
+        }
+      ],
+      "visual": {
+        "tipe": "basicLawsSim",
+        "config": {
+          "mode": "gay-lussac-avogadro",
+          "defaultReaction": "c3h8"
+        },
+        "caption": "Pembakaran gas propana (komponen utama LPG): kerapatan titik molekul di dalam tiap wadah sama pada (P, T) konstan."
+      }
+    },
+    {
+      "id": "k6",
+      "judul": "Ringkasan Terpadu 5 Hukum Dasar, Miskonsepsi & Aplikasi Nyata",
+      "layout": "wide",
+      "paragraf": [
+        "Kelima hukum dasar kimia saling melengkapi membentuk fondasi perhitungan stoikiometri. Gunakan tabel ringkasan dan kartu miskonsepsi di bawah untuk memastikan kamu tidak tertukar antara hukum berbasis massa dan hukum berbasis volume gas."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Lengkap Lima Hukum Dasar Kimia",
+          "kolom": ["Hukum (Tahun)", "Besaran Utama", "Syarat Berlaku", "Inti Hukum"],
+          "baris": [
+            ["Lavoisier (1789)", "Massa total", "Sistem tertutup", "Σ m reaktan = Σ m produk + sisa"],
+            ["Proust (1799)", "Massa unsur", "Senyawa murni", "Rasio massa unsur penyusun selalu tetap"],
+            ["Dalton (1803)", "Massa unsur", "≥ 2 senyawa sejenis", "m(A) tetap → rasio m(B) bulat sederhana"],
+            ["Gay-Lussac (1808)", "Volume", "Khusus gas; P, T sama", "Rasio volume = rasio koefisien reaksi"],
+            ["Avogadro (1811)", "Volume & molekul", "Khusus gas; P, T sama", "Volume sama = jumlah molekul sama"]
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "4 Miskonsepsi Umum yang Sering Terjadi",
+          "item": [
+            {
+              "salah": "Abu kayu lebih ringan dari kayu aslinya berarti massa musnah saat dibakar.",
+              "benar": "Massa total kekal; gas CO₂ dan uap H₂O hanya lolos ke udara karena sistem terbuka.",
+              "alasan": "Hukum Lavoisier berlaku ketat bila seluruh produk gas ikut ditimbang."
+            },
+            {
+              "salah": "Jika 2 L H₂ dan 1 L O₂ bereaksi, volume total produk gas pasti 3 L (2 + 1).",
+              "benar": "Volume uap H₂O yang terbentuk adalah 2 L, bukan 3 L.",
+              "alasan": "Volume gas TIDAK kekal seperti massa; volume mengikuti koefisien (2 : 1 : 2)."
+            },
+            {
+              "salah": "Menambah lebih banyak pereaksi H₂ selalu menghasilkan lebih banyak air.",
+              "benar": "Jika oksigen sudah habis, tambahan H₂ hanya menjadi pereaksi sisa.",
+              "alasan": "Hukum Proust mengunci rasio bereaksi H : O tepat 1 : 8."
+            },
+            {
+              "salah": "Hukum Gay-Lussac dapat langsung dipakai menghitung volume padatan Fe dan air cair.",
+              "benar": "Hukum perbandingan volume hanya sah untuk spesi berfasa gas (g).",
+              "alasan": "Jarak antarmolekul cairan dan padatan jauh lebih rapat serta tidak sebanding dengan jumlah molekul."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Hukum Dasar Kimia di Indonesia",
+          "item": [
+            {
+              "tag": "Rumah Tangga",
+              "konteks": "Kompor LPG & Ventilasi Dapur",
+              "penjelasan": "Pembakaran 1 L gas propana (C₃H₈) membutuhkan 5 L O₂ (≈ 25 L udara). Tanpa ventilasi cukup, pembakaran tak sempurna menghasilkan gas CO beracun."
+            },
+            {
+              "tag": "Infrastruktur",
+              "konteks": "Pencegahan Karat Jembatan & Kapal",
+              "penjelasan": "Pengikatan O₂ udara pada baja menaikkan massa karat (Lavoisier sistem terbuka), sehingga jembatan dicat atau diberi proteksi katodik."
+            },
+            {
+              "tag": "Pertambangan",
+              "konteks": "Uji Kadar Bijih Besi & Tembaga",
+              "penjelasan": "Industri tambang memakai rasio Proust untuk menghitung massa logam murni maksimum yang dapat diekstrak dari bijih Fe₂O₃ atau CuO."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "c1",
+      "kategori": "perhitungan",
+      "judul": "Hukum Proust & Lavoisier pada Pembentukan Besi(II) Sulfida (FeS)",
+      "soal": "Perbandingan massa besi (Fe) dan belerang (S) dalam senyawa FeS adalah 7 : 4. Jika 21 gram serbuk besi dipanaskan bersama 16 gram serbuk belerang di dalam wadah tertutup, hitunglah massa FeS yang terbentuk dan massa zat yang tersisa!",
+      "diketahui": [
+        "Rasio Proust Fe : S = 7 : 4",
+        "m Fe awal = 21 g; m S awal = 16 g (wadah tertutup)"
+      ],
+      "strategi": "Cari faktor pengali k terkecil dari massa awal dibagi angka rasio Proust, lalu buktikan jumlah massa akhir sama dengan massa awal.",
+      "langkahPenyelesaian": [
+        "Uji kelipatan: Fe → 21 / 7 = 3 (terkecil, habis); S → 16 / 4 = 4 (berlebih, sisa).",
+        "Massa bereaksi: Fe = 3 × 7 = 21 g; S = 3 × 4 = 12 g.",
+        "Massa FeS terbentuk = 21 + 12 = 33 gram.",
+        "Massa S tersisa = 16 − 12 = 4 gram. (Cek Lavoisier: 33 + 4 = 37 g = 21 + 16 g awal)."
+      ],
+      "jawabanAkhir": "FeS terbentuk = 33 gram; sisa belerang (S) = 4 gram"
+    },
+    {
+      "id": "c2",
+      "kategori": "perhitungan",
+      "judul": "Pembuktian Hukum Dalton dari Data Persentase Massa",
+      "soal": "Nitrogen dan oksigen membentuk dua oksida: Senyawa I (N₂O) mengandung 63,6% N dan 36,4% O, sedangkan Senyawa II (NO) mengandung 46,7% N dan 53,3% O. Buktikan bahwa keduanya mematuhi Hukum Dalton!",
+      "diketahui": [
+        "Senyawa I: 63,6 g N dan 36,4 g O (per 100 g)",
+        "Senyawa II: 46,7 g N dan 53,3 g O (per 100 g)"
+      ],
+      "strategi": "Samakan massa nitrogen (N) pada kedua senyawa menjadi 1 g, lalu bandingkan massa oksigen (O) Senyawa I terhadap Senyawa II.",
+      "langkahPenyelesaian": [
+        "Senyawa I (N = 1 g): m O₁ = 36,4 / 63,6 = 0,572 g.",
+        "Senyawa II (N = 1 g): m O₂ = 53,3 / 46,7 = 1,141 g.",
+        "Rasio O₁ : O₂ = 0,572 : 1,141 ≈ 1 : 2 (bilangan bulat sederhana)."
+      ],
+      "jawabanAkhir": "Terbukti mematuhi Hukum Dalton dengan rasio massa oksigen O₁ : O₂ = 1 : 2"
+    },
+    {
+      "id": "c3",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Rumus Molekul Hidrokarbon (Gay-Lussac & Avogadro)",
+      "soal": "Sebanyak 10 mL gas hidrokarbon (CₓHᵧ) dibakar sempurna dengan 50 mL gas O₂ menghasilkan 30 mL gas CO₂ dan 40 mL uap H₂O pada (P, T) yang sama. Tentukan rumus molekul gas tersebut!",
+      "diketahui": [
+        "V CₓHᵧ = 10 mL; V O₂ = 50 mL; V CO₂ = 30 mL; V H₂O(g) = 40 mL"
+      ],
+      "strategi": "Ubah perbandingan volume gas menjadi perbandingan koefisien reaksi setara, lalu setarakan jumlah atom C dan H.",
+      "langkahPenyelesaian": [
+        "Rasio volume = 10 : 50 : 30 : 40 = 1 : 5 : 3 : 4.",
+        "Persamaan: 1 CₓHᵧ(g) + 5 O₂(g) → 3 CO₂(g) + 4 H₂O(g).",
+        "Atom C: x = 3. Atom H: y = 4 × 2 = 8 (cek O: kiri = 10, kanan = 6 + 4 = 10, setara!)."
+      ],
+      "jawabanAkhir": "Rumus molekul hidrokarbon adalah C₃H₈ (propana)"
+    },
+    {
+      "id": "c4",
+      "kategori": "teori",
+      "judul": "Analisis Sistem Terbuka: Kertas Terbakar vs Paku Berkarat",
+      "soal": "Mengapa selembar kertas yang dibakar menyisakan abu lebih ringan daripada kertas semula, sementara paku besi yang dibiarkan lembap bertambah berat saat berkarat?",
+      "diketahui": [
+        "Kedua reaksi berlangsung di udara terbuka (bukan wadah tertutup)"
+      ],
+      "strategi": "Identifikasi spesi gas yang keluar atau masuk ke sistem pada masing-masing reaksi.",
+      "langkahPenyelesaian": [
+        "Pembakaran kertas menghasilkan gas CO₂ dan uap H₂O yang menguap keluar ke atmosfer sehingga tidak ikut tertimbang bersama abu.",
+        "Perkaratan besi mengikat gas O₂ dan uap air dari atmosfer menjadi padatan karat Fe₂O₃·xH₂O sehingga massa padatan bertambah."
+      ],
+      "jawabanAkhir": "Keduanya tetap mematuhi Lavoisier; perubahan angka timbangan terjadi karena keluar/masuknya gas pada sistem terbuka."
+    },
+    {
+      "id": "c5",
+      "kategori": "penerapan",
+      "judul": "Kebutuhan Volume Udara untuk Pembakaran LPG di Dapur",
+      "soal": "Pembakaran sempurna gas propana (LPG) mengikuti reaksi: C₃H₈(g) + 5 O₂(g) → 3 CO₂(g) + 4 H₂O(g). Jika udara mengandung 20% volume gas O₂, berapa liter udara yang dibutuhkan untuk membakar sempurna 2 L gas propana pada (P, T) sama?",
+      "diketahui": [
+        "V C₃H₈ = 2 L; rasio koefisien C₃H₈ : O₂ = 1 : 5",
+        "Kadar O₂ di udara = 20% volume"
+      ],
+      "strategi": "Cari volume O₂ menggunakan Hukum Gay-Lussac, lalu konversi ke volume udara total.",
+      "langkahPenyelesaian": [
+        "V O₂ = (5 / 1) × 2 L = 10 L gas O₂.",
+        "Karena O₂ = 20% volume udara → V udara = (100 / 20) × 10 L = 50 L."
+      ],
+      "jawabanAkhir": "Dibutuhkan 10 L O₂ murni atau 50 L udara"
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hukum Proust & Lavoisier",
+      "tipe": "hitungan",
+      "soal": "Perbandingan massa tembaga (Cu) dan oksigen (O) dalam senyawa CuO adalah 4 : 1. Jika 20 gram Cu direaksikan dengan 8 gram O₂ dalam wadah tertutup, tentukan massa CuO yang terbentuk serta massa zat yang tersisa!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Hukum Kelipatan Berganda Dalton",
+      "tipe": "hitungan",
+      "soal": "Unsur belerang (S) dan oksigen (O) membentuk dua senyawa. Senyawa I mengandung 32 g S dan 32 g O, sedangkan Senyawa II mengandung 16 g S dan 24 g O. Tentukan perbandingan massa oksigen Senyawa I : Senyawa II ketika massa belerang disamakan!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Hukum Gay-Lussac (Volume Gas)",
+      "tipe": "hitungan",
+      "soal": "Pada reaksi sintesis amonia: N₂(g) + 3 H₂(g) → 2 NH₃(g), sebanyak 15 L gas N₂ direaksikan dengan 30 L gas H₂ pada (P, T) yang sama. Hitunglah volume gas NH₃ yang terbentuk dan volume gas yang tersisa!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Analisis Sistem Tertutup vs Terbuka",
+      "tipe": "konsep",
+      "soal": "Saat tablet efervesen dilarutkan dalam gelas terbuka di atas timbangan digital, angka timbangan turun perlahan. Namun ketika dilakukan di dalam botol tertutup rapat, angka timbangan tetap. Jelaskan peristiwa ini berdasarkan Hukum Lavoisier!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Syarat Berlaku Gay-Lussac",
+      "tipe": "konsep",
+      "soal": "Mengapa reaksi 2 L gas H₂ dan 1 L gas O₂ pada suhu ruang (25 °C) TIDAK menghasilkan 2 L air cair H₂O(l)? Kaitkan jawabanmu dengan syarat fasa berlakunya Hukum Gay-Lussac!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Dalam wadah tertutup rapat, 12 gram karbon tepat habis bereaksi dengan 32 gram oksigen menghasilkan gas CO₂. Massa gas CO₂ yang terbentuk adalah...",
+      "options": ["20 gram", "32 gram", "44 gram", "56 gram"],
+      "answer": 2
+    },
+    {
+      "q": "Pernyataan yang paling tepat mengenai bunyi Hukum Perbandingan Tetap (Proust) adalah...",
+      "options": [
+        "Massa total zat sebelum dan sesudah reaksi di ruang terbuka selalu sama",
+        "Perbandingan massa unsur-unsur penyusun dalam suatu senyawa murni selalu tetap",
+        "Volume gas yang bereaksi selalu sama dengan jumlah volume gas hasil reaksi",
+        "Dua unsur berbeda selalu bergabung dengan perbandingan massa 1 : 1"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Perbandingan massa hidrogen (H) dan oksigen (O) dalam air (H₂O) adalah 1 : 8. Jika 3 gram gas H₂ direaksikan dengan 16 gram gas O₂, massa air yang terbentuk adalah...",
+      "options": ["16 gram", "18 gram", "19 gram", "27 gram"],
+      "answer": 1
+    },
+    {
+      "q": "Masih pada soal sebelumnya (3 g H₂ + 16 g O₂ dengan rasio H : O = 1 : 8), zat pereaksi yang tersisa dan massanya adalah...",
+      "options": ["1 gram H₂", "1 gram O₂", "2 gram H₂", "Habis tak bersisa"],
+      "answer": 0
+    },
+    {
+      "q": "Unsur karbon dan oksigen membentuk CO (12 g C : 16 g O) dan CO₂ (12 g C : 32 g O). Hukum dasar kimia yang dijelaskan oleh pasangan senyawa tersebut adalah...",
+      "options": [
+        "Hukum Kekekalan Massa (Lavoisier)",
+        "Hukum Perbandingan Tetap (Proust)",
+        "Hukum Kelipatan Perbandingan Berganda (Dalton)",
+        "Hipotesis Avogadro"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nitrogen dan oksigen membentuk dua senyawa: Senyawa I (14 g N, 16 g O) dan Senyawa II (28 g N, 80 g O). Perbandingan massa oksigen pada Senyawa I : Senyawa II untuk massa N yang sama adalah...",
+      "options": ["1 : 5", "2 : 5", "1 : 2", "1 : 3"],
+      "answer": 1
+    },
+    {
+      "q": "Pada suhu dan tekanan yang sama, 6 Liter gas N₂ bereaksi sempurna dengan gas H₂ menurut reaksi N₂(g) + 3 H₂(g) → 2 NH₃(g). Volume gas H₂ yang diperlukan adalah...",
+      "options": ["6 Liter", "12 Liter", "18 Liter", "24 Liter"],
+      "answer": 2
+    },
+    {
+      "q": "Pada suhu dan tekanan yang sama, 5 Liter gas NO mengandung n molekul. Jumlah molekul yang terkandung dalam 15 Liter gas O₂ pada suhu dan tekanan yang sama adalah...",
+      "options": ["n molekul", "2n molekul", "3n molekul", "5n molekul"],
+      "answer": 2
+    },
+    {
+      "q": "Pada (P, T) sama, pembakaran sempurna 2 Liter gas metana (CH₄) mengikuti CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g). Volume total gas hasil reaksi (CO₂ + uap H₂O) adalah...",
+      "options": ["2 Liter", "3 Liter", "4 Liter", "6 Liter"],
+      "answer": 3
+    },
+    {
+      "q": "Ketika 10 gram pita magnesium dibakar di cawan terbuka hingga berubah menjadi oksida MgO, massa padatan hasil pembakaran menjadi 16,6 gram. Fakta ini terjadi karena...",
+      "options": [
+        "Hukum Lavoisier gagal pada logam aktif seperti magnesium",
+        "Atom magnesium bertambah banyak saat dipanaskan",
+        "Gas oksigen (6,6 g) dari udara ikut berikatan membentuk MgO padat",
+        "Panas api memiliki massa sebesar 6,6 gram"
+      ],
+      "answer": 2
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "ref-1",
+      "pertanyaan": "Hukum dasar kimia mana (Lavoisier, Proust, Dalton, Gay-Lussac, atau Avogadro) yang awalnya paling sering membuatmu keliru, dan bagaimana cara kamu membedakannya sekarang?"
+    },
+    {
+      "id": "ref-2",
+      "pertanyaan": "Apa hikmah yang kamu rasakan dari keteraturan neraca massa (Al-Mizan) ketika mengamati reaksi pembakaran atau perkaratan di sekitar kita?"
+    }
+  ]
+}

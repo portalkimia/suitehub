@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "id": "konsep-mol-stoikiometri-10",
+  "meta": {
+    "judul": "Konsep Mol, Massa Molar, & Jembatan Perhitungan Stoikiometri",
+    "subjudul": "Menghubungkan dunia makroskopis (gram, liter, molaritas) dengan dunia partikel (atom, molekul, ion) secara menyeluruh untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 4: Hukum Dasar Kimia & Stoikiometri",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Massa atom relatif (Ar) dan massa molekul relatif (Mr)",
+      "Penyetaraan persamaan reaksi kimia sederhana",
+      "Operasi notasi ilmiah (pangkat sepuluh)"
+    ],
+    "kataKunci": [
+      "mol",
+      "tetapan Avogadro",
+      "massa molar",
+      "volume molar STP/RTP",
+      "gas ideal",
+      "molaritas",
+      "pereaksi pembatas",
+      "persen hasil",
+      "rumus empiris"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan makna satuan mol dan tetapan Avogadro (6,02 × 10²³ partikel/mol) sebagai jembatan makroskopis ke mikroskopis.",
+      "Mengonversi massa (g), jumlah partikel, volume gas (STP, RTP, dan PV = nRT), serta molaritas larutan melalui satuan mol secara tepat.",
+      "Menentukan pereaksi pembatas, pereaksi sisa, persen hasil, dan persen kemurnian dari persamaan reaksi setara.",
+      "Menentukan rumus empiris (RE) dan rumus molekul (RM) suatu senyawa berdasarkan persentase massa unsur penyusunnya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "لَقَدْ أَحْصَاهُمْ وَعَدَّهُمْ عَدًّا",
+    "arti": "Sungguh, Dia (Allah) telah menentukan jumlah mereka dan menghitung mereka dengan hitungan yang teliti.",
+    "sumber": "QS. Maryam (19): 94",
+    "tadabbur": "Satu tetes air mengandung lebih dari satu sextiliun molekul H₂O, namun seluruh atom di alam semesta berjalan mengikuti hukum konservasi massa dan perbandingan tetap yang terukur presisi. Ketelitian kita saat menyetarakan reaksi dan memeriksa satuan mencerminkan sikap amanah ilmiah."
+  },
+  "petaKonsep": {
+    "judul": "Jembatan Besar Konsep Mol & Stoikiometri",
+    "deskripsi": "Klik setiap simpul untuk melihat ringkasan hubungan konsep, lalu tekan Pelajari untuk melompat ke sub-materinya.",
+    "nodes": [
+      {
+        "id": "pm-avogadro",
+        "label": "Mol & Avogadro",
+        "ringkasan": "1 mol = 6,02 × 10²³ entitas dasar (atom, molekul, atau ion). Hubungan X = n × Nₐ.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "pm-massa",
+        "label": "Massa Molar (Mm)",
+        "ringkasan": "Menghubungkan gram di neraca ke mol menggunakan Ar/Mr: n = m / Mm.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "pm-gas",
+        "label": "Volume Gas (STP/RTP/Ideal)",
+        "ringkasan": "STP 22,4 L/mol (0 °C, 1 atm), RTP 24,4 L/mol (25 °C, 1 atm), dan gas ideal PV = nRT.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "pm-molaritas",
+        "label": "Molaritas & Pengenceran",
+        "ringkasan": "Kemolaran larutan M = n / V(L) dan hukum pengenceran M₁·V₁ = M₂·V₂.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "pm-limiter",
+        "label": "Pereaksi Pembatas",
+        "ringkasan": "Zat dengan rasio (n awal / koefisien) terkecil habis lebih dahulu dan menentukan jumlah produk.",
+        "targetStepIndex": 4
+      },
+      {
+        "id": "pm-empiris",
+        "label": "Rumus Empiris & Molekul",
+        "ringkasan": "Rasio mol unsur paling sederhana menghasilkan RE; kelipatan k = Mr / Mr(RE) menghasilkan RM.",
+        "targetStepIndex": 5
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Mol ↔ Jumlah Partikel",
+      "rumus": "n = X / Nₐ   |   X = n × Nₐ",
+      "keterangan": "Nₐ = 6,02 × 10²³ partikel/mol (atom, molekul, atau ion)."
+    },
+    {
+      "label": "Mol ↔ Massa Zat",
+      "rumus": "n = m / Mm   |   m = n × Mm",
+      "keterangan": "m dalam gram; Mm = Ar (unsur) atau Mr (senyawa) dalam g/mol."
+    },
+    {
+      "label": "Mol ↔ Volume Gas (STP / RTP)",
+      "rumus": "STP: V = n × 22,4 L   |   RTP: V = n × 24,4 L",
+      "keterangan": "Hanya berlaku untuk fasa gas (g). STP: 0 °C, 1 atm; RTP: 25 °C, 1 atm."
+    },
+    {
+      "label": "Persamaan Gas Ideal",
+      "rumus": "P × V = n × R × T",
+      "keterangan": "P (atm), V (L), R = 0,082 L·atm/(mol·K), T = °C + 273 (K)."
+    },
+    {
+      "label": "Perbandingan Dua Gas (P, T Sama)",
+      "rumus": "V₁ / n₁ = V₂ / n₂",
+      "keterangan": "Hukum Avogadro untuk dua gas pada suhu dan tekanan sama."
+    },
+    {
+      "label": "Molaritas & Pengenceran",
+      "rumus": "M = n / V(L)   |   M₁ × V₁ = M₂ × V₂",
+      "keterangan": "V larutan dalam Liter (1 L = 1.000 mL)."
+    },
+    {
+      "label": "Rasio Koefisien & Pereaksi Pembatas",
+      "rumus": "n(dicari) = (koef dicari / koef diketahui) × n(diketahui)",
+      "keterangan": "Pembatas ditentukan oleh nilai (n awal / koefisien) terkecil."
+    },
+    {
+      "label": "Persen Hasil & Rumus Molekul",
+      "rumus": "% Hasil = (m aktual / m teoretis) × 100%   |   k = Mr / Mr(RE)",
+      "keterangan": "Rumus Molekul = (Rumus Empiris)ₖ."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Nₐ (L)", "nilai": "6,02 × 10²³ mol⁻¹", "catatan": "Tetapan Avogadro" },
+    { "simbol": "Vₘ (STP)", "nilai": "22,4 L/mol", "catatan": "0 °C (273 K), 1 atm" },
+    { "simbol": "Vₘ (IUPAC)", "nilai": "22,7 L/mol", "catatan": "0 °C (273,15 K), 1 bar" },
+    { "simbol": "Vₘ (RTP)", "nilai": "24,4 L/mol", "catatan": "25 °C (298 K), 1 atm" },
+    { "simbol": "R", "nilai": "0,082 L·atm/(mol·K)", "catatan": "Tetapan gas ideal" },
+    { "simbol": "Ar Umum", "nilai": "H=1, C=12, N=14, O=16", "catatan": "Na=23, Mg=24, Al=27, S=32, Cl=35,5, Ca=40, Fe=56" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Satu sendok makan gula pasir (≈ 10 g sukrosa, Mr = 342 g/mol) memuat sekitar 1,76 × 10²² molekul. Bagaimana kimiawan menghitung partikel sebanyak itu secara eksak hanya dengan neraca analitik?",
+    "narasi": [
+      "Di dapur maupun toko alat tulis, kita membeli telur per lusin (12 butir) dan kertas per rim (500 lembar) agar tidak menghitung satu per satu. Karena atom dan molekul teramat kecil, kimiawan memakai paket pengelompokan yang jauh lebih besar: 1 mol = 6,022 × 10²³ partikel.",
+      "Dua wadah yang sama-sama berisi 1 mol zat berbeda memuat jumlah partikel yang identik, tetapi massanya berbeda karena massa tiap jenis partikel berbeda. Prinsip ini pula yang menentukan dosis kapur pertanian CaCO₃ pada lahan gambut hingga jumlah gas N₂ pengembang kantung udara (airbag) mobil."
+    ],
+    "gambar": {
+      "src": "./assets/img/konsep-mol-stoikiometri-10/fenomena.webp",
+      "alt": "Ilustrasi neraca analitik menimbang serbuk putih dengan dua kubah mikroskopis berisi jumlah partikel berbeda jenis yang sama banyak serta dua mangkuk serbuk berbeda massa.",
+      "caption": "Analogi makroskopis-ke-mikroskopis: neraca mengukur massa (gram), sedangkan mol menghitung jumlah partikel (6,022 × 10²³ per mol).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-pan",
+          "x": 34,
+          "y": 51,
+          "label": "Sampel pada Piringan Neraca",
+          "penjelasan": "Neraca tidak menghitung atom secara langsung, melainkan menimbang massa makroskopis (gram). Massa tersebut dikonversi ke mol lewat n = m / Mm."
+        },
+        {
+          "id": "hs-display",
+          "x": 36,
+          "y": 74,
+          "label": "Pembacaan Massa Digital",
+          "penjelasan": "Satu mol H₂O bermassa 18 g, sedangkan satu mol CO₂ bermassa 44 g. Karena massa tiap molekul berbeda, massa 1 mol zat pun berbeda."
+        },
+        {
+          "id": "hs-dome-1",
+          "x": 61,
+          "y": 31,
+          "label": "Kubah Partikel Zat A (Jumlah Sama)",
+          "penjelasan": "Setiap 1 mol zat apa pun—atom, molekul, maupun ion—selalu mengandung tepat Nₐ = 6,022 × 10²³ entitas partikel dasar."
+        },
+        {
+          "id": "hs-dome-2",
+          "x": 79,
+          "y": 42,
+          "label": "Kubah Partikel Zat B (Massa Berbeda)",
+          "penjelasan": "Dua mangkuk zat berbeda dengan jumlah mol sama memiliki cacah partikel sama, seperti satu lusin bola pingpong dan satu lusin bola besi."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mol sebagai Satuan Jumlah Zat & Tetapan Avogadro",
+      "layout": "split",
+      "paragraf": [
+        "Satu mol adalah satuan SI untuk jumlah zat yang memuat tepat 6,022 × 10²³ entitas dasar (atom, molekul, atau ion). Dalam perhitungan sekolah, tetapan Avogadro (Nₐ atau L) lazim dibulatkan menjadi 6,02 × 10²³ partikel/mol.",
+        "Analoginya seperti 'lusin' (12 buah): 1 lusin paku dan 1 lusin bata sama-sama berjumlah 12, tetapi massanya jauh berbeda. Demikian pula 1 mol atom Fe dan 1 mol molekul H₂O sama-sama berisi 6,02 × 10²³ partikel."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Konversi Mol ↔ Jumlah Partikel",
+          "rumus": "X = n × Nₐ      dan      n = X / Nₐ",
+          "kapanDipakai": "Menghitung cacah atom/molekul/ion",
+          "keterangan": [
+            { "simbol": "X", "arti": "jumlah partikel zat", "satuan": "atom / molekul / ion" },
+            { "simbol": "n", "arti": "jumlah mol zat", "satuan": "mol" },
+            { "simbol": "Nₐ", "arti": "tetapan Avogadro (6,02 × 10²³)", "satuan": "partikel/mol" }
+          ],
+          "catatan": "Berhati-hatilah membedakan 'jumlah molekul' dengan 'jumlah atom'. Satu molekul O₂ memiliki 2 atom O; satu molekul H₂O memiliki 3 atom total (2 H + 1 O)."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Menghitung Atom Penyusun dalam 1 Mol Molekul",
+          "langkah": [
+            "Tentukan jumlah molekul terlebih dahulu: 1 mol CO₂ = 6,02 × 10²³ molekul CO₂.",
+            "Kalikan dengan indeks atom: 1 molekul CO₂ memuat 1 atom C dan 2 atom O.",
+            "Jumlah atom C = 1 × 6,02 × 10²³ = 6,02 × 10²³ atom C; jumlah atom O = 2 × 6,02 × 10²³ = 1,204 × 10²⁴ atom O."
+          ],
+          "kesimpulan": "Total atom dalam 1 mol CO₂ = 3 mol atom = 1,806 × 10²⁴ atom"
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika kamu memiliki 0,5 mol molekul CH₄, berapa mol atom hidrogen (H) di dalamnya?",
+          "petunjuk": "Setiap 1 molekul CH₄ tersusun atas 4 atom H. Kalikan 0,5 mol dengan 4."
+        }
+      ],
+      "visual": {
+        "tipe": "phenomenonFigure",
+        "config": {
+          "src": "./assets/img/konsep-mol-stoikiometri-10/fenomena.webp",
+          "alt": "Neraca analitik dan dua kubah partikel dengan jumlah sama tetapi jenis berbeda",
+          "credit": "Ilustrasi editorial PortalKimia",
+          "hotspots": [
+            {
+              "id": "h-mol-1",
+              "x": 61,
+              "y": 31,
+              "label": "Partikel Zat A",
+              "penjelasan": "Banyaknya partikel = n × 6,02 × 10²³."
+            },
+            {
+              "id": "h-mol-2",
+              "x": 79,
+              "y": 42,
+              "label": "Partikel Zat B",
+              "penjelasan": "Jenis berbeda, namun 1 mol tetap berisi 6,02 × 10²³ partikel."
+            }
+          ]
+        },
+        "caption": "Klik titik bernomor untuk membandingkan cacah partikel pada 1 mol dua zat berbeda."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Massa Molar (Mm), Ar, dan Mr",
+      "layout": "split",
+      "paragraf": [
+        "Massa molar (Mm) adalah massa 1 mol suatu zat dalam satuan gram/mol. Secara numerik, nilai Mm sama dengan massa atom relatif (Ar) untuk unsur monoatomik atau massa molekul relatif (Mr) untuk molekul/senyawa.",
+        "Mengapa massa 1 mol CO₂ (44 g) lebih berat dari 1 mol H₂O (18 g)? Karena setiap molekul CO₂ terdiri atas atom C dan dua atom O yang massanya lebih besar dibanding atom-atom pada H₂O."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Konversi Mol ↔ Massa (Neraca)",
+          "rumus": "n = m / Mm      dan      m = n × Mm",
+          "kapanDipakai": "Jika massa zat (gram) diketahui atau dicari",
+          "keterangan": [
+            { "simbol": "n", "arti": "jumlah mol zat", "satuan": "mol" },
+            { "simbol": "m", "arti": "massa zat yang ditimbang", "satuan": "gram (g)" },
+            { "simbol": "Mm", "arti": "massa molar (numerik = Ar atau Mr)", "satuan": "g/mol" }
+          ],
+          "catatan": "Jika massa diberikan dalam kilogram (kg) atau miligram (mg), ubah dahulu ke gram! (1 kg = 1.000 g; 1 g = 1.000 mg)."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Acuan Massa Molar (Mm) Zat Umum",
+          "kolom": ["Zat", "Perhitungan Mr / Ar", "Mm (g/mol)", "Arti Fisik"],
+          "baris": [
+            ["Air (H₂O)", "(2 × 1) + 16", "18 g/mol", "1 mol air bermassa 18 g"],
+            ["Karbon Dioksida (CO₂)", "12 + (2 × 16)", "44 g/mol", "1 mol CO₂ bermassa 44 g"],
+            ["NaOH", "23 + 16 + 1", "40 g/mol", "1 mol NaOH bermassa 40 g"],
+            ["Kalsium Karbonat (CaCO₃)", "40 + 12 + (3 × 16)", "100 g/mol", "1 mol kapur bermassa 100 g"],
+            ["Glukosa (C₆H₁₂O₆)", "(6×12)+(12×1)+(6×16)", "180 g/mol", "1 mol glukosa bermassa 180 g"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "molBridgeSim",
+        "config": {
+          "mode": "bridge",
+          "defaultSubstance": "co2",
+          "defaultMass": 22
+        },
+        "caption": "Pilih zat lalu geser massa (gram) untuk melihat perubahan n (mol), jumlah molekul, dan volume STP secara serentak."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Volume Molar Gas: STP, RTP, IUPAC Modern & Gas Ideal",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk fasa gas, volume sangat bergantung pada suhu (T) dan tekanan (P). Oleh karena itu, faktor konversi volume molar (Vₘ) tidak sama di semua kondisi—jangan pernah menyamakan suhu ruang 25 °C dengan suhu standar 0 °C."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Empat Kondisi Perhitungan Volume Gas",
+          "kolom": ["Kondisi", "Suhu (T) & Tekanan (P)", "Volume Molar (Vₘ)", "Rumus Utama"],
+          "baris": [
+            ["STP (Klasik / UTBK)", "0 °C (273 K), 1 atm", "22,4 L/mol", "V = n × 22,4"],
+            ["IUPAC Modern", "0 °C (273,15 K), 1 bar", "22,7 L/mol", "V = n × 22,7"],
+            ["RTP (Suhu Kamar)", "25 °C (298 K), 1 atm", "24,4 L/mol", "V = n × 24,4"],
+            ["Suhu & Tekanan Bebas", "T & P sembarang", "Tergantung T & P", "P × V = n × R × T"]
+          ],
+          "catatan": "Aturan penting: seluruh faktor volume molar di atas HANYA berlaku untuk zat berfasa gas (g), bukan cairan (l) atau padatan (s)!"
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 3 · Persamaan Gas Ideal & Hukum Avogadro",
+          "rumus": "P × V = n × R × T      |      V₁ / n₁ = V₂ / n₂  (P, T sama)",
+          "kapanDipakai": "Gas pada kondisi non-STP/RTP atau membandingkan dua gas",
+          "keterangan": [
+            { "simbol": "P", "arti": "tekanan gas", "satuan": "atm" },
+            { "simbol": "V", "arti": "volume gas", "satuan": "Liter (L)" },
+            { "simbol": "n", "arti": "jumlah mol gas", "satuan": "mol" },
+            { "simbol": "R", "arti": "tetapan gas ideal (0,082)", "satuan": "L·atm/(mol·K)" },
+            { "simbol": "T", "arti": "suhu mutlak (°C + 273)", "satuan": "Kelvin (K)" }
+          ],
+          "catatan": "Suhu WAJIB dikonversi ke Kelvin! Memasukkan angka dalam °C (misalnya 0 °C) akan menghasilkan V = 0 L yang keliru secara fisika."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Trik Cepat Perbandingan Dua Gas (P, T Sama)",
+          "isi": "Jika soal menyebutkan 'pada suhu dan tekanan yang sama (P, T)' lalu memberi volume gas pembanding (misal N₂), kamu tidak perlu mengetahui nilai P, T, maupun R. Cukup gunakan V₁ / n₁ = V₂ / n₂!"
+        }
+      ],
+      "visual": {
+        "tipe": "stoichWorksheetWidget",
+        "config": {
+          "defaultTab": "gas"
+        },
+        "caption": "Gunakan tombol preset STP/RTP atau geser suhu dan tekanan untuk melihat perubahan volume 1 mol gas secara visual."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Kemolaran Larutan (Molaritas) & Pengenceran",
+      "layout": "split",
+      "paragraf": [
+        "Dalam reaksi larutan di laboratorium, jumlah mol zat terlarut dinyatakan melalui kemolaran (M), yaitu banyaknya mol zat terlarut dalam tepat 1 liter larutan.",
+        "Saat mengencerkan larutan pekat dengan menambahkan akuades, jumlah mol zat terlarut sebelum dan sesudah pengenceran tidak berubah (n₁ = n₂). Prinsip inilah yang melahirkan rumus pengenceran."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 4 · Molaritas Larutan",
+          "rumus": "M = n / V(L)   =   (m / Mr) × (1000 / V(mL))",
+          "kapanDipakai": "Menghitung konsentrasi larutan atau massa zat terlarut",
+          "keterangan": [
+            { "simbol": "M", "arti": "molaritas / kemolaran", "satuan": "mol/L atau M" },
+            { "simbol": "n", "arti": "mol zat terlarut", "satuan": "mol" },
+            { "simbol": "V(L)", "arti": "volume total larutan", "satuan": "Liter (L)" },
+            { "simbol": "V(mL)", "arti": "volume total larutan", "satuan": "mililiter (mL)" }
+          ],
+          "catatan": "Volume larutan diukur hingga tanda batas labu ukur—bukan volume pelarut murni sebelum zat dilarutkan."
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 5 · Pengenceran Larutan",
+          "rumus": "M₁ × V₁ = M₂ × V₂",
+          "kapanDipakai": "Menambah air/pelarut ke larutan pekat",
+          "keterangan": [
+            { "simbol": "M₁, V₁", "arti": "konsentrasi dan volume awal (pekat)", "satuan": "M, mL atau L" },
+            { "simbol": "M₂, V₂", "arti": "konsentrasi dan volume akhir (encer)", "satuan": "M, mL atau L" }
+          ],
+          "catatan": "Volume air yang ditambahkan adalah V(air) = V₂ − V₁, bukan V₂!"
+        }
+      ],
+      "visual": {
+        "tipe": "molBridgeSim",
+        "config": {
+          "mode": "bridge",
+          "defaultSubstance": "c6h12o6",
+          "defaultMass": 90
+        },
+        "caption": "Contoh zat padat (Glukosa, Mr = 180): 90 g = 0,50 mol. Jika dilarutkan hingga 500 mL (0,5 L), molaritasnya adalah 0,50 / 0,50 = 1,0 M."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Stoikiometri Persamaan Reaksi, Pereaksi Pembatas & Persen Hasil",
+      "layout": "wide",
+      "paragraf": [
+        "Pada persamaan reaksi yang sudah setara, perbandingan koefisien reaksi menyatakan perbandingan mol zat-zat yang bereaksi dan terbentuk. Bila dua reaktan tersedia sekaligus, salah satunya biasanya habis lebih dulu (pereaksi pembatas) sehingga menghentikan reaksi."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 6 · Perbandingan Koefisien & Pereaksi Pembatas",
+          "rumus": "n(dicari) = (koef dicari / koef diketahui) × n(diketahui)",
+          "kapanDipakai": "Menghubungkan mol antar zat dalam persamaan reaksi setara",
+          "keterangan": [
+            { "simbol": "koef", "arti": "angka koefisien pada persamaan reaksi setara", "satuan": "bilangan bulat" },
+            { "simbol": "n/koef", "arti": "hasil bagi uji pereaksi pembatas (nilai terkecil = pembatas)", "satuan": "mol" }
+          ],
+          "catatan": "WAJIB setarakan persamaan reaksi terlebih dahulu! Menggunakan koefisien yang belum setara akan membuat seluruh perhitungan meleset."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "4 Langkah Pasti Menentukan Pereaksi Pembatas (Metode MRS)",
+          "langkah": [
+            "Setarakan persamaan reaksi kimia secara lengkap.",
+            "Ubah seluruh data awal pereaksi (gram, liter STP, atau M·V) menjadi satuan mol (n).",
+            "Hitung nilai (n awal / koefisien) untuk setiap pereaksi. Zat dengan hasil bagi paling kecil adalah pereaksi pembatas.",
+            "Hitung mol bereaksi dan mol terbentuk (B) dari pereaksi pembatas, lalu cari sisa (S = Mula-mula − Bereaksi)."
+          ],
+          "kesimpulan": "Produk maksimum selalu dihitung dari mol pereaksi pembatas—bukan dari pereaksi berlebih."
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 7 · Persen Hasil & Persen Kemurnian Cuplikan",
+          "rumus": "% Hasil = (m aktual / m teoretis) × 100%   |   % Kemurnian = (m murni / m cuplikan) × 100%",
+          "kapanDipakai": "Reaksi industri, batu kapur tidak murni, dan analisis rendemen",
+          "keterangan": [
+            { "simbol": "m aktual", "arti": "massa produk nyata dari percobaan", "satuan": "g" },
+            { "simbol": "m teoretis", "arti": "massa produk maksimum hasil hitungan stoikiometri", "satuan": "g" },
+            { "simbol": "m murni", "arti": "massa zat aktif yang benar-benar bereaksi", "satuan": "g" },
+            { "simbol": "m cuplikan", "arti": "massa total sampel kotor sebelum reaksi", "satuan": "g" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "molBridgeSim",
+        "config": {
+          "mode": "stoichiometry"
+        },
+        "caption": "Geser mol awal Al dan HCl pada reaksi 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂ untuk mengamati pereaksi pembatas, sisa berlebih, dan volume H₂ (STP)."
+      }
+    },
+    {
+      "id": "k6",
+      "judul": "Rumus Empiris, Rumus Molekul, Miskonsepsi & Aplikasi Nyata",
+      "layout": "visual-top",
+      "paragraf": [
+        "Rumus empiris (RE) adalah perbandingan bilangan bulat paling sederhana dari atom-atom penyusun suatu senyawa, sedangkan rumus molekul (RM) menunjukkan jumlah atom sebenarnya dalam satu molekul. Dua senyawa berbeda dapat memiliki RE sama (misalnya glukosa C₆H₁₂O₆ dan asam asetat C₂H₄O₂ sama-sama ber-RE CH₂O)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 8 · Menentukan Rumus Molekul dari Rumus Empiris",
+          "rumus": "k = Mr(senyawa) / Mr(RE)      →      RM = (RE)ₖ",
+          "kapanDipakai": "Mencari rumus sebenarnya dari data % massa dan Mr",
+          "keterangan": [
+            { "simbol": "RE", "arti": "rumus empiris (rasio mol terkecil)", "satuan": "rumus kimia" },
+            { "simbol": "Mr(RE)", "arti": "massa molekul relatif rumus empiris", "satuan": "g/mol" },
+            { "simbol": "k", "arti": "faktor pengali bilangan bulat positif", "satuan": "tanpa satuan" }
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Konsep Mol & Stoikiometri",
+          "item": [
+            {
+              "salah": "Volume molar 22,4 L/mol berlaku untuk semua zat pada suhu ruang 25 °C.",
+              "benar": "22,4 L/mol HANYA berlaku untuk GAS pada kondisi STP (0 °C, 1 atm); pada RTP (25 °C, 1 atm) nilainya 24,4 L/mol.",
+              "alasan": "Sesuai PV = nRT, naiknya suhu dari 273 K ke 298 K memuaikan volume gas ideal."
+            },
+            {
+              "salah": "Pereaksi pembatas selalu merupakan zat dengan massa (gram) atau mol awal paling sedikit.",
+              "benar": "Pereaksi pembatas ditentukan oleh nilai terkecil dari hasil bagi (n awal / koefisien).",
+              "alasan": "Zat berkoefisien besar (seperti 6 HCl) dapat habis jauh lebih cepat daripada zat berkoefisien 2 (Al)."
+            },
+            {
+              "salah": "Massa 1 molekul air (H₂O) adalah 18 gram.",
+              "benar": "Massa 1 molekul H₂O adalah 18 sma (≈ 2,99 × 10⁻²³ g); yang bermassa 18 g adalah 1 mol (6,02 × 10²³) molekul H₂O.",
+              "alasan": "satuan g/mol menyatakan massa kolektif sebanyak 1 mol partikel."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Stoikiometri di Sekitar Kita",
+          "item": [
+            {
+              "tag": "Keselamatan",
+              "konteks": "Kantung Udara (Airbag) Mobil",
+              "penjelasan": "Dekomposisi terukur padatan natrium azida (NaN₃) menghasilkan volume gas N₂ tertentu dalam milidetik agar kantung mengembang pas tanpa meledak."
+            },
+            {
+              "tag": "Pertanian",
+              "konteks": "Pengapuran Lahan Gambut",
+              "penjelasan": "Dosis kapur CaCO₃ (Mr = 100 g/mol) dihitung berdasarkan mol asam tanah agar pH tanah naik tepat ke kisaran subur tanpa pemborosan."
+            },
+            {
+              "tag": "Industri",
+              "konteks": "Produksi Pupuk Urea",
+              "penjelasan": "Perbandingan mol NH₃ dan CO₂ pada sintesis urea CO(NH₂)₂ diatur dengan pereaksi pembatas agar konversi tinggi dan limbah minimal."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "stoichWorksheetWidget",
+        "config": {
+          "defaultTab": "empirical"
+        },
+        "caption": "Pilih senyawa contoh untuk menelusuri konversi % massa → mol unsur → rasio bulat (RE) → kelipatan k (RM)."
+      }
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "c1",
+      "kategori": "perhitungan",
+      "judul": "Konversi Terpadu Massa → Mol → Molekul & Volume STP",
+      "soal": "Sebuah tabung berisi 11 gram gas karbon dioksida (CO₂). Jika diketahui Ar C = 12 dan O = 16, tentukan: (a) jumlah mol CO₂, (b) jumlah molekul CO₂, dan (c) volume gas pada keadaan standar (STP, 0 °C, 1 atm).",
+      "diketahui": [
+        "m CO₂ = 11 gram",
+        "Ar C = 12, Ar O = 16",
+        "Nₐ = 6,02 × 10²³ molekul/mol",
+        "Vₘ (STP) = 22,4 L/mol"
+      ],
+      "strategi": "Hitung Mr CO₂ terlebih dahulu untuk mengubah massa ke mol, lalu gunakan mol sebagai stasiun pusat menuju jumlah molekul dan volume STP.",
+      "langkahPenyelesaian": [
+        "Mr CO₂ = 12 + (2 × 16) = 44 g/mol.",
+        "(a) n = m / Mr = 11 g / 44 g/mol = 0,25 mol.",
+        "(b) X = n × 6,02 × 10²³ = 0,25 × 6,02 × 10²³ = 1,505 × 10²³ molekul CO₂.",
+        "(c) V(STP) = n × 22,4 L/mol = 0,25 × 22,4 = 5,6 L."
+      ],
+      "jawabanAkhir": "n = 0,25 mol; X = 1,505 × 10²³ molekul; V(STP) = 5,6 L"
+    },
+    {
+      "id": "c2",
+      "kategori": "perhitungan",
+      "judul": "Pereaksi Pembatas & Volume Gas H₂ pada Kondisi STP",
+      "soal": "Sebanyak 5,4 gram logam aluminium (Ar Al = 27) direaksikan dengan 0,40 mol HCl menurut reaksi: 2 Al(s) + 6 HCl(aq) → 2 AlCl₃(aq) + 3 H₂(g). Tentukan pereaksi pembatas dan volume gas H₂ yang terbentuk pada STP!",
+      "diketahui": [
+        "m Al = 5,4 g (Ar = 27) → n Al awal = 0,20 mol",
+        "n HCl awal = 0,40 mol",
+        "Koefisien Al = 2; HCl = 6; H₂ = 3"
+      ],
+      "strategi": "Bandingkan hasil bagi (n awal / koefisien) antara Al dan HCl untuk menentukan pereaksi pembatas sebelum menghitung mol H₂.",
+      "langkahPenyelesaian": [
+        "Uji pembatas: Al → 0,20 / 2 = 0,10; HCl → 0,40 / 6 = 0,067.",
+        "Nilai terkecil adalah HCl (0,067), sehingga HCl merupakan pereaksi pembatas.",
+        "n H₂ = (3 / 6) × 0,40 mol = 0,20 mol.",
+        "V H₂ (STP) = 0,20 mol × 22,4 L/mol = 4,48 L."
+      ],
+      "jawabanAkhir": "Pereaksi pembatas = HCl; V gas H₂ (STP) = 4,48 L"
+    },
+    {
+      "id": "c3",
+      "kategori": "teori",
+      "judul": "Analisis Konseptual: Mengapa 1 Mol H₂O Tidak Sama dengan 22,4 Liter?",
+      "soal": "Seorang siswa menghitung volume 18 gram air cair (H₂O, Mr = 18) pada suhu 0 °C dan tekanan 1 atm dengan rumus V = n × 22,4 L sehingga memperoleh hasil 22,4 Liter. Jelaskan letak kesalahan konsep siswa tersebut!",
+      "diketahui": [
+        "n H₂O = 18 / 18 = 1 mol",
+        "Massa jenis air cair ≈ 1 g/mL"
+      ],
+      "strategi": "Periksa syarat fasa berlakunya rumus volume molar gas ideal (STP).",
+      "langkahPenyelesaian": [
+        "Rumus V = n × 22,4 L/mol hanya berlaku untuk zat berfasa GAS ideal.",
+        "Pada 0 °C dan 1 atm, H₂O berfasa cair/padat, bukan gas. Jarak antarmolekul cairan jauh lebih rapat daripada gas.",
+        "Volume nyata 18 gram air cair hanyalah ≈ 18 mL (0,018 L), bukan 22,4 L!"
+      ],
+      "jawabanAkhir": "Rumus 22,4 L/mol hanya berlaku untuk fasa gas; volume nyata 18 g air cair adalah ≈ 18 mL."
+    },
+    {
+      "id": "c4",
+      "kategori": "perhitungan",
+      "judul": "Rumus Empiris & Rumus Molekul dari Persentase Massa",
+      "soal": "Suatu senyawa organik tersusun atas 40% massa C, 6,67% massa H, dan sisanya O. Jika Ar C = 12, H = 1, O = 16, dan Mr senyawa = 180 g/mol, tentukan rumus empiris dan rumus molekulnya!",
+      "diketahui": [
+        "Dalam 100 g senyawa: C = 40 g, H = 6,67 g, O = 53,33 g",
+        "Mr senyawa = 180 g/mol"
+      ],
+      "strategi": "Cari perbandingan mol paling sederhana untuk memperoleh RE, lalu kalikan dengan k = Mr / Mr(RE) untuk memperoleh RM.",
+      "langkahPenyelesaian": [
+        "nC : nH : nO = (40/12) : (6,67/1) : (53,33/16) = 3,33 : 6,67 : 3,33 = 1 : 2 : 1.",
+        "Rumus empiris (RE) = CH₂O → Mr(RE) = 12 + 2 + 16 = 30 g/mol.",
+        "Kelipatan k = 180 / 30 = 6 → RM = (CH₂O)₆ = C₆H₁₂O₆."
+      ],
+      "jawabanAkhir": "RE = CH₂O; RM = C₆H₁₂O₆ (glukosa)"
+    },
+    {
+      "id": "c5",
+      "kategori": "penerapan",
+      "judul": "Penerapan Stoikiometri pada Kantung Udara (Airbag) Mobil",
+      "soal": "Pada sistem airbag, padatan NaN₃ (Mr = 65 g/mol) terurai cepat menurut reaksi: 2 NaN₃(s) → 2 Na(s) + 3 N₂(g). Berapa gram NaN₃ yang diperlukan agar menghasilkan 67,2 L gas N₂ pada STP?",
+      "diketahui": [
+        "V N₂ (STP) = 67,2 L",
+        "Mr NaN₃ = 65 g/mol",
+        "Koefisien NaN₃ = 2; koefisien N₂ = 3"
+      ],
+      "strategi": "Ubah volume N₂ ke mol, gunakan perbandingan koefisien untuk mencari mol NaN₃, lalu konversi ke gram.",
+      "langkahPenyelesaian": [
+        "n N₂ = 67,2 / 22,4 = 3,0 mol.",
+        "n NaN₃ = (2 / 3) × 3,0 mol = 2,0 mol.",
+        "m NaN₃ = 2,0 mol × 65 g/mol = 130 gram."
+      ],
+      "jawabanAkhir": "Diperlukan 130 gram padatan NaN₃."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Molaritas & Massa",
+      "tipe": "hitungan",
+      "soal": "Berapa gram kristal natrium hidroksida (NaOH, Mr = 40 g/mol) yang harus ditimbang untuk membuat 500 mL larutan NaOH 0,2 M?"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Hukum Avogadro (Gas P, T Sama)",
+      "tipe": "hitungan",
+      "soal": "Pada suhu dan tekanan tertentu (P, T), 7 gram gas nitrogen (N₂, Mr = 28) menempati volume 5 Liter. Pada suhu dan tekanan yang sama, berapakah volume dari 16 gram gas oksigen (O₂, Mr = 32)?"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Pereaksi Pembatas & RTP",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 5,4 gram aluminium (Ar = 27) direaksikan dengan 0,25 mol H₂SO₄ menurut reaksi: 2 Al(s) + 3 H₂SO₄(aq) → Al₂(SO₄)₃(aq) + 3 H₂(g). Tentukan volume gas H₂ yang terbentuk pada kondisi RTP (25 °C, 1 atm; Vₘ = 24,4 L/mol)!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Analisis Miskonsepsi Volume Molar",
+      "tipe": "konsep",
+      "soal": "Mengapa tetapan volume molar 22,4 L/mol tidak boleh dipakai untuk menghitung volume 1 mol gas pada suhu kamar (25 °C, 1 atm) maupun untuk menghitung volume 1 mol air cair?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Konsep Pereaksi Pembatas",
+      "tipe": "konsep",
+      "soal": "Jelaskan dengan contoh alasan mengapa pereaksi yang memiliki massa (gram) awal paling sedikit BELUM TENTU menjadi pereaksi pembatas dalam suatu reaksi kimia!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Jumlah mol yang terdapat dalam 88 gram gas karbon dioksida (CO₂, Mr = 44 g/mol) adalah...",
+      "options": ["0,5 mol", "1,0 mol", "2,0 mol", "4,0 mol"],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 0,5 mol gas nitrogen (N₂) diukur pada keadaan standar STP (0 °C, 1 atm) menempati volume sebesar...",
+      "options": ["5,6 Liter", "11,2 Liter", "12,2 Liter", "22,4 Liter"],
+      "answer": 1
+    },
+    {
+      "q": "Jumlah molekul air (H₂O) yang terkandung di dalam 36 gram air (Mr = 18 g/mol) adalah...",
+      "options": [
+        "3,01 × 10²³ molekul",
+        "6,02 × 10²³ molekul",
+        "1,204 × 10²⁴ molekul",
+        "1,806 × 10²⁴ molekul"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Massa dari 3,01 × 10²² atom besi (Ar Fe = 56 g/mol; Nₐ = 6,02 × 10²³) adalah...",
+      "options": ["2,8 gram", "5,6 gram", "28 gram", "56 gram"],
+      "answer": 0
+    },
+    {
+      "q": "Kemolaran (M) larutan yang dibuat dengan melarutkan 4 gram NaOH (Mr = 40 g/mol) ke dalam air hingga volume tepat 500 mL adalah...",
+      "options": ["0,1 M", "0,2 M", "0,5 M", "1,0 M"],
+      "answer": 1
+    },
+    {
+      "q": "Pada suhu kamar (RTP: 25 °C, 1 atm), volume dari 0,5 mol gas oksigen (O₂) adalah...",
+      "options": ["11,2 Liter", "12,2 Liter", "22,4 Liter", "24,4 Liter"],
+      "answer": 1
+    },
+    {
+      "q": "Sebanyak 50 mL larutan HCl 2 M akan diencerkan menjadi HCl 0,5 M. Volume akuades yang harus ditambahkan adalah...",
+      "options": ["50 mL", "100 mL", "150 mL", "200 mL"],
+      "answer": 2
+    },
+    {
+      "q": "Pada reaksi N₂(g) + 3 H₂(g) → 2 NH₃(g), jika tersedia 2 mol N₂ dan 3 mol H₂, maka pernyataan yang benar adalah...",
+      "options": [
+        "N₂ adalah pereaksi pembatas dan terbentuk 4 mol NH₃",
+        "H₂ adalah pereaksi pembatas dan terbentuk 2 mol NH₃",
+        "Keduanya habis bereaksi secara stoikiometris",
+        "H₂ tersisa sebanyak 1 mol"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam 1 mol molekul asam sulfat (H₂SO₄), jumlah total mol atom oksigen (O) yang terkandung adalah...",
+      "options": ["1 mol atom O", "2 mol atom O", "4 mol atom O", "7 mol atom O"],
+      "answer": 2
+    },
+    {
+      "q": "Suatu senyawa mempunyai rumus empiris CH₂ (Mr(RE) = 14) dan massa molekul relatif Mr = 56. Rumus molekul senyawa tersebut adalah...",
+      "options": ["C₂H₄", "C₃H₆", "C₄H₈", "C₅H₁₀"],
+      "answer": 2
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "ref-1",
+      "pertanyaan": "Bagian mana dari jembatan konversi mol (massa, partikel, gas, molaritas, pereaksi pembatas, atau rumus empiris) yang kini paling jelas bagi kamu?"
+    },
+    {
+      "id": "ref-2",
+      "pertanyaan": "Apa satu kesalahan umum atau satuan yang harus selalu kamu periksa sebelum menyelesaikan soal hitungan stoikiometri?"
+    }
+  ]
+}

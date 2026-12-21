@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "id": "asas-le-chatelier-suhu-tekanan-11",
+  "meta": {
+    "judul": "Asas Le Chatelier: Pengaruh Konsentrasi, Suhu, Tekanan, dan Volume",
+    "subjudul": "Menganalisis respons sistem kesetimbangan dinamis terhadap gangguan luar serta perubahan nilai tetapan kesetimbangan K.",
+    "kelas": "11",
+    "fase": "F",
+    "topik": "Bab 5: Kesetimbangan Kimia Lanjutan",
+    "estimasiMenit": 45,
+    "prasyarat": [
+      "Reaksi reversibel dan kesetimbangan dinamis",
+      "Penulisan ungkapan tetapan kesetimbangan Kc dan Kp",
+      "Reaksi eksoterm (ΔH < 0) dan endoterm (ΔH > 0)"
+    ],
+    "kataKunci": [
+      "Asas Le Chatelier",
+      "pergeseran kesetimbangan",
+      "konsentrasi",
+      "tekanan dan volume",
+      "suhu dan nilai K",
+      "katalis",
+      "NO₂/N₂O₄"
+    ]
+  },
+  "fenomena": {
+    "pertanyaanPemantik": "Dua labu tertutup berisi campuran gas NO₂/N₂O₄ yang sama persis. Mengapa labu dalam air es tampak kuning pucat, sedangkan labu dalam air panas berubah cokelat kemerahan pekat?",
+    "narasi": [
+      "Di dalam labu tertutup berlangsung kesetimbangan eksotermik: 2NO₂(g, cokelat kemerahan) ⇌ N₂O₄(g, tak berwarna), ΔH = −57,2 kJ/mol. Reaksi maju dan balik terus berjalan dengan laju sama.",
+      "Saat suhu diubah, sistem menyesuaikan diri untuk mengurangi gangguan tersebut (Asas Le Chatelier). Fenomena serupa juga terjadi pada minuman bersoda: pada suhu hangat, gas CO₂ yang larut secara eksotermik (CO₂(g) ⇌ CO₂(aq) + kalor) lebih cepat keluar sehingga soda cepat hambar."
+    ],
+    "gambar": {
+      "src": "./assets/img/asas-le-chatelier-suhu-tekanan-11/fenomena.webp",
+      "alt": "Dua labu alas bulat tertutup berisi gas kesetimbangan NO₂ dan N₂O₄; labu kiri dalam penangas es berwarna kuning pucat dan labu kanan dalam penangas air panas berwarna cokelat kemerahan pekat.",
+      "caption": "Sistem tertutup 2NO₂(g) ⇌ N₂O₄(g) (ΔH = −57,2 kJ/mol): pendinginan menggeser kesetimbangan ke N₂O₄ (pucat), pemanasan menggeser ke NO₂ (cokelat pekat).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-cold-flask",
+          "x": 32,
+          "y": 56,
+          "label": "Labu dalam Air Es (N₂O₄ Dominan)",
+          "penjelasan": "Penurunan suhu menggeser kesetimbangan ke arah eksoterm (pembentukan N₂O₄ tak berwarna), sehingga warna cokelat memudar."
+        },
+        {
+          "id": "hs-ice",
+          "x": 23,
+          "y": 59,
+          "label": "Penangas Es (Pengambilan Kalor)",
+          "penjelasan": "Lingkungan dingin menarik kalor dari sistem; sistem merespons dengan melepaskan kalor melalui reaksi eksoterm ke kanan."
+        },
+        {
+          "id": "hs-hot-flask",
+          "x": 68,
+          "y": 56,
+          "label": "Labu dalam Air Panas (NO₂ Dominan)",
+          "penjelasan": "Kenaikan suhu menggeser kesetimbangan ke arah endoterm (penguraian menjadi 2NO₂ cokelat kemerahan) dan menurunkan nilai K dimerisasi."
+        },
+        {
+          "id": "hs-stopper",
+          "x": 68,
+          "y": 27,
+          "label": "Sumbat Karet (Sistem Tertutup)",
+          "penjelasan": "Kesetimbangan kimia hanya tercapai dalam sistem tertutup agar tidak ada gas NO₂ maupun N₂O₄ yang lepas ke udara."
+        }
+      ]
+    },
+    "integrasiIslam": {
+      "arab": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "arti": "Maka sesungguhnya beserta kesulitan ada kemudahan, sesungguhnya beserta kesulitan itu ada kemudahan.",
+      "sumber": "QS. Al-Insyirah (94): 5–6"
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Prinsip Kompensasi & Pengaruh Konsentrasi",
+      "paragraf": [
+        "Henri Louis Le Chatelier (1884) menyatakan: bila pada sistem kesetimbangan dilakukan suatu gangguan (aksi), sistem akan bergeser untuk memperkecil pengaruh gangguan tersebut hingga tercapai kesetimbangan baru.",
+        "Jika konsentrasi suatu spesi (gas atau larutan) ditambah, kesetimbangan bergeser menjauhi spesi itu. Jika dikurangi, sistem bergeser mendekati sisi spesi yang dikurangi. Catatan penting: penambahan padatan (s) atau cairan murni (l) tidak menggeser kesetimbangan."
+      ],
+      "poinKunci": [
+        "Tambah reaktan → geser ke kanan (produk)",
+        "Tambah produk → geser ke kiri (reaktan)",
+        "Kurangi suatu zat → geser ke arah zat yang dikurangi"
+      ],
+      "miskonsepsi": {
+        "salah": "Pada saat setimbang, reaksi kimia berhenti total dan [Reaktan] selalu sama dengan [Produk].",
+        "benar": "Kesetimbangan bersifat dinamis (v maju = v balik > 0). Konsentrasi menjadi konstan, tetapi tidak harus sama.",
+        "alasan": "Nilai perbandingan produk terhadap reaktan ditentukan oleh tetapan kesetimbangan K pada suhu tertentu."
+      },
+      "visual": {
+        "tipe": "reactionEquilibriumSim",
+        "config": {
+          "reaction": "2 NO₂(g) ⇌ N₂O₄(g)",
+          "deltaH": -57.2
+        },
+        "caption": "Amati silinder piston gas NO₂ (cokelat) ⇌ N₂O₄ (tak berwarna) serta kurva laju reaksi saat suhu (T) atau tekanan (P) digeser."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Pengaruh Tekanan (P) dan Volume (V) Gas",
+      "paragraf": [
+        "Jika tekanan diperbesar (volume diperkecil), sistem mengurangi tekanan dengan bergeser ke sisi jumlah koefisien gas yang lebih kecil. Sebaliknya, jika tekanan diperkecil (volume diperbesar), sistem bergeser ke koefisien gas lebih besar.",
+        "Apabila jumlah koefisien gas di kiri sama dengan di kanan (Δn = 0), perubahan tekanan maupun volume tidak menggeser kesetimbangan. Begitu pula penambahan gas inert (misal Ar) pada volume tetap."
+      ],
+      "poinKunci": [
+        "P naik (V turun) → ke Σ koefisien gas lebih kecil",
+        "P turun (V naik) → ke Σ koefisien gas lebih besar",
+        "Δn gas = 0 → perubahan P/V tidak menggeser kesetimbangan"
+      ],
+      "cekPaham": {
+        "pertanyaan": "Saat labu 2NO₂(g) ⇌ N₂O₄(g) dimampatkan menjadi setengah volume awal, mengapa warna akhir justru lebih pekat meski bergeser ke N₂O₄ tak berwarna?",
+        "petunjuk": "Bandingkan lonjakan awal [NO₂] (menjadi 2×) terhadap penurunan sebagian akibat pergeseran ke kanan."
+      },
+      "visual": {
+        "tipe": "reactionEquilibriumSim",
+        "config": {
+          "reaction": "2 NO₂(g) ⇌ N₂O₄(g)",
+          "deltaH": -57.2
+        },
+        "caption": "Naikkan Tekanan (atm) untuk menekan piston: ruang menyempit, jumlah dimer N₂O₄ (koefisien 1 < 2) bertambah, lalu laju kembali setimbang."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Pengaruh Suhu & Perubahan Nilai Tetapan K",
+      "paragraf": [
+        "Suhu adalah satu-satunya faktor yang menggeser posisi kesetimbangan sekaligus mengubah nilai numerik tetapan kesetimbangan (Kc dan Kp). Konsentrasi, tekanan, dan volume tidak mengubah K selama suhu tetap.",
+        "Menaikkan suhu menggeser kesetimbangan ke arah reaksi endoterm (ΔH > 0, menyerap kalor). Menurunkan suhu menggeser ke arah reaksi eksoterm (ΔH < 0, melepas kalor)."
+      ],
+      "poinKunci": [
+        "Suhu dinaikkan → bergeser ke arah endoterm (ΔH > 0)",
+        "Suhu diturunkan → bergeser ke arah eksoterm (ΔH < 0)",
+        "Hanya perubahan suhu (T) yang mengubah nilai Kc dan Kp"
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": {
+          "deltaH": -57.2,
+          "ea": 75,
+          "eaCatalyst": 42
+        },
+        "caption": "Profil energi reaksi eksoterm (ΔH = −57,2 kJ/mol): centang katalis untuk melihat penurunan energi aktivasi Eₐ tanpa mengubah ΔH maupun K."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Peran Katalis & Optimasi Industri (Haber-Bosch & Kontak)",
+      "paragraf": [
+        "Katalis menurunkan energi aktivasi (Eₐ) reaksi maju dan reaksi balik secara seimbang. Oleh karena itu, katalis mempercepat tercapainya kesetimbangan tanpa menggeser arah kesetimbangan maupun mengubah nilai K.",
+        "Di industri, suhu kompromi dipilih untuk menyeimbangkan hasil maksimum (termodinamika) dan laju reaksi cepat (kinetika)—misalnya suhu ±450 °C dengan katalis V₂O₅ pada Proses Kontak (pembuatan H₂SO₄)."
+      ],
+      "poinKunci": [
+        "Katalis mempercepat v maju dan v balik sama besar",
+        "Katalis tidak mengubah posisi kesetimbangan atau nilai Kc/Kp",
+        "Proses Haber-Bosch & Proses Kontak memakai suhu kompromi + katalis"
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": {
+          "deltaH": -198,
+          "ea": 90,
+          "eaCatalyst": 50
+        },
+        "caption": "Profil energi Proses Kontak (2SO₂ + O₂ ⇌ 2SO₃, ΔH = −198 kJ): katalis V₂O₅ menurunkan Eₐ agar reaksi cepat di suhu kompromi."
+      }
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "c1",
+      "judul": "Kesetimbangan Dimerisasi Gas 2NO₂(g) ⇌ N₂O₄(g) (ΔH = −57,2 kJ)",
+      "soal": "Gas NO₂ berwarna cokelat kemerahan, sedangkan N₂O₄ tak berwarna. Apa yang terjadi pada warna campuran gas jika: (a) tabung direndam dalam air es, dan (b) piston ditekan sehingga volume menyusut?",
+      "diketahui": [
+        "Reaksi: 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57,2 kJ (eksoterm ke kanan)",
+        "Koefisien gas kiri = 2; koefisien gas kanan = 1"
+      ],
+      "strategi": "Evaluasi tanda ΔH untuk perubahan suhu dan bandingkan jumlah koefisien gas untuk perubahan volume. Jangan lupa efek pengenceran/pemampatan instan pada warna gas.",
+      "langkahPenyelesaian": [
+        "(a) Air es menurunkan suhu → bergeser ke arah eksoterm (kanan, N₂O₄) → warna cokelat memudar menjadi kuning pucat.",
+        "(b) Volume diperkecil → awalnya [NO₂] melonjak sehingga warna menjadi jauh lebih pekat; kemudian kesetimbangan bergeser ke koefisien kecil (kanan, N₂O₄) memudarkan sebagian kepekatan, namun warna akhir tetap lebih pekat dibanding sebelum pemampatan."
+      ],
+      "jawabanAkhir": "(a) Warna memudar | (b) Awalnya jauh lebih pekat, lalu sedikit memudar tetapi akhir tetap lebih pekat dari semula"
+    },
+    {
+      "id": "c2",
+      "judul": "Optimasi Industri Asam Sulfat (Proses Kontak)",
+      "soal": "Reaksi kunci Proses Kontak adalah 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −198 kJ. Bagaimana kondisi suhu, tekanan, dan katalis agar produksi SO₃ optimum secara ekonomis?",
+      "diketahui": [
+        "ΔH = −198 kJ (eksoterm ke kanan)",
+        "Koefisien gas kiri = 3; kanan = 2"
+      ],
+      "strategi": "Seimbangkan arah pergeseran termodinamika (Asas Le Chatelier) dengan laju reaksi kinetika dan biaya reaktor industri.",
+      "langkahPenyelesaian": [
+        "Reaksi eksoterm menyukai suhu rendah, tetapi laju menjadi terlalu lambat. Dipilih suhu kompromi ±450 °C dengan katalis V₂O₅.",
+        "Koefisien kiri (3) > kanan (2), sehingga secara teori tekanan tinggi menguntungkan, namun cukup 1–2 atm karena konversi sudah > 98%."
+      ],
+      "jawabanAkhir": "Suhu kompromi ±450 °C, tekanan 1–2 atm, dan katalis V₂O₅"
+    },
+    {
+      "id": "c3",
+      "judul": "Reaksi tanpa Perubahan Jumlah Mol Gas (Δn = 0)",
+      "soal": "Pada reaksi H₂(g) + I₂(g) ⇌ 2HI(g), ΔH = −9,4 kJ, apakah peningkatan tekanan total akan memperbanyak hasil gas HI?",
+      "diketahui": [
+        "Σ koefisien gas kiri = 1 + 1 = 2",
+        "Σ koefisien gas kanan = 2"
+      ],
+      "strategi": "Hitung selisih jumlah koefisien gas Δn = kanan − kiri.",
+      "langkahPenyelesaian": [
+        "Δn = 2 − 2 = 0 (jumlah molekul gas di kedua sisi sama).",
+        "Perubahan tekanan atau volume memengaruhi konsentrasi semua gas secara sebanding sehingga Q tidak berubah terhadap K."
+      ],
+      "jawabanAkhir": "Tidak berpengaruh; hasil gas HI tidak bertambah akibat peningkatan tekanan"
+    }
+  ],
+  "praktikum": {
+    "labFile": "Lab_Kesetimbangan_Kimia_DeepDive.html",
+    "judulLab": "Lab Virtual Kesetimbangan Kimia",
+    "petunjuk": "Buka Laboratorium Virtual Kesetimbangan Kimia. Uji pengaruh perubahan volume, suhu, dan katalis pada sistem kesetimbangan 2NO₂(g) ⇌ N₂O₄(g) (ΔH = −57,2 kJ). Catat hasil pengamatanmu pada tabel kosong berikut.",
+    "tabelLkpd": {
+      "kolom": [
+        "Kondisi (Volume / Suhu)",
+        "Arah Pergeseran",
+        "Spesies Bertambah",
+        "Warna Gas",
+        "Alasan Menurut Asas"
+      ],
+      "baris": [
+        { "label": "Volume Diperkecil (P Naik, T Tetap)", "jumlahInput": 4 },
+        { "label": "Volume Diperbesar (P Turun, T Tetap)", "jumlahInput": 4 },
+        { "label": "Suhu Dinaikkan (Dipanaskan 360 K)", "jumlahInput": 4 },
+        { "label": "Suhu Diturunkan (Direndam Es 273 K)", "jumlahInput": 4 },
+        { "label": "Penambahan Katalis (V & T Tetap)", "jumlahInput": 4 }
+      ]
+    },
+    "esaiAnalisis": [
+      {
+        "id": "essay-1",
+        "pertanyaan": "Mengapa saat volume tabung diperkecil, kesetimbangan reaksi 2NO₂(g) ⇌ N₂O₄(g) bergeser ke arah kanan?",
+        "placeholder": "Jelaskan kaitan antara volume, tekanan, dan jumlah koefisien gas..."
+      },
+      {
+        "id": "essay-2",
+        "pertanyaan": "Mengapa hanya faktor perubahan suhu (T) yang mampu mengubah nilai numerik tetapan kesetimbangan K?",
+        "placeholder": "Jelaskan perbedaan pengaruh suhu terhadap laju maju dan laju balik..."
+      }
+    ]
+  },
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Arah Pergeseran",
+      "soal": "Diketahui reaksi endoterm: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) (ΔH = +92,5 kJ). Sebutkan 3 tindakan yang dapat menggeser kesetimbangan ke arah pembentukan Cl₂ (ke kanan)!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Suhu & Nilai Kc",
+      "soal": "Jika pada suhu 300 K nilai Kc suatu reaksi adalah 40, dan saat dipanaskan hingga 500 K nilai Kc turun menjadi 5, apakah reaksi ke arah produk bersifat eksoterm atau endoterm? Jelaskan alasanmu!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Pemampatan Gas",
+      "soal": "Pada kesetimbangan 2NO₂(g, cokelat) ⇌ N₂O₄(g, tak berwarna), jika volume tabung dimampatkan menjadi separuhnya pada suhu tetap, bagaimana warna akhir campuran gas dibandingkan warna awal sebelum pemampatan?"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Gas Inert (Isokhorik)",
+      "soal": "Apa yang terjadi pada kesetimbangan N₂(g) + 3H₂(g) ⇌ 2NH₃(g) jika ke dalam wadah bervolume tetap (isokhorik) disuntikkan gas mulia Argon (Ar) pada suhu tetap?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Kesetimbangan Heterogen (HOTS)",
+      "soal": "Mengapa padatan murni (s) dan cairan pelarut murni (l) tidak dimasukkan ke dalam rumus tetapan kesetimbangan Kc maupun Kp?"
+    },
+    {
+      "id": "latihan-mandiri-6",
+      "kategori": "Perhitungan Kc (HOTS)",
+      "soal": "Dalam wadah 2 liter dimasukkan 4 mol gas SO₃ dan terurai menurut 2SO₃(g) ⇌ 2SO₂(g) + O₂(g). Jika saat setimbang tersisa 2 mol SO₃, hitunglah nilai Kc!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Pada reaksi eksotermik: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (ΔH = −198 kJ), perlakuan yang akan MENAMBAH jumlah gas SO₃ pada kesetimbangan adalah...",
+      "options": [
+        "Menaikkan temperatur sistem",
+        "Memperbesar volume wadah reaksi",
+        "Menurunkan temperatur sistem dan memperkecil volume",
+        "Mengurangi konsentrasi gas SO₂"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika pada sistem kesetimbangan N₂(g) + 3H₂(g) ⇌ 2NH₃(g) tekanan parsial gas diperbesar dengan cara memperkecil volume, maka...",
+      "options": [
+        "Kesetimbangan bergeser ke arah kiri karena koefisien reaktan lebih besar",
+        "Kesetimbangan bergeser ke arah kanan (ke koefisien gas yang lebih kecil)",
+        "Nilai tetapan kesetimbangan Kc meningkat dua kali lipat",
+        "Jumlah mol gas hidrogen akan bertambah banyak"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Perlakuan berikut yang TIDAK AKAN menggeser arah kesetimbangan pada reaksi: H₂(g) + I₂(g) ⇌ 2HI(g) adalah...",
+      "options": [
+        "Mengubah volume atau tekanan wadah",
+        "Menambah konsentrasi gas hidrogen H₂",
+        "Mengurangi konsentrasi gas HI",
+        "Menaikkan temperatur sistem"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Peran utama penambahan katalis dalam sistem reaksi yang dapat mencapai kesetimbangan adalah...",
+      "options": [
+        "Menggeser kesetimbangan ke arah pembentukan produk lebih banyak",
+        "Mempercepat tercapainya keadaan setimbang tanpa mengubah posisi kesetimbangan maupun nilai K",
+        "Meningkatkan nilai tetapan kesetimbangan Kc",
+        "Mengubah reaksi eksotermik menjadi reaksi endotermik"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada reaksi endotermik: N₂O₄(g) ⇌ 2NO₂(g) (ΔH = +57 kJ), jika temperatur dinaikkan, maka...",
+      "options": [
+        "Reaksi bergeser ke kiri dan nilai K mengecil",
+        "Reaksi bergeser ke kanan dan nilai K bertambah besar",
+        "Reaksi tidak bergeser dan nilai K konstan",
+        "Campuran gas menjadi tidak berwarna"
+      ],
+      "answer": 1
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "ref-1",
+      "pertanyaan": "Kesalahan konsep (miskonsepsi) mana tentang kesetimbangan dinamis atau nilai K yang berhasil kamu luruskan hari ini?"
+    },
+    {
+      "id": "ref-2",
+      "pertanyaan": "Bagaimana prinsip kompensasi Asas Le Chatelier menginspirasimu dalam menghadapi tekanan atau perubahan hidup?"
+    }
+  ]
+}
