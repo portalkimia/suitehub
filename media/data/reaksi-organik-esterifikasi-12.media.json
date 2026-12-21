@@ -3,7 +3,7 @@
   "id": "reaksi-organik-esterifikasi-12",
   "meta": {
     "judul": "Reaksi Organik Utama dan Kesetimbangan Esterifikasi Fischer",
-    "subjudul": "Menguasai pola reaksi substitusi, adisi (Markovnikov), eliminasi (Zaitsev), serta mekanisme dan optimasi rendemen reaksi esterifikasi untuk Kelas XII.",
+    "subjudul": "Menguasai pola reaksi substitusi, adisi (Markovnikov), eliminasi pembentukan alkena, serta mekanisme dan optimasi rendemen reaksi esterifikasi untuk Kelas XII.",
     "kelas": "12",
     "fase": "F",
     "semester": "2",
@@ -17,7 +17,7 @@
     "kataKunci": [
       "substitusi",
       "adisi Markovnikov",
-      "eliminasi Zaitsev",
+      "reaksi eliminasi",
       "esterifikasi Fischer",
       "saponifikasi",
       "katalis H₂SO₄",
@@ -25,7 +25,7 @@
     ],
     "tujuanPembelajaran": [
       "Mengklasifikasikan reaksi senyawa karbon ke dalam reaksi substitusi, adisi, eliminasi, dan esterifikasi berdasarkan perubahan ikatannya.",
-      "Memprediksi produk mayor reaksi adisi menggunakan kaidah Markovnikov dan reaksi eliminasi menggunakan kaidah Zaitsev.",
+      "Memprediksi produk mayor reaksi adisi menggunakan kaidah Markovnikov dan reaksi eliminasi pembentukan alkena yang lebih stabil.",
       "Menjelaskan kesetimbangan reaksi esterifikasi Fischer, fungsi katalis asam, serta strategi Asas Le Chatelier untuk meningkatkan rendemen ester."
     ]
   },
@@ -52,9 +52,9 @@
         "targetStepIndex": 1
       },
       {
-        "id": "ro-zaitsev",
-        "label": "Eliminasi & Kaidah Zaitsev",
-        "ringkasan": "Eliminasi membentuk alkena mayor yang ikatan rangkapnya paling banyak mengikat substituen alkil.",
+        "id": "ro-elim",
+        "label": "Eliminasi (→ Alkena Mayor)",
+        "ringkasan": "Eliminasi membentuk alkena mayor yang ikatan rangkapnya paling banyak mengikat cabang alkil.",
         "targetStepIndex": 2
       },
       {
@@ -97,7 +97,7 @@
     {
       "simbol": "Kestabilan Alkena",
       "nilai": "Tetrasubstitusi > Tri > Di > Mono",
-      "catatan": "Dasar kaidah Zaitsev pada reaksi eliminasi"
+      "catatan": "Dasar penentuan produk mayor pada reaksi eliminasi"
     },
     {
       "simbol": "Etil Etanoat",
@@ -191,25 +191,25 @@
       "visual": {
         "tipe": "organicMechanismSim",
         "config": { "mode": "reactions" },
-        "caption": "Pilih tab Adisi Markovnikov dan Eliminasi Zaitsev untuk membandingkan produk mayor kedua reaksi."
+        "caption": "Pilih tab Adisi Markovnikov dan Eliminasi untuk membandingkan produk mayor kedua reaksi."
       }
     },
     {
       "id": "k3",
-      "judul": "Reaksi Eliminasi & Kaidah Zaitsev",
+      "judul": "Reaksi Eliminasi & Penentuan Alkena Mayor",
       "layout": "wide",
       "paragraf": [
         "Pada reaksi eliminasi haloalkana (dehidrohalogenasi) atau alkohol (dehidrasi) dengan dua jalur posisi pelepasan hidrogen tetangga (H-β), dapat terbentuk lebih dari satu isomer alkena.",
-        "==Kaidah Zaitsev== menyatakan bahwa ==produk alkena mayor adalah alkena yang ikatan rangkap C=C-nya mengikat paling banyak gugus alkil (paling tersubstitusi)==. Semakin banyak gugus alkil di sekitar ikatan rangkap, semakin stabil alkena tersebut akibat efek hiperkonjugasi. Contoh: eliminasi HBr dari 2-bromobutana menghasilkan ==but-2-ena sebagai produk mayor== (~81%) dan but-1-ena sebagai produk minor (~19%)."
+        "Secara umum, ==produk alkena mayor adalah alkena yang ikatan rangkap C=C-nya mengikat paling banyak gugus alkil (letak rangkap cenderung di tengah rantai)== karena lebih stabil. Contoh: eliminasi HBr dari 2-bromobutana menghasilkan ==but-2-ena sebagai produk mayor== (~81%) dan but-1-ena sebagai produk minor (~19%)."
       ],
       "blok": [
         {
           "tipe": "workedRule",
-          "judul": "Cara Cepat Menentukan Produk Mayor Eliminasi Zaitsev",
+          "judul": "Cara Cepat Menentukan Produk Mayor Reaksi Eliminasi",
           "langkah": [
             "Identifikasi atom C pembawa gugus pergi (C-α, misalnya C yang mengikat –Br atau –OH).",
             "Temukan semua atom C tetangga yang memiliki atom hidrogen (C-β).",
-            "Bentuk ikatan rangkap C=C ke arah C-β yang memiliki JUMLAH ATOM H PALING SEDIKIT (yang miskin makin miskin), sehingga alkena yang terbentuk paling tersubstitusi.",
+            "Bentuk ikatan rangkap C=C ke arah C-β yang memiliki JUMLAH ATOM H PALING SEDIKIT (yang miskin makin miskin), sehingga alkena yang terbentuk lebih stabil.",
             "Periksa apakah alkena mayor tersebut mempunyai isomer cis dan trans (trans umumnya sedikit lebih dominan karena halangan sterik lebih kecil)."
           ],
           "kesimpulan": "2-bromobutana + KOH(etanol, panas) → but-2-ena (mayor) + but-1-ena (minor)"
@@ -299,19 +299,19 @@
     {
       "id": "cs-2",
       "kategori": "teori",
-      "judul": "Produk Mayor Eliminasi Zaitsev",
-      "soal": "Senyawa 2-metilbutan-2-ol dipanaskan dengan katalis H₂SO₄ pekat mengalami dehidrasi. Tentukan produk alkena mayornya menurut kaidah Zaitsev!",
+      "judul": "Produk Mayor Eliminasi Dehidrasi Alkohol",
+      "soal": "Senyawa 2-metilbutan-2-ol dipanaskan dengan katalis H₂SO₄ pekat mengalami dehidrasi. Tentukan produk alkena mayornya!",
       "diketahui": [
         "2-metilbutan-2-ol: (CH₃)₂C(OH)–CH₂–CH₃",
         "Tersedia H-β di C1/metil (3 H) dan di C3 (2 H)"
       ],
-      "strategi": "Lepaskan –OH bersama H-β dari karbon tetangga yang memiliki lebih sedikit atom H untuk menghasilkan alkena paling tersubstitusi.",
+      "strategi": "Lepaskan –OH bersama H-β dari karbon tetangga yang memiliki lebih sedikit atom H untuk menghasilkan alkena paling stabil.",
       "langkahPenyelesaian": [
         "C-α adalah C2 yang mengikat –OH.",
-        "Melepas H dari gugus metil (C1) memberi 2-metilbut-1-ena (alkena disubstitusi).",
-        "Melepas H dari C3 (–CH₂–) memberi 2-metilbut-2-ena (alkena trisubstitusi, lebih stabil)."
+        "Melepas H dari gugus metil (C1) memberi 2-metilbut-1-ena (ikatan rangkap di ujung, kurang stabil).",
+        "Melepas H dari C3 (–CH₂–) memberi 2-metilbut-2-ena (ikatan rangkap di tengah, lebih stabil)."
       ],
-      "jawabanAkhir": "2-metilbut-2-ena (produk mayor Zaitsev)."
+      "jawabanAkhir": "2-metilbut-2-ena (produk mayor)."
     },
     {
       "id": "cs-3",
@@ -358,9 +358,9 @@
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Prediksi Eliminasi Zaitsev",
+      "kategori": "Prediksi Produk Eliminasi",
       "tipe": "konsep",
-      "soal": "Jika 2-kloropentana dipanaskan dalam larutan KOH alkoholik, tuliskan nama dua kemungkinan produk alkenanya dan tentukan mana yang menjadi produk mayor berdasarkan kaidah Zaitsev."
+      "soal": "Jika 2-kloropentana dipanaskan dalam larutan KOH alkoholik, tuliskan nama dua kemungkinan produk alkenanya dan tentukan mana yang menjadi produk mayor!"
     },
     {
       "id": "latihan-mandiri-3",
@@ -372,7 +372,7 @@
       "id": "latihan-mandiri-4",
       "kategori": "Persen Hasil Esterifikasi",
       "tipe": "hitungan",
-      "soal": "Sebanyak 12 g asam etanoat (Mr = 60) direaksikan dengan 9,2 g etanol (Mr = 46) menghasilkan 13,2 g etil etanoat (Mr = 88). Tentukan pereaksi pembatas dan hitung persen rendemen ester yang diperoleh."
+      "soal": "Sebanyak 15,0 g asam etanoat (Mr = 60) direaksikan dengan 9,2 g etanol (Mr = 46) menghasilkan 13,2 g etil etanoat (Mr = 88). Tentukan pereaksi pembatas dan hitung persen rendemen ester yang diperoleh."
     },
     {
       "id": "latihan-mandiri-5",
@@ -405,7 +405,7 @@
       "answer": 0
     },
     {
-      "q": "Pada reaksi eliminasi (dehidrohalogenasi) 2-bromobutana dengan KOH dalam etanol panas, alkena yang paling stabil sebagai produk mayor menurut kaidah Zaitsev adalah ....",
+      "q": "Pada reaksi eliminasi (dehidrohalogenasi) 2-bromobutana dengan KOH dalam etanol panas, alkena yang paling stabil sebagai produk mayor adalah ....",
       "options": [
         "But-1-ena",
         "Butana",
@@ -438,7 +438,7 @@
       "answer": 4
     },
     {
-      "q": "Peran utama katalis asam sulfat (H₂SO₄) encer/jumlah katalitik dalam reaksi esterifikasi pada suhu tetap adalah ....",
+      "q": "Peran utama katalis asam sulfat (H₂SO₄) pekat dalam jumlah katalitik pada reaksi esterifikasi pada suhu tetap adalah ....",
       "options": [
         "Memperbesar nilai tetapan kesetimbangan Kc",
         "Mempercepat tercapainya keadaan setimbang tanpa mengubah Kc",
@@ -474,7 +474,7 @@
       "q": "Reaksi pembentukan klorometana dari metana dan gas klorin dengan bantuan sinar ultraviolet (CH₄ + Cl₂ → CH₃Cl + HCl) tergolong jenis reaksi ....",
       "options": [
         "Adisi elektrofilik",
-        "Eliminasi Zaitsev",
+        "Eliminasi",
         "Esterifikasi",
         "Substitusi radikal bebas",
         "Polimerisasi adisi"

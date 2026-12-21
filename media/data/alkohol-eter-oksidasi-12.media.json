@@ -102,7 +102,7 @@
     {
       "simbol": "Uji Lucas (ZnCl₂/HCl)",
       "nilai": "3° (< 1 mnt) · 2° (2–5 mnt) · 1° (> 10 mnt / negatif)",
-      "catatan": "Mengikuti kestabilan karbokation SN1"
+      "catatan": "Laju reaksi meningkat dari alkohol 1° < 2° < 3°"
     },
     {
       "simbol": "K₂Cr₂O₇ / H⁺",
@@ -228,8 +228,8 @@
       "layout": "split",
       "paragraf": [
         "Untuk membedakan ==alkohol vs eter==, gunakan logam natrium (Na) atau PCl₅: alkohol melepaskan gelembung gas H₂ dengan Na dan menghasilkan kabut gas HCl dengan PCl₅, sedangkan eter inert terhadap keduanya.",
-        "Untuk membedakan ==alkohol 1°, 2°, dan 3°== dengan cepat, digunakan ==Uji Lucas (HCl pekat + katalis ZnCl₂ anhidrat)== yang mengubah alkohol menjadi alkil klorida yang keruh tak larut lewat mekanisme SN1: ==alkohol 3° keruh seketika (< 1 menit)==, ==alkohol 2° keruh dalam 2–5 menit==, sedangkan ==alkohol 1° tidak keruh pada suhu ruang==.",
-        "Selain oksidasi, pemanasan alkohol dengan H₂SO₄ pekat memicu ==dehidrasi (pelepasan air)== yang produknya dikendalikan suhu: pada suhu ==130–140 °C== (alkohol primer berlebih) terbentuk ==eter==, sedangkan pada ==170–180 °C== terbentuk ==alkena== (mengikuti kaidah Zaitsev)."
+        "Untuk membedakan ==alkohol 1°, 2°, dan 3°== dengan cepat, digunakan ==Uji Lucas (HCl pekat + katalis ZnCl₂ anhidrat)== yang mengubah alkohol menjadi alkil klorida yang keruh tak larut: ==alkohol 3° keruh seketika (< 1 menit)==, ==alkohol 2° keruh dalam 2–5 menit==, sedangkan ==alkohol 1° tidak keruh pada suhu ruang==.",
+        "Selain oksidasi, pemanasan alkohol dengan H₂SO₄ pekat memicu ==dehidrasi (pelepasan air)== yang produknya dikendalikan suhu: pada suhu ==130–140 °C== (alkohol primer berlebih) terbentuk ==eter==, sedangkan pada ==170–180 °C== terbentuk ==alkena== (produk utama umumnya berikatan rangkap di tengah rantai)."
       ],
       "blok": [
         {

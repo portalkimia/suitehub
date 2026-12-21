@@ -3,7 +3,7 @@
   "id": "asam-amino-protein-12",
   "meta": {
     "judul": "Asam Amino, Zwitterion, Protein, & Uji Identifikasi",
-    "subjudul": "Memahami sifat amfoter dan zwitterion asam amino, perhitungan titik isoelektrik (pI), ikatan peptida, pelipatan protein, serta uji Biuret, Xantoproteat, dan Millon.",
+    "subjudul": "Memahami sifat amfoter dan zwitterion asam amino, ikatan peptida, pelipatan protein, denaturasi, serta uji Biuret, Xantoproteat, dan Millon untuk Kelas XII.",
     "kelas": "12",
     "fase": "F",
     "semester": "2",
@@ -11,7 +11,7 @@
     "estimasiMenit": 55,
     "prasyarat": [
       "Gugus fungsi asam karboksilat (–COOH) dan amina (–NH₂)",
-      "Konsep asam–basa Brønsted–Lowry, pH, dan pKa",
+      "Konsep asam–basa Brønsted–Lowry dan skala pH",
       "Gaya antarmolekul (ikatan hidrogen, gaya ionik, dan interaksi hidrofobik)"
     ],
     "kataKunci": [
@@ -25,8 +25,8 @@
       "uji Millon"
     ],
     "tujuanPembelajaran": [
-      "Menjelaskan struktur asam α-amino, keisomeran optik (kecuali glisina), dan perilaku zwitterion pada berbagai pH.",
-      "Menghitung titik isoelektrik (pI) asam amino netral dan stoikiometri kondensasi pembentukan ikatan peptida.",
+      "Menjelaskan struktur asam α-amino, keisomeran optik (kecuali glisina), dan perubahan muatan zwitterion pada suasana asam, netral, dan basa.",
+      "Menghitung jumlah ikatan peptida dan massa molekul relatif polipeptida hasil kondensasi linear.",
       "Membedakan struktur primer hingga kuarterner protein, proses denaturasi, serta menginterpretasi uji Biuret, Xantoproteat, dan Millon."
     ]
   },
@@ -74,9 +74,9 @@
   },
   "ringkasanRumus": [
     {
-      "label": "Titik Isoelektrik (Asam Amino Netral)",
-      "rumus": "pI = [[pKa₁ + pKa₂|2]]",
-      "keterangan": "pKa₁ milik gugus –COOH, pKa₂ milik gugus –NH₃⁺ (berlaku untuk rantai samping R non-ionik)."
+      "label": "Sifat Amfoter & Zwitterion Asam Amino",
+      "rumus": "Asam (pH rendah): ⁺H₃N–CHR–COOH || Netral: ⁺H₃N–CHR–COO⁻ || Basa (pH tinggi): H₂N–CHR–COO⁻",
+      "keterangan": "Pada pH netral/isoelektrik, asam amino bermuatan ganda (+ dan −) sehingga muatan bersihnya nol."
     },
     {
       "label": "Pembentukan Rantai Polipeptida Linear",
@@ -90,9 +90,21 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Glisina (Gly)", "nilai": "pKa₁ = 2,34 · pKa₂ = 9,60", "catatan": "pI = 5,97; R = H (satu-satunya akiral)" },
-    { "simbol": "Alanina (Ala)", "nilai": "pKa₁ = 2,34 · pKa₂ = 9,69", "catatan": "pI = 6,02; R = –CH₃ (kiral, Mr = 89)" },
-    { "simbol": "Mr H₂O", "nilai": "18 g/mol", "catatan": "Dilepas tiap 1 ikatan peptida terbentuk" }
+    {
+      "simbol": "Glisina (Gly)",
+      "nilai": "R = –H (Mr = 75)",
+      "catatan": "Satu-satunya asam amino standar yang akiral"
+    },
+    {
+      "simbol": "Alanina (Ala)",
+      "nilai": "R = –CH₃ (Mr = 89)",
+      "catatan": "Memiliki atom C-α kiral (optis aktif)"
+    },
+    {
+      "simbol": "Mr H₂O",
+      "nilai": "18 g/mol",
+      "catatan": "Dilepas tiap 1 ikatan peptida terbentuk"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa putih telur cair bening langsung menggumpal putih ketika digoreng atau ditetesi cuka, dan mengapa kristal asam amino murni baru meleleh di atas 230 °C?",
@@ -148,21 +160,21 @@
       ],
       "blok": [
         {
-          "tipe": "formulaBox",
-          "judul": "Rumus · Titik Isoelektrik (pI) Asam Amino Netral",
-          "syarat": "Berlaku untuk asam amino dengan rantai samping R tidak terionisasi (misal glisina, alanina, valina)",
-          "rumus": "pI = [[pKa₁ + pKa₂|2]] || pH < pI → Kation (⁺H₃N–CHR–COOH) || pH > pI → Anion (H₂N–CHR–COO⁻)",
-          "kapanDipakai": "Menentukan pH zwitterion dominan serta arah migrasi pada elektroforesis",
-          "keterangan": [
-            { "simbol": "pKa₁", "arti": "tetapan keasaman gugus –COOH", "satuan": "tanpa satuan (~2,0–2,4)" },
-            { "simbol": "pKa₂", "arti": "tetapan keasaman gugus –NH₃⁺", "satuan": "tanpa satuan (~9,0–9,8)" }
-          ],
-          "catatan": "Untuk asam amino asam (punya gugus –COOH tambahan di R), pI = rata-rata dua pKa asam; untuk asam amino basa, pI = rata-rata dua pKa basa."
+          "tipe": "comparisonTable",
+          "judul": "Perubahan Muatan Asam Amino pada Berbagai Suasana pH",
+          "kolom": ["Suasana Larutan", "Bentuk Spesies Dominan", "Muatan Bersih"],
+          "baris": [
+            ["Asam kuat (pH rendah)", "⁺H₃N–CHR–COOH (kation)", "+1 (tertarik ke katoda)"],
+            ["Netral / Isoelektrik", "⁺H₃N–CHR–COO⁻ (zwitterion)", "0 (kelarutan minimum)"],
+            ["Basa kuat (pH tinggi)", "H₂N–CHR–COO⁻ (anion)", "−1 (tertarik ke anoda)"]
+          ]
         }
       ],
       "visual": {
         "tipe": "organicMechanismSim",
-        "config": { "mode": "macromolecules" },
+        "config": {
+          "mode": "macromolecules"
+        },
         "caption": "Pilih tab Protein untuk meninjau ringkasan zwitterion pada titik isoelektrik dan uji Biuret."
       }
     },
@@ -182,8 +194,16 @@
           "rumus": "Ikatan peptida = n − 1 || Mr(peptida) = ΣMr(asam amino) − (n − 1) · 18",
           "kapanDipakai": "Menghitung jumlah ikatan amida peptida, molekul air dilepas, atau Mr protein sederhana",
           "keterangan": [
-            { "simbol": "n", "arti": "jumlah residu asam amino penyusun rantai", "satuan": "residu" },
-            { "simbol": "18", "arti": "massa molar air (H₂O) yang dilepas per ikatan", "satuan": "g/mol" }
+            {
+              "simbol": "n",
+              "arti": "jumlah residu asam amino penyusun rantai",
+              "satuan": "residu"
+            },
+            {
+              "simbol": "18",
+              "arti": "massa molar air (H₂O) yang dilepas per ikatan",
+              "satuan": "g/mol"
+            }
           ]
         }
       ]
@@ -200,12 +220,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Empat Tingkatan Struktur Protein",
-          "kolom": ["Tingkatan", "Penjelasan Struktur", "Ikatan/Interaksi Penstabil", "Contoh"],
+          "kolom": [
+            "Tingkatan",
+            "Penjelasan Struktur",
+            "Ikatan/Interaksi Penstabil",
+            "Contoh"
+          ],
           "baris": [
-            ["Primer (1°)", "Urutan linear residu asam amino dari ujung N ke C", "==Ikatan peptida kovalen (–CO–NH–)==", "Urutan rantai insulin"],
-            ["Sekunder (2°)", "Pola lipatan lokal teratur: α-heliks dan β-sheet", "Ikatan hidrogen antara C=O dan N–H tulang punggung", "Keratin rambut (α-heliks), sutra (β-sheet)"],
-            ["Tersier (3°)", "Pelipatan 3D keseluruhan satu rantai polipeptida", "Jembatan disulfida (–S–S–), ikatan ion, ikatan H, hidrofobik rantai R", "Mioglobin, enzim lisozim"],
-            ["Kuarterner (4°)", "Gabungan dua atau lebih subunit polipeptida", "Interaksi nonkovalen & disulfida antar-subunit", "Hemoglobin (2 α + 2 β subunit)"]
+            [
+              "Primer (1°)",
+              "Urutan linear residu asam amino dari ujung N ke C",
+              "==Ikatan peptida kovalen (–CO–NH–)==",
+              "Urutan rantai insulin"
+            ],
+            [
+              "Sekunder (2°)",
+              "Pola lipatan lokal teratur: α-heliks dan β-sheet",
+              "Ikatan hidrogen antara C=O dan N–H tulang punggung",
+              "Keratin rambut (α-heliks), sutra (β-sheet)"
+            ],
+            [
+              "Tersier (3°)",
+              "Pelipatan 3D keseluruhan satu rantai polipeptida",
+              "Jembatan disulfida (–S–S–), ikatan ion, ikatan H, hidrofobik rantai R",
+              "Mioglobin, enzim lisozim"
+            ],
+            [
+              "Kuarterner (4°)",
+              "Gabungan dua atau lebih subunit polipeptida",
+              "Interaksi nonkovalen & disulfida antar-subunit",
+              "Hemoglobin (2 α + 2 β subunit)"
+            ]
           ]
         }
       ]
@@ -221,13 +266,43 @@
         {
           "tipe": "comparisonTable",
           "judul": "Matriks Uji Kualitatif Protein & Asam Amino",
-          "kolom": ["Nama Uji", "Pereaksi", "Target Deteksi", "Hasil Positif"],
+          "kolom": [
+            "Nama Uji",
+            "Pereaksi",
+            "Target Deteksi",
+            "Hasil Positif"
+          ],
           "baris": [
-            ["Uji Biuret", "CuSO₄ + NaOH (basa)", "==Ikatan peptida== (minimal 2 ikatan / tripeptida)", "Larutan ==ungu / lembayung=="],
-            ["Uji Xantoproteat", "HNO₃ pekat + panas (+ NH₃)", "Asam amino dengan ==cincin benzena aromatik== (Phe, Tyr, Trp)", "Warna ==kuning== (berubah ==jingga== dalam basa)"],
-            ["Uji Millon", "Hg(NO₃)₂ dalam HNO₃ + panas", "Gugus ==fenol== khas pada asam amino ==tirosin==", "Endapan/warna ==merah=="],
-            ["Uji Belerang (Pb-asetat)", "NaOH pekat + Pb(CH₃COO)₂", "Asam amino mengandung belerang (sistein, metionin)", "Endapan hitam PbS"],
-            ["Uji Ninhidrin", "Larutan ninhidrin + panas", "Gugus α-amino bebas (semua asam amino & protein)", "Ungu (kuning untuk prolin)"]
+            [
+              "Uji Biuret",
+              "CuSO₄ + NaOH (basa)",
+              "==Ikatan peptida== (minimal 2 ikatan / tripeptida)",
+              "Larutan ==ungu / lembayung=="
+            ],
+            [
+              "Uji Xantoproteat",
+              "HNO₃ pekat + panas (+ NH₃)",
+              "Asam amino dengan ==cincin benzena aromatik== (Phe, Tyr, Trp)",
+              "Warna ==kuning== (berubah ==jingga== dalam basa)"
+            ],
+            [
+              "Uji Millon",
+              "Hg(NO₃)₂ dalam HNO₃ + panas",
+              "Gugus ==fenol== khas pada asam amino ==tirosin==",
+              "Endapan/warna ==merah=="
+            ],
+            [
+              "Uji Belerang (Pb-asetat)",
+              "NaOH pekat + Pb(CH₃COO)₂",
+              "Asam amino mengandung gugus tiol/disulfida (sistein, sistin; catatan: metionin negatif)",
+              "Endapan hitam PbS"
+            ],
+            [
+              "Uji Ninhidrin",
+              "Larutan ninhidrin + panas",
+              "Gugus α-amino bebas (semua asam amino & protein)",
+              "Ungu (kuning untuk prolin)"
+            ]
           ],
           "catatan": "Asam amino bebas (seperti glisina murni) maupun dipeptida NEGATIF terhadap uji Biuret karena tidak memiliki minimal dua ikatan peptida!"
         }
@@ -289,21 +364,20 @@
   "contohSoal": [
     {
       "id": "cs-1",
-      "kategori": "perhitungan",
-      "judul": "Menghitung Titik Isoelektrik (pI) & Spesies Ion Valina",
-      "soal": "Asam amino valina memiliki pKa₁ = 2,32 dan pKa₂ = 9,62. Hitung nilai pI valina dan tentukan muatan bersih dominannya pada pH 2,0, pH 6,0, dan pH 11,0!",
+      "kategori": "teori",
+      "judul": "Menentukan Bentuk Ion Asam Amino pada Suasana Asam, Netral, dan Basa",
+      "soal": "Tuliskan bentuk ion dominan dan muatan bersih asam amino alanina (H₂N–CH(CH₃)–COOH) ketika berada dalam larutan asam kuat (pH = 1), pH netral/isoelektrik, dan larutan basa kuat (pH = 12)!",
       "diketahui": [
-        "pKa₁ = 2,32, pKa₂ = 9,62",
-        "Rantai samping R valina non-ionik (isopropil)"
+        "Gugus –NH₂ bersifat basa (menerima H⁺ menjadi –NH₃⁺).",
+        "Gugus –COOH bersifat asam (melepas H⁺ menjadi –COO⁻)."
       ],
-      "strategi": "Gunakan rumus pI = (pKa₁ + pKa₂)/2, lalu bandingkan pH larutan dengan nilai pI.",
+      "strategi": "Dalam asam berlebih kedua gugus terprotonasi; pada pH netral membentuk zwitterion; dalam basa berlebih kedua gugus terdeprotonasi.",
       "langkahPenyelesaian": [
-        "pI = (2,32 + 9,62) / 2 = 11,94 / 2 = 5,97.",
-        "pH 2,0 (< pI dan < pKa₁) → dominan bentuk kation (+1).",
-        "pH 6,0 (≈ pI) → dominan bentuk zwitterion (muatan bersih 0).",
-        "pH 11,0 (> pI dan > pKa₂) → dominan bentuk anion (−1)."
+        "pH = 1 (asam): ⁺H₃N–CH(CH₃)–COOH → kation (+1).",
+        "Netral / isoelektrik: ⁺H₃N–CH(CH₃)–COO⁻ → zwitterion (muatan bersih 0).",
+        "pH = 12 (basa): H₂N–CH(CH₃)–COO⁻ → anion (−1)."
       ],
-      "jawabanAkhir": "pI = 5,97 | pH 2,0: kation (+1) | pH 6,0: zwitterion (0) | pH 11,0: anion (−1)."
+      "jawabanAkhir": "pH 1: kation (+1) | Netral: zwitterion (0) | pH 12: anion (−1)."
     },
     {
       "id": "cs-2",
@@ -358,9 +432,9 @@
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
-      "kategori": "Titik Isoelektrik (pI)",
-      "tipe": "hitungan",
-      "soal": "Asam amino alanina memiliki pKa₁ = 2,34 dan pKa₂ = 9,69. Hitung titik isoelektrik (pI) alanina serta tentukan bentuk ion yang dominan pada pH = 1,5 dan pH = 11,5!"
+      "kategori": "Zwitterion & Sifat Amfoter",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa asam amino disebut senyawa amfoter serta gambarkan/tuliskan perbedaan bentuk ion dominan alanina saat dilarutkan dalam suasana asam kuat (pH = 1) dibandingkan dalam suasana basa kuat (pH = 12)!"
     },
     {
       "id": "latihan-mandiri-2",
@@ -390,12 +464,24 @@
   "evaluasi": [
     {
       "q": "Gugus penghubung antarasam amino yang membentuk ikatan peptida adalah ....",
-      "options": ["–O–O–", "–CO–NH–", "–COO–", "–C≡N", "–S–S–"],
+      "options": [
+        "–O–O–",
+        "–CO–NH–",
+        "–COO–",
+        "–C≡N",
+        "–S–S–"
+      ],
       "answer": 1
     },
     {
       "q": "Asam amino standar penyusun protein yang bersifat akiral (tidak memiliki atom C asimetris) karena R = H adalah ....",
-      "options": ["Alanina", "Serina", "Sisteina", "Glisina", "Tirosina"],
+      "options": [
+        "Alanina",
+        "Serina",
+        "Sisteina",
+        "Glisina",
+        "Tirosina"
+      ],
       "answer": 3
     },
     {
@@ -422,12 +508,24 @@
     },
     {
       "q": "Uji laboratorium yang menghasilkan warna ungu untuk membuktikan adanya minimal dua ikatan peptida adalah uji ....",
-      "options": ["Xantoproteat", "Millon", "Biuret", "Benedict", "Iodin"],
+      "options": [
+        "Xantoproteat",
+        "Millon",
+        "Biuret",
+        "Benedict",
+        "Iodin"
+      ],
       "answer": 2
     },
     {
       "q": "Uji Millon menghasilkan endapan merah saat dipanaskan secara khas karena keberadaan gugus fenol pada asam amino ....",
-      "options": ["Tirosin", "Glisina", "Alanina", "Valina", "Lisin"],
+      "options": [
+        "Tirosin",
+        "Glisina",
+        "Alanina",
+        "Valina",
+        "Lisin"
+      ],
       "answer": 0
     },
     {
@@ -442,13 +540,25 @@
       "answer": 4
     },
     {
-      "q": "Diketahui asam amino leusina memiliki pKa₁ = 2,36 dan pKa₂ = 9,60. Titik isoelektrik (pI) leusina adalah ....",
-      "options": ["4,80", "5,98", "7,24", "8,42", "11,96"],
+      "q": "Dalam suasana larutan asam kuat (pH sangat rendah), asam amino dominan berada dalam bentuk ....",
+      "options": [
+        "Anion bermuatan negatif (H₂N–CHR–COO⁻)",
+        "Kation bermuatan positif (⁺H₃N–CHR–COOH)",
+        "Molekul netral tak bermuatan",
+        "Endapan logam berat",
+        "Gas amonia bebas"
+      ],
       "answer": 1
     },
     {
       "q": "Tingkatan struktur protein berupa α-heliks dan β-sheet yang distabilkan oleh ikatan hidrogen tulang punggung adalah struktur ....",
-      "options": ["Primer", "Kuarterner", "Tersier", "Sekunder", "Zwitterion"],
+      "options": [
+        "Primer",
+        "Kuarterner",
+        "Tersier",
+        "Sekunder",
+        "Zwitterion"
+      ],
       "answer": 3
     },
     {

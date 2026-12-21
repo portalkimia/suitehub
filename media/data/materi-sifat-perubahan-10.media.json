@@ -81,7 +81,7 @@
     {
       "label": "Faktor Retensi Kromatografi (Rf)",
       "rumus": "Rf = [[jarak tempuh noda komponen|jarak tempuh garis eluen (pelarut)]]",
-      "keterangan": "Nilai 0 < Rf ≤ 1 digunakan untuk mengidentifikasi komponen dalam kromatografi kertas atau Lapis Tipis (KLT)."
+      "keterangan": "Nilai 0 ≤ Rf ≤ 1 digunakan untuk mengidentifikasi komponen dalam kromatografi kertas atau Lapis Tipis (KLT)."
     },
     {
       "label": "Persen Perolehan Kembali (Recovery) Pemisahan",
@@ -102,7 +102,7 @@
     },
     {
       "simbol": "Rentang Rf",
-      "nilai": "0 < Rf ≤ 1,00",
+      "nilai": "0 ≤ Rf ≤ 1,00",
       "catatan": "Tidak pernah lebih dari 1 karena noda tidak bisa mendahului pelarut"
     },
     {
@@ -292,9 +292,9 @@
               "alasan": "Filtrasi hanya memisahkan padatan tak larut (seperti pasir); air garam dipisahkan dengan kristalisasi atau distilasi."
             },
             {
-              "salah": "Distilasi campuran etanol–air langsung menghasilkan etanol 100% murni sekali suling.",
-              "benar": "Terbentuk campuran azeotrop (~95,6% etanol) karena interaksi ikatan hidrogen etanol–air.",
-              "alasan": "Pada komposisi azeotrop, komposisi uap sama dengan cairannya sehingga diperlukan distilasi bertingkat khusus atau bahan pengering."
+              "salah": "Distilasi sederhana campuran etanol–air langsung menghasilkan etanol 100% murni sekali suling.",
+              "benar": "Etanol hasil sekali suling masih bercampur sebagian uap air (maksimal sekitar 95,6% etanol).",
+              "alasan": "Titik didih etanol (78,4 °C) dan air (100 °C) cukup berdekatan sehingga diperlukan distilasi bertingkat atau bahan penyerap air untuk memperoleh etanol lebih murni."
             }
           ]
         },
@@ -400,7 +400,7 @@
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Kromatografi & Persen Perolehan",
+      "kategori": "Faktor Retensi Kromatografi (Rf)",
       "tipe": "hitungan",
       "soal": "Pada kromatografi kertas, jarak tempuh pelarut adalah 12,0 cm dan noda merah menempuh jarak 9,0 cm. Hitung nilai Rf noda merah tersebut."
     },
@@ -519,7 +519,7 @@
         "Sentrifugasi",
         "Kromatografi",
         "Kristalisasi",
-        "Destilasi fraksionasi"
+        "Distilasi fraksionasi"
       ],
       "answer": 1
     },

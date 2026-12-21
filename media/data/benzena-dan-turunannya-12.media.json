@@ -18,7 +18,7 @@
       "benzena",
       "aromatik",
       "resonansi Kekulé",
-      "aturan Hückel",
+      "delokalisasi elektron pi",
       "toluena",
       "fenol",
       "anilina",
@@ -44,7 +44,7 @@
       {
         "id": "bz-struktur",
         "label": "Struktur & Resonansi C₆H₆",
-        "ringkasan": "Enam C sp² planar dengan 6 e⁻ pi terdelokalisasi (4n+2); panjang ikatan C–C seragam 139 pm.",
+        "ringkasan": "Enam atom C sp² planar dengan 6 elektron pi terdelokalisasi merata; panjang ikatan C–C seragam 139 pm.",
         "targetStepIndex": 0
       },
       {
@@ -75,9 +75,9 @@
   },
   "ringkasanRumus": [
     {
-      "label": "Aturan Aromatisitas Hückel",
-      "rumus": "Jumlah e⁻ π = 4n + 2  (untuk benzena: n = 1 → 6 e⁻ π)",
-      "keterangan": "Berlaku untuk cincin siklik datar terkonjugasi penuh di setiap atom cincin."
+      "label": "Ciri Khas Cincin Aromatik Benzena",
+      "rumus": "C₆H₆ : 6 atom C sp² planar, 6 e⁻ π terdelokalisasi, sudut 120°",
+      "keterangan": "Seluruh ikatan C–C sama panjang (139 pm), di antara ikatan tunggal (154 pm) dan rangkap dua (134 pm)."
     },
     {
       "label": "Energi Stabilisasi Resonansi",
@@ -163,21 +163,21 @@
   "langkahKonsep": [
     {
       "id": "k1",
-      "judul": "Struktur Kekulé, Delokalisasi Elektron Pi, & Aturan Hückel",
+      "judul": "Struktur Kekulé & Delokalisasi Elektron Pi Benzena",
       "layout": "wide",
       "paragraf": [
         "August Kekulé mengusulkan benzena sebagai cincin segi enam beraturan dengan ikatan tunggal dan rangkap berselang-seling. Akan tetapi, pengukuran difraksi sinar-X menunjukkan ==keenam ikatan C–C benzena sama panjang (139 pm)==—berada tepat di antara ikatan tunggal C–C (154 pm) dan rangkap C=C (134 pm).",
-        "Dua gambar Kekulé bukanlah dua molekul yang berubah-ubah bolak-balik, melainkan ==kontributor resonansi== dari satu molekul hibrida nyata. Keenam atom karbon berhibridisasi ==sp² (planar, sudut 120°)== sehingga enam orbital p tegak lurus bergabung membentuk awan elektron pi tertutup. Kestabilan luar biasa ini memenuhi ==aturan aromatisitas Hückel (4n + 2 elektron π)==."
+        "Dua gambar Kekulé bukanlah dua molekul yang berubah-ubah bolak-balik, melainkan ==kontributor resonansi== dari satu molekul hibrida nyata. Keenam atom karbon berhibridisasi ==sp² (planar, sudut 120°)== sehingga enam orbital p tegak lurus bergabung membentuk awan elektron pi tertutup yang ==sangat stabil secara termodinamika==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 1 · Syarat Aromatisitas Hückel & Energi Resonansi",
-          "syarat": "Molekul harus siklik, datar (planar), dan memiliki orbital p terkonjugasi penuh pada seluruh cincin",
-          "rumus": "Jumlah e⁻ π = 4n + 2  (n = 0, 1, 2, ... → untuk benzena n = 1, e⁻ π = 6) || Energi Resonansi = 3 × |ΔH(sikloheksena)| − |ΔH(benzena)| = 360 − 208 = 152 kJ/mol",
-          "kapanDipakai": "Menentukan sifat aromatik cincin dan menghitung kestabilan termodinamika benzena",
+          "judul": "Rumus 1 · Energi Stabilisasi Resonansi Benzena",
+          "syarat": "Membandingkan kalor hidrogenasi benzena nyata dengan model hipotetis 3 ikatan rangkap terisolasi",
+          "rumus": "Energi Resonansi = 3 × |ΔH(sikloheksena)| − |ΔH(benzena)| = 360 − 208 = 152 kJ/mol",
+          "kapanDipakai": "Menjelaskan secara kuantitatif mengapa benzena jauh lebih stabil dan lebih suka substitusi daripada adisi",
           "keterangan": [
-            { "simbol": "n", "arti": "bilangan bulat non-negatif (0, 1, 2, ...)", "satuan": "bilangan bulat" },
+            { "simbol": "ΔH(sikloheksena)", "arti": "kalor hidrogenasi 1 ikatan rangkap C=C", "satuan": "−120 kJ/mol" },
             { "simbol": "ΔH(benzena)", "arti": "kalor hidrogenasi eksperimental benzena", "satuan": "−208 kJ/mol" }
           ]
         }
@@ -236,7 +236,7 @@
       "layout": "split",
       "paragraf": [
         "Berbeda dari alkena yang menjalani reaksi adisi, benzena mengalami ==substitusi elektrofilik aromatik (SEAr)== agar sistem 6 elektron pi aromatiknya tetap utuh. Lima reaksi utamanya meliputi ==halogenasi== (X₂ + katalis FeX₃), ==nitrasi== (HNO₃ pekat + H₂SO₄ pekat), ==sulfonasi== (SO₃ + H₂SO₄), ==alkilasi Friedel–Crafts== (R–Cl + AlCl₃), dan ==asilasi Friedel–Crafts== (R–CO–Cl + AlCl₃).",
-        "Jika benzena sudah memiliki satu substituen pertama, substituen itu mengarahkan posisi masuknya elektrofil kedua: ==gugus pengarah orto-para== (pemberi elektron seperti –OH, –NH₂, –CH₃, serta halogen –F/–Cl/–Br/–I) mengarahkan ke posisi 2 dan 4; sedangkan ==gugus pengarah meta== (penarik elektron kuat seperti –NO₂, –SO₃H, –COOH, –CHO, –CN) mengarahkan ke posisi 3."
+        "Jika benzena sudah memiliki satu substituen pertama, substituen itu mengarahkan posisi masuknya elektrofil kedua: ==gugus pengarah orto-para== (pengaktif pendorong elektron seperti –OH, –NH₂, –CH₃, serta ==halogen –F/–Cl/–Br/–I yang merupakan deaktivator namun tetap mengarahkan ke orto-para==) mengarahkan ke posisi 2 dan 4; sedangkan ==gugus pengarah meta== (penarik elektron kuat seperti –NO₂, –SO₃H, –COOH, –CHO, –CN) mengarahkan ke posisi 3."
       ],
       "blok": [
         {
@@ -246,7 +246,7 @@
           "baris": [
             ["Halogenasi", "Br₂ / FeBr₃ (atau Cl₂ / FeCl₃)", "Bromobenzena + HBr", "Toluena + Br₂ (FeBr₃) → o- & p-bromotoluena"],
             ["Nitrasi", "==HNO₃ pekat / H₂SO₄ pekat==", "Nitrobenzena + H₂O", "Nitrobenzena + HNO₃/H₂SO₄ → ==m-dinitrobenzena=="],
-            ["Sulfonasi", "SO₃ / H₂SO₄ pekat", "Asam benzenasulfonat", "Fenol + H₂SO₄ → asam o- & p-hidroksibenzensulfonat"],
+            ["Sulfonasi", "SO₃ / H₂SO₄ pekat", "Asam benzenasulfonat", "Fenol + H₂SO₄ → asam o- & p-hidroksibenzenasulfonat"],
             ["Alkilasi Friedel–Crafts", "CH₃Cl / AlCl₃", "Toluena + HCl", "Membentuk ikatan C–C alkil baru pada cincin"],
             ["Asilasi Friedel–Crafts", "CH₃COCl / AlCl₃", "Asetofenon + HCl", "Memasukkan gugus asil (–COCH₃) tanpa penataan ulang"]
           ]

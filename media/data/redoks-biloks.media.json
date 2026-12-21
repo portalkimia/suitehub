@@ -9,8 +9,17 @@
     "semester": "1",
     "topik": "Bab 2: Redoks & Elektrokimia",
     "estimasiMenit": 50,
-    "prasyarat": ["Aturan penentuan bilangan oksidasi", "Penyetaraan persamaan reaksi dasar"],
-    "kataKunci": ["metode biloks", "KPK biloks", "suasana asam", "suasana basa", "muatan ion"],
+    "prasyarat": [
+      "Aturan penentuan bilangan oksidasi",
+      "Penyetaraan persamaan reaksi dasar"
+    ],
+    "kataKunci": [
+      "metode biloks",
+      "KPK biloks",
+      "suasana asam",
+      "suasana basa",
+      "muatan ion"
+    ],
     "tujuanPembelajaran": [
       "Menerapkan 6 langkah baku penyetaraan reaksi redoks menggunakan metode perubahan biloks.",
       "Menyetarakan muatan ion dengan menambahkan H⁺ (suasana asam) atau OH⁻ (suasana basa) lalu menyeimbangkan H dengan H₂O."
@@ -26,19 +35,55 @@
     "judul": "Alur Penyetaraan Metode Biloks",
     "deskripsi": "Klik simpul untuk meninjau langkahnya lalu tekan Pelajari.",
     "nodes": [
-      { "id": "rb-atom", "label": "1. Setarakan Atom Redoks", "ringkasan": "Samakan jumlah atom yang berubah biloks SEBELUM menghitung Δbiloks.", "targetStepIndex": 0 },
-      { "id": "rb-kpk", "label": "2. Samakan ΔBiloks (KPK)", "ringkasan": "Kalikan silang agar total kenaikan = total penurunan biloks.", "targetStepIndex": 1 },
-      { "id": "rb-muatan", "label": "3. Suasana Asam / Basa", "ringkasan": "Asam: tambah H⁺; Basa: tambah OH⁻ untuk menyamakan muatan.", "targetStepIndex": 2 },
-      { "id": "rb-h2o", "label": "4. Uji Atom O & H", "ringkasan": "Tambahkan H₂O untuk menyamakan H; jumlah atom O otomatis setara.", "targetStepIndex": 3 }
+      {
+        "id": "rb-atom",
+        "label": "1. Setarakan Atom Redoks",
+        "ringkasan": "Samakan jumlah atom yang berubah biloks SEBELUM menghitung Δbiloks.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "rb-kpk",
+        "label": "2. Samakan ΔBiloks (KPK)",
+        "ringkasan": "Kalikan silang agar total kenaikan = total penurunan biloks.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "rb-muatan",
+        "label": "3. Suasana Asam / Basa",
+        "ringkasan": "Asam: tambah H⁺; Basa: tambah OH⁻ untuk menyamakan muatan.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "rb-h2o",
+        "label": "4. Uji Atom O & H",
+        "ringkasan": "Tambahkan H₂O untuk menyamakan H; jumlah atom O otomatis setara.",
+        "targetStepIndex": 3
+      }
     ]
   },
   "ringkasanRumus": [
-    { "label": "Syarat Utama Metode Biloks", "rumus": "Σ (Δbiloks naik) = Σ (Δbiloks turun)", "keterangan": "Wajib dikalikan jumlah atom yang berubah biloks pada satu rumus (contoh: Cr₂O₇²⁻ punya 2 Cr)." },
-    { "label": "Penyetaraan Muatan Ion", "rumus": "Asam → tambah H⁺ || Basa → tambah OH⁻", "keterangan": "Hitung muatan total kiri vs kanan secara tepat termasuk koefisien." }
+    {
+      "label": "Syarat Utama Metode Biloks",
+      "rumus": "Σ (Δbiloks naik) = Σ (Δbiloks turun)",
+      "keterangan": "Wajib dikalikan jumlah atom yang berubah biloks pada satu rumus (contoh: Cr₂O₇²⁻ punya 2 Cr)."
+    },
+    {
+      "label": "Penyetaraan Muatan Ion",
+      "rumus": "Asam → tambah H⁺ || Basa → tambah OH⁻",
+      "keterangan": "Hitung muatan total kiri vs kanan secara tepat termasuk koefisien."
+    }
   ],
   "konstanta": [
-    { "simbol": "MnO₄⁻ → Mn²⁺", "nilai": "Ungu → pucat/tak berwarna", "catatan": "Suasana asam (Δbiloks = −5)" },
-    { "simbol": "Cr₂O₇²⁻ → 2 Cr³⁺", "nilai": "Jingga → hijau zamrud", "catatan": "Suasana asam (Δbiloks total = −6)" }
+    {
+      "simbol": "MnO₄⁻ → Mn²⁺",
+      "nilai": "Ungu → pucat/tak berwarna",
+      "catatan": "Suasana asam (Δbiloks = −5)"
+    },
+    {
+      "simbol": "Cr₂O₇²⁻ → 2 Cr³⁺",
+      "nilai": "Jingga → hijau zamrud",
+      "catatan": "Suasana asam (Δbiloks total = −6)"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Bagaimana kita dapat menghitung koefisien tepat dari larutan ungu KMnO₄ dan jingga K₂Cr₂O₇ ketika keduanya berubah warna dalam reaksi redoks?",
@@ -52,10 +97,34 @@
       "caption": "Perubahan warna khas reduksi ion logam transisi: permanganat (kiri) dan dikromat (kanan).",
       "credit": "Ilustrasi editorial PortalKimia",
       "hotspots": [
-        { "id": "rb-hs-mnh", "x": 25, "y": 48, "label": "MnO₄⁻ (Mn = +7, Ungu)", "penjelasan": "Oksidator kuat pada titrasi permanganometri." },
-        { "id": "rb-hs-mnl", "x": 25, "y": 76, "label": "Mn²⁺ (Mn = +2, Pucat)", "penjelasan": "Penurunan biloks sebesar 5 elektron per ion MnO₄⁻." },
-        { "id": "rb-hs-crh", "x": 74, "y": 48, "label": "Cr₂O₇²⁻ (Cr = +6, Jingga)", "penjelasan": "Mengandung 2 atom Cr → total perubahan 2 × 3 = 6." },
-        { "id": "rb-hs-crl", "x": 74, "y": 78, "label": "Cr³⁺ (Cr = +3, Hijau)", "penjelasan": "Berwarna hijau zamrud khas dalam larutan asam." }
+        {
+          "id": "rb-hs-mnh",
+          "x": 25,
+          "y": 48,
+          "label": "MnO₄⁻ (Mn = +7, Ungu)",
+          "penjelasan": "Oksidator kuat pada titrasi permanganometri."
+        },
+        {
+          "id": "rb-hs-mnl",
+          "x": 25,
+          "y": 76,
+          "label": "Mn²⁺ (Mn = +2, Pucat)",
+          "penjelasan": "Penurunan biloks sebesar 5 elektron per ion MnO₄⁻."
+        },
+        {
+          "id": "rb-hs-crh",
+          "x": 74,
+          "y": 48,
+          "label": "Cr₂O₇²⁻ (Cr = +6, Jingga)",
+          "penjelasan": "Mengandung 2 atom Cr → total perubahan 2 × 3 = 6."
+        },
+        {
+          "id": "rb-hs-crl",
+          "x": 74,
+          "y": 78,
+          "label": "Cr³⁺ (Cr = +3, Hijau)",
+          "penjelasan": "Berwarna hijau zamrud khas dalam larutan asam."
+        }
       ]
     }
   },
@@ -92,7 +161,10 @@
       ],
       "visual": {
         "tipe": "reactionBalancerSim",
-        "config": { "mode": "balancer", "defaultReaction": "fe2o3" },
+        "config": {
+          "mode": "balancer",
+          "defaultReaction": "fe2o3"
+        },
         "caption": "Pastikan atom dan koefisien berada dalam perbandingan bulat terkecil."
       }
     },
@@ -107,10 +179,25 @@
         {
           "tipe": "comparisonTable",
           "judul": "Panduan Cepat Menambahkan H⁺ atau OH⁻",
-          "kolom": ["Suasana", "Ion Penyeimbang Muatan", "Ruas Penambahan", "Produk Akhir Khas MnO₄⁻"],
+          "kolom": [
+            "Suasana",
+            "Ion Penyeimbang Muatan",
+            "Ruas Penambahan",
+            "Produk Akhir Khas MnO₄⁻"
+          ],
           "baris": [
-            ["Asam", "H⁺ (+1)", "Ruas bermuatan lebih kecil", "Mn²⁺ (pucat)"],
-            ["Basa", "OH⁻ (−1)", "Ruas bermuatan lebih besar", "MnO₂ (endapan cokelat)"]
+            [
+              "Asam",
+              "H⁺ (+1)",
+              "Ruas bermuatan lebih kecil",
+              "Mn²⁺ (pucat)"
+            ],
+            [
+              "Basa",
+              "OH⁻ (−1)",
+              "Ruas bermuatan lebih besar",
+              "MnO₂ (endapan cokelat)"
+            ]
           ]
         }
       ]
@@ -119,46 +206,247 @@
       "id": "k4",
       "judul": "Anti-Miskonsepsi & Verifikasi Akhir",
       "layout": "wide",
-      "paragraf": ["Selalu akhiri dengan pengecekan dua lapis: jumlah atom (termasuk O) DAN total muatan listrik."],
+      "paragraf": [
+        "Selalu akhiri dengan pengecekan dua lapis: jumlah atom (termasuk O) DAN total muatan listrik."
+      ],
       "blok": [
         {
           "tipe": "misconceptionCards",
           "judul": "Kesalahan Umum Metode Biloks",
           "item": [
-            { "salah": "Menghitung Δbiloks Cr₂O₇²⁻ → Cr³⁺ hanya sebesar 3.", "benar": "Δbiloks total = 6 (karena 2 atom Cr).", "alasan": "Wajib setarakan atom yang berubah biloks sebelum menghitung Δbiloks." },
-            { "salah": "Hanya mengecek kesetaraan atom tanpa mengecek muatan.", "benar": "Atom DAN total muatan kiri = kanan wajib sama.", "alasan": "Kekekalan muatan mencerminkan kekekalan elektron." }
+            {
+              "salah": "Menghitung Δbiloks Cr₂O₇²⁻ → Cr³⁺ hanya sebesar 3.",
+              "benar": "Δbiloks total = 6 (karena 2 atom Cr).",
+              "alasan": "Wajib setarakan atom yang berubah biloks sebelum menghitung Δbiloks."
+            },
+            {
+              "salah": "Hanya mengecek kesetaraan atom tanpa mengecek muatan.",
+              "benar": "Atom DAN total muatan kiri = kanan wajib sama.",
+              "alasan": "Kekekalan muatan mencerminkan kekekalan elektron."
+            }
           ]
         }
       ]
     }
   ],
   "contohSoal": [
-    { "id": "cs-1", "kategori": "perhitungan", "judul": "MnO₄⁻ + Fe²⁺ dalam Suasana Asam", "soal": "Setarakan: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ (suasana asam).", "diketahui": ["Mn: +7 → +2 (turun 5)", "Fe: +2 → +3 (naik 1)"], "strategi": "Kalikan Fe dengan 5, Mn dengan 1, lalu setarakan muatan dengan H⁺.", "langkahPenyelesaian": ["MnO₄⁻ + 5 Fe²⁺ → Mn²⁺ + 5 Fe³⁺", "Muatan kiri = −1 + 10 = +9; kanan = +2 + 15 = +17 → tambah 8 H⁺ di kiri.", "Tambah 4 H₂O di kanan (cek O: 4 = 4)."], "jawabanAkhir": "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O" },
-    { "id": "cs-2", "kategori": "perhitungan", "judul": "Cr₂O₇²⁻ + Fe²⁺ dalam Suasana Asam", "soal": "Setarakan: Cr₂O₇²⁻ + Fe²⁺ → Cr³⁺ + Fe³⁺ (suasana asam).", "diketahui": ["2 Cr: +12 → +6 (turun 6)", "Fe: +2 → +3 (naik 1)"], "strategi": "Tulis 2 Cr³⁺ dulu, kalikan Fe dengan 6.", "langkahPenyelesaian": ["Cr₂O₇²⁻ + 6 Fe²⁺ → 2 Cr³⁺ + 6 Fe³⁺", "Muatan kiri = +10, kanan = +24 → tambah 14 H⁺ di kiri, 7 H₂O di kanan."], "jawabanAkhir": "Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O" },
-    { "id": "cs-3", "kategori": "perhitungan", "judul": "MnO₄⁻ + SO₃²⁻ dalam Suasana Basa", "soal": "Setarakan: MnO₄⁻ + SO₃²⁻ → MnO₂ + SO₄²⁻ (suasana basa).", "diketahui": ["Mn: +7 → +4 (turun 3)", "S: +4 → +6 (naik 2)"], "strategi": "Kalikan Mn × 2 dan S × 3.", "langkahPenyelesaian": ["2 MnO₄⁻ + 3 SO₃²⁻ → 2 MnO₂ + 3 SO₄²⁻", "Muatan kiri = −8, kanan = −6 → tambah 2 OH⁻ di kanan, 1 H₂O di kiri."], "jawabanAkhir": "2 MnO₄⁻ + 3 SO₃²⁻ + H₂O → 2 MnO₂ + 3 SO₄²⁻ + 2 OH⁻" },
-    { "id": "cs-4", "kategori": "teori", "judul": "Cek Kesetaraan Muatan", "soal": "Apakah persamaan Cr₂O₇²⁻ + 3 SO₃²⁻ + 8 H⁺ → 2 Cr³⁺ + 3 SO₄²⁻ + 4 H₂O sudah setara muatan?", "diketahui": ["Kiri: −2 − 6 + 8 = 0", "Kanan: +6 − 6 + 0 = 0"], "strategi": "Bandingkan total muatan kedua ruas.", "langkahPenyelesaian": ["Kiri = 0, Kanan = 0, atom Cr(2), O(16), S(3), H(8) semua sama."], "jawabanAkhir": "Ya, sudah setara atom maupun muatan." }
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "MnO₄⁻ + Fe²⁺ dalam Suasana Asam",
+      "soal": "Setarakan: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ (suasana asam).",
+      "diketahui": [
+        "Mn: +7 → +2 (turun 5)",
+        "Fe: +2 → +3 (naik 1)"
+      ],
+      "strategi": "Kalikan Fe dengan 5, Mn dengan 1, lalu setarakan muatan dengan H⁺.",
+      "langkahPenyelesaian": [
+        "MnO₄⁻ + 5 Fe²⁺ → Mn²⁺ + 5 Fe³⁺",
+        "Muatan kiri = −1 + 10 = +9; kanan = +2 + 15 = +17 → tambah 8 H⁺ di kiri.",
+        "Tambah 4 H₂O di kanan (cek O: 4 = 4)."
+      ],
+      "jawabanAkhir": "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O"
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Cr₂O₇²⁻ + Fe²⁺ dalam Suasana Asam",
+      "soal": "Setarakan: Cr₂O₇²⁻ + Fe²⁺ → Cr³⁺ + Fe³⁺ (suasana asam).",
+      "diketahui": [
+        "2 Cr: +12 → +6 (turun 6)",
+        "Fe: +2 → +3 (naik 1)"
+      ],
+      "strategi": "Tulis 2 Cr³⁺ dulu, kalikan Fe dengan 6.",
+      "langkahPenyelesaian": [
+        "Cr₂O₇²⁻ + 6 Fe²⁺ → 2 Cr³⁺ + 6 Fe³⁺",
+        "Muatan kiri = +10, kanan = +24 → tambah 14 H⁺ di kiri, 7 H₂O di kanan."
+      ],
+      "jawabanAkhir": "Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O"
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "MnO₄⁻ + SO₃²⁻ dalam Suasana Basa",
+      "soal": "Setarakan: MnO₄⁻ + SO₃²⁻ → MnO₂ + SO₄²⁻ (suasana basa).",
+      "diketahui": [
+        "Mn: +7 → +4 (turun 3)",
+        "S: +4 → +6 (naik 2)"
+      ],
+      "strategi": "Kalikan Mn × 2 dan S × 3.",
+      "langkahPenyelesaian": [
+        "2 MnO₄⁻ + 3 SO₃²⁻ → 2 MnO₂ + 3 SO₄²⁻",
+        "Muatan kiri = −8, kanan = −6 → tambah 2 OH⁻ di kanan, 1 H₂O di kiri."
+      ],
+      "jawabanAkhir": "2 MnO₄⁻ + 3 SO₃²⁻ + H₂O → 2 MnO₂ + 3 SO₄²⁻ + 2 OH⁻"
+    },
+    {
+      "id": "cs-4",
+      "kategori": "teori",
+      "judul": "Cek Kesetaraan Muatan",
+      "soal": "Apakah persamaan Cr₂O₇²⁻ + 3 SO₃²⁻ + 8 H⁺ → 2 Cr³⁺ + 3 SO₄²⁻ + 4 H₂O sudah setara muatan?",
+      "diketahui": [
+        "Kiri: −2 − 6 + 8 = 0",
+        "Kanan: +6 − 6 + 0 = 0"
+      ],
+      "strategi": "Bandingkan total muatan kedua ruas.",
+      "langkahPenyelesaian": [
+        "Kiri = 0, Kanan = 0, atom Cr(2), O(16), S(3), H(8) semua sama."
+      ],
+      "jawabanAkhir": "Ya, sudah setara atom maupun muatan."
+    }
   ],
   "latihanMandiri": [
-    { "id": "latihan-mandiri-1", "kategori": "Redoks Suasana Asam", "tipe": "hitungan", "soal": "Setarakan dengan metode biloks: MnO₄⁻ + C₂O₄²⁻ → Mn²⁺ + CO₂ (suasana asam)." },
-    { "id": "latihan-mandiri-2", "kategori": "Redoks Dikromat", "tipe": "hitungan", "soal": "Setarakan dengan metode biloks: Cr₂O₇²⁻ + I⁻ → Cr³⁺ + I₂ (suasana asam)." },
-    { "id": "latihan-mandiri-3", "kategori": "Redoks Suasana Basa", "tipe": "hitungan", "soal": "Setarakan dengan metode biloks: MnO₄⁻ + I⁻ → MnO₂ + IO₃⁻ (suasana basa)." },
-    { "id": "latihan-mandiri-4", "kategori": "Aturan Indeks Atom", "tipe": "konsep", "soal": "Jelaskan mengapa dalam Cr₂O₇²⁻ → Cr³⁺ kita wajib menulis 2 Cr³⁺ sebelum menghitung perubahan biloks." },
-    { "id": "latihan-mandiri-5", "kategori": "Uji Silang Atom O", "tipe": "konsep", "soal": "Mengapa kesamaan jumlah atom oksigen di akhir metode biloks menjadi bukti kuat bahwa penyetaraan sudah benar?" }
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Redoks Suasana Asam",
+      "tipe": "konsep",
+      "soal": "Setarakan dengan metode biloks: MnO₄⁻ + C₂O₄²⁻ → Mn²⁺ + CO₂ (suasana asam)."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Redoks Dikromat",
+      "tipe": "konsep",
+      "soal": "Setarakan dengan metode biloks: Cr₂O₇²⁻ + I⁻ → Cr³⁺ + I₂ (suasana asam)."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Redoks Suasana Basa",
+      "tipe": "konsep",
+      "soal": "Setarakan dengan metode biloks: MnO₄⁻ + I⁻ → MnO₂ + IO₃⁻ (suasana basa)."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Aturan Indeks Atom",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa dalam Cr₂O₇²⁻ → Cr³⁺ kita wajib menulis 2 Cr³⁺ sebelum menghitung perubahan biloks."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Uji Silang Atom O",
+      "tipe": "konsep",
+      "soal": "Mengapa kesamaan jumlah atom oksigen di akhir metode biloks menjadi bukti kuat bahwa penyetaraan sudah benar?"
+    }
   ],
   "evaluasi": [
-    { "q": "Total perubahan biloks pada setengah reaksi Cr₂O₇²⁻ → 2 Cr³⁺ adalah ....", "options": ["Turun 2", "Turun 3", "Turun 4", "Turun 6", "Naik 6"], "answer": 3 },
-    { "q": "Pada penyetaraan MnO₄⁻ + 5 Fe²⁺ + x H⁺ → Mn²⁺ + 5 Fe³⁺ + y H₂O, nilai x dan y adalah ....", "options": ["4 dan 2", "8 dan 4", "6 dan 3", "10 dan 5", "16 dan 8"], "answer": 1 },
-    { "q": "Dalam suasana basa, kekurangan muatan negatif disetarakan dengan menambahkan ion ....", "options": ["H⁺", "O²⁻", "OH⁻", "H₃O⁺", "Cl⁻"], "answer": 2 },
-    { "q": "Pada reaksi Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O, muatan total masing-masing ruas adalah ....", "options": ["0", "+6", "+12", "+24", "+36"], "answer": 3 },
-    { "q": "Langkah wajib sebelum menghitung selisih (Δ) biloks adalah ....", "options": ["Menambah H₂O", "Menyetarakan jumlah atom yang berubah biloks", "Menghitung Mr setiap zat", "Menambahkan OH⁻", "Mengubah indeks rumus"], "answer": 1 },
-    { "q": "Perubahan biloks atom Mn pada reaksi MnO₄⁻ → MnO₂ (suasana basa) adalah ....", "options": ["Turun 2", "Turun 3", "Turun 4", "Turun 5", "Naik 3"], "answer": 1 },
-    { "q": "Rasio koefisien MnO₄⁻ : C₂O₄²⁻ pada reaksi setara MnO₄⁻ + C₂O₄²⁻ → Mn²⁺ + CO₂ (asam) adalah ....", "options": ["1 : 1", "1 : 2", "2 : 5", "5 : 2", "3 : 4"], "answer": 2 },
-    { "q": "Dalam reaksi redoks setara, total atom yang selalu sama selain jenis atom adalah ....", "options": ["Volume gas", "Total muatan listrik kedua ruas", "Massa jenis", "Koefisien air selalu 1", "Titik didih"], "answer": 1 },
-    { "q": "Perubahan biloks per atom C pada reaksi C₂O₄²⁻ → 2 CO₂ adalah ....", "options": ["Naik 1 (total 2)", "Naik 2 (total 4)", "Turun 1", "Tetap 0", "Naik 3"], "answer": 0 },
-    { "q": "Warna larutan ion Cr³⁺ hasil reduksi Cr₂O₇²⁻ dalam suasana asam umumnya ....", "options": ["Ungu pekat", "Hijau zamrud", "Kuning terang", "Putih susu", "Hitam"], "answer": 1 }
+    {
+      "q": "Total perubahan biloks pada setengah reaksi Cr₂O₇²⁻ → 2 Cr³⁺ adalah ....",
+      "options": [
+        "Turun 2",
+        "Turun 3",
+        "Turun 4",
+        "Turun 6",
+        "Naik 6"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada penyetaraan MnO₄⁻ + 5 Fe²⁺ + x H⁺ → Mn²⁺ + 5 Fe³⁺ + y H₂O, nilai x dan y adalah ....",
+      "options": [
+        "4 dan 2",
+        "8 dan 4",
+        "6 dan 3",
+        "10 dan 5",
+        "16 dan 8"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam suasana basa, kekurangan muatan negatif disetarakan dengan menambahkan ion ....",
+      "options": [
+        "H⁺",
+        "O²⁻",
+        "OH⁻",
+        "H₃O⁺",
+        "Cl⁻"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pada reaksi Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O, muatan total masing-masing ruas adalah ....",
+      "options": [
+        "0",
+        "+6",
+        "+12",
+        "+24",
+        "+36"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Langkah wajib sebelum menghitung selisih (Δ) biloks adalah ....",
+      "options": [
+        "Menambah H₂O",
+        "Menyetarakan jumlah atom yang berubah biloks",
+        "Menghitung Mr setiap zat",
+        "Menambahkan OH⁻",
+        "Mengubah indeks rumus"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Perubahan biloks atom Mn pada reaksi MnO₄⁻ → MnO₂ (suasana basa) adalah ....",
+      "options": [
+        "Turun 2",
+        "Turun 3",
+        "Turun 4",
+        "Turun 5",
+        "Naik 3"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Rasio koefisien MnO₄⁻ : C₂O₄²⁻ pada reaksi setara MnO₄⁻ + C₂O₄²⁻ → Mn²⁺ + CO₂ (asam) adalah ....",
+      "options": [
+        "1 : 1",
+        "1 : 2",
+        "2 : 5",
+        "5 : 2",
+        "3 : 4"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Dalam reaksi redoks setara, total atom yang selalu sama selain jenis atom adalah ....",
+      "options": [
+        "Volume gas",
+        "Total muatan listrik kedua ruas",
+        "Massa jenis",
+        "Koefisien air selalu 1",
+        "Titik didih"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Perubahan biloks per atom C pada reaksi C₂O₄²⁻ → 2 CO₂ adalah ....",
+      "options": [
+        "Naik 1 (total 2)",
+        "Naik 2 (total 4)",
+        "Turun 1",
+        "Tetap 0",
+        "Naik 3"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Warna larutan ion Cr³⁺ hasil reduksi Cr₂O₇²⁻ dalam suasana asam umumnya ....",
+      "options": [
+        "Ungu pekat",
+        "Hijau zamrud",
+        "Kuning terang",
+        "Putih susu",
+        "Hitam"
+      ],
+      "answer": 1
+    }
   ],
   "refleksi": [
-    { "id": "refleksi-1", "pertanyaan": "Langkah mana pada metode biloks yang paling sering memerlukan ketelitian ganda?" },
-    { "id": "refleksi-2", "pertanyaan": "Bagaimana kamu memastikan koefisien H⁺ atau OH⁻ tidak salah ruas?" }
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Langkah mana pada metode biloks yang paling sering memerlukan ketelitian ganda?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana kamu memastikan koefisien H⁺ atau OH⁻ tidak salah ruas?"
+    }
   ]
 }

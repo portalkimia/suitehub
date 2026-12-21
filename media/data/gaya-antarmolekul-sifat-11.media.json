@@ -171,12 +171,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Skala Energi Ikatan Intramolekul dan Gaya Antarmolekul",
-          "kolom": ["Jenis Interaksi", "Skala Kerja", "Energi Khas (kJ/mol)", "Dampak jika Putus"],
+          "kolom": [
+            "Jenis Interaksi",
+            "Skala Kerja",
+            "Energi Khas (kJ/mol)",
+            "Dampak jika Putus"
+          ],
           "baris": [
-            ["Ikatan Kovalen (misal O–H)", "Di dalam molekul (intramolekul)", "150 – 900", "Reaksi kimia (zat baru terbentuk)"],
-            ["Ikatan Hidrogen", "Antar-molekul (H–F/O/N)", "10 – 40", "Perubahan wujud (menguap/meleleh)"],
-            ["Gaya Dipol–Dipol", "Antar-molekul polar", "5 – 25", "Perubahan wujud fisis"],
-            ["Gaya Dispersi London", "Semua molekul (terutama nonpolar)", "0,5 – 20", "Perubahan wujud fisis"]
+            [
+              "Ikatan Kovalen (misal O–H)",
+              "Di dalam molekul (intramolekul)",
+              "150 – 900",
+              "Reaksi kimia (zat baru terbentuk)"
+            ],
+            [
+              "Ikatan Hidrogen",
+              "Antar-molekul (H–F/O/N)",
+              "10 – 40",
+              "Perubahan wujud (menguap/meleleh)"
+            ],
+            [
+              "Gaya Dipol–Dipol",
+              "Antar-molekul polar",
+              "5 – 25",
+              "Perubahan wujud fisis"
+            ],
+            [
+              "Gaya Dispersi London",
+              "Semua molekul (terutama nonpolar)",
+              "0,5 – 20",
+              "Perubahan wujud fisis"
+            ]
           ]
         }
       ]
@@ -197,8 +222,16 @@
           "rumus": "Mr ↑ (jumlah e⁻ ↑) → Polarisabilitas ↑ → Td ↑ || Luas Kontak Lurus > Bercabang → Td Lurus > Bercabang",
           "kapanDipakai": "Menjelaskan tren titik didih halogen (F₂ hingga I₂), gas mulia, atau isomer alkana",
           "keterangan": [
-            { "simbol": "Mr", "arti": "massa molekul relatif (sebanding dengan jumlah elektron total)", "satuan": "g/mol" },
-            { "simbol": "Td", "arti": "titik didih normal zat pada 1 atm", "satuan": "°C atau K" }
+            {
+              "simbol": "Mr",
+              "arti": "massa molekul relatif (sebanding dengan jumlah elektron total)",
+              "satuan": "g/mol"
+            },
+            {
+              "simbol": "Td",
+              "arti": "titik didih normal zat pada 1 atm",
+              "satuan": "°C atau K"
+            }
           ],
           "catatan": "Pada suhu kamar (25 °C), F₂ (Mr 38) dan Cl₂ (Mr 71) berwujud gas, Br₂ (Mr 160) cair, sedangkan I₂ (Mr 254) berwujud padat murni karena kenaikan kekuatan gaya London."
         }
@@ -226,7 +259,9 @@
       ],
       "visual": {
         "tipe": "bondingPolaritySim",
-        "config": { "mode": "bond-type" },
+        "config": {
+          "mode": "bond-type"
+        },
         "caption": "Tinjau skala ΔEN untuk melihat bagaimana perbedaan keelektronegatifan melahirkan ikatan polar yang memicu gaya dipol–dipol."
       }
     },
@@ -248,7 +283,9 @@
       ],
       "visual": {
         "tipe": "bondingPolaritySim",
-        "config": { "mode": "imf-boiling" },
+        "config": {
+          "mode": "imf-boiling"
+        },
         "caption": "Amati lonjakan anomali titik didih H₂O (100 °C) dibandingkan H₂S, H₂Se, dan H₂Te pada Golongan VIA."
       }
     },
@@ -382,7 +419,7 @@
     {
       "id": "latihan-mandiri-2",
       "kategori": "Tren Titik Didih Halogen",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Diketahui data titik didih unsur halogen: F₂ (Mr = 38, Td = −188 °C), Cl₂ (Mr = 71, Td = −34 °C), Br₂ (Mr = 160, Td = 59 °C), dan I₂ (Mr = 254, Td = 184 °C). Hitung rentang kenaikan titik didih dari F₂ ke I₂ dan jelaskan mengapa wujudnya berubah dari gas, cair, hingga padat pada suhu 25 °C!"
     },
     {

@@ -114,12 +114,36 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Muatan Tetap", "nilai": "IA (+1), IIA (+2), Al³⁺, Zn²⁺, Ag⁺", "catatan": "Tanpa angka Romawi Stock" },
-    { "simbol": "Muatan Ganda", "nilai": "Fe²⁺/³⁺, Cu⁺/²⁺, Sn²⁺/⁴⁺, Pb²⁺/⁴⁺", "catatan": "Wajib angka Romawi (I, II, III, IV)" },
-    { "simbol": "Anion −1", "nilai": "OH⁻ hidroksida · NO₃⁻ nitrat · NO₂⁻ nitrit", "catatan": "CH₃COO⁻ asetat · ClO⁻ hipoklorit" },
-    { "simbol": "Anion −2", "nilai": "SO₄²⁻ sulfat · SO₃²⁻ sulfit · CO₃²⁻ karbonat", "catatan": "S²⁻ sulfida · O²⁻ oksida" },
-    { "simbol": "Anion −3", "nilai": "PO₄³⁻ fosfat · PO₃³⁻ fosfit · N³⁻ nitrida", "catatan": "Kation poliatomik umum: NH₄⁺ amonium" },
-    { "simbol": "Awalan 1–10", "nilai": "mono, di, tri, tetra, penta, heksa, hepta, okta, nona, deka", "catatan": "Digunakan pada kovalen biner & hidrat" }
+    {
+      "simbol": "Muatan Tetap",
+      "nilai": "IA (+1), IIA (+2), Al³⁺, Zn²⁺, Ag⁺",
+      "catatan": "Tanpa angka Romawi Stock"
+    },
+    {
+      "simbol": "Muatan Ganda",
+      "nilai": "Fe²⁺/³⁺, Cu⁺/²⁺, Sn²⁺/⁴⁺, Pb²⁺/⁴⁺",
+      "catatan": "Wajib angka Romawi (I, II, III, IV)"
+    },
+    {
+      "simbol": "Anion −1",
+      "nilai": "OH⁻ hidroksida · NO₃⁻ nitrat · NO₂⁻ nitrit",
+      "catatan": "CH₃COO⁻ asetat · ClO⁻ hipoklorit"
+    },
+    {
+      "simbol": "Anion −2",
+      "nilai": "SO₄²⁻ sulfat · SO₃²⁻ sulfit · CO₃²⁻ karbonat",
+      "catatan": "S²⁻ sulfida · O²⁻ oksida"
+    },
+    {
+      "simbol": "Anion −3",
+      "nilai": "PO₄³⁻ fosfat · PO₃³⁻ fosfit · N³⁻ nitrida",
+      "catatan": "Kation poliatomik umum: NH₄⁺ amonium"
+    },
+    {
+      "simbol": "Awalan 1–10",
+      "nilai": "mono, di, tri, tetra, penta, heksa, hepta, okta, nona, deka",
+      "catatan": "Digunakan pada kovalen biner & hidrat"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Di pasaran kita sering mendengar batu kapur, kapur tohor, dan air kapur (kapur sirih). Semuanya sama-sama disebut 'kapur', padahal rumus dan sifat kimianya berbeda jauh. Mengapa kimia membutuhkan aturan penamaan resmi yang bebas tafsir?",
@@ -195,9 +219,21 @@
           "rumus": "n(kation) × (+m) + n(anion) × (−n) = 0 || [[n(kation)|n(anion)]] = [[n / FPB(m,n)|m / FPB(m,n)]]",
           "kapanDipakai": "Menyusun rumus empiris dari pasangan ion",
           "keterangan": [
-            { "simbol": "m", "arti": "besar muatan positif pada kation", "satuan": "tanpa satuan" },
-            { "simbol": "n", "arti": "besar muatan negatif pada anion", "satuan": "tanpa satuan" },
-            { "simbol": "FPB(m,n)", "arti": "faktor persekutuan terbesar dari m dan n", "satuan": "bilangan bulat" }
+            {
+              "simbol": "m",
+              "arti": "besar muatan positif pada kation",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "n",
+              "arti": "besar muatan negatif pada anion",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "FPB(m,n)",
+              "arti": "faktor persekutuan terbesar dari m dan n",
+              "satuan": "bilangan bulat"
+            }
           ],
           "catatan": "Kation selalu ditulis lebih dahulu di sebelah kiri, diikuti anion di sebelah kanan. Indeks angka 1 tidak pernah ditulis."
         }
@@ -224,7 +260,12 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbedaan Aturan Kation Tetap vs Kation Muatan Ganda",
-          "kolom": ["Kelompok Kation", "Contoh Ion Utama", "Aturan Angka Romawi", "Contoh Rumus → Nama IUPAC"],
+          "kolom": [
+            "Kelompok Kation",
+            "Contoh Ion Utama",
+            "Aturan Angka Romawi",
+            "Contoh Rumus → Nama IUPAC"
+          ],
           "baris": [
             [
               "Muatan Tetap",
@@ -248,9 +289,21 @@
           "rumus": "(jumlah kation × biloks kation) + (jumlah anion × biloks anion) = 0",
           "kapanDipakai": "Menentukan angka Romawi dari rumus kimia",
           "keterangan": [
-            { "simbol": "biloks O", "arti": "umumnya −2 pada oksida normal", "satuan": "muatan formal" },
-            { "simbol": "biloks X", "arti": "halida (F, Cl, Br, I) = −1 pada ionik biner", "satuan": "muatan formal" },
-            { "simbol": "biloks S", "arti": "−2 pada senyawa sulfida biner", "satuan": "muatan formal" }
+            {
+              "simbol": "biloks O",
+              "arti": "umumnya −2 pada oksida normal",
+              "satuan": "muatan formal"
+            },
+            {
+              "simbol": "biloks X",
+              "arti": "halida (F, Cl, Br, I) = −1 pada ionik biner",
+              "satuan": "muatan formal"
+            },
+            {
+              "simbol": "biloks S",
+              "arti": "−2 pada senyawa sulfida biner",
+              "satuan": "muatan formal"
+            }
           ]
         }
       ]
@@ -277,12 +330,32 @@
         {
           "tipe": "comparisonTable",
           "judul": "Daftar Cepat Akhiran -at vs -it",
-          "kolom": ["Anion (-at, O lebih banyak)", "Anion (-it, O lebih sedikit)", "Muatan"],
+          "kolom": [
+            "Anion (-at, O lebih banyak)",
+            "Anion (-it, O lebih sedikit)",
+            "Muatan"
+          ],
           "baris": [
-            ["NO₃⁻ (nitrat)", "NO₂⁻ (nitrit)", "−1"],
-            ["SO₄²⁻ (sulfat)", "SO₃²⁻ (sulfit)", "−2"],
-            ["PO₄³⁻ (fosfat)", "PO₃³⁻ (fosfit)", "−3"],
-            ["ClO₃⁻ (klorat)", "ClO₂⁻ (klorit)", "−1"]
+            [
+              "NO₃⁻ (nitrat)",
+              "NO₂⁻ (nitrit)",
+              "−1"
+            ],
+            [
+              "SO₄²⁻ (sulfat)",
+              "SO₃²⁻ (sulfit)",
+              "−2"
+            ],
+            [
+              "PO₄³⁻ (fosfat)",
+              "PO₃³⁻ (fosfit)",
+              "−3"
+            ],
+            [
+              "ClO₃⁻ (klorat)",
+              "ClO₂⁻ (klorit)",
+              "−1"
+            ]
           ]
         }
       ],
@@ -312,9 +385,21 @@
           "rumus": "[awalan₁] nama nonlogam₁  +  [awalan₂] akar nonlogam₂-ida",
           "kapanDipakai": "Menamai molekul seperti CO, CO₂, PCl₃, N₂O₅, SF₆",
           "keterangan": [
-            { "simbol": "1 = mono-", "arti": "hanya untuk unsur kedua", "satuan": "dilarang di unsur 1" },
-            { "simbol": "2–5", "arti": "di-, tri-, tetra-, penta-", "satuan": "awalan Yunani" },
-            { "simbol": "6–10", "arti": "heksa-, hepta-, okta-, nona-, deka-", "satuan": "awalan Yunani" }
+            {
+              "simbol": "1 = mono-",
+              "arti": "hanya untuk unsur kedua",
+              "satuan": "dilarang di unsur 1"
+            },
+            {
+              "simbol": "2–5",
+              "arti": "di-, tri-, tetra-, penta-",
+              "satuan": "awalan Yunani"
+            },
+            {
+              "simbol": "6–10",
+              "arti": "heksa-, hepta-, okta-, nona-, deka-",
+              "satuan": "awalan Yunani"
+            }
           ],
           "catatan": "Beberapa molekul kovalen memiliki nama trivial baku yang diterima secara internasional oleh IUPAC: H₂O (air), NH₃ (amonia), dan CH₄ (metana)."
         }
@@ -339,7 +424,12 @@
         {
           "tipe": "comparisonTable",
           "judul": "Ringkasan Tata Nama Asam, Basa, dan Senyawa Hidrat",
-          "kolom": ["Kategori", "Pola Nama IUPAC", "Contoh Rumus → Nama Resmi", "Catatan Kritis"],
+          "kolom": [
+            "Kategori",
+            "Pola Nama IUPAC",
+            "Contoh Rumus → Nama Resmi",
+            "Catatan Kritis"
+          ],
           "baris": [
             [
               "Asam Biner (tanpa O)",
@@ -528,19 +618,19 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Rumus & Nama Ionik Poliatomik",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tentukan rumus empiris (termasuk penggunaan tanda kurung bila diperlukan) dan nama resmi IUPAC dari senyawa yang tersusun atas kation Fe³⁺ dan anion poliatomik SO₄²⁻. Tuliskan muatan ion yang diketahui, langkah penyetaraan muatan, dan hasil akhirnya."
     },
     {
       "id": "latihan-mandiri-2",
       "kategori": "Sistem Stock & Bilangan Oksidasi",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Hitung bilangan oksidasi timah (Sn) dalam senyawa SnO₂ dengan menganggap biloks oksigen = −2, lalu tuliskan nama resmi IUPAC senyawa tersebut sesuai Sistem Stock."
     },
     {
       "id": "latihan-mandiri-3",
       "kategori": "Konversi Nama ke Rumus Kimia",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tuliskan rumus kimia yang tepat untuk: (a) magnesium fosfat (tersusun dari ion Mg²⁺ dan PO₄³⁻), dan (b) dinitrogen tetraoksida. Sertakan alasan penyederhanaan atau penggunaan awalan pada masing-masing bagian."
     },
     {

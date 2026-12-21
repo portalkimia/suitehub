@@ -85,12 +85,36 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Triade Alkali", "nilai": "Li (7), Na (23), K (39)", "catatan": "(7 + 39) / 2 = 23,0" },
-    { "simbol": "Triade Halogen", "nilai": "Cl (35,5), Br (80), I (127)", "catatan": "(35,5 + 127) / 2 = 81,25" },
-    { "simbol": "Triade Alkali Tanah", "nilai": "Ca (40), Sr (88), Ba (137)", "catatan": "(40 + 137) / 2 = 88,5" },
-    { "simbol": "Eka-aluminium", "nilai": "Galium (₃₁Ga)", "catatan": "Ramalan Mendeleev (1871), ditemukan 1875" },
-    { "simbol": "Eka-silikon", "nilai": "Germanium (₃₂Ge)", "catatan": "Ramalan Mendeleev (1871), ditemukan 1886" },
-    { "simbol": "Eka-boron", "nilai": "Skandium (₂₁Sc)", "catatan": "Ramalan Mendeleev (1871), ditemukan 1879" }
+    {
+      "simbol": "Triade Alkali",
+      "nilai": "Li (7), Na (23), K (39)",
+      "catatan": "(7 + 39) / 2 = 23,0"
+    },
+    {
+      "simbol": "Triade Halogen",
+      "nilai": "Cl (35,5), Br (80), I (127)",
+      "catatan": "(35,5 + 127) / 2 = 81,25"
+    },
+    {
+      "simbol": "Triade Alkali Tanah",
+      "nilai": "Ca (40), Sr (88), Ba (137)",
+      "catatan": "(40 + 137) / 2 = 88,5"
+    },
+    {
+      "simbol": "Eka-aluminium",
+      "nilai": "Galium (₃₁Ga)",
+      "catatan": "Ramalan Mendeleev (1871), ditemukan 1875"
+    },
+    {
+      "simbol": "Eka-silikon",
+      "nilai": "Germanium (₃₂Ge)",
+      "catatan": "Ramalan Mendeleev (1871), ditemukan 1886"
+    },
+    {
+      "simbol": "Eka-boron",
+      "nilai": "Skandium (₂₁Sc)",
+      "catatan": "Ramalan Mendeleev (1871), ditemukan 1879"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Bagaimana para ahli kimia abad ke-19 mampu meramalkan sifat unsur baru yang bahkan belum pernah ditemukan di Bumi hanya dengan melihat pola kotak kosong pada tabel?",
@@ -152,19 +176,47 @@
           "rumus": "Ar(B) ≈ [[Ar(A) + Ar(C)|2]]",
           "kapanDipakai": "Memperkirakan massa atom unsur tengah pada suatu triade",
           "keterangan": [
-            { "simbol": "Ar(A), Ar(C)", "arti": "massa atom relatif unsur paling ringan dan paling berat dalam triade", "satuan": "sma" },
-            { "simbol": "Ar(B)", "arti": "perkiraan massa atom relatif unsur tengah", "satuan": "sma" }
+            {
+              "simbol": "Ar(A), Ar(C)",
+              "arti": "massa atom relatif unsur paling ringan dan paling berat dalam triade",
+              "satuan": "sma"
+            },
+            {
+              "simbol": "Ar(B)",
+              "arti": "perkiraan massa atom relatif unsur tengah",
+              "satuan": "sma"
+            }
           ],
           "catatan": "Keterbatasan: tidak semua unsur yang mirip sifatnya dapat disusun menjadi kelompok triade (misalnya F, Cl, Br, I memiliki empat unsur sekeluarga)."
         },
         {
           "tipe": "comparisonTable",
           "judul": "Tiga Contoh Klasik Triade Dobereiner",
-          "kolom": ["Kelompok Triade", "Unsur (Ar)", "Rata-Rata (A + C) / 2", "Ar Unsur Tengah Sebenarnya"],
+          "kolom": [
+            "Kelompok Triade",
+            "Unsur (Ar)",
+            "Rata-Rata (A + C) / 2",
+            "Ar Unsur Tengah Sebenarnya"
+          ],
           "baris": [
-            ["Logam Alkali", "Li (7), Na (23), K (39)", "(7 + 39) / 2 = 23,0", "23,0 (tepat)"],
-            ["Logam Alkali Tanah", "Ca (40), Sr (88), Ba (137)", "(40 + 137) / 2 = 88,5", "87,6 (~88)"],
-            ["Halogen", "Cl (35,5), Br (80), I (127)", "(35,5 + 127) / 2 = 81,25", "79,9 (~80)"]
+            [
+              "Logam Alkali",
+              "Li (7), Na (23), K (39)",
+              "(7 + 39) / 2 = 23,0",
+              "23,0 (tepat)"
+            ],
+            [
+              "Logam Alkali Tanah",
+              "Ca (40), Sr (88), Ba (137)",
+              "(40 + 137) / 2 = 88,5",
+              "87,6 (~88)"
+            ],
+            [
+              "Halogen",
+              "Cl (35,5), Br (80), I (127)",
+              "(35,5 + 127) / 2 = 81,25",
+              "79,9 (~80)"
+            ]
           ]
         }
       ]
@@ -181,11 +233,43 @@
         {
           "tipe": "comparisonTable",
           "judul": "Cuplikan Susunan Oktaf Newlands (Unsur 1 sampai 14)",
-          "kolom": ["Nada 1 (do)", "Nada 2 (re)", "Nada 3 (mi)", "Nada 4 (fa)", "Nada 5 (sol)", "Nada 6 (la)", "Nada 7 (si)"],
+          "kolom": [
+            "Nada 1 (do)",
+            "Nada 2 (re)",
+            "Nada 3 (mi)",
+            "Nada 4 (fa)",
+            "Nada 5 (sol)",
+            "Nada 6 (la)",
+            "Nada 7 (si)"
+          ],
           "baris": [
-            ["H (1)", "Li (2)", "Be (3)", "B (4)", "C (5)", "N (6)", "O (7)"],
-            ["F (8)", "Na (9)", "Mg (10)", "Al (11)", "Si (12)", "P (13)", "S (14)"],
-            ["Cl (15)", "K (16)", "Ca (17)", "...", "...", "...", "..."]
+            [
+              "H (1)",
+              "Li (2)",
+              "Be (3)",
+              "B (4)",
+              "C (5)",
+              "N (6)",
+              "O (7)"
+            ],
+            [
+              "F (8)",
+              "Na (9)",
+              "Mg (10)",
+              "Al (11)",
+              "Si (12)",
+              "P (13)",
+              "S (14)"
+            ],
+            [
+              "Cl (15)",
+              "K (16)",
+              "Ca (17)",
+              "...",
+              "...",
+              "...",
+              "..."
+            ]
           ],
           "catatan": "Perhatikan: pada deret ringan, Li–Na–K serta Be–Mg–Ca memang satu kolom! Namun setelah Ca, unsur Skandium/Titanium (blok d) merusak pola kelipatan 7."
         }
@@ -203,11 +287,31 @@
         {
           "tipe": "comparisonTable",
           "judul": "Bukti Ketepatan Ramalan Mendeleev vs Hasil Penemuan",
-          "kolom": ["Nama Ramalan Mendeleev (1871)", "Unsur Asli Ditemukan", "Ramalan Massa Atom", "Massa Atom Aktual & Sifat"],
+          "kolom": [
+            "Nama Ramalan Mendeleev (1871)",
+            "Unsur Asli Ditemukan",
+            "Ramalan Massa Atom",
+            "Massa Atom Aktual & Sifat"
+          ],
           "baris": [
-            ["Eka-boron", "Skandium (₂₁Sc, 1879)", "~44", "45,0 · oksida Sc₂O₃"],
-            ["Eka-aluminium", "Galium (₃₁Ga, 1875)", "~68", "69,7 · titik leleh sangat rendah (~30 °C, sesuai ramalan!)"],
-            ["Eka-silikon", "Germanium (₃₂Ge, 1886)", "~72", "72,6 · abu-abu metaloid, oksida GeO₂"]
+            [
+              "Eka-boron",
+              "Skandium (₂₁Sc, 1879)",
+              "~44",
+              "45,0 · oksida Sc₂O₃"
+            ],
+            [
+              "Eka-aluminium",
+              "Galium (₃₁Ga, 1875)",
+              "~68",
+              "69,7 · titik leleh sangat rendah (~30 °C, sesuai ramalan!)"
+            ],
+            [
+              "Eka-silikon",
+              "Germanium (₃₂Ge, 1886)",
+              "~72",
+              "72,6 · abu-abu metaloid, oksida GeO₂"
+            ]
           ],
           "catatan": "Kelemahan sistem Mendeleev: masih menyisakan anomali urutan massa atom (Ar–K, Co–Ni, Te–I) dan belum menjelaskan penempatan deret lantanida/aktinida serta isotop."
         }
@@ -229,9 +333,21 @@
           "rumus": "√ν = a · (Z − b)",
           "kapanDipakai": "Membuktikan urutan sejati unsur ditentukan oleh nomor atom Z",
           "keterangan": [
-            { "simbol": "ν", "arti": "frekuensi sinar-X karakteristik yang dipancarkan unsur", "satuan": "Hz (s⁻¹)" },
-            { "simbol": "Z", "arti": "nomor atom unsur (jumlah proton di inti)", "satuan": "bilangan bulat" },
-            { "simbol": "a, b", "arti": "tetapan empiris Moseley", "satuan": "tetap per seri garis" }
+            {
+              "simbol": "ν",
+              "arti": "frekuensi sinar-X karakteristik yang dipancarkan unsur",
+              "satuan": "Hz (s⁻¹)"
+            },
+            {
+              "simbol": "Z",
+              "arti": "nomor atom unsur (jumlah proton di inti)",
+              "satuan": "bilangan bulat"
+            },
+            {
+              "simbol": "a, b",
+              "arti": "tetapan empiris Moseley",
+              "satuan": "tetap per seri garis"
+            }
           ]
         },
         {
@@ -347,7 +463,7 @@
     {
       "id": "latihan-mandiri-3",
       "kategori": "Selisih Nomor Atom Periode",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Diketahui nomor atom gas mulia pada Periode 1, 2, 3, dan 4 berturut-turut adalah He (2), Ne (10), Ar (18), dan Kr (36). Hitung pertambahan jumlah unsur (ΔZ) pada tiap transisi periode dari 1→2, 2→3, dan 3→4!"
     },
     {

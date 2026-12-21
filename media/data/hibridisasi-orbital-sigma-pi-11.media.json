@@ -201,26 +201,68 @@
           "rumus": "SN = jumlah atom terikat + jumlah PEB || %s = [[1|1 + x]] × 100%",
           "kapanDipakai": "Menentukan tipe hibridisasi (spˣ) dari struktur Lewis dan menghitung persen karakter s",
           "keterangan": [
-            { "simbol": "SN", "arti": "bilangan sterik / jumlah domain elektron (4→sp³, 3→sp², 2→sp)", "satuan": "domain" },
-            { "simbol": "PEB", "arti": "pasangan elektron bebas pada atom pusat", "satuan": "pasang" },
-            { "simbol": "x", "arti": "jumlah orbital p yang tercampur dalam spˣ (1, 2, atau 3)", "satuan": "tanpa satuan" }
+            {
+              "simbol": "SN",
+              "arti": "bilangan sterik / jumlah domain elektron (4→sp³, 3→sp², 2→sp)",
+              "satuan": "domain"
+            },
+            {
+              "simbol": "PEB",
+              "arti": "pasangan elektron bebas pada atom pusat",
+              "satuan": "pasang"
+            },
+            {
+              "simbol": "x",
+              "arti": "jumlah orbital p yang tercampur dalam spˣ (1, 2, atau 3)",
+              "satuan": "tanpa satuan"
+            }
           ],
           "catatan": "Pada CH₄ (SN=4) → sp³; pada C₂H₄ tiap C mengikat 3 atom tanpa PEB (SN=3) → sp²; pada C₂H₂ tiap C mengikat 2 atom tanpa PEB (SN=2) → sp."
         },
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Hibridisasi sp³, sp², dan sp pada Karbon",
-          "kolom": ["Tipe", "SN", "Orbital Campuran", "Sisa p Bebas", "Geometri & Sudut", "Contoh"],
+          "kolom": [
+            "Tipe",
+            "SN",
+            "Orbital Campuran",
+            "Sisa p Bebas",
+            "Geometri & Sudut",
+            "Contoh"
+          ],
           "baris": [
-            ["sp³", "4", "1s + 3p", "0", "Tetrahedral · 109,5°", "CH₄, C₂H₆"],
-            ["sp²", "3", "1s + 2p", "1", "Trigonal Planar · 120°", "C₂H₄, C₆H₆"],
-            ["sp", "2", "1s + 1p", "2", "Linear · 180°", "C₂H₂, CO₂"]
+            [
+              "sp³",
+              "4",
+              "1s + 3p",
+              "0",
+              "Tetrahedral · 109,5°",
+              "CH₄, C₂H₆"
+            ],
+            [
+              "sp²",
+              "3",
+              "1s + 2p",
+              "1",
+              "Trigonal Planar · 120°",
+              "C₂H₄, C₆H₆"
+            ],
+            [
+              "sp",
+              "2",
+              "1s + 1p",
+              "2",
+              "Linear · 180°",
+              "C₂H₂, CO₂"
+            ]
           ]
         }
       ],
       "visual": {
         "tipe": "bondingPolaritySim",
-        "config": { "mode": "hybridization" },
+        "config": {
+          "mode": "hybridization"
+        },
         "caption": "Pilih sp³ (CH₄), sp² (C₂H₄), atau sp (C₂H₂) untuk membandingkan geometri, sudut ikatan, dan jumlah ikatan sigma/pi."
       }
     },
@@ -240,20 +282,48 @@
           "rumus": "Ikatan Tunggal = 1 σ + 0 π || Rangkap Dua = 1 σ + 1 π || Rangkap Tiga = 1 σ + 2 π",
           "kapanDipakai": "Menghitung total ikatan sigma dan pi pada molekul organik maupun anorganik",
           "keterangan": [
-            { "simbol": "σ", "arti": "ikatan primer pada setiap pasangan atom berikatan", "satuan": "ikatan" },
-            { "simbol": "π", "arti": "ikatan tambahan pada ikatan rangkap dua (1) atau rangkap tiga (2)", "satuan": "ikatan" }
+            {
+              "simbol": "σ",
+              "arti": "ikatan primer pada setiap pasangan atom berikatan",
+              "satuan": "ikatan"
+            },
+            {
+              "simbol": "π",
+              "arti": "ikatan tambahan pada ikatan rangkap dua (1) atau rangkap tiga (2)",
+              "satuan": "ikatan"
+            }
           ],
           "catatan": "Jangan lupa menghitung ikatan tunggal ke atom hidrogen (C–H), karena setiap ikatan tunggal C–H juga merupakan 1 ikatan sigma!"
         },
         {
           "tipe": "comparisonTable",
           "judul": "Perbedaan Karakteristik Ikatan Sigma (σ) dan Ikatan Pi (π)",
-          "kolom": ["Aspek Pembanding", "Ikatan Sigma (σ)", "Ikatan Pi (π)"],
+          "kolom": [
+            "Aspek Pembanding",
+            "Ikatan Sigma (σ)",
+            "Ikatan Pi (π)"
+          ],
           "baris": [
-            ["Arah tumpang tindih", "Kepala-ke-kepala (searah sumbu antar-inti)", "Sisi-ke-sisi (sejajar, di atas & bawah sumbu)"],
-            ["Orbital penyusun", "s–s, s–p, p–p searah, atau orbital hibrida", "Orbital p (atau d) yang tidak terhibridisasi"],
-            ["Kekuatan relatif", "==Lebih kuat== (kerapatan elektron di antara inti)", "Lebih lemah (tumpang tindih lebih kecil)"],
-            ["Kemampuan rotasi ikatan", "Bebas berotasi (simetri silindris)", "==Terkunci== (rotasi memutus tumpang tindih p)"]
+            [
+              "Arah tumpang tindih",
+              "Kepala-ke-kepala (searah sumbu antar-inti)",
+              "Sisi-ke-sisi (sejajar, di atas & bawah sumbu)"
+            ],
+            [
+              "Orbital penyusun",
+              "s–s, s–p, p–p searah, atau orbital hibrida",
+              "Orbital p (atau d) yang tidak terhibridisasi"
+            ],
+            [
+              "Kekuatan relatif",
+              "==Lebih kuat== (kerapatan elektron di antara inti)",
+              "Lebih lemah (tumpang tindih lebih kecil)"
+            ],
+            [
+              "Kemampuan rotasi ikatan",
+              "Bebas berotasi (simetri silindris)",
+              "==Terkunci== (rotasi memutus tumpang tindih p)"
+            ]
           ]
         }
       ]
@@ -276,7 +346,9 @@
       ],
       "visual": {
         "tipe": "moleculeVseprView",
-        "config": { "defaultShape": "tetrahedral" },
+        "config": {
+          "defaultShape": "tetrahedral"
+        },
         "caption": "Bandingkan geometri molekul linear (sp), trigonal planar (sp²), tetrahedral (sp³), dan bengkok (sp³ dengan 2 PEB)."
       }
     },
@@ -407,13 +479,13 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Hitung Ikatan Sigma & Pi",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Hitunglah jumlah total ikatan sigma (σ) dan ikatan pi (π) dalam satu molekul propena (CH₃–CH=CH₂)!"
     },
     {
       "id": "latihan-mandiri-2",
       "kategori": "Ikatan pada Cincin Aromatik",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Sebuah molekul benzena (C₆H₆) digambarkan sebagai cincin segi enam yang memiliki 6 ikatan C–H, 3 ikatan tunggal C–C, dan 3 ikatan rangkap dua C=C secara berselang-seling. Hitung jumlah total ikatan σ dan ikatan π dalam satu molekul benzena!"
     },
     {

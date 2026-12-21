@@ -95,11 +95,31 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Partikel Alfa (α)", "nilai": "⁴₂He (A=4, Z=+2)", "catatan": "Tertahan selembar kertas/kulit" },
-    { "simbol": "Beta Minus (β⁻)", "nilai": "⁰₋₁e (A=0, Z=−1)", "catatan": "Tertahan pelat aluminium tipis" },
-    { "simbol": "Positron (β⁺)", "nilai": "⁰₊₁e (A=0, Z=+1)", "catatan": "Antipartikel elektron dari kelebihan proton" },
-    { "simbol": "Sinar Gamma (γ)", "nilai": "⁰₀γ (A=0, Z=0)", "catatan": "Foton energi tinggi; butuh pelindung timbal (Pb)" },
-    { "simbol": "t₁/₂ Karbon-14", "nilai": "5.730 tahun", "catatan": "Penanggalan fosil organik (< 50.000 tahun)" }
+    {
+      "simbol": "Partikel Alfa (α)",
+      "nilai": "⁴₂He (A=4, Z=+2)",
+      "catatan": "Tertahan selembar kertas/kulit"
+    },
+    {
+      "simbol": "Beta Minus (β⁻)",
+      "nilai": "⁰₋₁e (A=0, Z=−1)",
+      "catatan": "Tertahan pelat aluminium tipis"
+    },
+    {
+      "simbol": "Positron (β⁺)",
+      "nilai": "⁰₊₁e (A=0, Z=+1)",
+      "catatan": "Antipartikel elektron dari kelebihan proton"
+    },
+    {
+      "simbol": "Sinar Gamma (γ)",
+      "nilai": "⁰₀γ (A=0, Z=0)",
+      "catatan": "Foton energi tinggi; butuh pelindung timbal (Pb)"
+    },
+    {
+      "simbol": "t₁/₂ Karbon-14",
+      "nilai": "5.730 tahun",
+      "catatan": "Penanggalan fosil organik (< 50.000 tahun)"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Bagaimana arkeolog mengetahui usia mumi atau fosil kayu yang sudah terkubur ribuan tahun dengan presisi hanya dari sejumput sampel karbon, padahal tak ada saksi sejarah yang mencatatnya?",
@@ -167,7 +187,9 @@
       ],
       "visual": {
         "tipe": "periodicTrendsSim",
-        "config": { "mode": "isotopes" },
+        "config": {
+          "mode": "isotopes"
+        },
         "caption": "Geser slider proton (Z) dan neutron (n) untuk merakit notasi inti serta membandingkan isotop ¹⁴C, isobar ¹⁴N, dan isoton ¹⁶O."
       }
     },
@@ -183,13 +205,49 @@
         {
           "tipe": "comparisonTable",
           "judul": "Karakteristik Partikel & Radiasi Utama dalam Reaksi Inti",
-          "kolom": ["Radiasi / Partikel", "Notasi Inti", "Perubahan A & Z saat Emisi", "Daya Ionisasi", "Daya Tembus & Pelindung"],
+          "kolom": [
+            "Radiasi / Partikel",
+            "Notasi Inti",
+            "Perubahan A & Z saat Emisi",
+            "Daya Ionisasi",
+            "Daya Tembus & Pelindung"
+          ],
           "baris": [
-            ["Alfa (α)", "⁴₂He (atau ⁴₂α)", "A turun 4; Z turun 2", "Sangat kuat", "Paling lemah (tertahan selembar kertas/kulit)"],
-            ["Beta Minus (β⁻)", "⁰₋₁e (atau ⁰₋₁β)", "A tetap; Z naik 1", "Sedang", "Sedang (tertahan pelat aluminium tipis)"],
-            ["Positron (β⁺)", "⁰₊₁e (atau ⁰₊₁β)", "A tetap; Z turun 1", "Sedang", "Cepat musnah bertemu elektron menghasilkan 2 foton γ"],
-            ["Gamma (γ)", "⁰₀γ", "A tetap; Z tetap", "Lemah (tak langsung)", "Sangat kuat (butuh timbal Pb atau beton tebal)"],
-            ["Neutron (n)", "¹₀n", "Umumnya penembak inti (fisi)", "Tak bermuatan", "Sangat tinggi (butuh air/parafin/beton)"]
+            [
+              "Alfa (α)",
+              "⁴₂He (atau ⁴₂α)",
+              "A turun 4; Z turun 2",
+              "Sangat kuat",
+              "Paling lemah (tertahan selembar kertas/kulit)"
+            ],
+            [
+              "Beta Minus (β⁻)",
+              "⁰₋₁e (atau ⁰₋₁β)",
+              "A tetap; Z naik 1",
+              "Sedang",
+              "Sedang (tertahan pelat aluminium tipis)"
+            ],
+            [
+              "Positron (β⁺)",
+              "⁰₊₁e (atau ⁰₊₁β)",
+              "A tetap; Z turun 1",
+              "Sedang",
+              "Cepat musnah bertemu elektron menghasilkan 2 foton γ"
+            ],
+            [
+              "Gamma (γ)",
+              "⁰₀γ",
+              "A tetap; Z tetap",
+              "Lemah (tak langsung)",
+              "Sangat kuat (butuh timbal Pb atau beton tebal)"
+            ],
+            [
+              "Neutron (n)",
+              "¹₀n",
+              "Umumnya penembak inti (fisi)",
+              "Tak bermuatan",
+              "Sangat tinggi (butuh air/parafin/beton)"
+            ]
           ]
         },
         {
@@ -199,8 +257,16 @@
           "rumus": "Σ A(kiri) = Σ A(kanan) || Σ Z(kiri) = Σ Z(kanan)",
           "kapanDipakai": "Menentukan partikel atau inti hasil/penembak yang belum diketahui",
           "keterangan": [
-            { "simbol": "A", "arti": "angka superskrip kiri (jumlah proton + neutron)", "satuan": "nukleon" },
-            { "simbol": "Z", "arti": "angka subskrip kiri (muatan / nomor atom)", "satuan": "muatan" }
+            {
+              "simbol": "A",
+              "arti": "angka superskrip kiri (jumlah proton + neutron)",
+              "satuan": "nukleon"
+            },
+            {
+              "simbol": "Z",
+              "arti": "angka subskrip kiri (muatan / nomor atom)",
+              "satuan": "muatan"
+            }
           ],
           "catatan": "Contoh terverifikasi: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e (A: 14 = 14 + 0; Z: 6 = 7 + (−1)) dan ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He (A: 238 = 234 + 4; Z: 92 = 90 + 2)."
         }
@@ -222,17 +288,35 @@
           "rumus": "N(t) = N₀ · ([[1|2]])ⁿ  dengan  n = [[t|t₁/₂]] || t₁/₂ = [[ln 2|λ]] ≈ [[0,693|λ]]",
           "kapanDipakai": "Menghitung zat tersisa, zat meluruh, waktu paruh, atau konstanta peluruhan",
           "keterangan": [
-            { "simbol": "N₀", "arti": "massa, mol, atau aktivitas awal (saat t = 0)", "satuan": "g / mol / Bq" },
-            { "simbol": "N(t)", "arti": "massa, mol, atau aktivitas TERSISA pada waktu t", "satuan": "g / mol / Bq" },
-            { "simbol": "n", "arti": "jumlah selang waktu paruh yang telah dilalui", "satuan": "tanpa satuan" },
-            { "simbol": "λ", "arti": "tetapan peluruhan radioaktif", "satuan": "waktu⁻¹" }
+            {
+              "simbol": "N₀",
+              "arti": "massa, mol, atau aktivitas awal (saat t = 0)",
+              "satuan": "g / mol / Bq"
+            },
+            {
+              "simbol": "N(t)",
+              "arti": "massa, mol, atau aktivitas TERSISA pada waktu t",
+              "satuan": "g / mol / Bq"
+            },
+            {
+              "simbol": "n",
+              "arti": "jumlah selang waktu paruh yang telah dilalui",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "λ",
+              "arti": "tetapan peluruhan radioaktif",
+              "satuan": "waktu⁻¹"
+            }
           ],
           "catatan": "Teliti membaca pertanyaan! Jika soal memberi 'meluruh 75%', artinya yang TERSISA adalah 100% − 75% = 25% = 1/4 = (1/2)², sehingga n = 2."
         }
       ],
       "visual": {
         "tipe": "nuclearSpectroSim",
-        "config": { "mode": "decay-half-life" },
+        "config": {
+          "mode": "decay-half-life"
+        },
         "caption": "Geser slider jumlah waktu paruh (n = t / t₁/₂) untuk mengamati penurunan persentase zat tersisa vs kenaikan persentase zat yang meluruh."
       }
     },
@@ -385,7 +469,7 @@
     {
       "id": "latihan-mandiri-3",
       "kategori": "Penyetaraan Reaksi Inti",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Setarakan dan tentukan partikel X (beserta nomor massa A dan nomor atom Z) pada reaksi transmutasi berikut: ²⁷₁₃Al + ⁴₂He → ³⁰₁₅P + X !"
     },
     {

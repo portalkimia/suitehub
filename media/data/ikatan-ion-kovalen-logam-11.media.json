@@ -84,14 +84,9 @@
       "keterangan": "Total muatan positif dan negatif disetarakan hingga netral (m·(+n) + n·(−m) = 0)."
     },
     {
-      "label": "Energi Kisi Kristal Ionik (Hukum Coulomb)",
-      "rumus": "E(kisi) ∝ [[|q₊ · q₋||r₊ + r₋]]",
-      "keterangan": "q₊, q₋ = muatan ion; r₊ + r₋ = jarak antarinti ion (m). Muatan besar dan jari-jari kecil menaikkan titik leleh."
-    },
-    {
-      "label": "Persen Karakter Ionik Ikatan",
-      "rumus": "% Ionik ≈ (1 − e^(−0,25 · ΔEN²)) × 100%",
-      "keterangan": "Ikatan dengan ΔEN = 1,7 memiliki sekitar 51% karakter ionik; tidak ada ikatan ionik 100% murni."
+      "label": "Kekuatan Relatif Ikatan Ionik",
+      "rumus": "Muatan ion besar & jari-jari ion kecil → titik leleh tinggi",
+      "keterangan": "Contoh: MgO (Mg²⁺, O²⁻; 2.852 °C) jauh lebih tinggi dibanding NaCl (Na⁺, Cl⁻; 801 °C)."
     }
   ],
   "konstanta": [
@@ -206,37 +201,18 @@
     },
     {
       "id": "k2",
-      "judul": "Ikatan Ion: Transfer Elektron & Energi Kisi Kristal",
+      "judul": "Ikatan Ion: Transfer Elektron & Kekuatan Kisi Kristal",
       "layout": "wide",
       "paragraf": [
         "==Ikatan ion terbentuk melalui serah-terima elektron== dari atom yang mudah melepas elektron (logam) ke atom yang mudah menangkap elektron (nonlogam), biasanya saat ==ΔEN > 1,7==. Setelah transfer terjadi, kation dan anion tidak membentuk pasangan molekul tunggal, melainkan tersusun menjadi ==kisi kristal ionik raksasa==.",
-        "Kekuatan tarik-menarik dalam kisi kristal diukur melalui energi kisi, yaitu energi yang dilepaskan saat ion-ion gas bergabung membentuk 1 mol padatan kristal. Menurut Hukum Coulomb, ==semakin besar muatan ion dan semakin kecil jarak antarinti (r₊ + r₋), semakin besar energi kisi dan semakin tinggi titik leleh senyawa ionik==."
+        "Kekuatan tarik-menarik antarion dalam kristal dipengaruhi oleh besar ==muatan ion== dan ==ukuran (jari-jari) ion==. Secara kualitatif, ==semakin besar muatan ion dan semakin kecil ukuran ion sehingga letak ion lebih rapat, semakin kuat ikatan ioniknya dan semakin tinggi titik leleh senyawa tersebut==."
       ],
       "blok": [
         {
-          "tipe": "formulaBox",
-          "judul": "Rumus 1 · Kesebandingan Energi Kisi Kristal Ionik",
-          "syarat": "Berlaku untuk membandingkan kekuatan kisi antarsenyawa ionik kristal padat dengan tipe kisi sebanding",
-          "rumus": "E(kisi) ∝ [[|q₊ · q₋||r₊ + r₋]]",
-          "kapanDipakai": "Mengurutkan titik leleh dan kekerasan relatif berbagai garam/oksida ionik",
-          "keterangan": [
-            {
-              "simbol": "E(kisi)",
-              "arti": "besar energi kisi kristal",
-              "satuan": "kJ/mol"
-            },
-            {
-              "simbol": "q₊, q₋",
-              "arti": "muatan kation dan muatan anion",
-              "satuan": "satuan muatan"
-            },
-            {
-              "simbol": "r₊ + r₋",
-              "arti": "jumlah jari-jari kation dan anion",
-              "satuan": "pm atau Å"
-            }
-          ],
-          "catatan": "Pengaruh perkalian muatan (|q₊·q₋|) jauh lebih dominan daripada perubahan jari-jari ion. Contoh: MgO (|(+2)(−2)| = 4, titik leleh 2.852 °C) jauh lebih tinggi daripada NaF (|(+1)(−1)| = 1, titik leleh 993 °C)."
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Dua Faktor Penentu Titik Leleh Senyawa Ionik",
+          "isi": "Faktor utama adalah besar muatan ion: tarikan antara ion ±2 (Mg²⁺ dan O²⁻ pada MgO) jauh lebih kuat daripada tarikan ion ±1 (Na⁺ dan F⁻ pada NaF). Faktor kedua adalah ukuran ion: jika muatannya sama, ion yang lebih kecil dapat saling mendekat lebih rapat sehingga titik leleh NaF (993 °C) lebih tinggi daripada NaCl (801 °C)."
         },
         {
           "tipe": "comparisonTable",
@@ -244,7 +220,7 @@
           "kolom": [
             "Senyawa",
             "Ion Penyusun",
-            "|q₊ · q₋|",
+            "Besar Muatan",
             "Titik Leleh (°C)",
             "Alasan Dominan"
           ],
@@ -252,28 +228,28 @@
             [
               "NaCl",
               "Na⁺, Cl⁻",
-              "1 × 1 = 1",
+              "±1",
               "801",
               "Muatan ±1, anion Cl⁻ relatif besar"
             ],
             [
               "NaF",
               "Na⁺, F⁻",
-              "1 × 1 = 1",
+              "±1",
               "993",
               "Muatan ±1, namun F⁻ lebih kecil dari Cl⁻"
             ],
             [
               "CaO",
               "Ca²⁺, O²⁻",
-              "2 × 2 = 4",
+              "±2",
               "2.572",
-              "Muatan ±2 menggandakan gaya Coulomb 4× lipat"
+              "Muatan ±2 menghasilkan gaya tarik sangat kuat"
             ],
             [
               "MgO",
               "Mg²⁺, O²⁻",
-              "2 × 2 = 4",
+              "±2",
               "2.852",
               "Muatan ±2 dan kation Mg²⁺ lebih kecil dari Ca²⁺"
             ]
@@ -465,7 +441,7 @@
       "id": "cs-2",
       "kategori": "perhitungan",
       "judul": "Merumuskan Rumus Senyawa Ionik dari Konfigurasi Elektron",
-      "soal": "Unsur X memiliki nomor atom 13 dan unsur Y memiliki nomor atom 8. Tentukan rumus kimia senyawa ionik yang terbentuk antara X dan Y serta persentase elektron yang ditransfer per satuan rumus!",
+      "soal": "Unsur X memiliki nomor atom 13 dan unsur Y memiliki nomor atom 8. Tentukan rumus kimia senyawa ionik yang terbentuk antara X dan Y serta jumlah elektron yang ditransfer per satuan rumus!",
       "diketahui": [
         "Z(X) = 13 → konfigurasi Bohr: 2, 8, 3 (EV = 3, logam)",
         "Z(Y) = 8 → konfigurasi Bohr: 2, 6 (EV = 6, nonlogam)"
@@ -501,19 +477,19 @@
       "id": "cs-4",
       "kategori": "penerapan",
       "judul": "Membandingkan Titik Leleh Bahan Tahan Panas Tungku Industri (NaF vs MgO)",
-      "soal": "Dinding dalam tungku peleburan baja dilapisi keramik magnesium oksida (MgO, titik leleh 2.852 °C), bukan natrium fluorida (NaF, titik leleh 993 °C), meskipun kedua senyawa sama-sama berstruktur kisi kristal kubus sejenis dan memiliki jarak antarion hampir sama. Jelaskan alasannya secara kuantitatif berdasarkan energi kisi!",
+      "soal": "Dinding dalam tungku peleburan baja dilapisi keramik magnesium oksida (MgO, titik leleh 2.852 °C), bukan natrium fluorida (NaF, titik leleh 993 °C). Jelaskan secara kualitatif mengapa MgO memiliki titik leleh jauh lebih tinggi daripada NaF!",
       "diketahui": [
-        "NaF tersusun dari Na⁺ (q₊ = +1) dan F⁻ (q₋ = −1)",
-        "MgO tersusun dari Mg²⁺ (q₊ = +2) dan O²⁻ (q₋ = −2)",
-        "Jarak antarion (r₊ + r₋) pada NaF (≈ 231 pm) dan MgO (≈ 210 pm) relatif berdekatan"
+        "NaF tersusun dari ion bermuatan tunggal: Na⁺ (+1) dan F⁻ (−1)",
+        "MgO tersusun dari ion bermuatan ganda: Mg²⁺ (+2) dan O²⁻ (−2)",
+        "Ukuran ion penyusun MgO relatif lebih rapat dibanding NaF"
       ],
-      "strategi": "Bandingkan faktor pembilang |q₊ · q₋| dan penyebut (r₊ + r₋) dalam kesebandingan Hukum Coulomb E(kisi) ∝ |q₊ · q₋| / (r₊ + r₋).",
+      "strategi": "Bandingkan besar muatan ion terlebih dahulu (faktor paling dominan), lalu periksa perbandingan ukuran/kerapatan ion penyusunnya.",
       "langkahPenyelesaian": [
-        "Untuk NaF: |q₊ · q₋| = |(+1)(−1)| = 1.",
-        "Untuk MgO: |q₊ · q₋| = |(+2)(−2)| = 4, dan jarak antarion MgO sedikit lebih kecil (210 pm < 231 pm).",
-        "Akibatnya, gaya tarik elektrostatik dan energi kisi MgO lebih dari 4 kali lipat lebih kuat daripada NaF sehingga butuh energi kalor jauh lebih tinggi untuk melelehkannya."
+        "Pada MgO, gaya tarik elektrostatik terjadi antara ion bermuatan +2 dan −2, sedangkan pada NaF hanya antara ion bermuatan +1 dan −1.",
+        "Selain muatan dua kali lebih besar, kation Mg²⁺ sedikit lebih kecil daripada Na⁺ sehingga jarak antarion di dalam kristal MgO lebih rapat.",
+        "Kombinasi muatan yang lebih besar dan jarak yang lebih rapat membuat ikatan ionik MgO jauh lebih kuat sehingga memerlukan energi panas sangat tinggi untuk melelehkannya."
       ],
-      "jawabanAkhir": "Energi kisi MgO > 4 kali lipat NaF karena hasil kali muatan ionnya 4× lebih besar (|(+2)(−2)| = 4 vs 1) dan jarak antarionnya sedikit lebih rapat."
+      "jawabanAkhir": "MgO bertitik leleh jauh lebih tinggi karena ion-ionnya bermuatan lebih besar (±2 vs ±1) dan tersusun lebih rapat."
     }
   ],
   "latihanMandiri": [
@@ -526,14 +502,14 @@
     {
       "id": "latihan-mandiri-2",
       "kategori": "Rumus Senyawa Ionik",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Unsur ₂₀Ca bereaksi dengan unsur ₇N membentuk senyawa ionik kalsium nitrida. Tentukan konfigurasi elektron kedua atom, muatan masing-masing ion stabilnya, rumus kimia senyawa yang terbentuk, serta jumlah elektron yang ditransfer per satuan rumus!"
     },
     {
       "id": "latihan-mandiri-3",
-      "kategori": "Energi Kisi & Titik Leleh",
+      "kategori": "Kekuatan Ikatan Ionik & Titik Leleh",
       "tipe": "konsep",
-      "soal": "Urutkan titik leleh senyawa ionik KCl, NaCl, dan CaO dari yang paling rendah ke paling tinggi, lalu jelaskan alasan urutan tersebut menggunakan konsep muatan ion dan jari-jari ion pada Hukum Coulomb!"
+      "soal": "Urutkan titik leleh senyawa ionik KCl, NaCl, dan CaO dari yang paling rendah ke paling tinggi, lalu jelaskan alasan urutan tersebut berdasarkan besar muatan ion dan jari-jari ionnya!"
     },
     {
       "id": "latihan-mandiri-4",

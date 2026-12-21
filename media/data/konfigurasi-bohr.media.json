@@ -20,7 +20,7 @@
       "rumus 2n²",
       "elektron valensi",
       "uji nyala",
-      "eksitasi dan emisi foton",
+      "eksitasi dan warna nyala",
       "periode dan golongan"
     ],
     "tujuanPembelajaran": [
@@ -61,7 +61,7 @@
       {
         "id": "bohr-nyala",
         "label": "Eksitasi & Uji Nyala",
-        "ringkasan": "De-eksitasi melepas foton ΔE = h·ν yang tampak sebagai warna nyala khas tiap kation.",
+        "ringkasan": "De-eksitasi melepas cahaya berwarna khas (ungu/biru berenergi lebih besar dari merah/kuning).",
         "targetStepIndex": 3
       },
       {
@@ -79,9 +79,9 @@
       "keterangan": "n = 1 (K: 2), n = 2 (L: 8), n = 3 (M: 18), n = 4 (N: 32)."
     },
     {
-      "label": "Energi Foton Emisi / Absorpsi",
-      "rumus": "ΔE = |E(akhir) − E(awal)| = h · ν = [[h · c|λ]]",
-      "keterangan": "h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s; λ = panjang gelombang (m)."
+      "label": "Urutan Energi Warna Uji Nyala Tampak",
+      "rumus": "Energi: Ungu > Biru > Hijau > Kuning > Jingga > Merah",
+      "keterangan": "Semakin pendek panjang gelombang cahaya yang dipancarkan saat de-eksitasi, semakin besar selisih energi antar kulit atom."
     },
     {
       "label": "Hubungan Konfigurasi Bohr dengan SPU",
@@ -95,18 +95,42 @@
     }
   ],
   "konstanta": [
-    { "simbol": "h", "nilai": "6,626 × 10⁻³⁴ J·s", "catatan": "Tetapan Planck" },
-    { "simbol": "c", "nilai": "3,00 × 10⁸ m/s", "catatan": "Cepat rambat cahaya di vakum" },
-    { "simbol": "Li⁺ / Sr²⁺", "nilai": "Merah karmin (~671 nm)", "catatan": "Warna uji nyala khas" },
-    { "simbol": "Na⁺", "nilai": "Kuning keemasan (~589 nm)", "catatan": "Warna uji nyala kuat" },
-    { "simbol": "K⁺", "nilai": "Ungu pucat / lilac (~404 nm)", "catatan": "Warna uji nyala khas" },
-    { "simbol": "Cu²⁺", "nilai": "Hijau kebiruan (~510 nm)", "catatan": "Warna uji nyala khas" }
+    {
+      "simbol": "Ungu vs Merah",
+      "nilai": "E(ungu) > E(merah)",
+      "catatan": "Semakin besar lompatan kulit, semakin condong ke biru/ungu"
+    },
+    {
+      "simbol": "Kapasitas Kulit",
+      "nilai": "K=2 · L=8 · M=18 · N=32",
+      "catatan": "Dihitung dengan rumus 2n² (valensi terluar tetap ≤ 8)"
+    },
+    {
+      "simbol": "Li⁺",
+      "nilai": "Merah karmin (~671 nm)",
+      "catatan": "Warna uji nyala khas (Sr²⁺ juga merah pada ~650–689 nm)"
+    },
+    {
+      "simbol": "Na⁺",
+      "nilai": "Kuning keemasan (~589 nm)",
+      "catatan": "Warna uji nyala kuat"
+    },
+    {
+      "simbol": "K⁺",
+      "nilai": "Ungu pucat / lilac (~404 nm)",
+      "catatan": "Warna uji nyala khas"
+    },
+    {
+      "simbol": "Cu²⁺",
+      "nilai": "Hijau kebiruan (~510 nm)",
+      "catatan": "Warna uji nyala khas"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa kembang api dan uji nyala garam logam memancarkan warna yang sangat khas—merah karmin, kuning keemasan, ungu pucat, hingga hijau kebiruan?",
     "narasi": [
       "Saat garam logam dipanaskan di atas nyala bunsen menggunakan kawat nikrom, elektron pada atom menyerap energi kalor dan melompat (==eksitasi==) ke kulit energi yang lebih tinggi. Keadaan tereksitasi ini tidak stabil sehingga elektron segera kembali (==de-eksitasi==) ke kulit yang lebih rendah.",
-      "Selisih energi antara dua kulit dilepaskan sebagai ==foton cahaya tampak (ΔE = h·ν)==. Karena setiap unsur memiliki jarak tingkat energi kulit yang unik, warna nyala menjadi 'sidik jari' spektral bagi masing-masing unsur."
+      "Selisih energi antara dua kulit dilepaskan sebagai ==cahaya tampak berwarna khas==. Karena setiap unsur memiliki jarak tingkat energi kulit yang unik, warna nyala menjadi 'sidik jari' bagi masing-masing unsur."
     ],
     "gambar": {
       "src": "./assets/img/konfigurasi-bohr/fenomena.webp",
@@ -118,7 +142,7 @@
           "id": "hs-li",
           "x": 13,
           "y": 36,
-          "label": "Nyala Merah Karmin (Li⁺ / Sr²⁺)",
+          "label": "Nyala Merah Karmin (Li⁺)",
           "penjelasan": "Litium memancarkan merah karmin (~671 nm) akibat transisi elektron dengan selisih energi relatif kecil pada spektrum tampak."
         },
         {
@@ -133,7 +157,7 @@
           "x": 65,
           "y": 36,
           "label": "Nyala Ungu Pucat (K⁺)",
-          "penjelasan": "Kalium memancarkan warna ungu/lilac (~404 nm dan ~766 nm) yang menunjukkan transisi energi foton lebih besar di wilayah violet."
+          "penjelasan": "Kalium memancarkan warna ungu/lilac yang menunjukkan selisih energi transisi elektron lebih besar daripada nyala merah litium."
         },
         {
           "id": "hs-cu",
@@ -157,7 +181,7 @@
       "poinKunci": [
         "n = 1 (Kulit K), n = 2 (Kulit L), n = 3 (Kulit M), n = 4 (Kulit N)",
         "Energi elektron terkuantisasi (hanya boleh bernilai diskret tertentu)",
-        "Elektron berpindah kulit hanya saat menyerap atau melepas foton berenergi ΔE"
+        "Elektron berpindah kulit hanya saat menyerap atau melepas energi cahaya"
       ],
       "visual": {
         "tipe": "atomOrbitalDiagram",
@@ -174,7 +198,7 @@
       "judul": "Kapasitas Maksimum Kulit: Rumus 2n²",
       "layout": "wide",
       "paragraf": [
-        "Setiap kulit atom memiliki daya tampung elektron maksimum yang mengikuti aturan Pauli–Bury sebesar ==2n²==, dengan n adalah nomor kulit. Pengisian elektron dimulai dari kulit paling dalam (K) yang berenergi terendah.",
+        "Setiap kulit atom memiliki daya tampung elektron maksimum yang mengikuti aturan Bohr–Bury sebesar ==2n²==, dengan n adalah nomor kulit. Pengisian elektron dimulai dari kulit paling dalam (K) yang berenergi terendah.",
         "Meski kulit M secara teoretis mampu menampung hingga 18 elektron, ==kulit terluar atom netral tidak boleh diisi lebih dari 8 elektron== demi kestabilan (aturan oktet awal)."
       ],
       "blok": [
@@ -185,19 +209,52 @@
           "rumus": "e(maks) = 2n²",
           "kapanDipakai": "Menentukan batas isi elektron setiap kulit",
           "keterangan": [
-            { "simbol": "e(maks)", "arti": "jumlah maksimum elektron dalam satu kulit", "satuan": "elektron" },
-            { "simbol": "n", "arti": "nomor kulit utama (K=1, L=2, M=3, N=4)", "satuan": "bilangan bulat" }
+            {
+              "simbol": "e(maks)",
+              "arti": "jumlah maksimum elektron dalam satu kulit",
+              "satuan": "elektron"
+            },
+            {
+              "simbol": "n",
+              "arti": "nomor kulit utama (K=1, L=2, M=3, N=4)",
+              "satuan": "bilangan bulat"
+            }
           ]
         },
         {
           "tipe": "comparisonTable",
           "judul": "Kapasitas Maksimum Kulit K sampai N",
-          "kolom": ["Kulit", "Nilai n", "Perhitungan 2n²", "Maksimum Elektron"],
+          "kolom": [
+            "Kulit",
+            "Nilai n",
+            "Perhitungan 2n²",
+            "Maksimum Elektron"
+          ],
           "baris": [
-            ["K", "1", "2 × (1)²", "2 elektron"],
-            ["L", "2", "2 × (2)²", "8 elektron"],
-            ["M", "3", "2 × (3)²", "18 elektron"],
-            ["N", "4", "2 × (4)²", "32 elektron"]
+            [
+              "K",
+              "1",
+              "2 × (1)²",
+              "2 elektron"
+            ],
+            [
+              "L",
+              "2",
+              "2 × (2)²",
+              "8 elektron"
+            ],
+            [
+              "M",
+              "3",
+              "2 × (3)²",
+              "18 elektron"
+            ],
+            [
+              "N",
+              "4",
+              "2 × (4)²",
+              "32 elektron"
+            ]
           ],
           "catatan": "Untuk unsur dengan Z = 19 (K) dan Z = 20 (Ca), sisa elektron sesudah kulit K (2) dan L (8) tidak boleh langsung mengisi M = 9 atau 10, melainkan ditulis 2, 8, 8, 1 dan 2, 8, 8, 2."
         }
@@ -226,12 +283,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Contoh Pemetaan Konfigurasi Bohr ke Tabel Periodik",
-          "kolom": ["Unsur", "Konfigurasi K–L–M–N", "Jumlah Kulit (Periode)", "Elektron Valensi (Golongan)"],
+          "kolom": [
+            "Unsur",
+            "Konfigurasi K–L–M–N",
+            "Jumlah Kulit (Periode)",
+            "Elektron Valensi (Golongan)"
+          ],
           "baris": [
-            ["₆C", "2, 4", "2 kulit → Periode 2", "4 → IVA"],
-            ["₁₁Na", "2, 8, 1", "3 kulit → Periode 3", "1 → IA"],
-            ["₁₇Cl", "2, 8, 7", "3 kulit → Periode 3", "7 → VIIA"],
-            ["₂₀Ca", "2, 8, 8, 2", "4 kulit → Periode 4", "2 → IIA"]
+            [
+              "₆C",
+              "2, 4",
+              "2 kulit → Periode 2",
+              "4 → IVA"
+            ],
+            [
+              "₁₁Na",
+              "2, 8, 1",
+              "3 kulit → Periode 3",
+              "1 → IA"
+            ],
+            [
+              "₁₇Cl",
+              "2, 8, 7",
+              "3 kulit → Periode 3",
+              "7 → VIIA"
+            ],
+            [
+              "₂₀Ca",
+              "2, 8, 8, 2",
+              "4 kulit → Periode 4",
+              "2 → IIA"
+            ]
           ]
         }
       ]
@@ -241,23 +323,21 @@
       "judul": "Eksitasi, De-eksitasi, & Warna Uji Nyala (Spektrum Emisi)",
       "layout": "split",
       "paragraf": [
-        "Saat dipanaskan atau dialiri listrik, elektron menyerap energi untuk melompat ke kulit lebih tinggi (==eksitasi==). Sebaliknya, ketika elektron kembali ke kulit lebih rendah (==de-eksitasi==), ia memancarkan foton cahaya dengan energi tepat sebesar selisih kedua tingkat energi tersebut.",
-        "Semakin besar selisih energi ΔE, ==semakin tinggi frekuensi (ν) dan semakin pendek panjang gelombang (λ) cahaya yang dipancarkan== (cahaya biru/ungu berenergi lebih besar daripada merah/kuning)."
+        "Saat dipanaskan atau dialiri listrik, elektron menyerap energi untuk melompat ke kulit lebih tinggi (==eksitasi==). Sebaliknya, ketika elektron kembali ke kulit lebih rendah (==de-eksitasi==), ia memancarkan cahaya dengan energi tepat sebesar selisih kedua tingkat energi tersebut.",
+        "Semakin besar selisih energi antar kulit (ΔE), ==semakin ke arah biru–ungu warna cahaya yang dipancarkan== (cahaya biru/ungu berenergi lebih besar daripada kuning/merah)."
       ],
       "blok": [
         {
-          "tipe": "formulaBox",
-          "judul": "Rumus 2 · Energi Foton Transisi Elektron",
-          "syarat": "Berlaku untuk perpindahan elektron antara dua lintasan stasioner Bohr",
-          "rumus": "ΔE = h · ν || ΔE = [[h · c|λ]]",
-          "kapanDipakai": "Menghubungkan warna cahaya nyala (λ) dengan selisih energi kulit",
-          "keterangan": [
-            { "simbol": "ΔE", "arti": "selisih energi antara dua kulit", "satuan": "joule (J)" },
-            { "simbol": "h", "arti": "tetapan Planck (6,626 × 10⁻³⁴)", "satuan": "J·s" },
-            { "simbol": "ν", "arti": "frekuensi cahaya foton", "satuan": "Hz (s⁻¹)" },
-            { "simbol": "λ", "arti": "panjang gelombang cahaya", "satuan": "meter (m)" }
+          "tipe": "comparisonTable",
+          "judul": "Urutan Energi Warna Cahaya Uji Nyala Kation Logam",
+          "kolom": ["Ion Logam", "Warna Uji Nyala", "Posisi Energi Relatif"],
+          "baris": [
+            ["Li⁺ / Sr²⁺", "Merah karmin", "Energi lebih rendah (gelombang panjang)"],
+            ["Na⁺", "Kuning keemasan", "Energi sedang"],
+            ["Cu²⁺", "Hijau kebiruan", "Energi sedang–tinggi"],
+            ["K⁺", "Ungu pucat (lilac)", "Energi lebih tinggi (gelombang pendek)"]
           ],
-          "catatan": "Ingat konversi: 1 nm = 10⁻⁹ m. Panjang gelombang 589 nm (kuning Na⁺) sama dengan 5,89 × 10⁻⁷ m."
+          "catatan": "Semakin besar lompatan energi elektron saat kembali ke kulit lebih dalam, warna emisi semakin mendekati biru dan ungu."
         }
       ],
       "visual": {
@@ -276,7 +356,7 @@
       "layout": "wide",
       "paragraf": [
         "Atom cenderung mencapai susunan stabil seperti gas mulia (oktet = 8 elektron valensi atau duplet = 2 untuk periode 1) dengan membentuk ion. ==Kation (+) terbentuk dengan melepas elektron valensi==, sedangkan ==anion (−) terbentuk dengan menangkap elektron== ke kulit terluar.",
-        "Model Bohr sangat berhasil menjelaskan spektrum atom hidrogen (satu elektron), tetapi ==memiliki keterbatasan pada atom berelektron banyak== dan tidak mampu menjelaskan efek Zeeman (pemecahan garis spektrum dalam medan magnet). Model ini kemudian disempurnakan oleh mekanika kuantum (orbital)."
+        "Model Bohr sangat berhasil menjelaskan spektrum atom hidrogen (satu elektron), tetapi ==memiliki keterbatasan pada spektrum atom berelektron banyak== serta ==tidak mampu menjelaskan efek Zeeman== (pemecahan garis spektrum dalam medan magnet, termasuk pada atom H). Model ini kemudian disempurnakan oleh mekanika kuantum (orbital)."
       ],
       "blok": [
         {
@@ -307,7 +387,7 @@
             {
               "tag": "Penerangan",
               "konteks": "Lampu Jalan Natrium (Uap Na)",
-              "penjelasan": "Lampu jalan berwarna kuning keemasan memanfaatkan emisi foton khas uap natrium pada panjang gelombang ~589 nm yang efisien menembus kabut."
+              "penjelasan": "Lampu jalan berwarna kuning keemasan memanfaatkan pancaran cahaya khas uap natrium yang efisien menembus kabut."
             },
             {
               "tag": "Analitik",
@@ -345,21 +425,21 @@
     },
     {
       "id": "cs-2",
-      "kategori": "perhitungan",
-      "judul": "Energi Foton Uji Nyala Natrium (λ = 589 nm)",
-      "soal": "Hitung energi satu foton cahaya kuning natrium dengan panjang gelombang λ = 589 nm (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s).",
+      "kategori": "teori",
+      "judul": "Menghubungkan Warna Uji Nyala dengan Energi Transisi Elektron",
+      "soal": "Pada uji nyala tiga garam logam, garam A memancarkan nyala ungu pucat (K⁺), garam B kuning keemasan (Na⁺), dan garam C merah karmin (Li⁺). Urutkan ketiganya dari selisih energi transisi elektron (ΔE) terkecil hingga terbesar!",
       "diketahui": [
-        "λ = 589 nm = 5,89 × 10⁻⁷ m",
-        "h = 6,626 × 10⁻³⁴ J·s",
-        "c = 3,00 × 10⁸ m/s"
+        "Garam A (K⁺) = ungu pucat",
+        "Garam B (Na⁺) = kuning keemasan",
+        "Garam C (Li⁺) = merah karmin"
       ],
-      "strategi": "Konversi nm ke meter, lalu substitusi ke ΔE = h·c / λ.",
+      "strategi": "Gunakan urutan energi cahaya tampak: merah < jingga < kuning < hijau < biru < ungu.",
       "langkahPenyelesaian": [
-        "ΔE = (6,626 × 10⁻³⁴ × 3,00 × 10⁸) / (5,89 × 10⁻⁷)",
-        "Pembilang = 1,9878 × 10⁻²⁵ J·m",
-        "ΔE = (1,9878 × 10⁻²⁵) / (5,89 × 10⁻⁷) ≈ 3,37 × 10⁻¹⁹ J"
+        "Cahaya merah memiliki energi paling kecil di antara ketiganya → Li⁺ (garam C) terkecil.",
+        "Cahaya kuning berada di tengah → Na⁺ (garam B) sedang.",
+        "Cahaya ungu memiliki energi terbesar → K⁺ (garam A) terbesar."
       ],
-      "jawabanAkhir": "ΔE ≈ 3,37 × 10⁻¹⁹ J per foton."
+      "jawabanAkhir": "Urutan ΔE terkecil ke terbesar: Li⁺ (merah) < Na⁺ (kuning) < K⁺ (ungu)."
     },
     {
       "id": "cs-3",
@@ -383,13 +463,13 @@
       "judul": "Perbandingan Energi Cahaya Merah vs Biru-Hijau pada Kembang Api",
       "soal": "Kembang api mengandung garam litium (merah, ~671 nm) dan garam tembaga(II) (hijau kebiruan, ~510 nm). Garam manakah yang memiliki selisih energi transisi elektron (ΔE) lebih besar?",
       "diketahui": [
-        "λ(Li⁺) ≈ 671 nm; λ(Cu²⁺) ≈ 510 nm",
-        "ΔE berbanding terbalik dengan panjang gelombang λ (ΔE = h·c / λ)."
+        "Warna nyala Li⁺ = merah; warna nyala Cu²⁺ = hijau kebiruan",
+        "Energi cahaya tampak meningkat dari merah ke arah hijau, biru, hingga ungu."
       ],
-      "strategi": "Bandingkan panjang gelombang kedua cahaya; semakin pendek λ, semakin besar ΔE.",
+      "strategi": "Bandingkan posisi warna kedua nyala dalam spektrum cahaya tampak.",
       "langkahPenyelesaian": [
-        "λ(Cu²⁺) = 510 nm < λ(Li⁺) = 671 nm.",
-        "Karena ΔE ∝ 1/λ, maka foton hijau kebiruan Cu²⁺ membawa energi lebih besar daripada foton merah Li⁺."
+        "Hijau kebiruan berada lebih dekat ke ujung berenergi tinggi (biru–ungu) dibandingkan merah.",
+        "Oleh sebab itu, cahaya hijau kebiruan Cu²⁺ berasal dari selisih energi transisi kulit (ΔE) yang lebih besar daripada cahaya merah Li⁺."
       ],
       "jawabanAkhir": "Garam tembaga(II) (Cu²⁺) memiliki ΔE transisi elektron lebih besar."
     }
@@ -398,19 +478,19 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Konfigurasi & Letak SPU",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tentukan konfigurasi elektron Bohr, jumlah elektron valensi, periode, dan golongan dari unsur fosforus (₁₅P) dan kalium (₁₉K)."
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Perhitungan Energi Foton",
-      "tipe": "hitungan",
-      "soal": "Transisi elektron atom kalium memancarkan cahaya violet dengan panjang gelombang λ = 404 nm. Hitung energi satu foton tersebut dalam joule (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s)."
+      "kategori": "Energi Warna Uji Nyala",
+      "tipe": "konsep",
+      "soal": "Pada pertunjukan kembang api terlihat tiga warna: merah (Li⁺), kuning (Na⁺), dan ungu (K⁺). Urutkan ketiganya dari selisih energi transisi elektron (ΔE) terendah ke tertinggi serta jelaskan alasannya."
     },
     {
       "id": "latihan-mandiri-3",
       "kategori": "Konfigurasi Ion",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Hitung jumlah elektron lalu tuliskan konfigurasi Bohr untuk ion ₈O²⁻ dan ₁₃Al³⁺. Sebutkan gas mulia yang memiliki jumlah elektron sama dengan kedua ion tersebut."
     },
     {
@@ -429,17 +509,35 @@
   "evaluasi": [
     {
       "q": "Kapasitas maksimum elektron pada kulit M (n = 3) menurut rumus 2n² adalah ....",
-      "options": ["2 elektron", "8 elektron", "18 elektron", "32 elektron", "50 elektron"],
+      "options": [
+        "2 elektron",
+        "8 elektron",
+        "18 elektron",
+        "32 elektron",
+        "50 elektron"
+      ],
       "answer": 2
     },
     {
       "q": "Konfigurasi elektron model Bohr yang benar untuk atom belerang (₁₆S) adalah ....",
-      "options": ["2, 8, 4", "2, 8, 6", "2, 8, 5, 1", "2, 6, 8", "2, 10, 4"],
+      "options": [
+        "2, 8, 4",
+        "2, 8, 6",
+        "2, 8, 5, 1",
+        "2, 6, 8",
+        "2, 10, 4"
+      ],
       "answer": 1
     },
     {
       "q": "Konfigurasi elektron model Bohr yang tepat untuk atom kalsium (₂₀Ca) adalah ....",
-      "options": ["2, 8, 10", "2, 8, 9, 1", "2, 8, 8, 2", "2, 10, 8", "2, 8, 7, 3"],
+      "options": [
+        "2, 8, 10",
+        "2, 8, 9, 1",
+        "2, 8, 8, 2",
+        "2, 10, 8",
+        "2, 8, 7, 3"
+      ],
       "answer": 2
     },
     {
@@ -455,28 +553,46 @@
     },
     {
       "q": "Dalam uji nyala, garam yang menghasilkan warna nyala kuning keemasan kuat (~589 nm) mengandung ion ....",
-      "options": ["Li⁺", "K⁺", "Cu²⁺", "Na⁺", "Ba²⁺"],
+      "options": [
+        "Li⁺",
+        "K⁺",
+        "Cu²⁺",
+        "Na⁺",
+        "Ba²⁺"
+      ],
       "answer": 3
     },
     {
-      "q": "Peristiwa terlepasnya foton cahaya saat elektron berpindah dari kulit energi tinggi ke kulit energi lebih rendah disebut ....",
-      "options": ["ionisasi", "eksitasi", "isotopisasi", "hibridisasi", "de-eksitasi (emisi)"],
+      "q": "Peristiwa terlepasnya cahaya berwarna saat elektron berpindah dari kulit energi tinggi ke kulit energi lebih rendah disebut ....",
+      "options": [
+        "ionisasi",
+        "eksitasi",
+        "isotopisasi",
+        "hibridisasi",
+        "de-eksitasi (emisi)"
+      ],
       "answer": 4
     },
     {
-      "q": "Jika cahaya merah memiliki λ = 670 nm dan cahaya biru memiliki λ = 450 nm, pernyataan yang benar adalah ....",
+      "q": "Jika cahaya merah dari Li⁺ dibandingkan dengan cahaya biru-hijau dari Cu²⁺ pada uji nyala, pernyataan yang benar adalah ....",
       "options": [
-        "Cahaya merah memiliki energi foton lebih besar",
-        "Cahaya biru memiliki frekuensi lebih kecil",
-        "Cahaya biru memiliki energi foton lebih besar",
-        "Keduanya membawa energi foton yang sama persis",
-        "Panjang gelombang tidak berhubungan dengan energi foton"
+        "Cahaya merah memiliki energi lebih besar daripada biru-hijau",
+        "Cahaya biru-hijau memiliki energi transisi elektron lebih kecil",
+        "Cahaya biru-hijau memiliki energi transisi elektron lebih besar",
+        "Keduanya selalu berasal dari transisi dengan energi yang sama",
+        "Warna nyala disebabkan oleh inti atom yang terbakar habis"
       ],
       "answer": 2
     },
     {
       "q": "Konfigurasi elektron ion natrium (₁₁Na⁺) adalah ....",
-      "options": ["2, 8, 2", "2, 8, 1", "2, 7", "2, 8", "2, 8, 8"],
+      "options": [
+        "2, 8, 2",
+        "2, 8, 1",
+        "2, 7",
+        "2, 8",
+        "2, 8, 8"
+      ],
       "answer": 3
     },
     {
@@ -494,7 +610,7 @@
       "q": "Kelemahan utama model atom Bohr adalah tidak mampu menjelaskan ....",
       "options": [
         "Spektrum garis atom hidrogen",
-        "Pemecahan garis spektrum atom berelektron banyak dalam medan magnet (efek Zeeman)",
+        "Spektrum atom berelektron banyak dan efek Zeeman (pemecahan garis spektrum dalam medan magnet)",
         "Kestabilan atom hidrogen agar elektron tidak jatuh ke inti",
         "Pembagian kulit utama K, L, M, N",
         "Proses penyerapan energi saat eksitasi"
@@ -505,7 +621,7 @@
   "refleksi": [
     {
       "id": "refleksi-1",
-      "pertanyaan": "Bagian mana dari model atom Bohr (aturan 2n², elektron valensi, pengecualian K/Ca, atau energi foton uji nyala) yang kini paling jelas bagimu?"
+      "pertanyaan": "Bagian mana dari model atom Bohr (aturan 2n², elektron valensi, pengecualian K/Ca, atau warna uji nyala) yang kini paling jelas bagimu?"
     },
     {
       "id": "refleksi-2",

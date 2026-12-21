@@ -9,8 +9,19 @@
     "semester": "1",
     "topik": "Bab 2: Redoks & Elektrokimia",
     "estimasiMenit": 50,
-    "prasyarat": ["Muatan ion dan tata nama senyawa anorganik", "Konfigurasi elektron dan elektron valensi"],
-    "kataKunci": ["reduksi", "oksidasi", "reduktor", "oksidator", "bilangan oksidasi", "autoredoks", "disproporsionasi"],
+    "prasyarat": [
+      "Muatan ion dan tata nama senyawa anorganik",
+      "Konfigurasi elektron dan elektron valensi"
+    ],
+    "kataKunci": [
+      "reduksi",
+      "oksidasi",
+      "reduktor",
+      "oksidator",
+      "bilangan oksidasi",
+      "autoredoks",
+      "disproporsionasi"
+    ],
     "tujuanPembelajaran": [
       "Membedakan oksidasi dan reduksi berdasarkan oksigen, elektron, dan perubahan bilangan oksidasi.",
       "Menentukan bilangan oksidasi setiap atom dalam molekul netral maupun ion poliatomik secara tepat.",
@@ -27,23 +38,76 @@
     "judul": "Peta Konsep Redoks & Biloks",
     "deskripsi": "Klik setiap simpul untuk meninjau ringkasan lalu tekan Pelajari.",
     "nodes": [
-      { "id": "rd-def", "label": "3 Definisi Redoks", "ringkasan": "Oksigen, transfer elektron (Oksidasi=lepas, Reduksi=terima), dan perubahan biloks.", "targetStepIndex": 0 },
-      { "id": "rd-aturan", "label": "Aturan Biloks", "ringkasan": "Unsur bebas 0, IA +1, IIA +2, F −1, H +1 (hidrida −1), O −2 (peroksida −1).", "targetStepIndex": 1 },
-      { "id": "rd-agen", "label": "Oksidator & Reduktor", "ringkasan": "Oksidator mengalami reduksi; reduktor mengalami oksidasi.", "targetStepIndex": 2 },
-      { "id": "rd-auto", "label": "Autoredoks", "ringkasan": "Satu spesi yang sama sekaligus mengalami oksidasi dan reduksi.", "targetStepIndex": 3 },
-      { "id": "rd-qc", "label": "Anti-Miskonsepsi", "ringkasan": "Hindari tertukar antara muatan ion nyata dan biloks formal.", "targetStepIndex": 4 }
+      {
+        "id": "rd-def",
+        "label": "3 Definisi Redoks",
+        "ringkasan": "Oksigen, transfer elektron (Oksidasi=lepas, Reduksi=terima), dan perubahan biloks.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "rd-aturan",
+        "label": "Aturan Biloks",
+        "ringkasan": "Unsur bebas 0, IA +1, IIA +2, F −1, H +1 (hidrida −1), O −2 (peroksida −1).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "rd-agen",
+        "label": "Oksidator & Reduktor",
+        "ringkasan": "Oksidator mengalami reduksi; reduktor mengalami oksidasi.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "rd-auto",
+        "label": "Autoredoks",
+        "ringkasan": "Satu spesi yang sama sekaligus mengalami oksidasi dan reduksi.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "rd-qc",
+        "label": "Anti-Miskonsepsi",
+        "ringkasan": "Hindari tertukar antara muatan ion nyata dan biloks formal.",
+        "targetStepIndex": 4
+      }
     ]
   },
   "ringkasanRumus": [
-    { "label": "Neraca Biloks Senyawa Netral", "rumus": "Σ (jumlah atom × biloks) = 0", "keterangan": "Contoh: KMnO₄ → (+1) + Mn + 4(−2) = 0 → Mn = +7." },
-    { "label": "Neraca Biloks Ion Poliatomik", "rumus": "Σ (jumlah atom × biloks) = muatan ion", "keterangan": "Contoh: Cr₂O₇²⁻ → 2Cr + 7(−2) = −2 → Cr = +6." },
-    { "label": "Jembatan Keledai Redoks", "rumus": "Oksidasi: biloks ↑ (lepas e⁻) || Reduksi: biloks ↓ (terima e⁻)", "keterangan": "Zat yang dioksidasi adalah reduktor; yang direduksi adalah oksidator." }
+    {
+      "label": "Neraca Biloks Senyawa Netral",
+      "rumus": "Σ (jumlah atom × biloks) = 0",
+      "keterangan": "Contoh: KMnO₄ → (+1) + Mn + 4(−2) = 0 → Mn = +7."
+    },
+    {
+      "label": "Neraca Biloks Ion Poliatomik",
+      "rumus": "Σ (jumlah atom × biloks) = muatan ion",
+      "keterangan": "Contoh: Cr₂O₇²⁻ → 2Cr + 7(−2) = −2 → Cr = +6."
+    },
+    {
+      "label": "Jembatan Keledai Redoks",
+      "rumus": "Oksidasi: biloks ↑ (lepas e⁻) || Reduksi: biloks ↓ (terima e⁻)",
+      "keterangan": "Zat yang dioksidasi adalah reduktor; yang direduksi adalah oksidator."
+    }
   ],
   "konstanta": [
-    { "simbol": "Unsur Bebas", "nilai": "Biloks = 0", "catatan": "Fe, O₂, N₂, S₈, P₄" },
-    { "simbol": "Gol. IA / IIA / F", "nilai": "+1 / +2 / −1", "catatan": "Selalu tetap dalam senyawa" },
-    { "simbol": "H (umum / hidrida)", "nilai": "+1 / −1", "catatan": "Hidrida logam: NaH, CaH₂" },
-    { "simbol": "O (umum / peroksida)", "nilai": "−2 / −1", "catatan": "Peroksida: H₂O₂; OF₂: O = +2" }
+    {
+      "simbol": "Unsur Bebas",
+      "nilai": "Biloks = 0",
+      "catatan": "Fe, O₂, N₂, S₈, P₄"
+    },
+    {
+      "simbol": "Gol. IA / IIA / F",
+      "nilai": "+1 / +2 / −1",
+      "catatan": "Selalu tetap dalam senyawa"
+    },
+    {
+      "simbol": "H (umum / hidrida)",
+      "nilai": "+1 / −1",
+      "catatan": "Hidrida logam: NaH, CaH₂"
+    },
+    {
+      "simbol": "O (umum / peroksida)",
+      "nilai": "−2 / −1",
+      "catatan": "Peroksida: H₂O₂; OF₂: O = +2"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa logam tembaga berwarna kemerahan dapat langsung melapisi permukaan paku besi yang dicelupkan ke dalam larutan biru CuSO₄ tanpa baterai sama sekali?",
@@ -57,10 +121,34 @@
       "caption": "Transfer elektron pada reaksi redoks: oksidasi logam aktif dan reduksi ion tembaga(II) dari larutan biru.",
       "credit": "Ilustrasi editorial PortalKimia",
       "hotspots": [
-        { "id": "kr-hs-nail", "x": 12, "y": 34, "label": "Paku Besi (Reduktor)", "penjelasan": "Atom Fe melepas 2 e⁻ menjadi Fe²⁺ (biloks naik dari 0 ke +2)." },
-        { "id": "kr-hs-coin", "x": 25, "y": 76, "label": "Logam Mulia (Ag)", "penjelasan": "Perak sukar teroksidasi karena potensial reduksi standarnya tinggi." },
-        { "id": "kr-hs-flow", "x": 53, "y": 18, "label": "Aliran Transfer Elektron", "penjelasan": "Elektron berpindah dari reduktor (zat teroksidasi) menuju oksidator (zat tereduksi)." },
-        { "id": "kr-hs-cu", "x": 89, "y": 28, "label": "Lapisan Tembaga (Cu)", "penjelasan": "Ion Cu²⁺ (biru) tereduksi menjadi padatan Cu kemerahan (biloks turun dari +2 ke 0)." }
+        {
+          "id": "kr-hs-nail",
+          "x": 12,
+          "y": 34,
+          "label": "Paku Besi (Reduktor)",
+          "penjelasan": "Atom Fe melepas 2 e⁻ menjadi Fe²⁺ (biloks naik dari 0 ke +2)."
+        },
+        {
+          "id": "kr-hs-coin",
+          "x": 25,
+          "y": 76,
+          "label": "Logam Mulia (Ag)",
+          "penjelasan": "Perak sukar teroksidasi karena potensial reduksi standarnya tinggi."
+        },
+        {
+          "id": "kr-hs-flow",
+          "x": 53,
+          "y": 18,
+          "label": "Aliran Transfer Elektron",
+          "penjelasan": "Elektron berpindah dari reduktor (zat teroksidasi) menuju oksidator (zat tereduksi)."
+        },
+        {
+          "id": "kr-hs-cu",
+          "x": 89,
+          "y": 28,
+          "label": "Lapisan Tembaga (Cu)",
+          "penjelasan": "Ion Cu²⁺ (biru) tereduksi menjadi padatan Cu kemerahan (biloks turun dari +2 ke 0)."
+        }
       ]
     }
   },
@@ -76,11 +164,27 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Tiga Definisi Oksidasi dan Reduksi",
-          "kolom": ["Kriteria", "Oksidasi", "Reduksi"],
+          "kolom": [
+            "Kriteria",
+            "Oksidasi",
+            "Reduksi"
+          ],
           "baris": [
-            ["Oksigen", "Mengikat atom O", "Melepas atom O"],
-            ["Elektron", "Melepas elektron (e⁻ di kanan)", "Menangkap elektron (e⁻ di kiri)"],
-            ["Bilangan Oksidasi", "Biloks NAIK", "Biloks TURUN"]
+            [
+              "Oksigen",
+              "Mengikat atom O",
+              "Melepas atom O"
+            ],
+            [
+              "Elektron",
+              "Melepas elektron (e⁻ di kanan)",
+              "Menangkap elektron (e⁻ di kiri)"
+            ],
+            [
+              "Bilangan Oksidasi",
+              "Biloks NAIK",
+              "Biloks TURUN"
+            ]
           ]
         }
       ]
@@ -100,8 +204,16 @@
           "rumus": "Σ (nᵢ × biloksᵢ) = muatan total spesi",
           "kapanDipakai": "Menentukan biloks unsur transisi atau nonlogam pusat (S, N, Cr, Mn, Cl)",
           "keterangan": [
-            { "simbol": "nᵢ", "arti": "jumlah atom unsur ke-i dalam rumus", "satuan": "atom" },
-            { "simbol": "biloksᵢ", "arti": "bilangan oksidasi atom unsur ke-i", "satuan": "tanda +/− wajib" }
+            {
+              "simbol": "nᵢ",
+              "arti": "jumlah atom unsur ke-i dalam rumus",
+              "satuan": "atom"
+            },
+            {
+              "simbol": "biloksᵢ",
+              "arti": "bilangan oksidasi atom unsur ke-i",
+              "satuan": "tanda +/− wajib"
+            }
           ],
           "catatan": "Biloks wajib ditulis dengan tanda di depan angka (contoh: +6), berbeda dari muatan ion (6+)."
         }
@@ -128,7 +240,9 @@
       ],
       "visual": {
         "tipe": "nuclearSpectroSim",
-        "config": { "mode": "faraday-redox" },
+        "config": {
+          "mode": "faraday-redox"
+        },
         "caption": "Keterkaitan aliran mol elektron dengan massa logam tereduksi pada katoda (Hukum Faraday)."
       }
     },
@@ -145,56 +259,268 @@
       "id": "k5",
       "judul": "Anti-Miskonsepsi & Redoks di Sekitar Kita",
       "layout": "wide",
-      "paragraf": ["Teliti pengecualian H dan O sebelum menarik kesimpulan redoks."],
+      "paragraf": [
+        "Teliti pengecualian H dan O sebelum menarik kesimpulan redoks."
+      ],
       "blok": [
         {
           "tipe": "misconceptionCards",
           "judul": "3 Miskonsepsi Paling Sering di Materi Redoks",
           "item": [
-            { "salah": "Biloks oksigen selalu −2 di semua senyawa.", "benar": "−1 pada peroksida (H₂O₂) dan +2 pada OF₂.", "alasan": "F lebih elektronegatif daripada O sehingga pada OF₂, F = −1 dan O = +2." },
-            { "salah": "Oksidator adalah zat yang mengalami oksidasi.", "benar": "Oksidator adalah zat yang mengalami REDUKSI.", "alasan": "Oksidator mengambil elektron dari zat lain sehingga ia sendiri tereduksi." },
-            { "salah": "Reaksi netralisasi HCl + NaOH → NaCl + H₂O termasuk redoks.", "benar": "Bukan redoks (seluruh biloks tetap).", "alasan": "H tetap +1, Cl tetap −1, Na tetap +1, O tetap −2." }
+            {
+              "salah": "Biloks oksigen selalu −2 di semua senyawa.",
+              "benar": "−1 pada peroksida (H₂O₂) dan +2 pada OF₂.",
+              "alasan": "F lebih elektronegatif daripada O sehingga pada OF₂, F = −1 dan O = +2."
+            },
+            {
+              "salah": "Oksidator adalah zat yang mengalami oksidasi.",
+              "benar": "Oksidator adalah zat yang mengalami REDUKSI.",
+              "alasan": "Oksidator mengambil elektron dari zat lain sehingga ia sendiri tereduksi."
+            },
+            {
+              "salah": "Reaksi netralisasi HCl + NaOH → NaCl + H₂O termasuk redoks.",
+              "benar": "Bukan redoks (seluruh biloks tetap).",
+              "alasan": "H tetap +1, Cl tetap −1, Na tetap +1, O tetap −2."
+            }
           ]
         },
         {
           "tipe": "applicationCards",
           "judul": "Redoks dalam Kehidupan Nyata",
           "item": [
-            { "tag": "Kesehatan", "konteks": "Pemutih Pakaian (NaClO) & Antiseptik (H₂O₂)", "penjelasan": "Bekerja sebagai oksidator kuat yang memecah ikatan pigmen noda atau merusak dinding sel bakteri." },
-            { "tag": "Pangan", "konteks": "Apel Berubah Cokelat", "penjelasan": "Enzim polifenol oksidase mengoksidasi senyawa fenol dengan O₂ udara; perasan jeruk (vitamin C) bertindak sebagai antioksidan (reduktor)." },
-            { "tag": "Energi", "konteks": "Baterai & Aki Kendaraan", "penjelasan": "Memanfaatkan reaksi redoks spontan untuk mengalirkan arus listrik searah." }
+            {
+              "tag": "Kesehatan",
+              "konteks": "Pemutih Pakaian (NaClO) & Antiseptik (H₂O₂)",
+              "penjelasan": "Bekerja sebagai oksidator kuat yang memecah ikatan pigmen noda atau merusak dinding sel bakteri."
+            },
+            {
+              "tag": "Pangan",
+              "konteks": "Apel Berubah Cokelat",
+              "penjelasan": "Enzim polifenol oksidase mengoksidasi senyawa fenol dengan O₂ udara; perasan jeruk (vitamin C) bertindak sebagai antioksidan (reduktor)."
+            },
+            {
+              "tag": "Energi",
+              "konteks": "Baterai & Aki Kendaraan",
+              "penjelasan": "Memanfaatkan reaksi redoks spontan untuk mengalirkan arus listrik searah."
+            }
           ]
         }
       ]
     }
   ],
   "contohSoal": [
-    { "id": "cs-1", "kategori": "perhitungan", "judul": "Biloks Mn pada KMnO₄ dan Cr pada Cr₂O₇²⁻", "soal": "Tentukan biloks Mn dalam KMnO₄ dan Cr dalam ion Cr₂O₇²⁻.", "diketahui": ["K = +1, O = −2"], "strategi": "Terapkan Σ biloks = 0 (netral) dan = −2 (ion).", "langkahPenyelesaian": ["KMnO₄: (+1) + Mn + 4(−2) = 0 → Mn = +7.", "Cr₂O₇²⁻: 2Cr + 7(−2) = −2 → 2Cr = +12 → Cr = +6."], "jawabanAkhir": "Mn = +7; Cr = +6." },
-    { "id": "cs-2", "kategori": "perhitungan", "judul": "Biloks Pengecualian pada OF₂ dan NaH", "soal": "Hitung biloks O dalam OF₂ dan H dalam NaH.", "diketahui": ["F selalu −1; Na selalu +1"], "strategi": "Gunakan aturan prioritas tertinggi terlebih dahulu.", "langkahPenyelesaian": ["OF₂: O + 2(−1) = 0 → O = +2.", "NaH: (+1) + H = 0 → H = −1."], "jawabanAkhir": "O = +2 pada OF₂; H = −1 pada NaH." },
-    { "id": "cs-3", "kategori": "teori", "judul": "Identifikasi Oksidator & Reduktor", "soal": "Pada reaksi Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂, tentukan oksidator dan reduktor.", "diketahui": ["Fe: +3 → 0", "C: +2 → +4"], "strategi": "Cari spesi kiri yang turun (oksidator) dan naik (reduktor).", "langkahPenyelesaian": ["Fe₂O₃ mengalami reduksi (oksidator); CO mengalami oksidasi (reduktor)."], "jawabanAkhir": "Oksidator: Fe₂O₃; Reduktor: CO." },
-    { "id": "cs-4", "kategori": "teori", "judul": "Ciri Reaksi Autoredoks", "soal": "Buktikan bahwa Cl₂ + 2 NaOH → NaCl + NaClO + H₂O adalah autoredoks.", "diketahui": ["Biloks Cl awal = 0"], "strategi": "Periksa biloks Cl di NaCl dan NaClO.", "langkahPenyelesaian": ["Cl₂ (0) turun ke −1 (NaCl) dan naik ke +1 (NaClO)."], "jawabanAkhir": "Ya, termasuk autoredoks (disproporsionasi)." }
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Biloks Mn pada KMnO₄ dan Cr pada Cr₂O₇²⁻",
+      "soal": "Tentukan biloks Mn dalam KMnO₄ dan Cr dalam ion Cr₂O₇²⁻.",
+      "diketahui": [
+        "K = +1, O = −2"
+      ],
+      "strategi": "Terapkan Σ biloks = 0 (netral) dan = −2 (ion).",
+      "langkahPenyelesaian": [
+        "KMnO₄: (+1) + Mn + 4(−2) = 0 → Mn = +7.",
+        "Cr₂O₇²⁻: 2Cr + 7(−2) = −2 → 2Cr = +12 → Cr = +6."
+      ],
+      "jawabanAkhir": "Mn = +7; Cr = +6."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Biloks Pengecualian pada OF₂ dan NaH",
+      "soal": "Hitung biloks O dalam OF₂ dan H dalam NaH.",
+      "diketahui": [
+        "F selalu −1; Na selalu +1"
+      ],
+      "strategi": "Gunakan aturan prioritas tertinggi terlebih dahulu.",
+      "langkahPenyelesaian": [
+        "OF₂: O + 2(−1) = 0 → O = +2.",
+        "NaH: (+1) + H = 0 → H = −1."
+      ],
+      "jawabanAkhir": "O = +2 pada OF₂; H = −1 pada NaH."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Identifikasi Oksidator & Reduktor",
+      "soal": "Pada reaksi Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂, tentukan oksidator dan reduktor.",
+      "diketahui": [
+        "Fe: +3 → 0",
+        "C: +2 → +4"
+      ],
+      "strategi": "Cari spesi kiri yang turun (oksidator) dan naik (reduktor).",
+      "langkahPenyelesaian": [
+        "Fe₂O₃ mengalami reduksi (oksidator); CO mengalami oksidasi (reduktor)."
+      ],
+      "jawabanAkhir": "Oksidator: Fe₂O₃; Reduktor: CO."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "teori",
+      "judul": "Ciri Reaksi Autoredoks",
+      "soal": "Buktikan bahwa Cl₂ + 2 NaOH → NaCl + NaClO + H₂O adalah autoredoks.",
+      "diketahui": [
+        "Biloks Cl awal = 0"
+      ],
+      "strategi": "Periksa biloks Cl di NaCl dan NaClO.",
+      "langkahPenyelesaian": [
+        "Cl₂ (0) turun ke −1 (NaCl) dan naik ke +1 (NaClO)."
+      ],
+      "jawabanAkhir": "Ya, termasuk autoredoks (disproporsionasi)."
+    }
   ],
   "latihanMandiri": [
-    { "id": "latihan-mandiri-1", "kategori": "Penentuan Biloks", "tipe": "hitungan", "soal": "Tentukan biloks unsur yang dicetak tebal pada: (a) H₂SO₄ (S), (b) NH₄⁺ (N), dan (c) K₂Cr₂O₇ (Cr)." },
-    { "id": "latihan-mandiri-2", "kategori": "Biloks Pengecualian", "tipe": "hitungan", "soal": "Hitung biloks oksigen pada H₂O₂ dan biloks hidrogen pada CaH₂. Tunjukkan persamaan neraca muatannya." },
-    { "id": "latihan-mandiri-3", "kategori": "Analisis Peran Zat", "tipe": "hitungan", "soal": "Pada reaksi Zn(s) + 2 HCl(aq) → ZnCl₂(aq) + H₂(g), tuliskan perubahan biloks Zn dan H lalu tentukan reduktor, oksidator, hasil oksidasi, dan hasil reduksi." },
-    { "id": "latihan-mandiri-4", "kategori": "Bukan Redoks", "tipe": "konsep", "soal": "Buktikan apakah reaksi pengendapan AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq) termasuk reaksi redoks atau bukan." },
-    { "id": "latihan-mandiri-5", "kategori": "Autoredoks vs Konproporsionasi", "tipe": "konsep", "soal": "Jelaskan perbedaan reaksi disproporsionasi (autoredoks) dan konproporsionasi beserta masing-masing satu contoh." }
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Penentuan Biloks",
+      "tipe": "konsep",
+      "soal": "Tentukan biloks unsur yang dicetak tebal pada: (a) H₂SO₄ (S), (b) NH₄⁺ (N), dan (c) K₂Cr₂O₇ (Cr)."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Biloks Pengecualian",
+      "tipe": "konsep",
+      "soal": "Hitung biloks oksigen pada H₂O₂ dan biloks hidrogen pada CaH₂. Tunjukkan persamaan neraca muatannya."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Analisis Peran Zat",
+      "tipe": "konsep",
+      "soal": "Pada reaksi Zn(s) + 2 HCl(aq) → ZnCl₂(aq) + H₂(g), tuliskan perubahan biloks Zn dan H lalu tentukan reduktor, oksidator, hasil oksidasi, dan hasil reduksi."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Bukan Redoks",
+      "tipe": "konsep",
+      "soal": "Buktikan apakah reaksi pengendapan AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq) termasuk reaksi redoks atau bukan."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Autoredoks vs Konproporsionasi",
+      "tipe": "konsep",
+      "soal": "Jelaskan perbedaan reaksi disproporsionasi (autoredoks) dan konproporsionasi beserta masing-masing satu contoh."
+    }
   ],
   "evaluasi": [
-    { "q": "Bilangan oksidasi atom Mn pada senyawa KMnO₄ adalah ....", "options": ["+2", "+4", "+5", "+6", "+7"], "answer": 4 },
-    { "q": "Bilangan oksidasi atom Cr pada ion dikromat Cr₂O₇²⁻ adalah ....", "options": ["+2", "+3", "+4", "+6", "+7"], "answer": 3 },
-    { "q": "Bilangan oksidasi atom oksigen pada senyawa OF₂ adalah ....", "options": ["−2", "−1", "0", "+1", "+2"], "answer": 4 },
-    { "q": "Pada senyawa hidrida logam NaH, bilangan oksidasi hidrogen adalah ....", "options": ["−2", "−1", "0", "+1", "+2"], "answer": 1 },
-    { "q": "Dalam reaksi CuO + H₂ → Cu + H₂O, zat yang bertindak sebagai oksidator adalah ....", "options": ["CuO", "H₂", "Cu", "H₂O", "Tidak ada"], "answer": 0 },
-    { "q": "Pernyataan yang benar tentang oksidasi berdasarkan konsep elektron adalah ....", "options": ["Menangkap elektron", "Melepas elektron sehingga biloks naik", "Biloks menurun", "Selalu mengikat hidrogen", "Terjadi tanpa perubahan biloks"], "answer": 1 },
-    { "q": "Manakah reaksi berikut yang BUKAN merupakan reaksi redoks?", "options": ["2 Mg + O₂ → 2 MgO", "Zn + CuSO₄ → ZnSO₄ + Cu", "HCl + NaOH → NaCl + H₂O", "Cl₂ + 2 KBr → 2 KCl + Br₂", "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂"], "answer": 2 },
-    { "q": "Bilangan oksidasi atom S dalam ion sulfat SO₄²⁻ adalah ....", "options": ["−2", "+2", "+4", "+6", "+8"], "answer": 3 },
-    { "q": "Reaksi Cl₂ + 2 NaOH → NaCl + NaClO + H₂O termasuk jenis reaksi ....", "options": ["Netralisasi", "Disproporsionasi (autoredoks)", "Pengendapan", "Hidrolisis", "Adisi"], "answer": 1 },
-    { "q": "Biloks atom N pada molekul gas nitrogen (N₂) adalah ....", "options": ["−3", "−1", "0", "+3", "+5"], "answer": 2 }
+    {
+      "q": "Bilangan oksidasi atom Mn pada senyawa KMnO₄ adalah ....",
+      "options": [
+        "+2",
+        "+4",
+        "+5",
+        "+6",
+        "+7"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Bilangan oksidasi atom Cr pada ion dikromat Cr₂O₇²⁻ adalah ....",
+      "options": [
+        "+2",
+        "+3",
+        "+4",
+        "+6",
+        "+7"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Bilangan oksidasi atom oksigen pada senyawa OF₂ adalah ....",
+      "options": [
+        "−2",
+        "−1",
+        "0",
+        "+1",
+        "+2"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pada senyawa hidrida logam NaH, bilangan oksidasi hidrogen adalah ....",
+      "options": [
+        "−2",
+        "−1",
+        "0",
+        "+1",
+        "+2"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam reaksi CuO + H₂ → Cu + H₂O, zat yang bertindak sebagai oksidator adalah ....",
+      "options": [
+        "CuO",
+        "H₂",
+        "Cu",
+        "H₂O",
+        "Tidak ada"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pernyataan yang benar tentang oksidasi berdasarkan konsep elektron adalah ....",
+      "options": [
+        "Menangkap elektron",
+        "Melepas elektron sehingga biloks naik",
+        "Biloks menurun",
+        "Selalu mengikat hidrogen",
+        "Terjadi tanpa perubahan biloks"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Manakah reaksi berikut yang BUKAN merupakan reaksi redoks?",
+      "options": [
+        "2 Mg + O₂ → 2 MgO",
+        "Zn + CuSO₄ → ZnSO₄ + Cu",
+        "HCl + NaOH → NaCl + H₂O",
+        "Cl₂ + 2 KBr → 2 KCl + Br₂",
+        "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Bilangan oksidasi atom S dalam ion sulfat SO₄²⁻ adalah ....",
+      "options": [
+        "−2",
+        "+2",
+        "+4",
+        "+6",
+        "+8"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Reaksi Cl₂ + 2 NaOH → NaCl + NaClO + H₂O termasuk jenis reaksi ....",
+      "options": [
+        "Netralisasi",
+        "Disproporsionasi (autoredoks)",
+        "Pengendapan",
+        "Hidrolisis",
+        "Adisi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Biloks atom N pada molekul gas nitrogen (N₂) adalah ....",
+      "options": [
+        "−3",
+        "−1",
+        "0",
+        "+3",
+        "+5"
+      ],
+      "answer": 2
+    }
   ],
   "refleksi": [
-    { "id": "refleksi-1", "pertanyaan": "Pengecualian aturan biloks mana (peroksida, hidrida logam, OF₂) yang perlu paling kamu waspadai?" },
-    { "id": "refleksi-2", "pertanyaan": "Bagaimana cara termudah bagimu membedakan oksidator dari reduktor tanpa tertukar?" }
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Pengecualian aturan biloks mana (peroksida, hidrida logam, OF₂) yang perlu paling kamu waspadai?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana cara termudah bagimu membedakan oksidator dari reduktor tanpa tertukar?"
+    }
   ]
 }

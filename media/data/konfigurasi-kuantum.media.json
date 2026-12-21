@@ -96,12 +96,36 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Subkulit s (l=0)", "nilai": "1 orbital · maks 2 e⁻", "catatan": "Bentuk bola simetris" },
-    { "simbol": "Subkulit p (l=1)", "nilai": "3 orbital · maks 6 e⁻", "catatan": "m = −1, 0, +1 (cuping)" },
-    { "simbol": "Subkulit d (l=2)", "nilai": "5 orbital · maks 10 e⁻", "catatan": "m = −2 s.d. +2 (4 cuping)" },
-    { "simbol": "Subkulit f (l=3)", "nilai": "7 orbital · maks 14 e⁻", "catatan": "m = −3 s.d. +3 (kompleks)" },
-    { "simbol": "₂₄Cr (anomali)", "nilai": "[Ar] 4s¹ 3d⁵", "catatan": "Setengah penuh 3d⁵ stabil" },
-    { "simbol": "₂₉Cu (anomali)", "nilai": "[Ar] 4s¹ 3d¹⁰", "catatan": "Penuh 3d¹⁰ stabil" }
+    {
+      "simbol": "Subkulit s (l=0)",
+      "nilai": "1 orbital · maks 2 e⁻",
+      "catatan": "Bentuk bola simetris"
+    },
+    {
+      "simbol": "Subkulit p (l=1)",
+      "nilai": "3 orbital · maks 6 e⁻",
+      "catatan": "m = −1, 0, +1 (cuping)"
+    },
+    {
+      "simbol": "Subkulit d (l=2)",
+      "nilai": "5 orbital · maks 10 e⁻",
+      "catatan": "m = −2 s.d. +2 (4 cuping)"
+    },
+    {
+      "simbol": "Subkulit f (l=3)",
+      "nilai": "7 orbital · maks 14 e⁻",
+      "catatan": "m = −3 s.d. +3 (kompleks)"
+    },
+    {
+      "simbol": "₂₄Cr (anomali)",
+      "nilai": "[Ar] 4s¹ 3d⁵",
+      "catatan": "Setengah penuh 3d⁵ stabil"
+    },
+    {
+      "simbol": "₂₉Cu (anomali)",
+      "nilai": "[Ar] 4s¹ 3d¹⁰",
+      "catatan": "Penuh 3d¹⁰ stabil"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa logam besi (Fe) dapat ditarik kuat oleh magnet, kromium (Cr) berwarna berkilau tahan korosi, sedangkan seng (Zn) sama sekali tidak tertarik magnet?",
@@ -163,20 +187,62 @@
           "rumus": "Orbital = 2l + 1 || e⁻(maks) = 2(2l + 1)",
           "kapanDipakai": "Menentukan kapasitas elektron subkulit s, p, d, dan f",
           "keterangan": [
-            { "simbol": "l", "arti": "bilangan kuantum azimut (0, 1, 2, 3)", "satuan": "tanpa satuan" },
-            { "simbol": "2l + 1", "arti": "banyaknya kotak orbital dalam satu subkulit", "satuan": "orbital" },
-            { "simbol": "e⁻(maks)", "arti": "kapasitas maksimum elektron (2 elektron per orbital)", "satuan": "elektron" }
+            {
+              "simbol": "l",
+              "arti": "bilangan kuantum azimut (0, 1, 2, 3)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "2l + 1",
+              "arti": "banyaknya kotak orbital dalam satu subkulit",
+              "satuan": "orbital"
+            },
+            {
+              "simbol": "e⁻(maks)",
+              "arti": "kapasitas maksimum elektron (2 elektron per orbital)",
+              "satuan": "elektron"
+            }
           ]
         },
         {
           "tipe": "comparisonTable",
           "judul": "Rincian Kapasitas Subkulit s, p, d, dan f",
-          "kolom": ["Subkulit", "Nilai l", "Nilai m", "Jumlah Orbital", "Maks. Elektron"],
+          "kolom": [
+            "Subkulit",
+            "Nilai l",
+            "Nilai m",
+            "Jumlah Orbital",
+            "Maks. Elektron"
+          ],
           "baris": [
-            ["s (sharp)", "0", "0", "1 kotak", "2 elektron"],
-            ["p (principal)", "1", "−1, 0, +1", "3 kotak", "6 elektron"],
-            ["d (diffuse)", "2", "−2, −1, 0, +1, +2", "5 kotak", "10 elektron"],
-            ["f (fundamental)", "3", "−3, −2, −1, 0, +1, +2, +3", "7 kotak", "14 elektron"]
+            [
+              "s (sharp)",
+              "0",
+              "0",
+              "1 kotak",
+              "2 elektron"
+            ],
+            [
+              "p (principal)",
+              "1",
+              "−1, 0, +1",
+              "3 kotak",
+              "6 elektron"
+            ],
+            [
+              "d (diffuse)",
+              "2",
+              "−2, −1, 0, +1, +2",
+              "5 kotak",
+              "10 elektron"
+            ],
+            [
+              "f (fundamental)",
+              "3",
+              "−3, −2, −1, 0, +1, +2, +3",
+              "7 kotak",
+              "14 elektron"
+            ]
           ]
         }
       ]
@@ -197,8 +263,16 @@
           "rumus": "Energi ∝ (n + l) || Jika (n + l) sama, pilih n lebih kecil",
           "kapanDipakai": "Membandingkan urutan pengisian dua subkulit",
           "keterangan": [
-            { "simbol": "n", "arti": "bilangan kuantum utama (nomor kulit 1, 2, 3, ...)", "satuan": "bilangan bulat" },
-            { "simbol": "l", "arti": "bilangan kuantum azimut (s=0, p=1, d=2, f=3)", "satuan": "bilangan bulat" }
+            {
+              "simbol": "n",
+              "arti": "bilangan kuantum utama (nomor kulit 1, 2, 3, ...)",
+              "satuan": "bilangan bulat"
+            },
+            {
+              "simbol": "l",
+              "arti": "bilangan kuantum azimut (s=0, p=1, d=2, f=3)",
+              "satuan": "bilangan bulat"
+            }
           ],
           "catatan": "Contoh tie-breaker: 3p (3+1 = 4) dan 4s (4+0 = 4) sama-sama bernilai 4, sehingga 3p diisi lebih dulu karena nilai n = 3 lebih kecil daripada n = 4."
         },
@@ -226,11 +300,27 @@
         {
           "tipe": "comparisonTable",
           "judul": "Hubungan Diagram Orbital dengan Sifat Kemagnetan Zat",
-          "kolom": ["Jenis Sifat Magnetik", "Ciri Diagram Orbital", "Contoh Unsur / Ion"],
+          "kolom": [
+            "Jenis Sifat Magnetik",
+            "Ciri Diagram Orbital",
+            "Contoh Unsur / Ion"
+          ],
           "baris": [
-            ["Diamagnetik", "Semua elektron berpasangan (↑↓), tidak ada elektron tunggal", "₂He, ₁₀Ne, ₃₀Zn ([Ar] 4s² 3d¹⁰)"],
-            ["Paramagnetik", "Memiliki minimal 1 elektron tak berpasangan (↑), tertarik lemah medan magnet", "₇N (3 e⁻ tunggal), ₂₄Cr (6 e⁻ tunggal), ₂₉Cu (1 e⁻ tunggal)"],
-            ["Feromagnetik", "Paramagnetik kuat dengan domain spin sejajar permanen", "₂₆Fe (4 e⁻ tunggal di 3d), ₂₇Co, ₂₈Ni"]
+            [
+              "Diamagnetik",
+              "Semua elektron berpasangan (↑↓), tidak ada elektron tunggal",
+              "₂He, ₁₀Ne, ₃₀Zn ([Ar] 4s² 3d¹⁰)"
+            ],
+            [
+              "Paramagnetik",
+              "Memiliki minimal 1 elektron tak berpasangan (↑), tertarik lemah medan magnet",
+              "₇N (3 e⁻ tunggal), ₂₄Cr (6 e⁻ tunggal), ₂₉Cu (1 e⁻ tunggal)"
+            ],
+            [
+              "Feromagnetik",
+              "Paramagnetik kuat dengan domain spin sejajar permanen",
+              "₂₆Fe (4 e⁻ tunggal di 3d), ₂₇Co, ₂₈Ni"
+            ]
           ]
         },
         {
@@ -259,12 +349,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Pengecualian Konfigurasi Elektron yang Wajib Dikuasai",
-          "kolom": ["Unsur", "Prediksi Naif Aufbau", "Konfigurasi Sebenarnya (Eksperimen)", "Alasan Kestabilan"],
+          "kolom": [
+            "Unsur",
+            "Prediksi Naif Aufbau",
+            "Konfigurasi Sebenarnya (Eksperimen)",
+            "Alasan Kestabilan"
+          ],
           "baris": [
-            ["₂₄Cr (Kromium)", "[Ar] 4s² 3d⁴", "==[Ar] 4s¹ 3d⁵==", "1 elektron 4s berpindah ke 3d agar 4s¹ (setengah penuh) dan 3d⁵ (setengah penuh); total 6 elektron tunggal!"],
-            ["₂₉Cu (Tembaga)", "[Ar] 4s² 3d⁹", "==[Ar] 4s¹ 3d¹⁰==", "1 elektron 4s berpindah ke 3d agar subkulit 3d¹⁰ penuh sempurna dan simetris."],
-            ["₄₂Mo (Molibdenum)", "[Kr] 5s² 4d⁴", "==[Kr] 5s¹ 4d⁵==", "Analog dengan Cr: kestabilan setengah penuh subkulit 4d⁵."],
-            ["₄₇Ag (Perak)", "[Kr] 5s² 4d⁹", "==[Kr] 5s¹ 4d¹⁰==", "Analog dengan Cu: kestabilan penuh subkulit 4d¹⁰."]
+            [
+              "₂₄Cr (Kromium)",
+              "[Ar] 4s² 3d⁴",
+              "==[Ar] 4s¹ 3d⁵==",
+              "1 elektron 4s berpindah ke 3d agar 4s¹ (setengah penuh) dan 3d⁵ (setengah penuh); total 6 elektron tunggal!"
+            ],
+            [
+              "₂₉Cu (Tembaga)",
+              "[Ar] 4s² 3d⁹",
+              "==[Ar] 4s¹ 3d¹⁰==",
+              "1 elektron 4s berpindah ke 3d agar subkulit 3d¹⁰ penuh sempurna dan simetris."
+            ],
+            [
+              "₄₂Mo (Molibdenum)",
+              "[Kr] 5s² 4d⁴",
+              "==[Kr] 5s¹ 4d⁵==",
+              "Analog dengan Cr: kestabilan setengah penuh subkulit 4d⁵."
+            ],
+            [
+              "₄₇Ag (Perak)",
+              "[Kr] 5s² 4d⁹",
+              "==[Kr] 5s¹ 4d¹⁰==",
+              "Analog dengan Cu: kestabilan penuh subkulit 4d¹⁰."
+            ]
           ]
         },
         {
@@ -407,19 +522,19 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Aturan (n + l) & Aufbau",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Hitung nilai (n + l) untuk subkulit 4p, 5s, dan 4d, lalu tentukan urutan pengisian ketiga subkulit tersebut dari energi terendah ke tertinggi!"
     },
     {
       "id": "latihan-mandiri-2",
       "kategori": "Konfigurasi Anomali & Ion",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Diketahui nomor atom mangan Z = 25 dan kobalt Z = 27. Hitung jumlah elektron dan tentukan jumlah elektron tak berpasangan pada ion Mn²⁺ dan Co³⁺!"
     },
     {
       "id": "latihan-mandiri-3",
       "kategori": "Nomor Atom dari Bilangan Kuantum",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Elektron terakhir atom netral Y memiliki bilangan kuantum n = 4, l = 1, m = −1, s = −½ (urutan m dari −1, 0, +1 dengan spin +½ lebih dulu). Hitung nomor atom Z unsur Y!"
     },
     {
@@ -438,12 +553,24 @@
   "evaluasi": [
     {
       "q": "Berdasarkan nilai (n + l), subkulit berikut yang harus diisi paling awal oleh elektron adalah ....",
-      "options": ["3d", "4s", "4p", "4d", "5s"],
+      "options": [
+        "3d",
+        "4s",
+        "4p",
+        "4d",
+        "5s"
+      ],
       "answer": 1
     },
     {
       "q": "Kapasitas maksimum elektron yang dapat menghuni subkulit d (l = 2) adalah ....",
-      "options": ["2 elektron", "6 elektron", "10 elektron", "14 elektron", "18 elektron"],
+      "options": [
+        "2 elektron",
+        "6 elektron",
+        "10 elektron",
+        "14 elektron",
+        "18 elektron"
+      ],
       "answer": 2
     },
     {

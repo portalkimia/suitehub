@@ -84,7 +84,7 @@
       "keterangan": "Kondensasi memakai reaksi kimia (redoks, hidrolisis); dispersi memakai pemecahan fisis (mekanik, peptisasi, Bredig)."
     },
     {
-      "label": "Aturan Koagulasi Schulze–Hardy",
+      "label": "Pengaruh Muatan Ion terhadap Koagulasi",
       "rumus": "Daya Koagulasi: Al³⁺ > Mg²⁺ > Na⁺  (untuk sol bermuatan negatif)",
       "keterangan": "Semakin besar muatan ion elektrolit yang berlawanan tanda dengan muatan koloid, semakin cepat koloid menggumpal."
     }
@@ -223,7 +223,7 @@
           "judul": "Ringkasan Enam Sifat Penting Sistem Koloid",
           "kolom": ["Sifat Koloid", "Mekanisme Singkat", "Contoh Nyata / Pemanfaatan"],
           "baris": [
-            ["==Efek Tyndall==", "Penghamburan cahaya oleh partikel 1–100 nm", "Sorot lampu mobil di kabut, langit biru, proyektor bioskop di ruang berasap"],
+            ["==Efek Tyndall==", "Penghamburan cahaya oleh partikel 1–100 nm", "Sorot lampu mobil di kabut, berkas sinar matahari menembus celah pepohonan berkabut, proyektor bioskop di ruang berasap"],
             ["==Gerak Brown==", "Gerak zig-zag acak akibat tumbukan tak seimbang molekul medium", "Mencegah partikel susu atau tinta mengendap oleh gravitasi"],
             ["==Adsorpsi==", "Penyerapan ion/molekul di permukaan luas partikel koloid", "Penjernihan gula tebu dengan arang aktif, deodoran, norit (obat sakit perut)"],
             ["==Elektroforesis==", "Gerak partikel koloid bermuatan menuju elektrode dalam medan listrik", "Menentukan jenis muatan koloid; pengendap debu cerobong Cottrell"],
@@ -307,7 +307,7 @@
             {
               "tag": "Air Bersih",
               "konteks": "Pengolahan Air Sungai dengan Tawas",
-              "penjelasan": "Tawas Al₂(SO₄)₃ melepas Al³⁺ yang menetralkan koloid lumpur bermuatan negatif dan membentuk flok Al(OH)₃ pengadsorpsi kotoran."
+              "penjelasan": "Tawas KAl(SO₄)₂·12H₂O (atau koagulan Al₂(SO₄)₃) melepas Al³⁺ yang menetralkan koloid lumpur bermuatan negatif dan membentuk flok Al(OH)₃ pengadsorpsi kotoran."
             },
             {
               "tag": "Lingkungan",
@@ -363,13 +363,13 @@
     {
       "id": "cs-3",
       "kategori": "penerapan",
-      "judul": "Efektivitas Ion Koagulan Menurut Aturan Schulze–Hardy",
+      "judul": "Efektivitas Muatan Ion dalam Menggumpalkan Koloid",
       "soal": "Sol belerang diketahui bermuatan negatif karena mengadsorpsi ion sulfida. Jika ke dalam tiga tabung berisi sol belerang ditambahkan masing-masing larutan NaCl 0,1 M, MgCl₂ 0,1 M, dan AlCl₃ 0,1 M dalam volume yang sama, manakah yang paling cepat menggumpalkan sol belerang?",
       "diketahui": [
         "Sol belerang bermuatan negatif (−)",
         "Kation elektrolit: Na⁺ (+1), Mg²⁺ (+2), Al³⁺ (+3)"
       ],
-      "strategi": "Untuk menggumpalkan koloid bermuatan negatif, kation dengan muatan positif terbesar memiliki daya koagulasi paling kuat (aturan Schulze–Hardy).",
+      "strategi": "Untuk menggumpalkan koloid bermuatan negatif, kation dengan muatan positif terbesar memiliki daya koagulasi paling kuat.",
       "langkahPenyelesaian": [
         "Muatan sol belerang negatif akan dinetralkan oleh kation dari elektrolit yang ditambahkan.",
         "Urutan besar muatan kation: Al³⁺ (+3) > Mg²⁺ (+2) > Na⁺ (+1).",

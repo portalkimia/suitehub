@@ -94,10 +94,26 @@
     }
   ],
   "konstanta": [
-    { "simbol": "1 sma (u)", "nilai": "931,5 MeV", "catatan": "1,6605 × 10⁻²⁷ kg" },
-    { "simbol": "1 MeV", "nilai": "1,602 × 10⁻¹³ J", "catatan": "10⁶ elektron-volt" },
-    { "simbol": "mₚ (¹₁H)", "nilai": "1,0078 sma", "catatan": "Massa atom hidrogen-1 (proton + 1 e⁻)" },
-    { "simbol": "mₙ (¹₀n)", "nilai": "1,0087 sma", "catatan": "Massa neutron bebas" }
+    {
+      "simbol": "1 sma (u)",
+      "nilai": "931,5 MeV",
+      "catatan": "1,6605 × 10⁻²⁷ kg"
+    },
+    {
+      "simbol": "1 MeV",
+      "nilai": "1,602 × 10⁻¹³ J",
+      "catatan": "10⁶ elektron-volt"
+    },
+    {
+      "simbol": "mₚ (¹₁H)",
+      "nilai": "1,0078 sma",
+      "catatan": "Massa atom hidrogen-1 (proton + 1 e⁻)"
+    },
+    {
+      "simbol": "mₙ (¹₀n)",
+      "nilai": "1,0087 sma",
+      "catatan": "Massa neutron bebas"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa pembelahan hanya 1 gram uranium-235 di dalam reaktor nuklir dapat menghasilkan energi panas yang setara dengan pembakaran hampir 3 ton batu bara?",
@@ -159,16 +175,34 @@
           "rumus": "Δm = [Z · mₚ + (A − Z) · mₙ] − m_inti || E_ikat = Δm · 931,5 MeV",
           "kapanDipakai": "Menghitung energi yang mengikat nukleon dalam suatu nuklida atau energi yang dilepas pada reaksi inti",
           "keterangan": [
-            { "simbol": "Z", "arti": "jumlah proton (nomor atom)", "satuan": "partikel" },
-            { "simbol": "A − Z", "arti": "jumlah neutron (N)", "satuan": "partikel" },
-            { "simbol": "Δm", "arti": "defek massa inti", "satuan": "sma" },
-            { "simbol": "931,5", "arti": "faktor konversi 1 sma ke MeV", "satuan": "MeV/sma" }
+            {
+              "simbol": "Z",
+              "arti": "jumlah proton (nomor atom)",
+              "satuan": "partikel"
+            },
+            {
+              "simbol": "A − Z",
+              "arti": "jumlah neutron (N)",
+              "satuan": "partikel"
+            },
+            {
+              "simbol": "Δm",
+              "arti": "defek massa inti",
+              "satuan": "sma"
+            },
+            {
+              "simbol": "931,5",
+              "arti": "faktor konversi 1 sma ke MeV",
+              "satuan": "MeV/sma"
+            }
           ]
         }
       ],
       "visual": {
         "tipe": "nuclearSpectroSim",
-        "config": { "mode": "fission-fusion" },
+        "config": {
+          "mode": "fission-fusion"
+        },
         "caption": "Geser nilai defek massa (Δm) untuk mengamati lonjakan energi nuklir dalam satuan MeV dan joule per inti."
       }
     },
@@ -205,12 +239,32 @@
         {
           "tipe": "comparisonTable",
           "judul": "Komponen Utama Pengendali Reaksi Fisi di PLTN",
-          "kolom": ["Komponen", "Contoh Bahan", "Fungsi Kritis di Teras Reaktor"],
+          "kolom": [
+            "Komponen",
+            "Contoh Bahan",
+            "Fungsi Kritis di Teras Reaktor"
+          ],
           "baris": [
-            ["Bahan Bakar Fisil", "UO₂ diperkaya (3–5% U-235)", "Menyediakan inti target yang mudah membelah saat menangkap neutron termis."],
-            ["Moderator", "Air ringan (H₂O), air berat (D₂O), grafit", "==Memperlambat neutron cepat== menjadi neutron termis agar peluang fisi meningkat."],
-            ["Batang Kendali", "Kadmium (Cd) atau Boron (B)", "==Menyerap kelebihan neutron== untuk mengatur laju reaksi atau menghentikan reaktor."],
-            ["Pendingin (Coolant)", "Air bertekanan, logam Na cair", "Mengangkut kalor hasil fisi ke generator uap untuk memutar turbin listrik."]
+            [
+              "Bahan Bakar Fisil",
+              "UO₂ diperkaya (3–5% U-235)",
+              "Menyediakan inti target yang mudah membelah saat menangkap neutron termis."
+            ],
+            [
+              "Moderator",
+              "Air ringan (H₂O), air berat (D₂O), grafit",
+              "==Memperlambat neutron cepat== menjadi neutron termis agar peluang fisi meningkat."
+            ],
+            [
+              "Batang Kendali",
+              "Kadmium (Cd) atau Boron (B)",
+              "==Menyerap kelebihan neutron== untuk mengatur laju reaksi atau menghentikan reaktor."
+            ],
+            [
+              "Pendingin (Coolant)",
+              "Air bertekanan, logam Na cair",
+              "Mengangkut kalor hasil fisi ke generator uap untuk memutar turbin listrik."
+            ]
           ],
           "catatan": "Ledakan nuklir tak terkendali pada PLTN modern dicegah karena pengayaan U-235 rendah (< 5%) dan adanya batang kendali otomatis."
         }
@@ -228,13 +282,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Lengkap Reaksi Fisi vs Reaksi Fusi",
-          "kolom": ["Aspek Pembanding", "Reaksi Fisi (Pembelahan)", "Reaksi Fusi (Penggabungan)"],
+          "kolom": [
+            "Aspek Pembanding",
+            "Reaksi Fisi (Pembelahan)",
+            "Reaksi Fusi (Penggabungan)"
+          ],
           "baris": [
-            ["Jenis Inti Pereaksi", "Inti sangat berat (U-235, Pu-239)", "Inti sangat ringan (²H, ³H, ¹H)"],
-            ["Pemicu / Syarat", "Tumbukan neutron termis (dapat berlangsung pada suhu ruang)", "==Suhu sangat tinggi (~10⁷–10⁸ K)== membentuk plasma"],
-            ["Energi per Reaksi vs per Gram", "~173–200 MeV per inti U-235 (besar per inti)", "~17,5 MeV per reaksi D–T (==~3–4× lebih besar per gram==)"],
-            ["Limbah Radioaktif", "Produk belahan berumur panjang (Sr-90, Cs-137)", "Relatif bersih (He stabil; aktivasi dinding reaktor rendah)"],
-            ["Pemanfaatan Saat Ini", "Sudah beroperasi komersial di PLTN", "Masih tahap riset (ITER/Tokamak) dan terjadi alami di bintang"]
+            [
+              "Jenis Inti Pereaksi",
+              "Inti sangat berat (U-235, Pu-239)",
+              "Inti sangat ringan (²H, ³H, ¹H)"
+            ],
+            [
+              "Pemicu / Syarat",
+              "Tumbukan neutron termis (dapat berlangsung pada suhu ruang)",
+              "==Suhu sangat tinggi (~10⁷–10⁸ K)== membentuk plasma"
+            ],
+            [
+              "Energi per Reaksi vs per Gram",
+              "~173–200 MeV per inti U-235 (besar per inti)",
+              "~17,5 MeV per reaksi D–T (==~3–4× lebih besar per gram==)"
+            ],
+            [
+              "Limbah Radioaktif",
+              "Produk belahan berumur panjang (Sr-90, Cs-137)",
+              "Relatif bersih (He stabil; aktivasi dinding reaktor rendah)"
+            ],
+            [
+              "Pemanfaatan Saat Ini",
+              "Sudah beroperasi komersial di PLTN",
+              "Masih tahap riset (ITER/Tokamak) dan terjadi alami di bintang"
+            ]
           ]
         }
       ]
@@ -377,7 +455,7 @@
     {
       "id": "latihan-mandiri-3",
       "kategori": "Penyetaraan Reaksi Fisi",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Pada salah satu jalur fisi ²³⁵₉₂U + ¹₀n → ¹³⁹₅₄Xe + ⁹⁵₃₈Sr + y ¹₀n, tentukan nilai y dan jelaskan bagaimana batang kendali mengatur keberadaan partikel tersebut di dalam PLTN."
     },
     {

@@ -40,22 +40,71 @@
     "judul": "Peta Konsep Kimia Lingkungan & IPAL",
     "deskripsi": "Klik simpul untuk membaca intinya lalu tekan Pelajari.",
     "nodes": [
-      { "id": "pl-udara", "label": "Polusi Udara", "ringkasan": "CO (toksik darah), SOₓ/NOₓ (hujan asam), CO₂/CH₄ (pemanasan global), CFC (ozon).", "targetStepIndex": 0 },
-      { "id": "pl-indikator", "label": "Indikator Mutu Air", "ringkasan": "DO tinggi = air sehat; BOD dan COD tinggi = limbah organik tinggi.", "targetStepIndex": 1 },
-      { "id": "pl-eutro", "label": "Eutrofikasi", "ringkasan": "Kelebihan fosfat/nitrat memicu ledakan alga sehingga DO anjlok.", "targetStepIndex": 2 },
-      { "id": "pl-ipal", "label": "Tahapan IPAL", "ringkasan": "Penyaringan → Koagulasi (tawas) → Filtrasi pasir → Adsorpsi karbon → Desinfeksi.", "targetStepIndex": 3 },
-      { "id": "pl-qc", "label": "Anti-Miskonsepsi", "ringkasan": "Bedakan tegas hujan asam, efek rumah kaca, dan lubang ozon.", "targetStepIndex": 4 }
+      {
+        "id": "pl-udara",
+        "label": "Polusi Udara",
+        "ringkasan": "CO (toksik darah), SOₓ/NOₓ (hujan asam), CO₂/CH₄ (pemanasan global), CFC (ozon).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "pl-indikator",
+        "label": "Indikator Mutu Air",
+        "ringkasan": "DO tinggi = air sehat; BOD dan COD tinggi = limbah organik tinggi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "pl-eutro",
+        "label": "Eutrofikasi",
+        "ringkasan": "Kelebihan fosfat/nitrat memicu ledakan alga sehingga DO anjlok.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "pl-ipal",
+        "label": "Tahapan IPAL",
+        "ringkasan": "Penyaringan → Koagulasi (tawas) → Filtrasi pasir → Adsorpsi karbon → Desinfeksi.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "pl-qc",
+        "label": "Anti-Miskonsepsi",
+        "ringkasan": "Bedakan tegas hujan asam, efek rumah kaca, dan lubang ozon.",
+        "targetStepIndex": 4
+      }
     ]
   },
   "ringkasanRumus": [
-    { "label": "Pembentukan Hujan Asam (SO₂)", "rumus": "2 SO₂ + O₂ → 2 SO₃ || SO₃ + H₂O → H₂SO₄(aq)", "keterangan": "Hujan asam memiliki pH < 5,6 (hujan alami sedikit asam karena CO₂)." },
-    { "label": "Indikator Pencemaran Organik", "rumus": "Limbah naik → BOD & COD naik → DO turun", "keterangan": "Batas normal DO untuk ikan air tawar sehat umumnya ≥ 5 mg/L." },
-    { "label": "Reaksi Koagulasi & Penetralan", "rumus": "Al³⁺ + 3 H₂O → Al(OH)₃(s)↓ + 3 H⁺", "keterangan": "Endapan agar-agar Al(OH)₃ mengikat partikel lumpur halus (flokulasi)." }
+    {
+      "label": "Pembentukan Hujan Asam (SO₂)",
+      "rumus": "2 SO₂ + O₂ → 2 SO₃ || SO₃ + H₂O → H₂SO₄(aq)",
+      "keterangan": "Hujan asam memiliki pH < 5,6 (hujan alami sedikit asam karena CO₂)."
+    },
+    {
+      "label": "Indikator Pencemaran Organik",
+      "rumus": "Limbah naik → BOD & COD naik → DO turun",
+      "keterangan": "Batas normal DO untuk ikan air tawar sehat umumnya ≥ 5 mg/L."
+    },
+    {
+      "label": "Reaksi Koagulasi & Penetralan",
+      "rumus": "Al³⁺ + 3 H₂O → Al(OH)₃(s)↓ + 3 H⁺",
+      "keterangan": "Endapan agar-agar Al(OH)₃ mengikat partikel lumpur halus (flokulasi)."
+    }
   ],
   "konstanta": [
-    { "simbol": "pH Hujan Alami", "nilai": "~5,6", "catatan": "Sedikit asam akibat H₂CO₃ dari CO₂ atmosfer" },
-    { "simbol": "pH Hujan Asam", "nilai": "< 5,6", "catatan": "Dipicu H₂SO₄ dan HNO₃ dari gas SOₓ dan NOₓ" },
-    { "simbol": "DO Ideal", "nilai": "≥ 5 mg/L (ppm)", "catatan": "Oksigen terlarut minimal untuk biota air" }
+    {
+      "simbol": "pH Hujan Alami",
+      "nilai": "~5,6",
+      "catatan": "Sedikit asam akibat H₂CO₃ dari CO₂ atmosfer"
+    },
+    {
+      "simbol": "pH Hujan Asam",
+      "nilai": "< 5,6",
+      "catatan": "Dipicu H₂SO₄ dan HNO₃ dari gas SOₓ dan NOₓ"
+    },
+    {
+      "simbol": "DO Ideal",
+      "nilai": "≥ 5 mg/L (ppm)",
+      "catatan": "Oksigen terlarut minimal untuk biota air"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Bagaimana air sungai yang keruh kecokelatan dan berbau dapat dijernihkan kembali hingga tampak bening melalui lapisan sederhana pasir, kerikil, dan arang aktif?",
@@ -69,10 +118,34 @@
       "caption": "Tahapan pemurnian fisik–kimia air limbah: pemisahan padatan, adsorpsi kontaminan, hingga menghasilkan air jernih.",
       "credit": "Ilustrasi editorial PortalKimia",
       "hotspots": [
-        { "id": "pl-hs-raw", "x": 16, "y": 26, "label": "Air Baku Keruh", "penjelasan": "Mengandung partikel tersuspensi (lumpur), warna, bau, dan limbah organik dengan nilai BOD tinggi." },
-        { "id": "pl-hs-sand", "x": 42, "y": 26, "label": "Lapisan Pasir Kuarsa", "penjelasan": "Menyaring secara mekanis kotoran dan flok berukuran kecil." },
-        { "id": "pl-hs-carbon", "x": 64, "y": 52, "label": "Kerikil & Karbon Aktif", "penjelasan": "Karbon aktif mengadsorpsi molekul bau, pewarna organik, dan sisa klorin." },
-        { "id": "pl-hs-clean", "x": 87, "y": 46, "label": "Air Hasil Olahan Jernih", "penjelasan": "Sebelum diminum, air jernih masih memerlukan desinfeksi (klorinasi/UV/ozon) untuk mematikan kuman." }
+        {
+          "id": "pl-hs-raw",
+          "x": 16,
+          "y": 26,
+          "label": "Air Baku Keruh",
+          "penjelasan": "Mengandung partikel tersuspensi (lumpur), warna, bau, dan limbah organik dengan nilai BOD tinggi."
+        },
+        {
+          "id": "pl-hs-sand",
+          "x": 42,
+          "y": 26,
+          "label": "Lapisan Pasir Kuarsa",
+          "penjelasan": "Menyaring secara mekanis kotoran dan flok berukuran kecil."
+        },
+        {
+          "id": "pl-hs-carbon",
+          "x": 64,
+          "y": 52,
+          "label": "Kerikil & Karbon Aktif",
+          "penjelasan": "Karbon aktif mengadsorpsi molekul bau, pewarna organik, dan sisa klorin."
+        },
+        {
+          "id": "pl-hs-clean",
+          "x": 87,
+          "y": 46,
+          "label": "Air Hasil Olahan Jernih",
+          "penjelasan": "Sebelum diminum, air jernih masih memerlukan desinfeksi (klorinasi/UV/ozon) untuk mematikan kuman."
+        }
       ]
     }
   },
@@ -88,12 +161,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Pembeda Tegas Polutan Udara & Dampaknya",
-          "kolom": ["Fenomena", "Polutan Utama", "Mekanisme Singkat", "Dampak Utama"],
+          "kolom": [
+            "Fenomena",
+            "Polutan Utama",
+            "Mekanisme Singkat",
+            "Dampak Utama"
+          ],
           "baris": [
-            ["Hujan Asam", "SO₂, SO₃, NO, NO₂", "Bereaksi dengan air hujan → H₂SO₄ & HNO₃ (pH < 5,6)", "Korosi logam/candi, matinya ikan & hutan"],
-            ["Efek Rumah Kaca Berlebih", "CO₂, CH₄, N₂O", "Menyerap & memantulkan radiasi inframerah ke bumi", "Pemanasan global & perubahan iklim"],
-            ["Penipisan Lapisan Ozon", "CFC (freon lama), halon", "Radikal Cl• mengurai O₃ stratosfer menjadi O₂", "Radiasi UV-B meningkat (kanker kulit)"],
-            ["Keracunan Darah", "CO (pembakaran tak sempurna)", "Afinitas CO ke hemoglobin ~200–250× lebih kuat dari O₂", "Pusing, hipoksia, hingga kematian"]
+            [
+              "Hujan Asam",
+              "SO₂, SO₃, NO, NO₂",
+              "Bereaksi dengan air hujan → H₂SO₄ & HNO₃ (pH < 5,6)",
+              "Korosi logam/candi, matinya ikan & hutan"
+            ],
+            [
+              "Efek Rumah Kaca Berlebih",
+              "CO₂, CH₄, N₂O",
+              "Menyerap & memantulkan radiasi inframerah ke bumi",
+              "Pemanasan global & perubahan iklim"
+            ],
+            [
+              "Penipisan Lapisan Ozon",
+              "CFC (freon lama), halon",
+              "Radikal Cl• mengurai O₃ stratosfer menjadi O₂",
+              "Radiasi UV-B meningkat (kanker kulit)"
+            ],
+            [
+              "Keracunan Darah",
+              "CO (pembakaran tak sempurna)",
+              "Afinitas CO ke hemoglobin ~200–250× lebih kuat dari O₂",
+              "Pusing, hipoksia, hingga kematian"
+            ]
           ]
         }
       ]
@@ -113,9 +211,21 @@
           "rumus": "Limbah Organik ↑  →  BOD ↑  dan  COD ↑  →  DO ↓",
           "kapanDipakai": "Menilai data tabel uji sampel air sungai di soal maupun praktikum",
           "keterangan": [
-            { "simbol": "DO", "arti": "oksigen terlarut dalam air (semakin tinggi semakin baik)", "satuan": "mg/L" },
-            { "simbol": "BOD", "arti": "oksigen dipakai mikroba selama 5 hari (20 °C)", "satuan": "mg/L" },
-            { "simbol": "COD", "arti": "oksigen dipakai pengoksidasi kuat (selalu ≥ BOD)", "satuan": "mg/L" }
+            {
+              "simbol": "DO",
+              "arti": "oksigen terlarut dalam air (semakin tinggi semakin baik)",
+              "satuan": "mg/L"
+            },
+            {
+              "simbol": "BOD",
+              "arti": "oksigen dipakai mikroba selama 5 hari (20 °C)",
+              "satuan": "mg/L"
+            },
+            {
+              "simbol": "COD",
+              "arti": "oksigen dipakai pengoksidasi kuat (selalu ≥ BOD)",
+              "satuan": "mg/L"
+            }
           ]
         }
       ]
@@ -159,7 +269,9 @@
       ],
       "visual": {
         "tipe": "labSafetyAndMatterSim",
-        "config": { "mode": "water-treatment" },
+        "config": {
+          "mode": "water-treatment"
+        },
         "caption": "Klik keempat tahap pengolahan air (Koagulasi → Sedimentasi → Filtrasi & Karbon Aktif → Disinfeksi) untuk melihat perubahan kejernihan dan mekanismenya."
       }
     },
@@ -175,18 +287,42 @@
           "tipe": "misconceptionCards",
           "judul": "Miskonsepsi Umum Kimia Lingkungan",
           "item": [
-            { "salah": "Efek rumah kaca seluruhnya buruk dan disebabkan oleh gas CFC.", "benar": "Efek rumah kaca alami penting menghangatkan bumi; CFC merusak ozon, bukan pemicu utama hujan asam.", "alasan": "Gas rumah kaca utama adalah CO₂, CH₄, dan uap air. Yang merusak ozon stratosfer adalah radikal klorin dari CFC." },
-            { "salah": "Air hujan alami memiliki pH tepat 7,0 (netral).", "benar": "pH ≈ 5,6 (sedikit asam alami).", "alasan": "CO₂ atmosfer larut membentuk asam karbonat lemah (H₂CO₃). Hujan asam terjadi bila pH < 5,6." },
-            { "salah": "Nilai BOD yang tinggi menunjukkan air sangat kaya oksigen.", "benar": "Justru menandakan limbah organik tinggi dan oksigen terlarut (DO) terancam habis.", "alasan": "BOD adalah oksigen yang DIBUTUHKAN bakteri untuk mengurai kotoran, bukan oksigen tersedia." }
+            {
+              "salah": "Efek rumah kaca seluruhnya buruk dan disebabkan oleh gas CFC.",
+              "benar": "Efek rumah kaca alami penting menghangatkan bumi; CFC merusak ozon, bukan pemicu utama hujan asam.",
+              "alasan": "Gas rumah kaca utama adalah CO₂, CH₄, dan uap air. Yang merusak ozon stratosfer adalah radikal klorin dari CFC."
+            },
+            {
+              "salah": "Air hujan alami memiliki pH tepat 7,0 (netral).",
+              "benar": "pH ≈ 5,6 (sedikit asam alami).",
+              "alasan": "CO₂ atmosfer larut membentuk asam karbonat lemah (H₂CO₃). Hujan asam terjadi bila pH < 5,6."
+            },
+            {
+              "salah": "Nilai BOD yang tinggi menunjukkan air sangat kaya oksigen.",
+              "benar": "Justru menandakan limbah organik tinggi dan oksigen terlarut (DO) terancam habis.",
+              "alasan": "BOD adalah oksigen yang DIBUTUHKAN bakteri untuk mengurai kotoran, bukan oksigen tersedia."
+            }
           ]
         },
         {
           "tipe": "applicationCards",
           "judul": "Penerapan Nyata di Indonesia",
           "item": [
-            { "tag": "PDAM", "konteks": "Penggunaan Tawas & Kaporit", "penjelasan": "Tawas menjernihkan kekeruhan air sungai dan kaporit Ca(ClO)₂ mendesinfeksi kuman sebelum air dialirkan ke rumah." },
-            { "tag": "Otomotif", "konteks": "Catalytic Converter Kendaraan", "penjelasan": "Mengubah gas beracun CO dan NOₓ pada knalpot menjadi gas yang lebih aman (CO₂ dan N₂)." },
-            { "tag": "Lingkungan", "konteks": "Pengolahan Limbah Cair Tahu", "penjelasan": "Menggunakan digester anaerob untuk menurunkan BOD tinggi sekaligus menghasilkan biogas (CH₄)." }
+            {
+              "tag": "PDAM",
+              "konteks": "Penggunaan Tawas & Kaporit",
+              "penjelasan": "Tawas menjernihkan kekeruhan air sungai dan kaporit Ca(ClO)₂ mendesinfeksi kuman sebelum air dialirkan ke rumah."
+            },
+            {
+              "tag": "Otomotif",
+              "konteks": "Catalytic Converter Kendaraan",
+              "penjelasan": "Mengubah gas beracun CO dan NOₓ pada knalpot menjadi gas yang lebih aman (CO₂ dan N₂)."
+            },
+            {
+              "tag": "Lingkungan",
+              "konteks": "Pengolahan Limbah Cair Tahu",
+              "penjelasan": "Menggunakan digester anaerob untuk menurunkan BOD tinggi sekaligus menghasilkan biogas (CH₄)."
+            }
           ]
         }
       ]
@@ -198,9 +334,14 @@
       "kategori": "teori",
       "judul": "Menganalisis Tabel Kualitas Air Sungai",
       "soal": "Sampel A memiliki DO = 7,2 mg/L & BOD = 1,8 mg/L; Sampel B memiliki DO = 2,0 mg/L & BOD = 18 mg/L. Manakah air yang lebih tercemar limbah organik?",
-      "diketahui": ["Sampel A: DO tinggi, BOD rendah", "Sampel B: DO rendah, BOD tinggi"],
+      "diketahui": [
+        "Sampel A: DO tinggi, BOD rendah",
+        "Sampel B: DO rendah, BOD tinggi"
+      ],
       "strategi": "Air tercemar organik dicirikan BOD tinggi dan DO rendah.",
-      "langkahPenyelesaian": ["Sampel B memiliki BOD 10× lebih tinggi dan DO jauh di bawah batas 5 mg/L."],
+      "langkahPenyelesaian": [
+        "Sampel B memiliki BOD 10× lebih tinggi dan DO jauh di bawah batas 5 mg/L."
+      ],
       "jawabanAkhir": "Sampel B jauh lebih tercemar limbah organik."
     },
     {
@@ -208,9 +349,13 @@
       "kategori": "teori",
       "judul": "Membedakan Gas Penyebab Hujan Asam vs Lubang Ozon",
       "soal": "Pasangkan gas SO₂, CO₂, dan CFC dengan fenomena lingkungan yang tepat.",
-      "diketahui": ["Gas: SO₂, CO₂, CFC"],
+      "diketahui": [
+        "Gas: SO₂, CO₂, CFC"
+      ],
       "strategi": "Ingat reaksi SO₂ dengan air, serapan inframerah oleh CO₂, dan pelepasan radikal Cl dari CFC.",
-      "langkahPenyelesaian": ["SO₂ → H₂SO₄ (hujan asam); CO₂ → pemanasan global; CFC → penipisan lapisan ozon."],
+      "langkahPenyelesaian": [
+        "SO₂ → H₂SO₄ (hujan asam); CO₂ → pemanasan global; CFC → penipisan lapisan ozon."
+      ],
       "jawabanAkhir": "SO₂ = hujan asam; CO₂ = efek rumah kaca; CFC = penipisan ozon."
     },
     {
@@ -218,9 +363,14 @@
       "kategori": "penerapan",
       "judul": "Fungsi Tawas dan Karbon Aktif pada Penjernihan Air",
       "soal": "Mengapa arang aktif tetap diperlukan meski air sudah dijernihkan dengan tawas?",
-      "diketahui": ["Tawas = koagulan lumpur", "Karbon aktif = adsorben"],
+      "diketahui": [
+        "Tawas = koagulan lumpur",
+        "Karbon aktif = adsorben"
+      ],
       "strategi": "Bedakan kotoran tersuspensi (lumpur) dari kontaminan terlarut (bau & warna).",
-      "langkahPenyelesaian": ["Tawas mengendapkan lumpur tersuspensi, tetapi molekul bau dan pewarna organik terlarut hanya dapat dijerat permukaan pori karbon aktif."],
+      "langkahPenyelesaian": [
+        "Tawas mengendapkan lumpur tersuspensi, tetapi molekul bau dan pewarna organik terlarut hanya dapat dijerat permukaan pori karbon aktif."
+      ],
       "jawabanAkhir": "Karbon aktif mengadsorpsi bau, rasa, dan warna organik yang lolos dari tawas."
     },
     {
@@ -228,33 +378,169 @@
       "kategori": "perhitungan",
       "judul": "Membandingkan Nilai COD dan BOD",
       "soal": "Suatu limbah menunjukkan BOD = 40 mg/L dan COD = 95 mg/L. Apa arti selisih 55 mg/L tersebut?",
-      "diketahui": ["COD = 95 mg/L", "BOD = 40 mg/L"],
+      "diketahui": [
+        "COD = 95 mg/L",
+        "BOD = 40 mg/L"
+      ],
       "strategi": "COD mencakup seluruh zat dapat teroksidasi (biodegradable + non-biodegradable).",
-      "langkahPenyelesaian": ["Selisih = 95 − 40 = 55 mg/L menunjukkan kebutuhan oksigen oleh zat organik yang sulit diurai bakteri (harus diolah secara kimia/fisika)."],
+      "langkahPenyelesaian": [
+        "Selisih = 95 − 40 = 55 mg/L menunjukkan kebutuhan oksigen oleh zat organik yang sulit diurai bakteri (harus diolah secara kimia/fisika)."
+      ],
       "jawabanAkhir": "55 mg/L berasal dari zat pencemar non-biodegradable."
     }
   ],
   "latihanMandiri": [
-    { "id": "latihan-mandiri-1", "kategori": "Analisis Data DO/BOD", "tipe": "hitungan", "soal": "Tiga sampel air tercatat: P (DO 6,8; BOD 2,1; COD 5,0), Q (DO 1,5; BOD 28; COD 65), R (DO 4,9; BOD 7,5; COD 19) dalam mg/L. Urutkan dari air paling bersih ke paling tercemar dan hitung selisih (COD − BOD) sampel Q." },
-    { "id": "latihan-mandiri-2", "kategori": "Konsentrasi & Pengenceran Limbah", "tipe": "hitungan", "soal": "Sebanyak 100 L limbah cair dengan kadar polutan 200 mg/L diencerkan menjadi 400 L. Berapa konsentrasi polutan akhirnya dalam mg/L?" },
-    { "id": "latihan-mandiri-3", "kategori": "Dampak & Mitigasi Hujan Asam", "tipe": "konsep", "soal": "Sampel air hujan di daerah industri tercatat memiliki pH 4,0, sedangkan air hujan alami memiliki pH sekitar 5,6. Tentukan apakah sampel tersebut tergolong hujan asam, sebutkan gas polutan pemicunya, dan jelaskan satu upaya nyata untuk mencegahnya." },
-    { "id": "latihan-mandiri-4", "kategori": "Hujan Asam vs Ozon", "tipe": "konsep", "soal": "Jelaskan secara singkat mengapa gas CO₂ tidak dianggap sebagai penyebab utama penipisan lapisan ozon maupun hujan asam ekstrem." },
-    { "id": "latihan-mandiri-5", "kategori": "Mekanisme IPAL", "tipe": "konsep", "soal": "Jelaskan perbedaan peran koagulasi (tawas), adsorpsi (karbon aktif), dan desinfeksi (kaporit/UV) pada pengolahan air bersih." }
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Analisis Data DO/BOD",
+      "tipe": "konsep",
+      "soal": "Tiga sampel air tercatat: P (DO 6,8; BOD 2,1; COD 5,0), Q (DO 1,5; BOD 28; COD 65), R (DO 4,9; BOD 7,5; COD 19) dalam mg/L. Urutkan dari air paling bersih ke paling tercemar dan hitung selisih (COD − BOD) sampel Q."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Konsentrasi & Pengenceran Limbah",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 100 L limbah cair dengan kadar polutan 200 mg/L diencerkan menjadi 400 L. Berapa konsentrasi polutan akhirnya dalam mg/L?"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Dampak & Mitigasi Hujan Asam",
+      "tipe": "konsep",
+      "soal": "Sampel air hujan di daerah industri tercatat memiliki pH 4,0, sedangkan air hujan alami memiliki pH sekitar 5,6. Tentukan apakah sampel tersebut tergolong hujan asam, sebutkan gas polutan pemicunya, dan jelaskan satu upaya nyata untuk mencegahnya."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Hujan Asam vs Ozon",
+      "tipe": "konsep",
+      "soal": "Jelaskan secara singkat mengapa gas CO₂ tidak dianggap sebagai penyebab utama penipisan lapisan ozon maupun hujan asam ekstrem."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Mekanisme IPAL",
+      "tipe": "konsep",
+      "soal": "Jelaskan perbedaan peran koagulasi (tawas), adsorpsi (karbon aktif), dan desinfeksi (kaporit/UV) pada pengolahan air bersih."
+    }
   ],
   "evaluasi": [
-    { "q": "Air hujan digolongkan sebagai hujan asam apabila memiliki pH di bawah ....", "options": ["7,0", "6,5", "5,6", "4,0", "3,0"], "answer": 2 },
-    { "q": "Gas polutan utama penyebab terjadinya hujan asam adalah ....", "options": ["CO dan CO₂", "SOₓ dan NOₓ", "CFC dan halon", "CH₄ dan uap air", "O₂ dan N₂"], "answer": 1 },
-    { "q": "Jika suatu sungai tercemar berat oleh limbah organik rumah tangga, maka ....", "options": ["DO naik dan BOD turun", "DO turun dan BOD naik", "DO dan BOD sama-sama nol", "pH selalu di atas 12", "COD selalu lebih kecil dari BOD"], "answer": 1 },
-    { "q": "Gas beracun hasil pembakaran tak sempurna yang mengikat hemoglobin darah jauh lebih kuat dari oksigen adalah ....", "options": ["CO₂", "SO₂", "CO", "N₂O", "CH₄"], "answer": 2 },
-    { "q": "Penipisan lapisan ozon di stratosfer terutama dipicu oleh senyawa ....", "options": ["Karbon monoksida", "Klorofluorokarbon (CFC)", "Asam sulfat", "Amonia", "Kalsium karbonat"], "answer": 1 },
-    { "q": "Fungsi utama karbon aktif dalam alat filtrasi air rumah tangga adalah ....", "options": ["Membunuh seluruh virus", "Mengadsorpsi bau, warna, dan senyawa organik terlarut", "Meningkatkan kesadahan air", "Menambahkan oksigen terlarut secara langsung", "Menghasilkan endapan tawas"], "answer": 1 },
-    { "q": "Peristiwa ledakan pertumbuhan alga akibat limpasan pupuk fosfat dan nitrat disebut ....", "options": ["Koagulasi", "Adsorpsi", "Eutrofikasi", "Sublimasi", "Kalsinasi"], "answer": 2 },
-    { "q": "Manakah hubungan yang selalu benar antara nilai COD dan BOD untuk sampel air yang sama?", "options": ["COD < BOD", "COD ≥ BOD", "COD selalu 0", "BOD selalu 10× COD", "Tidak dapat dibandingkan"], "answer": 1 },
-    { "q": "Tahap akhir pengolahan air minum untuk membasmi bakteri patogen seperti E. coli adalah ....", "options": ["Sedimentasi", "Screening", "Desinfeksi (klorinasi/UV/ozon)", "Koagulasi", "Pengadukan cepat"], "answer": 2 },
-    { "q": "Gas utama yang dilepaskan dari pengolahan limbah cair tahu secara anaerob yang dapat dimanfaatkan sebagai bahan bakar adalah ....", "options": ["Ozon (O₃)", "Metana / Biogas (CH₄)", "Klorin (Cl₂)", "Sulfur dioksida (SO₂)", "Nitrogen dioksida (NO₂)"], "answer": 1 }
+    {
+      "q": "Air hujan digolongkan sebagai hujan asam apabila memiliki pH di bawah ....",
+      "options": [
+        "7,0",
+        "6,5",
+        "5,6",
+        "4,0",
+        "3,0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Gas polutan utama penyebab terjadinya hujan asam adalah ....",
+      "options": [
+        "CO dan CO₂",
+        "SOₓ dan NOₓ",
+        "CFC dan halon",
+        "CH₄ dan uap air",
+        "O₂ dan N₂"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika suatu sungai tercemar berat oleh limbah organik rumah tangga, maka ....",
+      "options": [
+        "DO naik dan BOD turun",
+        "DO turun dan BOD naik",
+        "DO dan BOD sama-sama nol",
+        "pH selalu di atas 12",
+        "COD selalu lebih kecil dari BOD"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Gas beracun hasil pembakaran tak sempurna yang mengikat hemoglobin darah jauh lebih kuat dari oksigen adalah ....",
+      "options": [
+        "CO₂",
+        "SO₂",
+        "CO",
+        "N₂O",
+        "CH₄"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Penipisan lapisan ozon di stratosfer terutama dipicu oleh senyawa ....",
+      "options": [
+        "Karbon monoksida",
+        "Klorofluorokarbon (CFC)",
+        "Asam sulfat",
+        "Amonia",
+        "Kalsium karbonat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Fungsi utama karbon aktif dalam alat filtrasi air rumah tangga adalah ....",
+      "options": [
+        "Membunuh seluruh virus",
+        "Mengadsorpsi bau, warna, dan senyawa organik terlarut",
+        "Meningkatkan kesadahan air",
+        "Menambahkan oksigen terlarut secara langsung",
+        "Menghasilkan endapan tawas"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Peristiwa ledakan pertumbuhan alga akibat limpasan pupuk fosfat dan nitrat disebut ....",
+      "options": [
+        "Koagulasi",
+        "Adsorpsi",
+        "Eutrofikasi",
+        "Sublimasi",
+        "Kalsinasi"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Manakah hubungan yang selalu benar antara nilai COD dan BOD untuk sampel air yang sama?",
+      "options": [
+        "COD < BOD",
+        "COD ≥ BOD",
+        "COD selalu 0",
+        "BOD selalu 10× COD",
+        "Tidak dapat dibandingkan"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Tahap akhir pengolahan air minum untuk membasmi bakteri patogen seperti E. coli adalah ....",
+      "options": [
+        "Sedimentasi",
+        "Screening",
+        "Desinfeksi (klorinasi/UV/ozon)",
+        "Koagulasi",
+        "Pengadukan cepat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Gas utama yang dilepaskan dari pengolahan limbah cair tahu secara anaerob yang dapat dimanfaatkan sebagai bahan bakar adalah ....",
+      "options": [
+        "Ozon (O₃)",
+        "Metana / Biogas (CH₄)",
+        "Klorin (Cl₂)",
+        "Sulfur dioksida (SO₂)",
+        "Nitrogen dioksida (NO₂)"
+      ],
+      "answer": 1
+    }
   ],
   "refleksi": [
-    { "id": "refleksi-1", "pertanyaan": "Mengapa perbedaan antara hujan asam, pemanasan global, dan penipisan ozon penting untuk dipahami masyarakat?" },
-    { "id": "refleksi-2", "pertanyaan": "Langkah konkret apa yang bisa kamu lakukan untuk menurunkan beban BOD limbah dari rumah tangga?" }
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa perbedaan antara hujan asam, pemanasan global, dan penipisan ozon penting untuk dipahami masyarakat?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Langkah konkret apa yang bisa kamu lakukan untuk menurunkan beban BOD limbah dari rumah tangga?"
+    }
   ]
 }

@@ -67,7 +67,7 @@
       {
         "id": "pol-mis",
         "label": "Pelurusan Miskonsepsi Kepolaran",
-        "ringkasan": "Membedakan molekul ber-PEB simetris (XeF₂, XeF₄ nonpolar) dari molekul polar sejati.",
+        "ringkasan": "Membedakan kepolaran ikatan (ΔEN) dari kepolaran molekul serta kasus molekul simetris (CO₂, CCl₄, BF₃, SF₆).",
         "targetStepIndex": 4
       }
     ]
@@ -79,14 +79,9 @@
       "keterangan": "Semakin besar ΔEN, semakin besar kepolaran ikatan (kutub δ+ pada atom EN kecil, δ− pada atom EN besar)."
     },
     {
-      "label": "Momen Dipol Listrik Dwikutub",
-      "rumus": "μ = q · r",
-      "keterangan": "μ dalam satuan Debye (1 D = 3,336 × 10⁻³⁰ C·m); q = muatan parsial (C); r = jarak antarinti (m)."
-    },
-    {
       "label": "Resultan Vektor Momen Dipol Molekul",
       "rumus": "μ(total) = Σ μᵢ",
-      "keterangan": "Penjumlahan vektor seluruh dipol ikatan dan kontribusi PEB dalam ruang tiga dimensi."
+      "keterangan": "Penjumlahan vektor seluruh dipol ikatan dalam ruang 3D (dinyatakan secara relatif dalam satuan Debye, D)."
     },
     {
       "label": "Kriteria Kepolaran Molekul",
@@ -96,9 +91,9 @@
   ],
   "konstanta": [
     {
-      "simbol": "1 Debye (D)",
-      "nilai": "3,336 × 10⁻³⁰ C·m",
-      "catatan": "Satuan baku momen dipol molekul"
+      "simbol": "ΔEN = 0,4",
+      "nilai": "Batas praktis",
+      "catatan": "Di bawah 0,4 dianggap kovalen nonpolar (contoh C–H = 0,35)"
     },
     {
       "simbol": "μ(H₂O)",
@@ -176,38 +171,33 @@
       "layout": "split",
       "paragraf": [
         "==Polaritas ikatan== merupakan sifat lokal antara dua atom yang berikatan kovalen. Apabila kedua atom identik (seperti H₂, Cl₂, N₂) atau memiliki selisih keelektronegatifan sangat kecil (seperti C–H dengan ΔEN = 0,35), pasangan elektron tersebar hampir merata dan disebut ==ikatan kovalen nonpolar==.",
-        "Sebaliknya, bila dua atom memiliki perbedaan keelektronegatifan cukup besar (0,4 ≤ ΔEN ≤ 1,7, misalnya H–Cl, O–H, C=O, C–Cl), awan elektron tertarik lebih dekat ke atom berelektronegatifan tinggi. Akibatnya timbul dwikutub listrik parsial (δ+ dan δ−) yang dinyatakan dengan ==momen dipol ikatan (μ)==."
+        "Sebaliknya, bila dua atom nonlogam memiliki perbedaan keelektronegatifan cukup besar (ΔEN ≥ 0,4, misalnya H–Cl, O–H, C=O, C–Cl, hingga H–F), awan elektron tertarik lebih dekat ke atom berelektronegatifan tinggi. Akibatnya timbul dwikutub listrik parsial (δ+ dan δ−) yang dinyatakan dengan ==momen dipol ikatan (μ)==. (Catatan: batas ΔEN ≈ 1,7 hanya pedoman umum untuk membedakan logam–nonlogam, bukan batas kaku bagi ikatan antar-nonlogam seperti H–F dan B–F)."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 1 · Selisih Keelektronegatifan & Momen Dipol Dwikutub",
-          "syarat": "Berlaku untuk ikatan antar-dua atom kovalen dengan muatan parsial ±q terpisah sejauh panjang ikatan r",
-          "rumus": "ΔEN = |EN(A) − EN(B)|  ||  μ = q · r",
+          "judul": "Rumus 1 · Selisih Keelektronegatifan Ikatan",
+          "syarat": "Berlaku untuk ikatan kovalen antar-dua atom berdasarkan skala keelektronegatifan",
+          "rumus": "ΔEN = |EN(A) − EN(B)|",
           "kapanDipakai": "Membandingkan besar kepolaran antar-ikatan kovalen",
           "keterangan": [
             {
               "simbol": "ΔEN",
-              "arti": "selisih keelektronegatifan Pauling kedua atom",
+              "arti": "selisih keelektronegatifan kedua atom yang berikatan",
               "satuan": "tanpa satuan"
             },
             {
+              "simbol": "δ+ / δ−",
+              "arti": "kutub parsial positif (EN lebih kecil) dan negatif (EN lebih besar)",
+              "satuan": "muatan parsial"
+            },
+            {
               "simbol": "μ",
-              "arti": "momen dipol listrik ikatan",
-              "satuan": "Debye (D) atau C·m"
-            },
-            {
-              "simbol": "q",
-              "arti": "besar muatan parsial pada ujung kutub",
-              "satuan": "coulomb (C)"
-            },
-            {
-              "simbol": "r",
-              "arti": "jarak pemisahan antara kedua muatan (panjang ikatan)",
-              "satuan": "meter (m)"
+              "arti": "momen dipol ikatan sebagai ukuran relatif kepolaran (makin besar ΔEN, makin polar)",
+              "satuan": "Debye (D)"
             }
           ],
-          "catatan": "Pada molekul diatomik (hanya 1 ikatan), kepolaran molekul sama persis dengan kepolaran ikatannya: HCl dan CO adalah polar, sedangkan Cl₂ dan O₂ adalah nonpolar."
+          "catatan": "Pada molekul diatomik (hanya 1 ikatan), kepolaran molekul sama persis dengan kepolaran ikatannya: HCl dan HF adalah polar, sedangkan Cl₂ dan O₂ adalah nonpolar."
         }
       ],
       "visual": {
@@ -245,7 +235,7 @@
               "satuan": "Debye (D)"
             }
           ],
-          "catatan": "Dua syarat agar molekul poliatomik berikatan polar menjadi NONPOLAR: (1) Geometri simetris sempurna (linear AX₂, trigonal planar AX₃, tetrahedral AX₄, trigonal bipiramida AX₅, oktahedral AX₆, atau ber-PEB simetris AX₂E₃/AX₄E₂), DAN (2) seluruh atom terminalnya identik."
+          "catatan": "Dua syarat agar molekul poliatomik berikatan polar menjadi NONPOLAR: (1) Geometri simetris sempurna (linear AX₂, trigonal planar AX₃, tetrahedral AX₄, trigonal bipiramida AX₅, atau oktahedral AX₆), DAN (2) seluruh atom terminal yang terikat pada atom pusat identik."
         }
       ],
       "visual": {
@@ -363,11 +353,11 @@
     },
     {
       "id": "k5",
-      "judul": "Miskonsepsi Kepolaran Molekul (Kasus PEB Simetris & Isomer)",
+      "judul": "Miskonsepsi Kepolaran Molekul (Ikatan Polar vs Molekul Polar)",
       "layout": "wide",
       "paragraf": [
-        "Aturan praktis yang sering disalahartikan siswa adalah anggapan bahwa 'setiap molekul yang memiliki pasangan elektron bebas (PEB) pada atom pusat pasti bersifat polar'. Anggapan ini sering benar (seperti pada NH₃, H₂O, SO₂, PCl₃), ==tetapi TIDAK mutlak benar pada geometri domain 5 dan 6 yang simetris==.",
-        "Contohnya adalah ==XeF₂ (AX₂E₃, linear 180°)== dan ==XeF₄ (AX₄E₂, segiempat planar 90°)==: meski atom Xe memiliki PEB, baik posisi PEB maupun ikatan Xe–F tersusun berseberangan simetris sehingga resultan momen dipol totalnya tetap nol (==nonpolar==). Demikian pula pada isomer geometri alkena: ==cis-1,2-dikloroetena bersifat polar== sedangkan ==trans-1,2-dikloroetena bersifat nonpolar==."
+        "Kesalahan paling umum siswa adalah menganggap bahwa 'begitu suatu molekul memiliki ikatan polar, maka molekul itu pasti polar'. Padahal ==kepolaran ikatan (ΔEN) berbeda dengan kepolaran molekul (resultan vektor 3D)==. Molekul seperti CO₂, BF₃, CCl₄, PCl₅, dan SF₆ seluruhnya tersusun dari ikatan polar, tetapi ==bersifat nonpolar karena bentuk ruangnya simetris penuh==.",
+        "Sebaliknya, apabila kesimetrian terganggu oleh ==pasangan elektron bebas (PEB) yang tak seimbang== (seperti pada H₂O, NH₃, dan SO₂) atau oleh ==jenis atom luar yang berbeda== (seperti pada CHCl₃ dan CH₃Cl), vektor dipol tidak saling meniadakan sehingga molekul bersifat ==polar==."
       ],
       "blok": [
         {
@@ -380,9 +370,9 @@
               "alasan": "Geometri linear (180°) dan tetrahedral simetris (109,5°) menyebabkan seluruh vektor dipol ikatan saling meniadakan (μ total = 0)."
             },
             {
-              "salah": "Semua molekul yang atom pusatnya memiliki PEB pasti bersifat polar.",
-              "benar": "Molekul ber-PEB dengan susunan simetris penuh seperti XeF₂ (AX₂E₃) dan XeF₄ (AX₄E₂) bersifat NONPOLAR.",
-              "alasan": "Pada XeF₂ kedua F berhadapan 180° dan 3 PEB di segitiga ekuatorial 120° saling meniadakan; pada XeF₄ keempat F di bujur sangkar 90° dan 2 PEB di posisi aksial 180° juga saling meniadakan."
+              "salah": "Molekul SF₆ bersifat polar karena memiliki 6 ikatan S–F yang sangat polar.",
+              "benar": "Molekul SF₆ bersifat NONPOLAR karena berbentuk oktahedral simetris penuh tanpa PEB.",
+              "alasan": "Keenam vektor dipol S–F tersusun berhadapan sepasang-sepasang pada sudut 180° sehingga jumlah vektornya tepat nol."
             },
             {
               "salah": "Molekul air bersifat nonpolar karena atom H di kanan dan kiri atom O menarik elektron sama kuatnya.",
@@ -481,7 +471,7 @@
       "id": "latihan-mandiri-3",
       "kategori": "Geometri & Simetri Ligan",
       "tipe": "konsep",
-      "soal": "Bandingkan kepolaran pasangan molekul berikut dan jelaskan alasannya: (a) BF₃ dengan NF₃, serta (b) XeF₄ dengan SF₄!"
+      "soal": "Bandingkan kepolaran pasangan molekul berikut dan jelaskan alasannya: (a) BF₃ dengan NF₃, serta (b) SF₆ dengan SF₄!"
     },
     {
       "id": "latihan-mandiri-4",
@@ -491,9 +481,9 @@
     },
     {
       "id": "latihan-mandiri-5",
-      "kategori": "Perhitungan Momen Dipol",
-      "tipe": "hitungan",
-      "soal": "Sebuah molekul diatomik AB memiliki panjang ikatan r = 1,27 × 10⁻¹⁰ m dan momen dipol terukur μ = 1,08 D (1 D = 3,336 × 10⁻³⁰ C·m). Hitung besar muatan parsial q dalam coulomb (C) pada masing-masing ujung atomnya!"
+      "kategori": "Analisis Kelarutan & Polaritas",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa minyak goreng (nonpolar) tidak mau bercampur dengan air (polar), tetapi dapat dibersihkan menggunakan air sabun! Kaitkan penjelasanmu dengan sifat kepolaran dan prinsip like dissolves like."
     }
   ],
   "evaluasi": [
@@ -558,18 +548,18 @@
         "CH₄ dan CCl₄",
         "CO₂ dan CS₂",
         "BF₃ dan BCl₃",
-        "XeF₄ dan SF₆",
+        "PCl₅ dan SF₆",
         "NH₃ dan H₂O"
       ],
       "answer": 4
     },
     {
-      "q": "Pernyataan yang benar tentang kepolaran molekul xenon tetrafluorida (XeF₄, notasi AX₄E₂) adalah ....",
+      "q": "Pernyataan yang benar tentang kepolaran molekul belerang heksafluorida (SF₆, notasi AX₆) adalah ....",
       "options": [
-        "Polar karena atom pusat Xe memiliki 2 pasangan elektron bebas",
-        "Polar karena ikatan Xe–F memiliki selisih keelektronegatifan kecil",
-        "Nonpolar karena geometri segiempat planar dan posisi 2 PEB yang berlawanan 180° meniadakan seluruh vektor dipol",
-        "Nonpolar karena xenon dan fluorin memiliki keelektronegatifan identik",
+        "Polar karena atom belerang mengikat enam atom fluorin yang sangat elektronegatif",
+        "Polar karena ikatan S–F memiliki selisih keelektronegatifan kecil",
+        "Nonpolar karena geometri oktahedral simetris penuh tanpa PEB sehingga keenam vektor dipol saling meniadakan",
+        "Nonpolar karena belerang dan fluorin memiliki keelektronegatifan identik",
         "Polar hanya ketika dilarutkan dalam pelarut nonpolar"
       ],
       "answer": 2

@@ -174,7 +174,9 @@
       ],
       "visual": {
         "tipe": "organicMechanismSim",
-        "config": { "mode": "hydrocarbon-isomer" },
+        "config": {
+          "mode": "hydrocarbon-isomer"
+        },
         "caption": "Telusuri perubahan ukuran molekul hidrokarbon dari C₁ hingga C₈ sebagai gambaran fraksi gas hingga komponen bensin."
       }
     },
@@ -190,16 +192,61 @@
         {
           "tipe": "comparisonTable",
           "judul": "Tabel Master Fraksi Utama Distilasi Minyak Bumi",
-          "kolom": ["Fraksi", "Jumlah Atom C", "Kisaran Titik Didih", "Kegunaan Utama"],
+          "kolom": [
+            "Fraksi",
+            "Jumlah Atom C",
+            "Kisaran Titik Didih",
+            "Kegunaan Utama"
+          ],
           "baris": [
-            ["Gas (LPG / LNG)", "C₁ – C₄", "< 20 °C", "Bahan bakar gas rumah tangga (propana/butana), umpan petrokimia"],
-            ["Petroleum Eter", "C₅ – C₆", "30 – 70 °C", "Pelarut nonpolar laboratorium dan industri"],
-            ["Bensin (Gasoline)", "C₅ – C₁₀", "30 – 180 °C", "Bahan bakar kendaraan bermotor mesin bensin"],
-            ["Nafta", "C₆ – C₁₂", "70 – 200 °C", "Bahan baku utama industri petrokimia (plastik, serat, karet sintetis)"],
-            ["Kerosin & Avtur", "C₁₁ – C₁₆", "175 – 275 °C", "Bahan bakar pesawat jet (avtur) dan kompor minyak tanah"],
-            ["Solar / Diesel", "C₁₄ – C₁₈", "250 – 350 °C", "Bahan bakar mesin diesel (truk, kapal, pembangkit)"],
-            ["Pelumas & Lilin Parafin", "C₁₉ – C₃₅", "> 350 °C (vakum)", "Oli mesin, gemuk pelumas, vaselin, dan lilin"],
-            ["Residu (Aspal / Bitumen)", "> C₃₅", "> 500 °C", "Pengeras permukaan jalan raya dan pelapis atap antiair"]
+            [
+              "Gas (LPG / LNG)",
+              "C₁ – C₄",
+              "< 20 °C",
+              "Bahan bakar gas rumah tangga (propana/butana), umpan petrokimia"
+            ],
+            [
+              "Petroleum Eter",
+              "C₅ – C₆",
+              "30 – 70 °C",
+              "Pelarut nonpolar laboratorium dan industri"
+            ],
+            [
+              "Bensin (Gasoline)",
+              "C₅ – C₁₀",
+              "30 – 180 °C",
+              "Bahan bakar kendaraan bermotor mesin bensin"
+            ],
+            [
+              "Nafta",
+              "C₆ – C₁₂",
+              "70 – 200 °C",
+              "Bahan baku utama industri petrokimia (plastik, serat, karet sintetis)"
+            ],
+            [
+              "Kerosin & Avtur",
+              "C₁₁ – C₁₆",
+              "175 – 275 °C",
+              "Bahan bakar pesawat jet (avtur) dan kompor minyak tanah"
+            ],
+            [
+              "Solar / Diesel",
+              "C₁₄ – C₁₈",
+              "250 – 350 °C",
+              "Bahan bakar mesin diesel (truk, kapal, pembangkit)"
+            ],
+            [
+              "Pelumas & Lilin Parafin",
+              "C₁₉ – C₃₅",
+              "> 350 °C (vakum)",
+              "Oli mesin, gemuk pelumas, vaselin, dan lilin"
+            ],
+            [
+              "Residu (Aspal / Bitumen)",
+              "> C₃₅",
+              "> 500 °C",
+              "Pengeras permukaan jalan raya dan pelapis atap antiair"
+            ]
           ],
           "catatan": "Urutan fraksi dari puncak ke dasar menara: Gas → Bensin → Nafta → Kerosin → Solar → Pelumas → Residu. Semakin ke bawah, rantai C makin panjang, warna makin gelap, dan kekentalan (viskositas) makin tinggi."
         }
@@ -221,14 +268,24 @@
           "rumus": "Rendemen (%) = [[m(fraksi)|m(umpan minyak mentah)]] × 100% || Panjang Rantai C ↑  ⇒  Mr ↑, Gaya London ↑, Titik Didih ↑, Viskositas ↑, Volatilitas ↓",
           "kapanDipakai": "Menghitung perolehan hasil distilasi dan memprediksi urutan pengembunan fraksi",
           "keterangan": [
-            { "simbol": "m(fraksi)", "arti": "massa fraksi tertentu yang terkumpul", "satuan": "kg atau ton" },
-            { "simbol": "m(umpan)", "arti": "massa total minyak mentah yang masuk kolom", "satuan": "kg atau ton" }
+            {
+              "simbol": "m(fraksi)",
+              "arti": "massa fraksi tertentu yang terkumpul",
+              "satuan": "kg atau ton"
+            },
+            {
+              "simbol": "m(umpan)",
+              "arti": "massa total minyak mentah yang masuk kolom",
+              "satuan": "kg atau ton"
+            }
           ]
         }
       ],
       "visual": {
         "tipe": "bondingPolaritySim",
-        "config": { "mode": "imf-boiling" },
+        "config": {
+          "mode": "imf-boiling"
+        },
         "caption": "Bandingkan pengaruh kekuatan gaya antarmolekul terhadap titik didih: makin kuat interaksi antarmolekul, makin tinggi titik didih zat."
       }
     },
@@ -248,14 +305,24 @@
           "rumus": "Cracking: C₁₆H₃₄ → C₈H₁₈ (oktana) + C₈H₁₆ (oktena) || Reforming: n-C₆H₁₄ → C₆H₆ (benzena) + 4 H₂",
           "kapanDipakai": "Meningkatkan porsi bensin, memproduksi alkena petrokimia, dan menaikkan bilangan oktan",
           "keterangan": [
-            { "simbol": "Cracking", "arti": "perengkahan termal (suhu tinggi) atau katalitik (katalis zeolit/SiO₂–Al₂O₃)", "satuan": "reaksi kimia" },
-            { "simbol": "Reforming", "arti": "penataan ulang struktur lurus menjadi bercabang atau cincin aromatik", "satuan": "reaksi kimia" }
+            {
+              "simbol": "Cracking",
+              "arti": "perengkahan termal (suhu tinggi) atau katalitik (katalis zeolit/SiO₂–Al₂O₃)",
+              "satuan": "reaksi kimia"
+            },
+            {
+              "simbol": "Reforming",
+              "arti": "penataan ulang struktur lurus menjadi bercabang atau cincin aromatik",
+              "satuan": "reaksi kimia"
+            }
           ]
         }
       ],
       "visual": {
         "tipe": "organicMechanismSim",
-        "config": { "mode": "reactions" },
+        "config": {
+          "mode": "reactions"
+        },
         "caption": "Alkena hasil cracking menjadi bahan baku utama reaksi adisi, eliminasi, dan polimerisasi pada industri petrokimia."
       }
     },
@@ -387,7 +454,7 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Persamaan Cracking",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Suatu alkana rantai panjang C₁₈H₃₈ mengalami reaksi cracking menjadi 1 molekul dekana (C₁₀H₂₂), 2 molekul etena (C₂H₄), dan 1 molekul hidrokarbon Y. Tentukan rumus molekul senyawa Y dan tuliskan satu kemungkinan nama IUPAC-nya."
     },
     {

@@ -511,13 +511,13 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Penyusunan Struktur Lewis",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Hitung total elektron valensi, jumlah ikatan, dan jumlah PEB pada atom pusat untuk molekul/ion berikut: (a) CO₂, (b) SO₂, dan (c) NH₄⁺."
     },
     {
       "id": "latihan-mandiri-2",
       "kategori": "Perhitungan Muatan Formal",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Untuk molekul dinitrogen monoksida (N₂O) dengan kerangka N–N–O, bandingkan dua struktur kandidat: (A) N≡N–O (N kiri 1 PEB, O kanan 3 PEB) dan (B) N=N=O (N kiri 2 PEB, O kanan 2 PEB). Hitung muatan formal tiap atom dan tentukan struktur yang lebih dominan!"
     },
     {
@@ -535,7 +535,7 @@
     {
       "id": "latihan-mandiri-5",
       "kategori": "Resonansi & Orde Ikatan",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Ion nitrit (NO₂⁻) memiliki dua struktur resonansi ekivalen yang memenuhi oktet. Hitung total elektron valensi NO₂⁻, muatan formal rata-rata setiap atom O, serta orde ikatan rata-rata N–O!"
     }
   ],

@@ -80,9 +80,9 @@
       "keterangan": "Berlaku untuk hidrokarbon rantai terbuka dengan maksimal satu ikatan rangkap dua atau tiga."
     },
     {
-      "label": "Derajat Ketakjenuhan (IHD / DBE)",
-      "rumus": "IHD = [[2C + 2 − H|2]]",
-      "keterangan": "Untuk hidrokarbon CₓHᵧ: IHD = 0 (alkana asiklik), IHD = 1 (1 ikatan rangkap dua atau 1 cincin), IHD = 2 (1 ikatan rangkap tiga atau 2 ikatan rangkap dua)."
+      "label": "Pola Kejenuhan Hidrokarbon",
+      "rumus": "Selisih 2 atom H = 1 ikatan rangkap dua atau 1 cincin siklik",
+      "keterangan": "Alkana (CₙH₂ₙ₊₂) jenuh; alkena (CₙH₂ₙ) punya 1 ikatan C=C; alkuna (CₙH₂ₙ₋₂) punya 1 ikatan C≡C."
     },
     {
       "label": "Reaksi Pembakaran Sempurna Alkana",
@@ -194,13 +194,13 @@
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus Umum & Derajat Ketakjenuhan (IHD)",
-          "syarat": "Berlaku untuk hidrokarbon asiklik murni (CₓHᵧ) dengan satu gugus fungsi ikatan rangkap; H = 2C + 2 − 2(IHD)",
-          "rumus": "Alkana: CₙH₂ₙ₊₂  ||  Alkena: CₙH₂ₙ  ||  Alkuna: CₙH₂ₙ₋₂  ||  IHD = [[2C + 2 − H|2]]",
-          "kapanDipakai": "Menentukan golongan hidrokarbon atau jumlah ikatan π + cincin dari rumus molekul",
+          "judul": "Rumus Umum Deret Homolog Hidrokarbon",
+          "syarat": "Berlaku untuk hidrokarbon rantai terbuka (asiklik) dengan maksimal satu ikatan rangkap dua atau tiga",
+          "rumus": "Alkana: CₙH₂ₙ₊₂  ||  Alkena: CₙH₂ₙ  ||  Alkuna: CₙH₂ₙ₋₂",
+          "kapanDipakai": "Menentukan golongan hidrokarbon langsung dari perbandingan jumlah atom C dan H",
           "keterangan": [
             { "simbol": "n", "arti": "jumlah atom karbon dalam molekul", "satuan": "bilangan bulat" },
-            { "simbol": "IHD", "arti": "Index of Hydrogen Deficiency (derajat ketakjenuhan)", "satuan": "tanpa satuan" }
+            { "simbol": "–CH₂–", "arti": "selisih tetap antaranggota berurutan (ΔMr = 14)", "satuan": "deret homolog" }
           ],
           "catatan": "Rumus CₙH₂ₙ juga dimiliki oleh sikloalkana (misalnya sikloheksana C₆H₁₂ berisomer dengan heksena), dan CₙH₂ₙ₋₂ juga dimiliki oleh alkadiena serta sikloalkena."
         }
@@ -262,7 +262,7 @@
       "visual": {
         "tipe": "organicMechanismSim",
         "config": { "mode": "reactions" },
-        "caption": "Klik Adisi Markovnikov dan Eliminasi Zaitsev untuk meninjau persamaan reaksi dan aturan penentuan produk utamanya."
+        "caption": "Klik Adisi Markovnikov dan Eliminasi untuk meninjau persamaan reaksi dan aturan penentuan produk utamanya."
       }
     },
     {
@@ -358,7 +358,7 @@
     {
       "id": "cs-3",
       "kategori": "perhitungan",
-      "judul": "Stoikiometri Pembakaran Sempurna Campuran Alkana",
+      "judul": "Stoikiometri Pembakaran Sempurna Gas Propana",
       "soal": "Sebanyak 2 liter gas propana (C₃H₈) dibakar sempurna dengan gas oksigen menurut kondisi P, T tetap. Hitung volume gas O₂ yang dibutuhkan dan volume gas CO₂ yang dihasilkan.",
       "diketahui": [
         "V(C₃H₈) = 2 L",
@@ -399,7 +399,7 @@
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Deret Homolog & IHD",
+      "kategori": "Deret Homolog & Mr Alkena",
       "tipe": "hitungan",
       "soal": "Suatu hidrokarbon gas dengan massa 2,8 gram tepat habis bereaksi adisi dengan 0,05 mol gas Br₂ (Mr Br₂ = 160) membentuk senyawa dibromoalkana. Tentukan Mr hidrokarbon tersebut dan tuliskan rumus molekulnya bila tergolong alkena asiklik."
     },
@@ -417,7 +417,7 @@
     },
     {
       "id": "latihan-mandiri-5",
-      "kategori": "Reaksi Adisi & Sifat Fisis",
+      "kategori": "Sifat Fisis & Titik Didih",
       "tipe": "konsep",
       "soal": "Jelaskan mengapa titik didih n-pentana (36 °C) lebih tinggi dibandingkan neopentana atau 2,2-dimetilpropana (9,5 °C) meskipun massa molekul relatif keduanya sama persis (Mr = 72)."
     }

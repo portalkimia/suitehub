@@ -14,7 +14,15 @@
       "Rumus tetapan kesetimbangan Kc dan Kp",
       "Reaksi eksoterm (ΔH < 0) dan endoterm (ΔH > 0)"
     ],
-    "kataKunci": ["Le Chatelier", "pergeseran kesetimbangan", "eksoterm", "endoterm", "tekanan", "katalis", "tetapan K"],
+    "kataKunci": [
+      "Le Chatelier",
+      "pergeseran kesetimbangan",
+      "eksoterm",
+      "endoterm",
+      "tekanan",
+      "katalis",
+      "tetapan K"
+    ],
     "tujuanPembelajaran": [
       "Memprediksi arah pergeseran kesetimbangan akibat perubahan konsentrasi, suhu, tekanan, dan volume.",
       "Menjelaskan mengapa hanya perubahan suhu yang mengubah nilai tetapan kesetimbangan K.",
@@ -31,21 +39,66 @@
     "judul": "Peta Konsep Asas Le Chatelier",
     "deskripsi": "Klik setiap simpul untuk meninjau aturan pergeserannya lalu tekan Pelajari.",
     "nodes": [
-      { "id": "lc-kons", "label": "Konsentrasi", "ringkasan": "Tambah spesi → geser menjauh; kurangi spesi → geser mendekat (padatan/cairan murni tak berefek).", "targetStepIndex": 0 },
-      { "id": "lc-suhu", "label": "Suhu (ΔH)", "ringkasan": "Suhu naik → geser ke endoterm (ΔH > 0); SATU-SATUNYA faktor pengubah nilai K.", "targetStepIndex": 1 },
-      { "id": "lc-tek", "label": "Tekanan & Volume", "ringkasan": "Tekanan naik (V turun) → geser ke jumlah koefisien GAS paling kecil.", "targetStepIndex": 2 },
-      { "id": "lc-kat", "label": "Katalis & Gas Inert", "ringkasan": "Katalis hanya mempercepat tercapainya setimbang (tanpa menggeser & tanpa mengubah K).", "targetStepIndex": 3 },
-      { "id": "lc-app", "label": "Haber–Bosch & QC", "ringkasan": "Optimasi industri NH₃ dan miskonsepsi umum Le Chatelier.", "targetStepIndex": 4 }
+      {
+        "id": "lc-kons",
+        "label": "Konsentrasi",
+        "ringkasan": "Tambah spesi → geser menjauh; kurangi spesi → geser mendekat (padatan/cairan murni tak berefek).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "lc-suhu",
+        "label": "Suhu (ΔH)",
+        "ringkasan": "Suhu naik → geser ke endoterm (ΔH > 0); SATU-SATUNYA faktor pengubah nilai K.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "lc-tek",
+        "label": "Tekanan & Volume",
+        "ringkasan": "Tekanan naik (V turun) → geser ke jumlah koefisien GAS paling kecil.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "lc-kat",
+        "label": "Katalis & Gas Inert",
+        "ringkasan": "Katalis hanya mempercepat tercapainya setimbang (tanpa menggeser & tanpa mengubah K).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "lc-app",
+        "label": "Haber–Bosch & QC",
+        "ringkasan": "Optimasi industri NH₃ dan miskonsepsi umum Le Chatelier.",
+        "targetStepIndex": 4
+      }
     ]
   },
   "ringkasanRumus": [
-    { "label": "Kesetimbangan Model NO₂ / N₂O₄", "rumus": "2 NO₂(g) ⇌ N₂O₄(g)   (ΔH = −57,2 kJ/mol)", "keterangan": "NO₂ cokelat kemerahan; N₂O₄ tak berwarna. Arah maju bersifat eksoterm." },
-    { "label": "Kaidah Perubahan Suhu", "rumus": "T ↑ → geser ke endoterm (ΔH > 0) || T ↓ → geser ke eksoterm (ΔH < 0)", "keterangan": "Hanya suhu yang mengubah harga numerik Kc dan Kp." },
-    { "label": "Kaidah Tekanan & Volume Gas", "rumus": "P ↑ (V ↓) → geser ke Σ koef gas kecil || P ↓ (V ↑) → geser ke Σ koef gas besar", "keterangan": "Jika Δn(gas) = 0, perubahan P/V tidak menggeser kesetimbangan." }
+    {
+      "label": "Kesetimbangan Model NO₂ / N₂O₄",
+      "rumus": "2 NO₂(g) ⇌ N₂O₄(g)   (ΔH = −57,2 kJ/mol)",
+      "keterangan": "NO₂ cokelat kemerahan; N₂O₄ tak berwarna. Arah maju bersifat eksoterm."
+    },
+    {
+      "label": "Kaidah Perubahan Suhu",
+      "rumus": "T ↑ → geser ke endoterm (ΔH > 0) || T ↓ → geser ke eksoterm (ΔH < 0)",
+      "keterangan": "Hanya suhu yang mengubah harga numerik Kc dan Kp."
+    },
+    {
+      "label": "Kaidah Tekanan & Volume Gas",
+      "rumus": "P ↑ (V ↓) → geser ke Σ koef gas kecil || P ↓ (V ↑) → geser ke Σ koef gas besar",
+      "keterangan": "Jika Δn(gas) = 0, perubahan P/V tidak menggeser kesetimbangan."
+    }
   ],
   "konstanta": [
-    { "simbol": "Haber–Bosch", "nilai": "N₂ + 3 H₂ ⇌ 2 NH₃ (ΔH = −92,4 kJ)", "catatan": "Suhu ~450 °C, P ~200 atm, katalis Fe" },
-    { "simbol": "Proses Kontak", "nilai": "2 SO₂ + O₂ ⇌ 2 SO₃ (ΔH = −198 kJ)", "catatan": "Katalis V₂O₅ pada pembuatan H₂SO₄" }
+    {
+      "simbol": "Haber–Bosch",
+      "nilai": "N₂ + 3 H₂ ⇌ 2 NH₃ (ΔH = −92,4 kJ)",
+      "catatan": "Suhu ~450 °C, P ~200 atm, katalis Fe"
+    },
+    {
+      "simbol": "Proses Kontak",
+      "nilai": "2 SO₂ + O₂ ⇌ 2 SO₃ (ΔH = −198 kJ)",
+      "catatan": "Katalis V₂O₅ pada pembuatan H₂SO₄"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa tabung kaca tertutup berisi gas nitrogen dioksida (NO₂) tampak pucat kekuningan saat dicelupkan ke air es, tetapi berubah cokelat kemerahan pekat saat dicelupkan ke air panas?",
@@ -59,10 +112,34 @@
       "caption": "Bukti visual Asas Le Chatelier pada sistem 2 NO₂(g) ⇌ N₂O₄(g): suhu rendah membentuk N₂O₄ tak berwarna, suhu tinggi membentuk NO₂ cokelat.",
       "credit": "Ilustrasi editorial PortalKimia",
       "hotspots": [
-        { "id": "lc-hs-cold-neck", "x": 25, "y": 28, "label": "Tabung Dingin (Dominan N₂O₄)", "penjelasan": "Suhu rendah menggeser kesetimbangan ke arah eksoterm (pembentukan N₂O₄ tak berwarna)." },
-        { "id": "lc-hs-ice", "x": 16, "y": 56, "label": "Penangas Es (T Turun)", "penjelasan": "Menyerap kalor sehingga reaksi melepaskan kalor ke kanan (nilai K naik)." },
-        { "id": "lc-hs-hot-neck", "x": 75, "y": 28, "label": "Tabung Panas (Dominan NO₂)", "penjelasan": "Suhu tinggi menggeser kesetimbangan ke arah endoterm (penguraian menjadi NO₂ cokelat)." },
-        { "id": "lc-hs-hot", "x": 84, "y": 56, "label": "Penangas Air Panas (T Naik)", "penjelasan": "Memasok kalor sehingga sistem menyerap energi ke kiri (nilai K turun)." }
+        {
+          "id": "lc-hs-cold-neck",
+          "x": 25,
+          "y": 28,
+          "label": "Tabung Dingin (Dominan N₂O₄)",
+          "penjelasan": "Suhu rendah menggeser kesetimbangan ke arah eksoterm (pembentukan N₂O₄ tak berwarna)."
+        },
+        {
+          "id": "lc-hs-ice",
+          "x": 16,
+          "y": 56,
+          "label": "Penangas Es (T Turun)",
+          "penjelasan": "Menyerap kalor sehingga reaksi melepaskan kalor ke kanan (nilai K naik)."
+        },
+        {
+          "id": "lc-hs-hot-neck",
+          "x": 75,
+          "y": 28,
+          "label": "Tabung Panas (Dominan NO₂)",
+          "penjelasan": "Suhu tinggi menggeser kesetimbangan ke arah endoterm (penguraian menjadi NO₂ cokelat)."
+        },
+        {
+          "id": "lc-hs-hot",
+          "x": 84,
+          "y": 56,
+          "label": "Penangas Air Panas (T Naik)",
+          "penjelasan": "Memasok kalor sehingga sistem menyerap energi ke kiri (nilai K turun)."
+        }
       ]
     }
   },
@@ -76,7 +153,10 @@
       ],
       "visual": {
         "tipe": "reactionEquilibriumSim",
-        "config": { "reaction": "2 NO₂(g) ⇌ N₂O₄(g)", "deltaH": -57.2 },
+        "config": {
+          "reaction": "2 NO₂(g) ⇌ N₂O₄(g)",
+          "deltaH": -57.2
+        },
         "caption": "Ubah suhu dan tekanan untuk melihat pergeseran warna dan perbandingan molekul NO₂ vs N₂O₄."
       }
     },
@@ -91,13 +171,37 @@
         {
           "tipe": "comparisonTable",
           "judul": "Dampak Gangguan terhadap Arah Pergeseran & Harga K",
-          "kolom": ["Gangguan Luar", "Arah Pergeseran", "Pengaruh pada Harga K"],
+          "kolom": [
+            "Gangguan Luar",
+            "Arah Pergeseran",
+            "Pengaruh pada Harga K"
+          ],
           "baris": [
-            ["Tambah reaktan (g/aq)", "Ke kanan (produk)", "Tetap (tidak berubah)"],
-            ["Kurangi produk (g/aq)", "Ke kanan (produk)", "Tetap (tidak berubah)"],
-            ["Suhu dinaikkan (T ↑)", "Ke arah endoterm (ΔH > 0)", "Berubah (naik bila maju endoterm)"],
-            ["Tekanan naik / V turun", "Ke Σ koefisien gas terkecil", "Tetap (tidak berubah)"],
-            ["Tambah katalis", "Tidak bergeser", "Tetap (lebih cepat setimbang)"]
+            [
+              "Tambah reaktan (g/aq)",
+              "Ke kanan (produk)",
+              "Tetap (tidak berubah)"
+            ],
+            [
+              "Kurangi produk (g/aq)",
+              "Ke kanan (produk)",
+              "Tetap (tidak berubah)"
+            ],
+            [
+              "Suhu dinaikkan (T ↑)",
+              "Ke arah endoterm (ΔH > 0)",
+              "Berubah (naik bila maju endoterm)"
+            ],
+            [
+              "Tekanan naik / V turun",
+              "Ke Σ koefisien gas terkecil",
+              "Tetap (tidak berubah)"
+            ],
+            [
+              "Tambah katalis",
+              "Tidak bergeser",
+              "Tetap (lebih cepat setimbang)"
+            ]
           ]
         }
       ]
@@ -117,9 +221,21 @@
           "rumus": "Δn(gas) = Σ koef(produk gas) − Σ koef(reaktan gas)",
           "kapanDipakai": "Menentukan pengaruh perubahan volume atau tekanan wadah",
           "keterangan": [
-            { "simbol": "Δn < 0", "arti": "P ↑ menggeser ke kanan (produk)", "satuan": "mol gas berkurang" },
-            { "simbol": "Δn > 0", "arti": "P ↑ menggeser ke kiri (reaktan)", "satuan": "mol gas bertambah" },
-            { "simbol": "Δn = 0", "arti": "P/V tidak menggeser kesetimbangan", "satuan": "tanpa efek" }
+            {
+              "simbol": "Δn < 0",
+              "arti": "P ↑ menggeser ke kanan (produk)",
+              "satuan": "mol gas berkurang"
+            },
+            {
+              "simbol": "Δn > 0",
+              "arti": "P ↑ menggeser ke kiri (reaktan)",
+              "satuan": "mol gas bertambah"
+            },
+            {
+              "simbol": "Δn = 0",
+              "arti": "P/V tidak menggeser kesetimbangan",
+              "satuan": "tanpa efek"
+            }
           ]
         }
       ]
@@ -136,56 +252,268 @@
       "id": "k5",
       "judul": "Anti-Miskonsepsi & Optimasi Industri Haber–Bosch",
       "layout": "wide",
-      "paragraf": ["Di industri, suhu kompromi dipilih untuk menyeimbangkan kecepatan reaksi dan hasil kesetimbangan."],
+      "paragraf": [
+        "Di industri, suhu kompromi dipilih untuk menyeimbangkan kecepatan reaksi dan hasil kesetimbangan."
+      ],
       "blok": [
         {
           "tipe": "misconceptionCards",
           "judul": "3 Miskonsepsi Umum Le Chatelier",
           "item": [
-            { "salah": "Menambah katalis menggeser kesetimbangan ke kanan sehingga produk lebih banyak.", "benar": "Katalis tidak menggeser kesetimbangan dan tidak menambah hasil maksimum.", "alasan": "Katalis mempercepat laju reaksi maju dan balik sama besar sehingga K tetap." },
-            { "salah": "Menambah padatan CaCO₃ menggeser CaCO₃(s) ⇌ CaO(s) + CO₂(g) ke kanan.", "benar": "Tidak bergeser.", "alasan": "Konsentrasi zat padat murni tetap dan tidak masuk dalam ungkapan K." },
-            { "salah": "Semua gangguan mengubah nilai numerik tetapan kesetimbangan K.", "benar": "HANYA perubahan suhu yang mengubah nilai K.", "alasan": "Gangguan konsentrasi/tekanan hanya mengubah Qc sesaat hingga kembali sama dengan K." }
+            {
+              "salah": "Menambah katalis menggeser kesetimbangan ke kanan sehingga produk lebih banyak.",
+              "benar": "Katalis tidak menggeser kesetimbangan dan tidak menambah hasil maksimum.",
+              "alasan": "Katalis mempercepat laju reaksi maju dan balik sama besar sehingga K tetap."
+            },
+            {
+              "salah": "Menambah padatan CaCO₃ menggeser CaCO₃(s) ⇌ CaO(s) + CO₂(g) ke kanan.",
+              "benar": "Tidak bergeser.",
+              "alasan": "Konsentrasi zat padat murni tetap dan tidak masuk dalam ungkapan K."
+            },
+            {
+              "salah": "Semua gangguan mengubah nilai numerik tetapan kesetimbangan K.",
+              "benar": "HANYA perubahan suhu yang mengubah nilai K.",
+              "alasan": "Gangguan konsentrasi/tekanan hanya mengubah Qc sesaat hingga kembali sama dengan K."
+            }
           ]
         },
         {
           "tipe": "applicationCards",
           "judul": "Penerapan Industri & Biologi",
           "item": [
-            { "tag": "Pupuk", "konteks": "Sintesis Amonia Haber–Bosch", "penjelasan": "N₂ + 3 H₂ ⇌ 2 NH₃ (ΔH = −92,4 kJ). Tekanan tinggi (~200 atm) memaksimalkan hasil; suhu kompromi (~450 °C) dan katalis Fe menjaga laju tetap ekonomis." },
-            { "tag": "Industri Asam", "konteks": "Proses Kontak H₂SO₄", "penjelasan": "2 SO₂ + O₂ ⇌ 2 SO₃ (ΔH = −198 kJ) menggunakan O₂ berlebih dan katalis V₂O₅." },
-            { "tag": "Minuman", "konteks": "Botol Soda Berkarbonasi", "penjelasan": "CO₂(g) ⇌ CO₂(aq): tekanan tinggi menjaga gas terlarut; saat tutup dibuka, P turun sehingga gas lepas berbuih." }
+            {
+              "tag": "Pupuk",
+              "konteks": "Sintesis Amonia Haber–Bosch",
+              "penjelasan": "N₂ + 3 H₂ ⇌ 2 NH₃ (ΔH = −92,4 kJ). Tekanan tinggi (~200 atm) memaksimalkan hasil; suhu kompromi (~450 °C) dan katalis Fe menjaga laju tetap ekonomis."
+            },
+            {
+              "tag": "Industri Asam",
+              "konteks": "Proses Kontak H₂SO₄",
+              "penjelasan": "2 SO₂ + O₂ ⇌ 2 SO₃ (ΔH = −198 kJ) menggunakan O₂ berlebih dan katalis V₂O₅."
+            },
+            {
+              "tag": "Minuman",
+              "konteks": "Botol Soda Berkarbonasi",
+              "penjelasan": "CO₂(g) ⇌ CO₂(aq): tekanan tinggi menjaga gas terlarut; saat tutup dibuka, P turun sehingga gas lepas berbuih."
+            }
           ]
         }
       ]
     }
   ],
   "contohSoal": [
-    { "id": "cs-1", "kategori": "teori", "judul": "Pergeseran Reaksi Pembentukan NH₃", "soal": "Pada N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), ΔH = −92,4 kJ, tentukan arah geser bila: (a) tekanan diperbesar, (b) suhu dinaikkan, (c) katalis Fe ditambah.", "diketahui": ["Σ koef gas kiri = 4, kanan = 2", "Reaksi maju eksoterm (ΔH < 0)"], "strategi": "Terapkan kaidah Le Chatelier per gangguan.", "langkahPenyelesaian": ["(a) P ↑ → koef kecil (2) → geser kanan.", "(b) T ↑ → endoterm → geser kiri.", "(c) Katalis → tidak bergeser."], "jawabanAkhir": "(a) kanan; (b) kiri; (c) tidak bergeser." },
-    { "id": "cs-2", "kategori": "teori", "judul": "Pengaruh Padatan pada Kesetimbangan Heterogen", "soal": "Pada CaCO₃(s) ⇌ CaO(s) + CO₂(g), ΔH = +178 kJ, bagaimana efek menambah CaCO₃(s) dan memperkecil volume?", "diketahui": ["CaCO₃ dan CaO berfasa padat (s)"], "strategi": "Abaikan padatan murni; cek gas saja.", "langkahPenyelesaian": ["Menambah CaCO₃(s) tidak bergeser. Memperkecil V (P ↑) menggeser ke jumlah gas terkecil (kiri, 0 mol gas)."], "jawabanAkhir": "Tambah CaCO₃: tidak bergeser; V diperkecil: geser ke kiri." },
-    { "id": "cs-3", "kategori": "teori", "judul": "Kasus Δn(gas) = 0", "soal": "Apakah memperbesar tekanan memengaruhi H₂(g) + I₂(g) ⇌ 2 HI(g)?", "diketahui": ["Kiri: 2 mol gas; Kanan: 2 mol gas"], "strategi": "Hitung Δn = 2 − 2 = 0.", "langkahPenyelesaian": ["Karena jumlah koefisien gas sama, P tidak menggeser kesetimbangan."], "jawabanAkhir": "Tidak bergeser." },
-    { "id": "cs-4", "kategori": "penerapan", "judul": "Suhu Kompromi Haber–Bosch", "soal": "Mengapa pabrik NH₃ tidak dijalankan pada suhu sangat rendah meski secara Le Chatelier hasil NH₃ lebih besar?", "diketahui": ["Reaksi eksoterm sehingga T rendah menggeser ke kanan"], "strategi": "Pertimbangkan faktor kinetika (laju reaksi).", "langkahPenyelesaian": ["Pada suhu rendah, laju reaksi sangat lambat sehingga produksi tidak ekonomis. Suhu ~450 °C + katalis Fe menjadi titik kompromi."], "jawabanAkhir": "Agar laju reaksi tetap cepat dan ekonomis." }
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Pergeseran Reaksi Pembentukan NH₃",
+      "soal": "Pada N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), ΔH = −92,4 kJ, tentukan arah geser bila: (a) tekanan diperbesar, (b) suhu dinaikkan, (c) katalis Fe ditambah.",
+      "diketahui": [
+        "Σ koef gas kiri = 4, kanan = 2",
+        "Reaksi maju eksoterm (ΔH < 0)"
+      ],
+      "strategi": "Terapkan kaidah Le Chatelier per gangguan.",
+      "langkahPenyelesaian": [
+        "(a) P ↑ → koef kecil (2) → geser kanan.",
+        "(b) T ↑ → endoterm → geser kiri.",
+        "(c) Katalis → tidak bergeser."
+      ],
+      "jawabanAkhir": "(a) kanan; (b) kiri; (c) tidak bergeser."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Pengaruh Padatan pada Kesetimbangan Heterogen",
+      "soal": "Pada CaCO₃(s) ⇌ CaO(s) + CO₂(g), ΔH = +178 kJ, bagaimana efek menambah CaCO₃(s) dan memperkecil volume?",
+      "diketahui": [
+        "CaCO₃ dan CaO berfasa padat (s)"
+      ],
+      "strategi": "Abaikan padatan murni; cek gas saja.",
+      "langkahPenyelesaian": [
+        "Menambah CaCO₃(s) tidak bergeser. Memperkecil V (P ↑) menggeser ke jumlah gas terkecil (kiri, 0 mol gas)."
+      ],
+      "jawabanAkhir": "Tambah CaCO₃: tidak bergeser; V diperkecil: geser ke kiri."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Kasus Δn(gas) = 0",
+      "soal": "Apakah memperbesar tekanan memengaruhi H₂(g) + I₂(g) ⇌ 2 HI(g)?",
+      "diketahui": [
+        "Kiri: 2 mol gas; Kanan: 2 mol gas"
+      ],
+      "strategi": "Hitung Δn = 2 − 2 = 0.",
+      "langkahPenyelesaian": [
+        "Karena jumlah koefisien gas sama, P tidak menggeser kesetimbangan."
+      ],
+      "jawabanAkhir": "Tidak bergeser."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Suhu Kompromi Haber–Bosch",
+      "soal": "Mengapa pabrik NH₃ tidak dijalankan pada suhu sangat rendah meski secara Le Chatelier hasil NH₃ lebih besar?",
+      "diketahui": [
+        "Reaksi eksoterm sehingga T rendah menggeser ke kanan"
+      ],
+      "strategi": "Pertimbangkan faktor kinetika (laju reaksi).",
+      "langkahPenyelesaian": [
+        "Pada suhu rendah, laju reaksi sangat lambat sehingga produksi tidak ekonomis. Suhu ~450 °C + katalis Fe menjadi titik kompromi."
+      ],
+      "jawabanAkhir": "Agar laju reaksi tetap cepat dan ekonomis."
+    }
   ],
   "latihanMandiri": [
-    { "id": "latihan-mandiri-1", "kategori": "Prediksi Pergeseran", "tipe": "konsep", "soal": "Pada kesetimbangan 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g), ΔH = −198 kJ, tentukan arah pergeseran jika: (a) O₂ ditambah, (b) volume diperbesar, (c) suhu diturunkan." },
-    { "id": "latihan-mandiri-2", "kategori": "Evaluasi Δn Gas", "tipe": "hitungan", "soal": "Hitung nilai Δn(gas) untuk reaksi PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) dan C(s) + H₂O(g) ⇌ CO(g) + H₂(g), lalu tentukan arah geser bila tekanan dinaikkan." },
-    { "id": "latihan-mandiri-3", "kategori": "Dampak pada Nilai K", "tipe": "hitungan", "soal": "Untuk reaksi endoterm A(g) ⇌ 2 B(g) (ΔH = +50 kJ) yang awalnya memiliki Kc = 0,25, simpulkan apakah Kc menjadi > 0,25, = 0,25, atau < 0,25 ketika suhu dinaikkan dan ketika tekanan dinaikkan." },
-    { "id": "latihan-mandiri-4", "kategori": "Katalis dalam Kesetimbangan", "tipe": "konsep", "soal": "Jelaskan mengapa penambahan katalis tidak pernah mengubah jumlah produk maksimum pada suatu reaksi kesetimbangan." },
-    { "id": "latihan-mandiri-5", "kategori": "Aplikasi Botol Soda", "tipe": "konsep", "soal": "Gunakan Asas Le Chatelier untuk menjelaskan munculnya buih gas CO₂ ketika tutup botol minuman bersoda dibuka." }
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Prediksi Pergeseran",
+      "tipe": "konsep",
+      "soal": "Pada kesetimbangan 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g), ΔH = −198 kJ, tentukan arah pergeseran jika: (a) O₂ ditambah, (b) volume diperbesar, (c) suhu diturunkan."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Evaluasi Δn Gas",
+      "tipe": "konsep",
+      "soal": "Hitung nilai Δn(gas) untuk reaksi PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) dan C(s) + H₂O(g) ⇌ CO(g) + H₂(g), lalu tentukan arah geser bila tekanan dinaikkan."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Dampak pada Nilai K",
+      "tipe": "konsep",
+      "soal": "Untuk reaksi endoterm A(g) ⇌ 2 B(g) (ΔH = +50 kJ) yang awalnya memiliki Kc = 0,25, simpulkan apakah Kc menjadi > 0,25, = 0,25, atau < 0,25 ketika suhu dinaikkan dan ketika tekanan dinaikkan."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Katalis dalam Kesetimbangan",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa penambahan katalis tidak pernah mengubah jumlah produk maksimum pada suatu reaksi kesetimbangan."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Aplikasi Botol Soda",
+      "tipe": "konsep",
+      "soal": "Gunakan Asas Le Chatelier untuk menjelaskan munculnya buih gas CO₂ ketika tutup botol minuman bersoda dibuka."
+    }
   ],
   "evaluasi": [
-    { "q": "Pada sistem 2 NO₂(g) ⇌ N₂O₄(g) dengan ΔH = −57,2 kJ, jika suhu dinaikkan maka warna campuran akan ....", "options": ["Menjadi tak berwarna", "Memudar", "Menjadi cokelat kemerahan lebih pekat", "Tidak berubah", "Membentuk endapan biru"], "answer": 2 },
-    { "q": "Satu-satunya faktor luar yang dapat mengubah harga tetapan kesetimbangan (Kc atau Kp) adalah ....", "options": ["Konsentrasi reaktan", "Tekanan total", "Volume wadah", "Suhu", "Penambahan katalis"], "answer": 3 },
-    { "q": "Pada reaksi N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), ΔH = −92,4 kJ, produk NH₃ akan bertambah jika ....", "options": ["Tekanan diperkecil", "Volume diperbesar", "Suhu dinaikkan", "Tekanan diperbesar", "NH₃ ditambah"], "answer": 3 },
-    { "q": "Pada kesetimbangan H₂(g) + I₂(g) ⇌ 2 HI(g), perubahan volume wadah menyebabkan ....", "options": ["Geser ke kanan", "Geser ke kiri", "Tidak terjadi pergeseran", "Nilai Kc berubah", "Reaksi berhenti"], "answer": 2 },
-    { "q": "Fungsi penambahan katalis Fe pada reaksi kesetimbangan pembuatan amonia adalah ....", "options": ["Menggeser kesetimbangan ke kanan", "Mempercepat tercapainya keadaan setimbang", "Menaikkan nilai Kp", "Menurunkan jumlah koefisien gas", "Menghilangkan gas N₂"], "answer": 1 },
-    { "q": "Pada kesetimbangan CaCO₃(s) ⇌ CaO(s) + CO₂(g), penambahan padatan CaCO₃(s) akan ....", "options": ["Menggeser ke kanan", "Menggeser ke kiri", "Tidak menggeser kesetimbangan", "Menaikkan tekanan CO₂", "Menurunkan nilai Kc"], "answer": 2 },
-    { "q": "Jika reaksi maju bersifat endoterm (ΔH > 0) dan suhu diturunkan, maka nilai Kc akan ....", "options": ["Meningkat", "Menurun", "Tetap sama", "Menjadi tak hingga", "Sama dengan nol"], "answer": 1 },
-    { "q": "Pada PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), jika volume wadah diperbesar maka kesetimbangan bergeser ke ....", "options": ["Kiri (reaktan)", "Kanan (produk)", "Tidak bergeser", "Arah endoterm saja", "Arah padatan"], "answer": 1 },
-    { "q": "Penambahan gas inert (He/Ar) pada volume tetap terhadap kesetimbangan gas menyebabkan ....", "options": ["Geser ke koefisien kecil", "Geser ke koefisien besar", "Tidak ada pergeseran", "Nilai K turun", "Suhu naik drastis"], "answer": 2 },
-    { "q": "Untuk memaksimalkan hasil SO₃ pada reaksi 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g) (ΔH = −198 kJ), kondisi teoretis yang menggeser ke kanan adalah ....", "options": ["Suhu tinggi dan tekanan rendah", "Suhu rendah dan tekanan tinggi", "Suhu tinggi dan volume besar", "Pengurangan O₂", "Penambahan SO₃"], "answer": 1 }
+    {
+      "q": "Pada sistem 2 NO₂(g) ⇌ N₂O₄(g) dengan ΔH = −57,2 kJ, jika suhu dinaikkan maka warna campuran akan ....",
+      "options": [
+        "Menjadi tak berwarna",
+        "Memudar",
+        "Menjadi cokelat kemerahan lebih pekat",
+        "Tidak berubah",
+        "Membentuk endapan biru"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Satu-satunya faktor luar yang dapat mengubah harga tetapan kesetimbangan (Kc atau Kp) adalah ....",
+      "options": [
+        "Konsentrasi reaktan",
+        "Tekanan total",
+        "Volume wadah",
+        "Suhu",
+        "Penambahan katalis"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada reaksi N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), ΔH = −92,4 kJ, produk NH₃ akan bertambah jika ....",
+      "options": [
+        "Tekanan diperkecil",
+        "Volume diperbesar",
+        "Suhu dinaikkan",
+        "Tekanan diperbesar",
+        "NH₃ ditambah"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada kesetimbangan H₂(g) + I₂(g) ⇌ 2 HI(g), perubahan volume wadah menyebabkan ....",
+      "options": [
+        "Geser ke kanan",
+        "Geser ke kiri",
+        "Tidak terjadi pergeseran",
+        "Nilai Kc berubah",
+        "Reaksi berhenti"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Fungsi penambahan katalis Fe pada reaksi kesetimbangan pembuatan amonia adalah ....",
+      "options": [
+        "Menggeser kesetimbangan ke kanan",
+        "Mempercepat tercapainya keadaan setimbang",
+        "Menaikkan nilai Kp",
+        "Menurunkan jumlah koefisien gas",
+        "Menghilangkan gas N₂"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada kesetimbangan CaCO₃(s) ⇌ CaO(s) + CO₂(g), penambahan padatan CaCO₃(s) akan ....",
+      "options": [
+        "Menggeser ke kanan",
+        "Menggeser ke kiri",
+        "Tidak menggeser kesetimbangan",
+        "Menaikkan tekanan CO₂",
+        "Menurunkan nilai Kc"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika reaksi maju bersifat endoterm (ΔH > 0) dan suhu diturunkan, maka nilai Kc akan ....",
+      "options": [
+        "Meningkat",
+        "Menurun",
+        "Tetap sama",
+        "Menjadi tak hingga",
+        "Sama dengan nol"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), jika volume wadah diperbesar maka kesetimbangan bergeser ke ....",
+      "options": [
+        "Kiri (reaktan)",
+        "Kanan (produk)",
+        "Tidak bergeser",
+        "Arah endoterm saja",
+        "Arah padatan"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Penambahan gas inert (He/Ar) pada volume tetap terhadap kesetimbangan gas menyebabkan ....",
+      "options": [
+        "Geser ke koefisien kecil",
+        "Geser ke koefisien besar",
+        "Tidak ada pergeseran",
+        "Nilai K turun",
+        "Suhu naik drastis"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Untuk memaksimalkan hasil SO₃ pada reaksi 2 SO₂(g) + O₂(g) ⇌ 2 SO₃(g) (ΔH = −198 kJ), kondisi teoretis yang menggeser ke kanan adalah ....",
+      "options": [
+        "Suhu tinggi dan tekanan rendah",
+        "Suhu rendah dan tekanan tinggi",
+        "Suhu tinggi dan volume besar",
+        "Pengurangan O₂",
+        "Penambahan SO₃"
+      ],
+      "answer": 1
+    }
   ],
   "refleksi": [
-    { "id": "refleksi-1", "pertanyaan": "Gangguan mana (suhu, tekanan, konsentrasi, atau katalis) yang paling sering menjebakmu sebelum mempelajari materi ini?" },
-    { "id": "refleksi-2", "pertanyaan": "Bagaimana pabrik kimia menyeimbangkan hasil teoretis Le Chatelier dengan kecepatan reaksi?" }
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Gangguan mana (suhu, tekanan, konsentrasi, atau katalis) yang paling sering menjebakmu sebelum mempelajari materi ini?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana pabrik kimia menyeimbangkan hasil teoretis Le Chatelier dengan kecepatan reaksi?"
+    }
   ]
 }

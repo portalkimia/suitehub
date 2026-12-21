@@ -80,9 +80,9 @@
       "keterangan": "Rumus molekul sama, tetapi gugus fungsi berbeda sehingga sifat kimia dan titik didihnya berbeda jauh."
     },
     {
-      "label": "Derajat Ketakjenuhan (IHD) Senyawa C, H, O, X",
-      "rumus": "IHD = [[2C + 2 − H − X|2]]",
-      "keterangan": "Atom O tidak memengaruhi IHD; tiap ikatan C=O pada aldehida, keton, karboksilat, dan ester menyumbang IHD = 1."
+      "label": "Pola Kejenuhan Ikatan Gugus Fungsi",
+      "rumus": "Alkohol/Eter: ikatan tunggal semua || Aldehida/Keton/Asam/Ester: mengandung 1 ikatan C=O",
+      "keterangan": "Kehadiran satu ikatan rangkap karbonil (C=O) mengurangi 2 atom H dibanding alkana berjumlah C sama."
     },
     {
       "label": "Urutan Prioritas Gugus Fungsi IUPAC",
@@ -178,8 +178,8 @@
             [
               "Haloalkana",
               "–X (F, Cl, Br, I)",
-              "CₙH₂ₙ₊₁X",
-              "Haloalkana (CHCl₃: kloroform)"
+              "CₙH₂ₙ₊₁X (monohaloalkana)",
+              "Haloalkana (CH₃Cl: klorometana; C₂H₅Br: bromoetana)"
             ],
             [
               "Alkohol",
@@ -239,25 +239,20 @@
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus Homolog Pasangan Isomer Fungsi & Derajat Ketakjenuhan",
-          "syarat": "Berlaku untuk senyawa asiklik berheteroatom O dengan satu gugus fungsi utama",
-          "rumus": "Alkohol/Eter: CₙH₂ₙ₊₂O (IHD = 0) || Aldehida/Keton: CₙH₂ₙO (IHD = 1) || Asam Karboksilat/Ester: CₙH₂ₙO₂ (IHD = 1) || IHD = [[2C + 2 − H − X|2]]",
-          "kapanDipakai": "Menebak pasangan golongan isomer fungsi dan derajat ketakjenuhan dari rumus molekulnya",
+          "judul": "Rumus Homolog Tiga Pasangan Isomer Gugus Fungsi",
+          "syarat": "Berlaku untuk senyawa rantai terbuka dengan satu gugus fungsi utama",
+          "rumus": "Alkohol / Eter: CₙH₂ₙ₊₂O || Aldehida / Keton: CₙH₂ₙO || Asam Karboksilat / Ester: CₙH₂ₙO₂",
+          "kapanDipakai": "Mengenali pasangan golongan isomer fungsi langsung dari rumus molekulnya",
           "keterangan": [
             {
-              "simbol": "IHD = 0",
+              "simbol": "CₙH₂ₙ₊₂O",
               "arti": "seluruh ikatan antaratom bersifat tunggal jenuh",
-              "satuan": "tanpa satuan"
+              "satuan": "tanpa C=O"
             },
             {
-              "simbol": "IHD = 1",
+              "simbol": "CₙH₂ₙO / O₂",
               "arti": "mengandung satu ikatan rangkap C=O (gugus karbonil)",
-              "satuan": "tanpa satuan"
-            },
-            {
-              "simbol": "X",
-              "arti": "jumlah atom halogen monovalen (F, Cl, Br, I) dalam molekul",
-              "satuan": "atom"
+              "satuan": "1 gugus C=O"
             }
           ]
         }
@@ -449,14 +444,14 @@
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
-      "kategori": "Penentuan Rumus Molekul & IHD",
+      "kategori": "Penentuan Rumus Molekul & Ester",
       "tipe": "hitungan",
-      "soal": "Suatu senyawa organik netral beraroma buah mengandung 60,0% massa karbon, 8,0% massa hidrogen, dan sisanya oksigen (Ar C = 12, H = 1, O = 16). Jika massa molekul relatif (Mr) senyawa tersebut adalah 100, tentukan rumus molekulnya dan tuliskan dua kemungkinan struktur ester yang sesuai."
+      "soal": "Suatu senyawa organik netral beraroma buah mengandung 54,5% massa karbon, 9,1% massa hidrogen, dan sisanya oksigen (Ar C = 12, H = 1, O = 16). Jika massa molekul relatif (Mr) senyawa tersebut adalah 88, tentukan rumus molekulnya dan tuliskan dua kemungkinan struktur ester yang sesuai."
     },
     {
       "id": "latihan-mandiri-2",
       "kategori": "Isomer Fungsi & Eter",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tuliskan seluruh isomer struktur golongan eter (alkoksi alkana) yang memiliki rumus molekul C₄H₁₀O beserta nama IUPAC dan nama trivialnya masing-masing."
     },
     {
@@ -579,7 +574,7 @@
       "answer": 3
     },
     {
-      "q": "Suatu senyawa X berumus molekul C₄H₈O₂ tidak mengubah warna kertas lakmus biru, tetapi beraroma harum buah pisang dan dapat dihidrolisis menjadi asam karboksilat dan alkohol. Kemungkinan besar senyawa X adalah ....",
+      "q": "Suatu senyawa X berumus molekul C₄H₈O₂ tidak mengubah warna kertas lakmus biru, tetapi beraroma harum buah pir dan dapat dihidrolisis menjadi asam karboksilat dan alkohol. Kemungkinan besar senyawa X adalah ....",
       "options": [
         "Asam butanoat",
         "Butanal",

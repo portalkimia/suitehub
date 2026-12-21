@@ -90,10 +90,26 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Ligan Netral (0)", "nilai": "H₂O (akua), NH₃ (amina), CO (karbonil), en", "catatan": "en = etilenadiamina (bidentat)" },
-    { "simbol": "Ligan Anion (−1)", "nilai": "F⁻, Cl⁻, Br⁻, CN⁻ (siano), OH⁻ (hidrokso)", "catatan": "Akhiran nama ligan menjadi -o" },
-    { "simbol": "Ligan Polidentat", "nilai": "C₂O₄²⁻ (oksalato, 2); EDTA⁴⁻ (6)", "catatan": "Membentuk kompleks kelat sangat stabil" },
-    { "simbol": "Deret Spektrokimia", "nilai": "I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO", "catatan": "Kekuatan medan ligan meningkat ke kanan" }
+    {
+      "simbol": "Ligan Netral (0)",
+      "nilai": "H₂O (akua), NH₃ (amina), CO (karbonil), en",
+      "catatan": "en = etilenadiamina (bidentat)"
+    },
+    {
+      "simbol": "Ligan Anion (−1)",
+      "nilai": "F⁻, Cl⁻, Br⁻, CN⁻ (siano), OH⁻ (hidrokso)",
+      "catatan": "Akhiran nama ligan menjadi -o"
+    },
+    {
+      "simbol": "Ligan Polidentat",
+      "nilai": "C₂O₄²⁻ (oksalato, 2); EDTA⁴⁻ (6)",
+      "catatan": "Membentuk kompleks kelat sangat stabil"
+    },
+    {
+      "simbol": "Deret Spektrokimia",
+      "nilai": "I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO",
+      "catatan": "Kekuatan medan ligan meningkat ke kanan"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa darah manusia berwarna merah karena ikatan kompleks Fe²⁺, sedangkan larutan garam K₃[Fe(CN)₆] tidak menghasilkan endapan ion sianida bebas saat diuji dengan perak nitrat?",
@@ -151,16 +167,70 @@
         {
           "tipe": "comparisonTable",
           "judul": "Daftar Ligan Penting Berdasarkan Dentisitas (Jumlah Atom Donor)",
-          "kolom": ["Rumus Ligan", "Nama IUPAC Ligan", "Muatan", "Dentisitas", "Keterangan"],
+          "kolom": [
+            "Rumus Ligan",
+            "Nama IUPAC Ligan",
+            "Muatan",
+            "Dentisitas",
+            "Keterangan"
+          ],
           "baris": [
-            ["H₂O", "akua", "0", "Monodentat (1)", "Donor lewat atom O"],
-            ["NH₃", "amina (amin)", "0", "Monodentat (1)", "Donor lewat atom N"],
-            ["CO", "karbonil", "0", "Monodentat (1)", "Donor lewat atom C"],
-            ["F⁻, Cl⁻, Br⁻, I⁻", "fluoro, kloro, bromo, iodo", "−1", "Monodentat (1)", "Akhiran -o untuk ligan anionik"],
-            ["CN⁻, OH⁻", "siano, hidrokso", "−1", "Monodentat (1)", "CN⁻ merupakan ligan medan kuat"],
-            ["en (H₂NCH₂CH₂NH₂)", "etilenadiamina", "0", "Bidentat (2)", "Menyumbang 2 atom N sekaligus"],
-            ["C₂O₄²⁻", "oksalato", "−2", "Bidentat (2)", "Menyumbang 2 atom O sekaligus"],
-            ["EDTA⁴⁻", "etilenadiaminatetraasetato", "−4", "Heksadentat (6)", "Pengelat (chelate) dengan 6 atom donor"]
+            [
+              "H₂O",
+              "akua",
+              "0",
+              "Monodentat (1)",
+              "Donor lewat atom O"
+            ],
+            [
+              "NH₃",
+              "amina (amin)",
+              "0",
+              "Monodentat (1)",
+              "Donor lewat atom N"
+            ],
+            [
+              "CO",
+              "karbonil",
+              "0",
+              "Monodentat (1)",
+              "Donor lewat atom C"
+            ],
+            [
+              "F⁻, Cl⁻, Br⁻, I⁻",
+              "fluoro, kloro, bromo, iodo",
+              "−1",
+              "Monodentat (1)",
+              "Akhiran -o untuk ligan anionik"
+            ],
+            [
+              "CN⁻, OH⁻",
+              "siano, hidrokso",
+              "−1",
+              "Monodentat (1)",
+              "CN⁻ merupakan ligan medan kuat"
+            ],
+            [
+              "en (H₂NCH₂CH₂NH₂)",
+              "etilenadiamina",
+              "0",
+              "Bidentat (2)",
+              "Menyumbang 2 atom N sekaligus"
+            ],
+            [
+              "C₂O₄²⁻",
+              "oksalato",
+              "−2",
+              "Bidentat (2)",
+              "Menyumbang 2 atom O sekaligus"
+            ],
+            [
+              "EDTA⁴⁻",
+              "etilenadiaminatetraasetato",
+              "−4",
+              "Heksadentat (6)",
+              "Pengelat (chelate) dengan 6 atom donor"
+            ]
           ]
         }
       ],
@@ -171,8 +241,20 @@
           "alt": "Struktur oktahedral kompleks logam dengan enam ligan",
           "credit": "Ilustrasi editorial PortalKimia",
           "hotspots": [
-            { "id": "k1-hs-1", "x": 50, "y": 10, "label": "Ligan Aksial", "penjelasan": "Ligan menyumbang pasangan elektron bebas membentuk ikatan koordinasi." },
-            { "id": "k1-hs-2", "x": 22, "y": 50, "label": "Ikatan Koordinasi", "penjelasan": "Pasangan elektron ikatan berasal seluruhnya dari atom donor ligan." }
+            {
+              "id": "k1-hs-1",
+              "x": 50,
+              "y": 10,
+              "label": "Ligan Aksial",
+              "penjelasan": "Ligan menyumbang pasangan elektron bebas membentuk ikatan koordinasi."
+            },
+            {
+              "id": "k1-hs-2",
+              "x": 22,
+              "y": 50,
+              "label": "Ikatan Koordinasi",
+              "penjelasan": "Pasangan elektron ikatan berasal seluruhnya dari atom donor ligan."
+            }
           ]
         },
         "caption": "Klik titik pada diagram kompleks oktahedral untuk meninjau peran atom pusat dan ligan donor."
@@ -193,20 +275,53 @@
           "rumus": "Biloks Pusat = Muatan Kompleks − Σ(Jumlah Ligan × Muatan Ligan) || BK = Σ(Jumlah Ligan × Dentisitas)",
           "kapanDipakai": "Menentukan biloks Romawi dan prediksi geometri kompleks",
           "keterangan": [
-            { "simbol": "Muatan Kompleks", "arti": "muatan total spesies di dalam tanda [...]", "satuan": "muatan" },
-            { "simbol": "BK", "arti": "bilangan koordinasi (jumlah atom donor terikat)", "satuan": "bilangan bulat" }
+            {
+              "simbol": "Muatan Kompleks",
+              "arti": "muatan total spesies di dalam tanda [...]",
+              "satuan": "muatan"
+            },
+            {
+              "simbol": "BK",
+              "arti": "bilangan koordinasi (jumlah atom donor terikat)",
+              "satuan": "bilangan bulat"
+            }
           ],
           "catatan": "Contoh: pada [Co(en)₂Cl₂]Cl, terion menjadi [Co(en)₂Cl₂]⁺ + Cl⁻. Biloks Co + 2(0) + 2(−1) = +1 → Co = +3. Bilangan koordinasi = 2(2) + 2(1) = 6 (bukan 4!)."
         },
         {
           "tipe": "comparisonTable",
           "judul": "Percobaan Ionisasi Alfred Werner (Penambahan AgNO₃ Berlebih)",
-          "kolom": ["Rumus Empiris", "Rumus Koordinasi Benar", "Ion yang Terbentuk di Air", "Mol Endapan AgCl per 1 Mol Kompleks"],
+          "kolom": [
+            "Rumus Empiris",
+            "Rumus Koordinasi Benar",
+            "Ion yang Terbentuk di Air",
+            "Mol Endapan AgCl per 1 Mol Kompleks"
+          ],
           "baris": [
-            ["CoCl₃·6NH₃", "[Co(NH₃)₆]Cl₃", "[Co(NH₃)₆]³⁺ + 3 Cl⁻ (4 ion)", "3 mol AgCl"],
-            ["CoCl₃·5NH₃", "[Co(NH₃)₅Cl]Cl₂", "[Co(NH₃)₅Cl]²⁺ + 2 Cl⁻ (3 ion)", "2 mol AgCl"],
-            ["CoCl₃·4NH₃", "[Co(NH₃)₄Cl₂]Cl", "[Co(NH₃)₄Cl₂]⁺ + Cl⁻ (2 ion)", "1 mol AgCl"],
-            ["CoCl₃·3NH₃", "[Co(NH₃)₃Cl₃]", "Molekul netral (tidak mengion)", "0 mol AgCl"]
+            [
+              "CoCl₃·6NH₃",
+              "[Co(NH₃)₆]Cl₃",
+              "[Co(NH₃)₆]³⁺ + 3 Cl⁻ (4 ion)",
+              "3 mol AgCl"
+            ],
+            [
+              "CoCl₃·5NH₃",
+              "[Co(NH₃)₅Cl]Cl₂",
+              "[Co(NH₃)₅Cl]²⁺ + 2 Cl⁻ (3 ion)",
+              "2 mol AgCl"
+            ],
+            [
+              "CoCl₃·4NH₃",
+              "[Co(NH₃)₄Cl₂]Cl",
+              "[Co(NH₃)₄Cl₂]⁺ + Cl⁻ (2 ion)",
+              "1 mol AgCl"
+            ],
+            [
+              "CoCl₃·3NH₃",
+              "[Co(NH₃)₃Cl₃]",
+              "Molekul netral (tidak mengion)",
+              "0 mol AgCl"
+            ]
           ],
           "catatan": "Hanya ion Cl⁻ di luar kurung siku yang mengendap sebagai AgCl putih saat direaksikan dengan AgNO₃."
         }
@@ -234,19 +349,51 @@
         {
           "tipe": "comparisonTable",
           "judul": "Daftar Nama Pusat Kompleks Positif/Netral vs Anionik (−at)",
-          "kolom": ["Unsur", "Kompleks Kation / Netral", "Kompleks Anion (−)", "Contoh Senyawa & Nama IUPAC"],
+          "kolom": [
+            "Unsur",
+            "Kompleks Kation / Netral",
+            "Kompleks Anion (−)",
+            "Contoh Senyawa & Nama IUPAC"
+          ],
           "baris": [
-            ["Fe", "besi", "ferat", "K₄[Fe(CN)₆]: kalium heksasianoferat(II)"],
-            ["Cu", "tembaga", "kuprat", "[Cu(NH₃)₄]SO₄: tetraamintembaga(II) sulfat"],
-            ["Co", "kobalt", "kobaltat", "[Co(en)₂Cl₂]Cl: bis(etilenadiamina)diklorokobalt(III) klorida"],
-            ["Ag", "perak", "argentat", "[Ag(NH₃)₂]Cl: diaminperak(I) klorida"],
-            ["Zn", "seng", "zinkat", "Na₂[Zn(OH)₄]: natrium tetrahidroksozinkat(II)"]
+            [
+              "Fe",
+              "besi",
+              "ferat",
+              "K₄[Fe(CN)₆]: kalium heksasianoferat(II)"
+            ],
+            [
+              "Cu",
+              "tembaga",
+              "kuprat",
+              "[Cu(NH₃)₄]SO₄: tetraamintembaga(II) sulfat"
+            ],
+            [
+              "Co",
+              "kobalt",
+              "kobaltat",
+              "[Co(en)₂Cl₂]Cl: bis(etilenadiamina)diklorokobalt(III) klorida"
+            ],
+            [
+              "Ag",
+              "perak",
+              "argentat",
+              "[Ag(NH₃)₂]Cl: diaminperak(I) klorida"
+            ],
+            [
+              "Zn",
+              "seng",
+              "zinkat",
+              "Na₂[Zn(OH)₄]: natrium tetrahidroksozinkat(II)"
+            ]
           ]
         }
       ],
       "visual": {
         "tipe": "moleculeVseprView",
-        "config": { "defaultShape": "tetrahedral" },
+        "config": {
+          "defaultShape": "tetrahedral"
+        },
         "caption": "Bandingkan bentuk ruang dasar koordinasi: linear (BK=2, seperti [Ag(NH₃)₂]⁺) dan tetrahedral (BK=4, seperti [Zn(NH₃)₄]²⁺ atau [Ni(CO)₄])."
       }
     },
@@ -262,13 +409,43 @@
         {
           "tipe": "comparisonTable",
           "judul": "Korelasi Bilangan Koordinasi, Hibridisasi, dan Geometri Kompleks",
-          "kolom": ["Bilangan Koordinasi", "Hibridisasi", "Geometri", "Contoh Kompleks & Sifat Magnetik"],
+          "kolom": [
+            "Bilangan Koordinasi",
+            "Hibridisasi",
+            "Geometri",
+            "Contoh Kompleks & Sifat Magnetik"
+          ],
           "baris": [
-            ["2", "sp", "Linear (180°)", "[Ag(NH₃)₂]⁺, [Cu(CN)₂]⁻"],
-            ["4", "sp³", "Tetrahedral (109,5°)", "[Zn(NH₃)₄]²⁺, [Ni(CO)₄] (diamagnetik), [FeCl₄]⁻"],
-            ["4", "dsp²", "Segiempat Planar (90°)", "[Ni(CN)₄]²⁻ (diamagnetik), cis-[Pt(NH₃)₂Cl₂]"],
-            ["6", "d²sp³ (orbital dalam)", "Oktahedral (90°)", "[Fe(CN)₆]⁴⁻ (ligan kuat CN⁻, spin rendah, diamagnetik)"],
-            ["6", "sp³d² (orbital luar)", "Oktahedral (90°)", "[FeF₆]³⁻ (ligan lemah F⁻, spin tinggi, 5 e⁻ tunggal)"]
+            [
+              "2",
+              "sp",
+              "Linear (180°)",
+              "[Ag(NH₃)₂]⁺, [Cu(CN)₂]⁻"
+            ],
+            [
+              "4",
+              "sp³",
+              "Tetrahedral (109,5°)",
+              "[Zn(NH₃)₄]²⁺, [Ni(CO)₄] (diamagnetik), [FeCl₄]⁻"
+            ],
+            [
+              "4",
+              "dsp²",
+              "Segiempat Planar (90°)",
+              "[Ni(CN)₄]²⁻ (diamagnetik), cis-[Pt(NH₃)₂Cl₂]"
+            ],
+            [
+              "6",
+              "d²sp³ (orbital dalam)",
+              "Oktahedral (90°)",
+              "[Fe(CN)₆]⁴⁻ (ligan kuat CN⁻, spin rendah, diamagnetik)"
+            ],
+            [
+              "6",
+              "sp³d² (orbital luar)",
+              "Oktahedral (90°)",
+              "[FeF₆]³⁻ (ligan lemah F⁻, spin tinggi, 5 e⁻ tunggal)"
+            ]
           ],
           "catatan": "Ligan medan kuat (CN⁻, CO) mendorong elektron d berpasangan di orbital dalam (spin rendah), sedangkan ligan medan lemah (F⁻, Cl⁻) membiarkan elektron tersebar sesuai aturan Hund (spin tinggi)."
         }
@@ -398,7 +575,7 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Biloks & Bilangan Koordinasi",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tentukan muatan ion kompleks, bilangan oksidasi atom pusat, dan bilangan koordinasi pada senyawa [Ni(NH₃)₆]Cl₂ dan Na[AuCl₄]!"
     },
     {

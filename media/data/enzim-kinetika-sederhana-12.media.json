@@ -27,7 +27,7 @@
     "tujuanPembelajaran": [
       "Menjelaskan mekanisme kerja enzim sebagai biokatalis yang menurunkan energi aktivasi tanpa mengubah kesetimbangan reaksi.",
       "Menghitung laju awal reaksi enzimatik menggunakan persamaan Michaelis–Menten v = Vmax·[S]/(Km + [S]) serta memaknai nilai Km dan Vmax.",
-      "Membedakan efek inhibitor kompetitif dan inhibitor nonkompetitif terhadap kurva kinetika, nilai Km tampak, dan nilai Vmax."
+      "Membedakan efek inhibitor kompetitif dan inhibitor nonkompetitif terhadap kurva kinetika, nilai Km tampak, dan nilai Vmax secara kualitatif."
     ]
   },
   "ayatOfTheDay": {
@@ -79,20 +79,32 @@
       "keterangan": "Saat [S] = Km → v = ½ Vmax; saat [S] ≫ Km → v mendekati Vmax."
     },
     {
-      "label": "Inhibisi Kompetitif (Km Tampak)",
-      "rumus": "Km,app = Km · (1 + [[[I]|Ki]]) || Vmax tetap",
-      "keterangan": "Inhibitor bersaing di sisi aktif; pengaruhnya dapat diatasi oleh [S] sangat tinggi."
+      "label": "Inhibisi Kompetitif (Kualitatif)",
+      "rumus": "Km tampak ↑ (naik) || Vmax TETAP (dapat diatasi [S] tinggi)",
+      "keterangan": "Inhibitor bersaing dengan substrat di sisi aktif enzim."
     },
     {
-      "label": "Inhibisi Nonkompetitif Murni (Vmax Tampak)",
-      "rumus": "Vmax,app = [[Vmax|1 + ([I] / Ki)]] || Km tetap",
-      "keterangan": "Inhibitor mengikat sisi alosterik; penambahan [S] tidak memulihkan Vmax."
+      "label": "Inhibisi Nonkompetitif (Kualitatif)",
+      "rumus": "Vmax ↓ (turun) || Km TETAP (tak teratasi oleh [S] tinggi)",
+      "keterangan": "Inhibitor mengikat sisi alosterik di luar sisi aktif dan mengubah bentuk enzim."
     }
   ],
   "konstanta": [
-    { "simbol": "Km", "nilai": "Konsentrasi [S] saat v = ½ Vmax", "catatan": "Satuan konsentrasi (mM/µM); Km kecil = afinitas tinggi" },
-    { "simbol": "Vmax", "nilai": "Laju jenuh = kcat · [E]total", "catatan": "Sebanding dengan jumlah enzim aktif" },
-    { "simbol": "Suhu Optimum Manusia", "nilai": "≈ 37 °C", "catatan": "pH optimum: pepsin ~2 · amilase ~7 · tripsin ~8" }
+    {
+      "simbol": "Km",
+      "nilai": "Konsentrasi [S] saat v = ½ Vmax",
+      "catatan": "Satuan konsentrasi (mM/µM); Km kecil = afinitas tinggi"
+    },
+    {
+      "simbol": "Vmax",
+      "nilai": "Laju jenuh saat semua enzim aktif bekerja",
+      "catatan": "Sebanding dengan jumlah enzim aktif ([E]total)"
+    },
+    {
+      "simbol": "Suhu Optimum Manusia",
+      "nilai": "≈ 37 °C",
+      "catatan": "pH optimum: pepsin ~2 · amilase ~7 · tripsin ~8"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Oksidasi gula di luar tubuh memerlukan pembakaran ratusan derajat Celsius, tetapi di dalam sel tubuh kita reaksi itu berlangsung mulus pada 37 °C. Bagaimana enzim memungkinkannya dan mengapa obat tertentu dapat mengerem kerja enzim?",
@@ -156,7 +168,11 @@
       ],
       "visual": {
         "tipe": "energyProfileChart",
-        "config": { "deltaH": -45, "ea": 85, "eaCatalyst": 35 },
+        "config": {
+          "deltaH": -45,
+          "ea": 85,
+          "eaCatalyst": 35
+        },
         "caption": "Centang katalis/enzim untuk melihat penurunan puncak energi aktivasi (Ea) tanpa menggeser tingkat energi awal dan akhir."
       }
     },
@@ -172,20 +188,38 @@
         {
           "tipe": "formulaBox",
           "judul": "Rumus · Persamaan Michaelis–Menten",
-          "syarat": "Berlaku untuk laju awal (v₀) pada kondisi tunak (steady-state) sebelum produk menumpuk",
+          "syarat": "Berlaku untuk laju awal (v₀) saat laju pembentukan dan penguraian kompleks ES seimbang sebelum produk menumpuk",
           "rumus": "v = [[Vmax · [S]|Km + [S]]] || Jika [S] = Km → v = [[Vmax|2]]",
           "kapanDipakai": "Menghitung laju reaksi awal atau menaksir afinitas substrat (Km)",
           "keterangan": [
-            { "simbol": "v", "arti": "laju awal reaksi enzimatik", "satuan": "µmol/menit (atau M/s)" },
-            { "simbol": "Vmax", "arti": "laju maksimum saat enzim jenuh penuh", "satuan": "sama dengan satuan v" },
-            { "simbol": "[S]", "arti": "konsentrasi substrat awal", "satuan": "mM (atau M)" },
-            { "simbol": "Km", "arti": "tetapan Michaelis ([S] saat v = ½ Vmax)", "satuan": "sama dengan satuan [S]" }
+            {
+              "simbol": "v",
+              "arti": "laju awal reaksi enzimatik",
+              "satuan": "µmol/menit (atau M/s)"
+            },
+            {
+              "simbol": "Vmax",
+              "arti": "laju maksimum saat enzim jenuh penuh",
+              "satuan": "sama dengan satuan v"
+            },
+            {
+              "simbol": "[S]",
+              "arti": "konsentrasi substrat awal",
+              "satuan": "mM (atau M)"
+            },
+            {
+              "simbol": "Km",
+              "arti": "tetapan Michaelis ([S] saat v = ½ Vmax)",
+              "satuan": "sama dengan satuan [S]"
+            }
           ]
         }
       ],
       "visual": {
         "tipe": "kineticsRateSim",
-        "config": { "mode": "enzyme-mm" },
+        "config": {
+          "mode": "enzyme-mm"
+        },
         "caption": "Bandingkan kurva Michaelis–Menten Enzim Normal dengan Inhibitor Kompetitif dan Inhibitor Nonkompetitif."
       }
     },
@@ -198,26 +232,45 @@
       ],
       "blok": [
         {
-          "tipe": "formulaBox",
-          "judul": "Rumus · Koreksi Parameter oleh Inhibitor Reversibel",
-          "syarat": "Inhibitor terikat secara reversibel dengan tetapan disosiasi inhibitor Ki",
-          "rumus": "Kompetitif: Km,app = Km · (1 + [[[I]|Ki]]) ,  Vmax tetap || Nonkompetitif: Vmax,app = [[Vmax|1 + ([I] / Ki)]] ,  Km tetap",
-          "kapanDipakai": "Menghitung laju reaksi di bawah pengaruh inhibitor kompetitif atau nonkompetitif",
-          "keterangan": [
-            { "simbol": "[I]", "arti": "konsentrasi inhibitor", "satuan": "mM (sama dengan Ki)" },
-            { "simbol": "Ki", "arti": "tetapan disosiasi kompleks EI (Ki kecil = inhibitor kuat)", "satuan": "mM" }
-          ]
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Cara Cepat Mengingat Efek Inhibitor pada Kurva",
+          "isi": "Kompetitif: berebut sisi aktif → butuh [S] lebih banyak (Km naik), tetapi Vmax tetap tercapai bila [S] berlebih. Nonkompetitif: mengikat sisi lain (alosterik) → bentuk enzim berubah sehingga Vmax turun dan Km tetap."
         },
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Inhibitor Kompetitif dan Nonkompetitif",
-          "kolom": ["Aspek Pembanding", "Inhibitor Kompetitif", "Inhibitor Nonkompetitif (Murni)"],
+          "kolom": [
+            "Aspek Pembanding",
+            "Inhibitor Kompetitif",
+            "Inhibitor Nonkompetitif (Murni)"
+          ],
           "baris": [
-            ["Lokasi pengikatan", "==Sisi aktif== (mirip bentuk substrat)", "==Sisi alosterik== (di luar sisi aktif)"],
-            ["Pengaruh pada Km", "==Km tampak naik== (afinitas tampak turun)", "==Km tetap== (tidak berubah)"],
-            ["Pengaruh pada Vmax", "==Vmax tetap==", "==Vmax turun=="],
-            ["Bisakah diatasi [S] tinggi?", "==Ya==, substrat berlebih menggeser inhibitor", "==Tidak==, substrat tidak dapat mengusir inhibitor"],
-            ["Contoh nyata", "Malonat terhadap suksinat dehidrogenase; statin", "Ion sianida (CN⁻) pada sitokrom oksidase; logam berat"]
+            [
+              "Lokasi pengikatan",
+              "==Sisi aktif== (mirip bentuk substrat)",
+              "==Sisi alosterik== (di luar sisi aktif)"
+            ],
+            [
+              "Pengaruh pada Km",
+              "==Km tampak naik== (afinitas tampak turun)",
+              "==Km tetap== (tidak berubah)"
+            ],
+            [
+              "Pengaruh pada Vmax",
+              "==Vmax tetap==",
+              "==Vmax turun=="
+            ],
+            [
+              "Bisakah diatasi [S] tinggi?",
+              "==Ya==, substrat berlebih menggeser inhibitor",
+              "==Tidak==, substrat tidak dapat mengusir inhibitor"
+            ],
+            [
+              "Contoh nyata",
+              "Malonat terhadap suksinat dehidrogenase; statin",
+              "Alanin terhadap piruvat kinase (catatan: CN⁻ dan logam berat bekerja sebagai inhibitor koordinasi/ireversibel)"
+            ]
           ]
         }
       ]
@@ -234,7 +287,7 @@
         {
           "tipe": "selfCheck",
           "pertanyaan": "Jika konsentrasi enzim [E] digandakan dua kali pada saat substrat [S] berlebih, apa yang terjadi pada nilai Vmax dan Km?",
-          "petunjuk": "Ingat bahwa Vmax = kcat·[E]total, sedangkan Km adalah sifat afinitas intrinsik tiap molekul enzim terhadap substratnya."
+          "petunjuk": "Ingat bahwa Vmax berbanding lurus dengan konsentrasi total enzim aktif ([E]total), sedangkan Km adalah sifat afinitas intrinsik tiap molekul enzim terhadap substratnya."
         }
       ]
     },
@@ -310,19 +363,18 @@
     },
     {
       "id": "cs-2",
-      "kategori": "perhitungan",
-      "judul": "Laju Reaksi Enzim di Bawah Pengaruh Inhibitor Kompetitif",
-      "soal": "Pada enzim dengan Vmax = 80 µmol/menit dan Km = 4,0 mM, ditambahkan inhibitor kompetitif [I] = 3,0 mM (Ki = 1,5 mM) saat [S] = 4,0 mM. Hitung Km tampak (Km,app) dan laju reaksi baru (v)!",
+      "kategori": "teori",
+      "judul": "Prediksi Kurva Enzim pada Penambahan Substrat Berlebih",
+      "soal": "Sebuah enzim yang sedang dihambat oleh inhibitor X kembali mencapai laju maksimum semula (Vmax) setelah konsentrasi substrat [S] diperbesar 10× lipat. Termasuk jenis inhibitor apakah zat X, dan bagaimana perubahan nilai Km tampaknya?",
       "diketahui": [
-        "Vmax = 80 µmol/menit, Km = 4,0 mM",
-        "[I] = 3,0 mM, Ki = 1,5 mM, [S] = 4,0 mM"
+        "Penambahan [S] berlebih memulihkan laju hingga Vmax awal tercapai."
       ],
-      "strategi": "Hitung Km,app = Km(1 + [I]/Ki) sambil menjaga Vmax tetap, lalu hitung v.",
+      "strategi": "Ingat bahwa hanya inhibitor kompetitif yang dapat digeser oleh konsentrasi substrat tinggi di sisi aktif.",
       "langkahPenyelesaian": [
-        "Km,app = 4,0 × (1 + 3,0 / 1,5) = 4,0 × (1 + 2) = 12,0 mM.",
-        "v = (80 × 4,0) / (12,0 + 4,0) = 320 / 16,0 = 20 µmol/menit."
+        "Karena [S] tinggi berhasil mengalahkan inhibitor X, maka zat X bersaing di sisi aktif enzim → inhibitor kompetitif.",
+        "Akibat persaingan di sisi aktif, dibutuhkan lebih banyak substrat untuk mencapai ½ Vmax sehingga Km tampak meningkat."
       ],
-      "jawabanAkhir": "Km,app = 12,0 mM dan laju reaksi v = 20 µmol/menit (turun separuh)."
+      "jawabanAkhir": "Inhibitor kompetitif; nilai Km tampak naik sedangkan Vmax tetap."
     },
     {
       "id": "cs-3",
@@ -364,9 +416,9 @@
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Inhibisi Kompetitif",
-      "tipe": "hitungan",
-      "soal": "Sebuah reaksi enzimatik memiliki Vmax = 100 µmol/menit dan Km = 2,5 mM. Jika ditambahkan inhibitor kompetitif [I] = 4,0 mM dengan Ki = 2,0 mM pada saat [S] = 2,5 mM, hitung Km tampak (Km,app) dan laju reaksi (v)!"
+      "kategori": "Inhibisi Kompetitif vs Nonkompetitif",
+      "tipe": "konsep",
+      "soal": "Mengapa efek inhibitor kompetitif dapat dikurangi dengan menambahkan konsentrasi substrat [S] yang sangat tinggi, sedangkan efek inhibitor nonkompetitif tidak dapat diatasi dengan cara yang sama?"
     },
     {
       "id": "latihan-mandiri-3",
@@ -401,7 +453,13 @@
     },
     {
       "q": "Pada persamaan Michaelis–Menten v = Vmax·[S]/(Km + [S]), saat konsentrasi substrat [S] tepat sama dengan Km, besar laju awal v adalah ....",
-      "options": ["Nol", "½ Vmax", "Vmax", "2 Vmax", "Km · Vmax"],
+      "options": [
+        "Nol",
+        "½ Vmax",
+        "Vmax",
+        "2 Vmax",
+        "Km · Vmax"
+      ],
       "answer": 1
     },
     {
@@ -428,17 +486,35 @@
     },
     {
       "q": "Inhibitor yang berikatan di sisi alosterik sehingga menurunkan Vmax tanpa mengubah Km disebut inhibitor ....",
-      "options": ["Kompetitif", "Substrat", "Nonkompetitif", "Kofaktor", "Holoenzim"],
+      "options": [
+        "Kompetitif",
+        "Substrat",
+        "Nonkompetitif",
+        "Kofaktor",
+        "Holoenzim"
+      ],
       "answer": 2
     },
     {
       "q": "Suatu enzim mempunyai Vmax = 60 µmol/menit dan Km = 3 mM. Pada konsentrasi substrat [S] = 6 mM tanpa inhibitor, laju awal reaksi v adalah ....",
-      "options": ["20 µmol/menit", "40 µmol/menit", "30 µmol/menit", "45 µmol/menit", "60 µmol/menit"],
+      "options": [
+        "20 µmol/menit",
+        "40 µmol/menit",
+        "30 µmol/menit",
+        "45 µmol/menit",
+        "60 µmol/menit"
+      ],
       "answer": 1
     },
     {
       "q": "Bagian protein penyusun enzim yang belum memiliki aktivitas katalitik sebelum bergabung dengan kofaktor atau koenzimnya disebut ....",
-      "options": ["Holoenzim", "Gugus prostetik", "Ribozim", "Apoenzim", "Substrat"],
+      "options": [
+        "Holoenzim",
+        "Gugus prostetik",
+        "Ribozim",
+        "Apoenzim",
+        "Substrat"
+      ],
       "answer": 3
     },
     {
@@ -453,9 +529,15 @@
       "answer": 2
     },
     {
-      "q": "Jika enzim memiliki Km = 2 mM dan diberi inhibitor kompetitif [I] = 4 mM dengan nilai Ki = 2 mM, maka nilai Km tampaknya (Km,app) menjadi ....",
-      "options": ["2 mM", "3 mM", "4 mM", "5 mM", "6 mM"],
-      "answer": 4
+      "q": "Suhu optimum bagi sebagian besar enzim di dalam tubuh manusia berkisar sekitar ....",
+      "options": [
+        "0 °C",
+        "15 °C",
+        "25 °C",
+        "37 °C",
+        "85 °C"
+      ],
+      "answer": 3
     },
     {
       "q": "Pemanasan enzim jauh di atas suhu optimumnya (misal > 70 °C) menyebabkan laju reaksi turun drastis karena ....",

@@ -168,11 +168,27 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbedaan Tegas Orbit (Bohr) vs Orbital (Mekanika Kuantum)",
-          "kolom": ["Aspek Pembanding", "Orbit (Model Bohr)", "Orbital (Mekanika Kuantum)"],
+          "kolom": [
+            "Aspek Pembanding",
+            "Orbit (Model Bohr)",
+            "Orbital (Mekanika Kuantum)"
+          ],
           "baris": [
-            ["Bentuk ruang", "Lintasan melingkar 2 dimensi yang pasti", "Awan kebolehjadian 3 dimensi (s, p, d, f)"],
-            ["Kepastian posisi", "Jarak dan jari-jari lintasan dianggap eksak", "Mengikuti asas ketidakpastian Heisenberg (peluang ψ²)"],
-            ["Kesesuaian spektrum", "Hanya akurat untuk atom berelektron tunggal (H)", "Akurat untuk semua atom berelektron banyak & efek Zeeman"]
+            [
+              "Bentuk ruang",
+              "Lintasan melingkar 2 dimensi yang pasti",
+              "Awan kebolehjadian 3 dimensi (s, p, d, f)"
+            ],
+            [
+              "Kepastian posisi",
+              "Jarak dan jari-jari lintasan dianggap eksak",
+              "Mengikuti asas ketidakpastian Heisenberg (peluang ψ²)"
+            ],
+            [
+              "Kesesuaian spektrum",
+              "Hanya akurat untuk atom berelektron tunggal (H)",
+              "Akurat untuk semua atom berelektron banyak & efek Zeeman"
+            ]
           ]
         }
       ]
@@ -193,10 +209,26 @@
           "rumus": "n = 1, 2, 3, ... (n ≥ 1) || 0 ≤ l ≤ n − 1 || −l ≤ m ≤ +l || s = +[[1|2]] atau −[[1|2]]",
           "kapanDipakai": "Memeriksa apakah suatu kombinasi (n, l, m, s) valid atau mustahil",
           "keterangan": [
-            { "simbol": "n", "arti": "bilangan kuantum utama (menentukan kulit & tingkat energi)", "satuan": "1, 2, 3, ..." },
-            { "simbol": "l", "arti": "bilangan kuantum azimut (menentukan subkulit & bentuk orbital)", "satuan": "0(s), 1(p), 2(d), 3(f)" },
-            { "simbol": "m", "arti": "bilangan kuantum magnetik (orientasi ruang orbital)", "satuan": "−l s.d. +l" },
-            { "simbol": "s", "arti": "bilangan kuantum spin (arah perputaran elektron)", "satuan": "+½ (↑) atau −½ (↓)" }
+            {
+              "simbol": "n",
+              "arti": "bilangan kuantum utama (menentukan kulit & tingkat energi)",
+              "satuan": "1, 2, 3, ..."
+            },
+            {
+              "simbol": "l",
+              "arti": "bilangan kuantum azimut (menentukan subkulit & bentuk orbital)",
+              "satuan": "0(s), 1(p), 2(d), 3(f)"
+            },
+            {
+              "simbol": "m",
+              "arti": "bilangan kuantum magnetik (orientasi ruang orbital)",
+              "satuan": "−l s.d. +l"
+            },
+            {
+              "simbol": "s",
+              "arti": "bilangan kuantum spin (arah perputaran elektron)",
+              "satuan": "+½ (↑) atau −½ (↓)"
+            }
           ],
           "catatan": "Contoh set TERLARANG: (n=2, l=2, m=0, s=+½) tidak mungkin karena untuk n=2, nilai l maksimum hanya n − 1 = 1 (tidak ada subkulit 2d!)."
         }
@@ -214,12 +246,42 @@
         {
           "tipe": "comparisonTable",
           "judul": "Hubungan Subkulit, Nilai l, Rentang m, & Kapasitas Elektron",
-          "kolom": ["Subkulit", "Nilai l", "Rentang Nilai m", "Jumlah Orbital (2l + 1)", "Maksimum Elektron"],
+          "kolom": [
+            "Subkulit",
+            "Nilai l",
+            "Rentang Nilai m",
+            "Jumlah Orbital (2l + 1)",
+            "Maksimum Elektron"
+          ],
           "baris": [
-            ["s (sharp)", "0", "0", "1 kotak", "2 elektron"],
-            ["p (principal)", "1", "−1, 0, +1", "3 kotak", "6 elektron"],
-            ["d (diffuse)", "2", "−2, −1, 0, +1, +2", "5 kotak", "10 elektron"],
-            ["f (fundamental)", "3", "−3, −2, −1, 0, +1, +2, +3", "7 kotak", "14 elektron"]
+            [
+              "s (sharp)",
+              "0",
+              "0",
+              "1 kotak",
+              "2 elektron"
+            ],
+            [
+              "p (principal)",
+              "1",
+              "−1, 0, +1",
+              "3 kotak",
+              "6 elektron"
+            ],
+            [
+              "d (diffuse)",
+              "2",
+              "−2, −1, 0, +1, +2",
+              "5 kotak",
+              "10 elektron"
+            ],
+            [
+              "f (fundamental)",
+              "3",
+              "−3, −2, −1, 0, +1, +2, +3",
+              "7 kotak",
+              "14 elektron"
+            ]
           ]
         },
         {
@@ -229,8 +291,16 @@
           "rumus": "Orbital(subkulit) = 2l + 1 || e(maks subkulit) = 2(2l + 1) || e(maks kulit) = 2n²",
           "kapanDipakai": "Menghitung jumlah kotak diagram orbital dan daya tampung elektron subkulit/kulit",
           "keterangan": [
-            { "simbol": "2l + 1", "arti": "jumlah orbital pada subkulit dengan azimut l", "satuan": "orbital" },
-            { "simbol": "n²", "arti": "jumlah total orbital pada seluruh subkulit di kulit ke-n", "satuan": "orbital" }
+            {
+              "simbol": "2l + 1",
+              "arti": "jumlah orbital pada subkulit dengan azimut l",
+              "satuan": "orbital"
+            },
+            {
+              "simbol": "n²",
+              "arti": "jumlah total orbital pada seluruh subkulit di kulit ke-n",
+              "satuan": "orbital"
+            }
           ]
         }
       ]
@@ -259,7 +329,9 @@
       ],
       "visual": {
         "tipe": "periodicTrendsSim",
-        "config": { "mode": "quantum" },
+        "config": {
+          "mode": "quantum"
+        },
         "caption": "Pilih unsur C, N, O, Cr, Fe, atau Cu untuk melihat pengisian diagram kotak orbital (aturan Hund) dan keempat bilangan kuantum elektron terakhirnya."
       }
     },
@@ -391,19 +463,19 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Bilangan Kuantum Elektron Terakhir",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tentukan konfigurasi elektron subkulit serta keempat bilangan kuantum (n, l, m, s) dari elektron terakhir atom fosforus (₁₅P) dan atom skandium (₂₁Sc)."
     },
     {
       "id": "latihan-mandiri-2",
       "kategori": "Rekonstruksi Nomor Atom",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Elektron terakhir suatu atom netral Y memiliki bilangan kuantum n = 3, l = 1, m = +1, dan s = −½. Hitung nomor atom (Z) dan jumlah seluruh elektron yang berpasangan pada subkulit terakhir atom Y."
     },
     {
       "id": "latihan-mandiri-3",
       "kategori": "Kapasitas Orbital Kulit",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Hitung jumlah total orbital dan jumlah elektron maksimum yang dapat ditampung pada seluruh kulit utama ke-4 (n = 4) beserta rincian nama subkulitnya."
     },
     {

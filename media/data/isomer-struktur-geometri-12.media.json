@@ -21,7 +21,7 @@
       "isomer geometri",
       "cis dan trans",
       "prioritas CIP",
-      "derajat ketidakjenuhan"
+      "rumus umum isomer"
     ],
     "tujuanPembelajaran": [
       "Membedakan isomer struktur (rangka, posisi, dan gugus fungsi) dari dua gambar struktur yang sebenarnya merepresentasikan molekul yang sama.",
@@ -40,9 +40,9 @@
     "deskripsi": "Klik simpul untuk meninjau ringkasan konsep lalu tekan Pelajari.",
     "nodes": [
       {
-        "id": "iso-dbe",
-        "label": "Rumus Molekul & DBE",
-        "ringkasan": "Isomer memiliki rumus molekul sama tetapi konektivitas atau susunan ruang berbeda; cek nilai DBE terlebih dahulu.",
+        "id": "iso-rumus",
+        "label": "Rumus Molekul & Klasifikasi",
+        "ringkasan": "Isomer memiliki rumus molekul sama tetapi konektivitas atau susunan ruang berbeda; cek pola rumus umumnya lebih dahulu.",
         "targetStepIndex": 0
       },
       {
@@ -73,9 +73,9 @@
   },
   "ringkasanRumus": [
     {
-      "label": "Derajat Ketidakjenuhan (DBE / IHD)",
-      "rumus": "DBE = C + 1 − [[H + X − N|2]] || O tidak memengaruhi hitungan DBE",
-      "keterangan": "Setiap DBE = 1 menyatakan adanya 1 ikatan π (rangkap) atau 1 cincin siklik; ikatan rangkap tiga menyumbang DBE = 2."
+      "label": "Pola Rumus Umum Hidrokarbon",
+      "rumus": "Alkana: CₙH₂ₙ₊₂ (jenuh) || Alkena/Sikloalkana: CₙH₂ₙ || Alkuna/Alkadiena: CₙH₂ₙ₋₂",
+      "keterangan": "Setiap berkurangnya 2 atom H dari rumus alkana menunjukkan adanya 1 ikatan rangkap dua atau 1 cincin siklik."
     },
     {
       "label": "Deret Homolog & Pasangan Isomer Gugus Fungsi",
@@ -156,37 +156,45 @@
   "langkahKonsep": [
     {
       "id": "k1",
-      "judul": "Rumus Molekul, Derajat Ketidakjenuhan (DBE), dan Klasifikasi Isomer",
+      "judul": "Rumus Molekul, Pola Kejenuhan, dan Klasifikasi Isomer",
       "layout": "split",
       "paragraf": [
-        "Dua senyawa disebut ==isomer== apabila memiliki ==rumus molekul yang sama persis== namun berbeda struktur atau orientasi ruangnya. Sebelum menggambar isomer, hitung terlebih dahulu ==derajat ketidakjenuhan (DBE)== untuk mengetahui total jumlah ikatan rangkap atau cincin yang terkandung.",
+        "Dua senyawa disebut ==isomer== apabila memiliki ==rumus molekul yang sama persis== namun berbeda struktur atau orientasi ruangnya. Sebelum menggambar isomer, cocokkan rumus molekulnya dengan ==deret homolog== untuk mengetahui apakah senyawa bersifat jenuh atau memiliki ikatan rangkap/cincin.",
         "Isomer terbagi menjadi dua cabang utama: ==isomer struktur (konstitusional)== yang berbeda urutan keterikatan atomnya, dan ==stereoisomer== (termasuk isomer geometri cis–trans) yang konektivitasnya sama tetapi arah ruangnya berbeda."
       ],
       "poinKunci": [
         "Langkah 1: Pastikan rumus molekul identik terlebih dahulu",
-        "Langkah 2: Hitung DBE untuk mendeteksi adanya C=C, C≡C, C=O, atau cincin",
+        "Langkah 2: Bandingkan jumlah atom H dengan rumus alkana (CₙH₂ₙ₊₂) untuk mendeteksi adanya ikatan rangkap atau cincin",
         "Langkah 3: Bandingkan nama IUPAC — nama IUPAC berbeda dengan rumus sama menandakan isomer"
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus · Derajat Ketidakjenuhan (DBE / IHD)",
-          "syarat": "Berlaku untuk molekul organik kovalen netral berunsur C, H, O, N, dan halogen (X)",
-          "rumus": "DBE = C + 1 − [[H + X − N|2]] || DBE = 0 (jenuh asiklik) | DBE = 1 (1 ikatan π atau 1 cincin)",
-          "kapanDipakai": "Memprediksi keberadaan ikatan rangkap atau cincin langsung dari rumus molekul",
+          "judul": "Rumus · Perbandingan Pola Rumus Umum & Isomer Fungsi",
+          "syarat": "Berlaku untuk senyawa karbon rantai terbuka umum tingkat SMA",
+          "rumus": "CₙH₂ₙ₊₂O → Alkohol / Eter || CₙH₂ₙO → Aldehida / Keton || CₙH₂ₙO₂ → Asam Karboksilat / Ester",
+          "kapanDipakai": "Menebak golongan isomer gugus fungsi yang mungkin langsung dari rumus molekul",
           "keterangan": [
-            { "simbol": "C", "arti": "jumlah atom karbon", "satuan": "atom" },
-            { "simbol": "H", "arti": "jumlah atom hidrogen", "satuan": "atom" },
-            { "simbol": "X", "arti": "jumlah atom halogen (F, Cl, Br, I)", "satuan": "atom" },
-            { "simbol": "N", "arti": "jumlah atom nitrogen", "satuan": "atom" }
+            {
+              "simbol": "n",
+              "arti": "jumlah atom karbon dalam rantai",
+              "satuan": "bilangan bulat"
+            },
+            {
+              "simbol": "−2 H",
+              "arti": "setiap kekurangan 2 atom H berarti ada 1 ikatan rangkap atau 1 cincin",
+              "satuan": "pola struktur"
+            }
           ],
-          "catatan": "Atom oksigen (O) dan belerang (S) divalen diabaikan dalam perhitungan DBE."
+          "catatan": "Contoh: C₃H₆O kekurangan 2 atom H dibanding C₃H₈O, sehingga pasti memiliki 1 ikatan rangkap C=O (aldehida atau keton) atau C=C/cincin."
         }
       ],
       "visual": {
         "tipe": "organicMechanismSim",
-        "config": { "mode": "hydrocarbon-isomer" },
-        "caption": "Uji rumus umum alkana (DBE = 0), alkena (DBE = 1), dan alkuna (DBE = 2) berdasarkan jumlah atom karbon n."
+        "config": {
+          "mode": "hydrocarbon-isomer"
+        },
+        "caption": "Uji rumus umum alkana (ikatan tunggal), alkena (1 rangkap dua), dan alkuna (1 rangkap tiga) berdasarkan jumlah atom karbon n."
       }
     },
     {
@@ -201,11 +209,31 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Isomer Rangka vs Isomer Posisi",
-          "kolom": ["Jenis Isomer", "Yang Tetap Sama", "Yang Berubah", "Contoh Pasangan"],
+          "kolom": [
+            "Jenis Isomer",
+            "Yang Tetap Sama",
+            "Yang Berubah",
+            "Contoh Pasangan"
+          ],
           "baris": [
-            ["Isomer Rangka", "Rumus molekul & golongan gugus fungsi", "Panjang rantai induk / letak cabang alkil", "Pentana vs 2-metilbutana (C₅H₁₂)"],
-            ["Isomer Posisi", "Rumus molekul, kerangka karbon, & gugus fungsi", "Nomor lokan ikatan rangkap atau gugus fungsi", "But-1-ena vs But-2-ena (C₄H₈)"],
-            ["Isomer Posisi (Alkohol)", "Kerangka C₃ & gugus –OH", "Posisi –OH di C1 vs C2", "Propan-1-ol vs Propan-2-ol (C₃H₈O)"]
+            [
+              "Isomer Rangka",
+              "Rumus molekul & golongan gugus fungsi",
+              "Panjang rantai induk / letak cabang alkil",
+              "Pentana vs 2-metilbutana (C₅H₁₂)"
+            ],
+            [
+              "Isomer Posisi",
+              "Rumus molekul, kerangka karbon, & gugus fungsi",
+              "Nomor lokan ikatan rangkap atau gugus fungsi",
+              "But-1-ena vs But-2-ena (C₄H₈)"
+            ],
+            [
+              "Isomer Posisi (Alkohol)",
+              "Kerangka C₃ & gugus –OH",
+              "Posisi –OH di C1 vs C2",
+              "Propan-1-ol vs Propan-2-ol (C₃H₈O)"
+            ]
           ]
         },
         {
@@ -227,23 +255,45 @@
       "layout": "split",
       "paragraf": [
         "==Isomer gugus fungsi== memiliki rumus molekul sama namun ==gugus fungsinya berlainan==, sehingga sifat fisis dan reaksi kimianya berbeda jauh. Tiga pasangan utama yang wajib dikuasai: ==alkohol–eter (CₙH₂ₙ₊₂O)==, ==aldehida–keton (CₙH₂ₙO)==, dan ==asam karboksilat–ester (CₙH₂ₙO₂)==.",
-        "Selain itu, hidrokarbon tak jenuh juga dapat berisomer fungsi dengan struktur lain pada DBE yang setara: ==alkena dengan sikloalkana (CₙH₂ₙ)== serta ==alkuna dengan alkadiena atau sikloalkena (CₙH₂ₙ₋₂)==."
+        "Selain itu, hidrokarbon tak jenuh juga dapat berisomer fungsi dengan struktur lain berumus molekul sama: ==alkena dengan sikloalkana (CₙH₂ₙ)== serta ==alkuna dengan alkadiena atau sikloalkena (CₙH₂ₙ₋₂)==."
       ],
       "blok": [
         {
           "tipe": "comparisonTable",
           "judul": "Pasangan Baku Isomer Gugus Fungsi",
-          "kolom": ["Rumus Umum", "Pasangan Golongan", "Contoh Pasangan", "Pembeda Uji Kimia"],
+          "kolom": [
+            "Rumus Umum",
+            "Pasangan Golongan",
+            "Contoh Pasangan",
+            "Pembeda Uji Kimia"
+          ],
           "baris": [
-            ["CₙH₂ₙ₊₂O", "Alkohol ↔ Eter", "Etanol ↔ Metoksimetana (C₂H₆O)", "Alkohol bereaksi dengan logam Na melepas gas H₂; eter tidak"],
-            ["CₙH₂ₙO", "Aldehida ↔ Keton", "Propanal ↔ Propanon (C₃H₆O)", "Aldehida positif uji Tollens (cermin perak) & Fehling; keton negatif"],
-            ["CₙH₂ₙO₂", "Asam Karboksilat ↔ Ester", "Asam propanoat ↔ Metil etanoat (C₃H₆O₂)", "Asam memerahkan lakmus biru & bereaksi dengan NaHCO₃; ester netral beraroma buah"]
+            [
+              "CₙH₂ₙ₊₂O",
+              "Alkohol ↔ Eter",
+              "Etanol ↔ Metoksimetana (C₂H₆O)",
+              "Alkohol bereaksi dengan logam Na melepas gas H₂; eter tidak"
+            ],
+            [
+              "CₙH₂ₙO",
+              "Aldehida ↔ Keton",
+              "Propanal ↔ Propanon (C₃H₆O)",
+              "Aldehida positif uji Tollens (cermin perak) & Fehling; keton negatif"
+            ],
+            [
+              "CₙH₂ₙO₂",
+              "Asam Karboksilat ↔ Ester",
+              "Asam propanoat ↔ Metil etanoat (C₃H₆O₂)",
+              "Asam memerahkan lakmus biru & bereaksi dengan NaHCO₃; ester netral beraroma buah"
+            ]
           ]
         }
       ],
       "visual": {
         "tipe": "organicMechanismSim",
-        "config": { "mode": "functional-groups" },
+        "config": {
+          "mode": "functional-groups"
+        },
         "caption": "Bandingkan respons uji kimia pasangan isomer gugus fungsi (aldehida vs keton, alkohol vs eter)."
       }
     },
@@ -310,20 +360,20 @@
   "contohSoal": [
     {
       "id": "cs-1",
-      "kategori": "perhitungan",
-      "judul": "Menghitung DBE dan Memprediksi Golongan Isomer C₃H₆O",
-      "soal": "Suatu senyawa karbon memiliki rumus molekul C₃H₆O. Hitung nilai DBE-nya dan tuliskan kemungkinan isomer gugus fungsi rantai terbuka yang paling umum!",
+      "kategori": "teori",
+      "judul": "Mengidentifikasi Golongan Isomer dari Rumus Molekul C₃H₆O",
+      "soal": "Suatu senyawa karbon memiliki rumus molekul C₃H₆O. Bandingkan jumlah atom H-nya terhadap pola alkana/alkohol (C₃H₈O) dan tuliskan pasangan isomer gugus fungsi karbonilnya!",
       "diketahui": [
-        "Jumlah atom C = 3, H = 6, O = 1",
-        "Atom O diabaikan pada rumus DBE"
+        "Rumus molekul: C₃H₆O (n = 3)",
+        "Rumus umum jenuh ber-O: CₙH₂ₙ₊₂O = C₃H₈O"
       ],
-      "strategi": "Hitung DBE dengan rumus C + 1 − (H + X − N)/2, lalu cari gugus fungsi rantai terbuka dengan 1 ikatan π.",
+      "strategi": "Cocokkan C₃H₆O dengan rumus umum tiga pasangan isomer fungsi (alkohol–eter, aldehida–keton, asam karboksilat–ester).",
       "langkahPenyelesaian": [
-        "DBE = 3 + 1 − (6 / 2) = 4 − 3 = 1.",
-        "Nilai DBE = 1 menunjukkan adanya tepat 1 ikatan rangkap (bisa C=O atau C=C) atau 1 cincin.",
-        "Untuk gugus karbonil (C=O), dua isomer gugus fungsi utamanya adalah propanal (CH₃–CH₂–CHO, aldehida) dan propanon (CH₃–CO–CH₃, keton)."
+        "Rumus C₃H₆O mengikuti pola CₙH₂ₙO (kekurangan 2 atom H dibanding C₃H₈O).",
+        "Kekurangan 2 atom H menunjukkan adanya tepat 1 ikatan rangkap (seperti gugus karbonil C=O).",
+        "Dua isomer gugus fungsi karbonilnya adalah propanal (CH₃–CH₂–CHO, aldehida) dan propanon (CH₃–CO–CH₃, keton)."
       ],
-      "jawabanAkhir": "DBE = 1; isomer gugus fungsi karbonilnya adalah propanal (aldehida) dan propanon (keton)."
+      "jawabanAkhir": "Mengikuti pola CₙH₂ₙO: propanal (aldehida) dan propanon (keton)."
     },
     {
       "id": "cs-2",
@@ -366,7 +416,7 @@
       "judul": "Membedakan Pasangan Isomer C₄H₁₀O di Laboratorium",
       "soal": "Dua botol berlabel X dan Y sama-sama berisi cairan dengan rumus C₄H₁₀O. Cairan X mendidih pada 117,7 °C dan menghasilkan gelembung gas saat ditetesi logam natrium, sedangkan Y mendidih pada 34,6 °C dan tidak bereaksi dengan natrium. Identifikasi jenis isomer keduanya!",
       "diketahui": [
-        "Rumus molekul sama: C₄H₁₀O (DBE = 0)",
+        "Rumus molekul sama: C₄H₁₀O (pola CₙH₂ₙ₊₂O)",
         "X: titik didih tinggi (117,7 °C), bereaksi dengan Na",
         "Y: titik didih rendah (34,6 °C), inert terhadap Na"
       ],
@@ -383,7 +433,7 @@
       "id": "latihan-mandiri-1",
       "kategori": "Enumerasi Isomer Struktur",
       "tipe": "konsep",
-      "soal": "Tuliskan seluruh isomer struktur untuk senyawa dengan rumus molekul C₄H₈Cl₂ (atau bila disederhanakan: seluruh isomer alkena C₄H₈ saja dan beri nama IUPAC masing-masing) serta kelompokkan mana yang berisomer rangka dan mana yang berisomer posisi!"
+      "soal": "Tuliskan seluruh isomer alkena rantai terbuka untuk rumus molekul C₄H₈ beserta nama IUPAC-nya, lalu kelompokkan mana yang berisomer rangka dan mana yang berisomer posisi!"
     },
     {
       "id": "latihan-mandiri-2",
@@ -393,9 +443,9 @@
     },
     {
       "id": "latihan-mandiri-3",
-      "kategori": "Perhitungan DBE",
-      "tipe": "hitungan",
-      "soal": "Hitung nilai derajat ketidakjenuhan (DBE) untuk senyawa aspirin (C₉H₈O₄) dan kafeina (C₈H₁₀N₄O₂) menggunakan rumus DBE = C + 1 − (H + X − N)/2."
+      "kategori": "Isomer Alkohol dan Eter",
+      "tipe": "konsep",
+      "soal": "Tuliskan seluruh isomer struktur golongan alkohol (alkanol) dengan rumus molekul C₄H₁₀O beserta nama IUPAC-nya, lalu kelompokkan mana yang berisomer rangka dan mana yang berisomer posisi!"
     },
     {
       "id": "latihan-mandiri-4",
@@ -467,13 +517,13 @@
       "answer": 4
     },
     {
-      "q": "Nilai derajat ketidakjenuhan (DBE) untuk senyawa dengan rumus molekul C₆H₁₀O₂ adalah ....",
+      "q": "Jumlah seluruh isomer struktur golongan alkohol (–OH) dengan rumus molekul C₄H₁₀O adalah ....",
       "options": [
-        "0",
-        "1",
-        "2",
-        "3",
-        "4"
+        "2 isomer",
+        "3 isomer",
+        "4 isomer",
+        "5 isomer",
+        "6 isomer"
       ],
       "answer": 2
     },

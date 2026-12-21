@@ -3,7 +3,7 @@
   "id": "bentuk-molekul-vsepr-11",
   "meta": {
     "judul": "Bentuk Geometri Molekul dan Teori Domain Elektron (VSEPR)",
-    "subjudul": "Meramalkan geometri 3D molekul dari tolakan pasangan elektron ikatan dan bebas, menganalisis penyusutan sudut CH₄–NH₃–H₂O, hingga geometri hipervalen.",
+    "subjudul": "Meramalkan geometri 3D molekul dari tolakan pasangan elektron ikatan dan bebas, serta menganalisis penyusutan sudut CH₄–NH₃–H₂O hingga domain 5 dan 6.",
     "kelas": "11",
     "fase": "F",
     "semester": "1",
@@ -28,7 +28,7 @@
       "Menentukan jumlah domain elektron (PEI dan PEB) pada atom pusat serta menuliskan notasi VSEPR AXₙEₘ.",
       "Membedakan geometri domain elektron dari geometri molekul apabila terdapat pasangan elektron bebas (PEB).",
       "Menjelaskan pengaruh kekuatan tolakan PEB–PEB > PEB–PEI > PEI–PEI terhadap penyusutan sudut ikatan pada deret CH₄ (109,5°), NH₃ (107°), dan H₂O (104,5°).",
-      "Meramalkan bentuk molekul untuk 2 hingga 6 domain elektron, termasuk geometri hipervalen seperti SF₄, ClF₃, XeF₂, BrF₅, dan XeF₄."
+      "Meramalkan bentuk molekul untuk 2 hingga 6 domain elektron pada molekul dan ion umum SMA seperti BeCl₂, BF₃, CH₄, NH₃, H₂O, SO₂, PCl₅, SF₄, dan SF₆."
     ]
   },
   "ayatOfTheDay": {
@@ -61,8 +61,8 @@
       },
       {
         "id": "vs-hiper",
-        "label": "Domain 5 & 6 (Hipervalen)",
-        "ringkasan": "Geometri trigonal bipiramida (PCl₅) dan oktahedral (SF₆) beserta turunannya yang memiliki PEB.",
+        "label": "Domain 5 & 6 (PCl₅ & SF₆)",
+        "ringkasan": "Geometri trigonal bipiramida (PCl₅) dan oktahedral (SF₆) beserta contoh umum yang memiliki PEB seperti SF₄ dan ClF₃.",
         "targetStepIndex": 3
       },
       {
@@ -96,12 +96,36 @@
     }
   ],
   "konstanta": [
-    { "simbol": "AX₂", "nilai": "180°", "catatan": "Linear (BeCl₂, CO₂)" },
-    { "simbol": "AX₃", "nilai": "120°", "catatan": "Trigonal planar (BF₃, SO₃)" },
-    { "simbol": "AX₄", "nilai": "109,5°", "catatan": "Tetrahedral (CH₄, CCl₄, NH₄⁺)" },
-    { "simbol": "AX₃E", "nilai": "107°", "catatan": "Piramida trigonal (NH₃, PCl₃)" },
-    { "simbol": "AX₂E₂", "nilai": "104,5°", "catatan": "Bengkok / huruf V (H₂O, OF₂)" },
-    { "simbol": "AX₅ / AX₆", "nilai": "90° & 120° / 90°", "catatan": "Trigonal bipiramida (PCl₅) / Oktahedral (SF₆)" }
+    {
+      "simbol": "AX₂",
+      "nilai": "180°",
+      "catatan": "Linear (BeCl₂, CO₂)"
+    },
+    {
+      "simbol": "AX₃",
+      "nilai": "120°",
+      "catatan": "Trigonal planar (BF₃, SO₃)"
+    },
+    {
+      "simbol": "AX₄",
+      "nilai": "109,5°",
+      "catatan": "Tetrahedral (CH₄, CCl₄, NH₄⁺)"
+    },
+    {
+      "simbol": "AX₃E",
+      "nilai": "107°",
+      "catatan": "Piramida trigonal (NH₃, PCl₃)"
+    },
+    {
+      "simbol": "AX₂E₂",
+      "nilai": "104,5°",
+      "catatan": "Bengkok / huruf V (H₂O, OF₂)"
+    },
+    {
+      "simbol": "AX₅ / AX₆",
+      "nilai": "90° & 120° / 90°",
+      "catatan": "Trigonal bipiramida (PCl₅) / Oktahedral (SF₆)"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Karbon dioksida (CO₂) dan air (H₂O) sama-sama memiliki tiga atom dengan satu atom pusat dan dua atom luar. Mengapa CO₂ berbentuk garis lurus (180°), sedangkan H₂O berbentuk huruf V dengan sudut tepat 104,5°?",
@@ -163,17 +187,35 @@
           "rumus": "Domain Total = n + m  ||  m = [[EV(pusat) − Σ(ikatan ligan) − q(ion)|2]]",
           "kapanDipakai": "Menentukan notasi AXₙEₘ secara cepat sebelum menetapkan geometri molekul",
           "keterangan": [
-            { "simbol": "n", "arti": "jumlah atom terikat ke atom pusat (PEI)", "satuan": "domain" },
-            { "simbol": "m", "arti": "jumlah pasangan elektron bebas pada atom pusat (PEB)", "satuan": "domain" },
-            { "simbol": "EV(pusat)", "arti": "elektron valensi atom pusat (nomor golongan A)", "satuan": "elektron" },
-            { "simbol": "q(ion)", "arti": "muatan total spesi (+ untuk kation, − untuk anion)", "satuan": "muatan" }
+            {
+              "simbol": "n",
+              "arti": "jumlah atom terikat ke atom pusat (PEI)",
+              "satuan": "domain"
+            },
+            {
+              "simbol": "m",
+              "arti": "jumlah pasangan elektron bebas pada atom pusat (PEB)",
+              "satuan": "domain"
+            },
+            {
+              "simbol": "EV(pusat)",
+              "arti": "elektron valensi atom pusat (nomor golongan A)",
+              "satuan": "elektron"
+            },
+            {
+              "simbol": "q(ion)",
+              "arti": "muatan total spesi (+ untuk kation, − untuk anion)",
+              "satuan": "muatan"
+            }
           ],
           "catatan": "Untuk oksigen terminal (seperti pada SO₂, CO₂, CO₃²⁻), tiap O memerlukan 2 elektron ikatan dari pusat; untuk H atau halogen terminal (F, Cl, Br, I), tiap ligan memerlukan 1 elektron."
         }
       ],
       "visual": {
         "tipe": "moleculeVseprView",
-        "config": { "defaultShape": "linear" },
+        "config": {
+          "defaultShape": "linear"
+        },
         "caption": "Klik tombol molekul CO₂, BF₃, CH₄, dan H₂O untuk membandingkan susunan ikatan dan sudut VSEPR-nya."
       }
     },
@@ -189,19 +231,57 @@
         {
           "tipe": "comparisonTable",
           "judul": "Geometri Dasar Simetris Tanpa PEB (AX₂ sampai AX₆)",
-          "kolom": ["Domain", "Notasi", "Geometri Molekul", "Sudut Ikatan", "Contoh"],
+          "kolom": [
+            "Domain",
+            "Notasi",
+            "Geometri Molekul",
+            "Sudut Ikatan",
+            "Contoh"
+          ],
           "baris": [
-            ["2", "AX₂", "Linear", "180°", "BeCl₂, CO₂, HCN"],
-            ["3", "AX₃", "Trigonal planar", "120°", "BF₃, BCl₃, SO₃, NO₃⁻"],
-            ["4", "AX₄", "Tetrahedral", "109,5°", "CH₄, CCl₄, SiH₄, NH₄⁺"],
-            ["5", "AX₅", "Trigonal bipiramida", "90° (aksial) & 120° (ekuatorial)", "PCl₅, PF₅"],
-            ["6", "AX₆", "Oktahedral", "90°", "SF₆, PCl₆⁻"]
+            [
+              "2",
+              "AX₂",
+              "Linear",
+              "180°",
+              "BeCl₂, CO₂, HCN"
+            ],
+            [
+              "3",
+              "AX₃",
+              "Trigonal planar",
+              "120°",
+              "BF₃, BCl₃, SO₃, NO₃⁻"
+            ],
+            [
+              "4",
+              "AX₄",
+              "Tetrahedral",
+              "109,5°",
+              "CH₄, CCl₄, SiH₄, NH₄⁺"
+            ],
+            [
+              "5",
+              "AX₅",
+              "Trigonal bipiramida",
+              "90° (aksial) & 120° (ekuatorial)",
+              "PCl₅, PF₅"
+            ],
+            [
+              "6",
+              "AX₆",
+              "Oktahedral",
+              "90°",
+              "SF₆, PCl₆⁻"
+            ]
           ]
         }
       ],
       "visual": {
         "tipe": "moleculeVseprView",
-        "config": { "defaultShape": "tetrahedral" },
+        "config": {
+          "defaultShape": "tetrahedral"
+        },
         "caption": "Amati geometri tetrahedral CH₄ (AX₄) dengan empat ikatan identik bersudut 109,5° di ruang tiga dimensi."
       }
     },
@@ -217,43 +297,106 @@
         {
           "tipe": "comparisonTable",
           "judul": "Perbandingan Tiga Molekul Isodomain (4 Domain Elektron)",
-          "kolom": ["Molekul", "PEI (n)", "PEB (m)", "Notasi", "Geometri Molekul", "Sudut Ikatan"],
+          "kolom": [
+            "Molekul",
+            "PEI (n)",
+            "PEB (m)",
+            "Notasi",
+            "Geometri Molekul",
+            "Sudut Ikatan"
+          ],
           "baris": [
-            ["CH₄", "4", "0", "AX₄", "Tetrahedral", "109,5°"],
-            ["NH₃", "3", "1", "AX₃E", "Piramida trigonal", "107°"],
-            ["H₂O", "2", "2", "AX₂E₂", "Bengkok / huruf V", "104,5°"]
+            [
+              "CH₄",
+              "4",
+              "0",
+              "AX₄",
+              "Tetrahedral",
+              "109,5°"
+            ],
+            [
+              "NH₃",
+              "3",
+              "1",
+              "AX₃E",
+              "Piramida trigonal",
+              "107°"
+            ],
+            [
+              "H₂O",
+              "2",
+              "2",
+              "AX₂E₂",
+              "Bengkok / huruf V",
+              "104,5°"
+            ]
           ],
           "catatan": "Ikatan rangkap dua juga menempati ruang sedikit lebih lebar dari ikatan tunggal. Pada formaldehida (CH₂O, AX₃), sudut H–C=O ≈ 122° sedangkan H–C–H ≈ 116°."
         }
       ],
       "visual": {
         "tipe": "moleculeVseprView",
-        "config": { "defaultShape": "bent" },
+        "config": {
+          "defaultShape": "bent"
+        },
         "caption": "Bandingkan bentuk bengkok H₂O (104,5°) dengan tetrahedral CH₄ (109,5°) dan linear CO₂ (180°)."
       }
     },
     {
       "id": "k4",
-      "judul": "Geometri Domain 5 dan 6 (Molekul Hipervalen Ber-PEB)",
+      "judul": "Geometri Domain 5 dan 6 (PCl₅, SF₆, dan Turunan Ber-PEB)",
       "layout": "wide",
       "paragraf": [
-        "Pada geometri dasar ==5 domain (trigonal bipiramida)== terdapat dua posisi tak setara: 3 posisi ==ekuatorial== (sudut 120° antar-ekuatorial, hanya ada 2 tetangga 90°) dan 2 posisi ==aksial== (berhadapan 90° dengan 3 ikatan ekuatorial). Untuk meminimalkan tolakan 90°, ==PEB pada domain 5 SELALU menempati posisi ekuatorial==.",
-        "Sebaliknya, pada geometri ==6 domain (oktahedral)== keenam posisinya identik (semuanya 90°). Jika terdapat 1 PEB (AX₅E), terbentuk ==piramida segiempat== (contoh BrF₅). Jika terdapat 2 PEB (AX₄E₂), PEB kedua menempati sisi berseberangan 180° agar tolakan PEB–PEB minimum, menghasilkan bentuk ==segiempat planar== (contoh XeF₄)."
+        "Pada geometri dasar ==5 domain (trigonal bipiramida)== seperti PCl₅ terdapat dua posisi tak setara: 3 posisi ==ekuatorial== (sudut 120° antar-ekuatorial, hanya ada 2 tetangga 90°) dan 2 posisi ==aksial== (berhadapan 90° dengan 3 ikatan ekuatorial). Untuk meminimalkan tolakan 90°, ==PEB pada domain 5 selalu menempati posisi ekuatorial== (contohnya SF₄ dan ClF₃).",
+        "Pada geometri ==6 domain (oktahedral)== seperti SF₆, keenam posisinya identik dengan sudut ikatan 90° yang saling tegak lurus. Untuk tingkat SMA, fokus utama domain 6 adalah geometri simetris ==AX₆ (oktahedral)==; bentuk turunan ber-PEB (seperti AX₅E dan AX₄E₂) umumnya dipelajari lebih lanjut pada tingkat pengayaan."
       ],
       "blok": [
         {
           "tipe": "comparisonTable",
-          "judul": "Geometri Molekul Turunan Domain 5 (Trigonal Bipiramida) & Domain 6 (Oktahedral)",
-          "kolom": ["Domain", "Notasi", "Geometri Molekul", "Posisi PEB", "Sudut Utama", "Contoh"],
+          "judul": "Geometri Molekul Domain 5 (Trigonal Bipiramida) & Domain 6 (Oktahedral) Umum",
+          "kolom": [
+            "Domain",
+            "Notasi",
+            "Geometri Molekul",
+            "Posisi PEB",
+            "Sudut Utama",
+            "Contoh"
+          ],
           "baris": [
-            ["5", "AX₅", "Trigonal bipiramida", "Tidak ada", "90° & 120°", "PCl₅"],
-            ["5", "AX₄E", "Jungkat-jungkit (seesaw)", "1 di ekuatorial", "< 90° & < 120°", "SF₄"],
-            ["5", "AX₃E₂", "Bentuk-T (T-shaped)", "2 di ekuatorial", "< 90°", "ClF₃, BrF₃"],
-            ["5", "AX₂E₃", "Linear", "3 di ekuatorial", "180°", "XeF₂, I₃⁻"],
-            ["6", "AX₆", "Oktahedral", "Tidak ada", "90°", "SF₆"],
-            ["6", "AX₅E", "Piramida segiempat", "Sembarang (setara)", "< 90°", "BrF₅, IF₅"],
-            ["6", "AX₄E₂", "Segiempat planar", "2 berlawanan 180°", "90°", "XeF₄, ICl₄⁻"]
-          ]
+            [
+              "5",
+              "AX₅",
+              "Trigonal bipiramida",
+              "Tidak ada",
+              "90° & 120°",
+              "PCl₅, PF₅"
+            ],
+            [
+              "5",
+              "AX₄E",
+              "Jungkat-jungkit (seesaw)",
+              "1 di ekuatorial",
+              "< 90° & < 120°",
+              "SF₄"
+            ],
+            [
+              "5",
+              "AX₃E₂",
+              "Bentuk-T (T-shaped)",
+              "2 di ekuatorial",
+              "< 90°",
+              "ClF₃"
+            ],
+            [
+              "6",
+              "AX₆",
+              "Oktahedral",
+              "Tidak ada",
+              "90°",
+              "SF₆, PCl₆⁻"
+            ]
+          ],
+          "catatan": "Aturan umum penempatan PEB: pada domain 5 selalu di posisi ekuatorial agar jumlah tolakan 90° seminimum mungkin."
         }
       ]
     },
@@ -271,9 +414,9 @@
           "judul": "Luruskan Miskonsepsi Teori VSEPR",
           "item": [
             {
-              "salah": "Molekul H₂O, BeCl₂, dan XeF₂ memiliki bentuk yang sama karena sama-sama berumus AB₂.",
-              "benar": "BeCl₂ (AX₂) dan XeF₂ (AX₂E₃) berbentuk linear (180°), sedangkan H₂O (AX₂E₂) berbentuk bengkok (104,5°).",
-              "alasan": "Jumlah PEB di atom pusat menentukan geometri domain: 2 domain (BeCl₂) & 5 domain (XeF₂) menata dua ligan 180°, sedangkan 4 domain (H₂O) menekuknya."
+              "salah": "Molekul H₂O, CO₂, dan BeCl₂ memiliki bentuk yang sama karena sama-sama berumus AB₂.",
+              "benar": "CO₂ dan BeCl₂ (AX₂) berbentuk linear (180°), sedangkan H₂O (AX₂E₂) berbentuk bengkok (104,5°).",
+              "alasan": "Jumlah PEB pada atom pusat menentukan geometri domain: CO₂ dan BeCl₂ memiliki 2 domain tanpa PEB (180°), sedangkan H₂O memiliki 4 domain dengan 2 PEB yang menekuk ikatan O–H."
             },
             {
               "salah": "Ikatan rangkap dua pada SO₂ atau CO₂ dihitung sebagai 2 domain elektron di VSEPR.",
@@ -298,7 +441,7 @@
             },
             {
               "tag": "Material",
-              "konteks": "Kekerasan Intan (sp³ Tetrahedral) vs Grafit (sp² Planar)",
+              "konteks": "Kekerasan Intan (Tetrahedral) vs Grafit (Planar)",
               "penjelasan": "Jaringan tetrahedral 109,5° di intan memberi kekakuan 3D luar biasa, sedangkan lembaran planar 120° di grafit mudah tergelincir."
             },
             {
@@ -333,20 +476,20 @@
     {
       "id": "cs-2",
       "kategori": "perhitungan",
-      "judul": "Menentukan Geometri Ion Poliatomik XeF₄ dan SO₃²⁻",
-      "soal": "Gunakan rumus domain elektron untuk menentukan notasi VSEPR dan bentuk molekul dari XeF₄ serta ion sulfit (SO₃²⁻)!",
+      "judul": "Menentukan Geometri Ion Karbonat (CO₃²⁻) dan Ion Sulfit (SO₃²⁻)",
+      "soal": "Gunakan rumus domain elektron untuk menentukan notasi VSEPR dan bentuk molekul dari ion karbonat (CO₃²⁻) serta ion sulfit (SO₃²⁻)!",
       "diketahui": [
-        "EV(Xe) = 8; ligan F butuh 1 e⁻ per atom",
-        "EV(S) = 6; ligan O butuh 2 e⁻ per atom; muatan ion SO₃²⁻ = −2 (menambah 2 e⁻)"
+        "EV(C) = 4; EV(S) = 6",
+        "Setiap atom O terminal memerlukan 2 elektron ikatan; muatan kedua ion = −2 (menambah 2 e⁻)"
       ],
-      "strategi": "Terapkan m = [EV(pusat) − Σ(elektron ikatan ligan) − q(ion)] / 2 dengan tetap memperhatikan tanda muatan anion.",
+      "strategi": "Terapkan m = [EV(pusat) − Σ(elektron ikatan ligan) − q(ion)] / 2 dengan memperhatikan tanda muatan anion (−q = +2).",
       "langkahPenyelesaian": [
-        "XeF₄: n = 4. m = (8 − 4(1) − 0) / 2 = 4 / 2 = 2 PEB. Domain = 4 + 2 = 6 → notasi AX₄E₂.",
-        "Pada oktahedral (6 domain), 2 PEB berposisi berseberangan 180° sehingga keempat F sebidang → segiempat planar (sudut 90°).",
+        "CO₃²⁻: n = 3. m = (4 − 3(2) − (−2)) / 2 = (4 − 6 + 2) / 2 = 0 PEB. Domain = 3 + 0 = 3 → notasi AX₃.",
+        "Tanpa PEB, ketiga domain CO₃²⁻ menyebar simetris sebidang → trigonal planar (sudut 120°).",
         "SO₃²⁻: n = 3. m = (6 − 3(2) − (−2)) / 2 = (6 − 6 + 2) / 2 = 1 PEB. Domain = 3 + 1 = 4 → notasi AX₃E.",
         "Notasi AX₃E menghasilkan geometri piramida trigonal (sudut < 109,5°)."
       ],
-      "jawabanAkhir": "XeF₄ = AX₄E₂ (segiempat planar, 90°) | SO₃²⁻ = AX₃E (piramida trigonal)."
+      "jawabanAkhir": "CO₃²⁻ = AX₃ (trigonal planar, 120°) | SO₃²⁻ = AX₃E (piramida trigonal)."
     },
     {
       "id": "cs-3",
@@ -388,14 +531,14 @@
     {
       "id": "latihan-mandiri-1",
       "kategori": "Notasi VSEPR & Bentuk",
-      "tipe": "hitungan",
+      "tipe": "konsep",
       "soal": "Tentukan jumlah PEI (n), jumlah PEB (m), notasi AXₙEₘ, serta bentuk molekul dari: (a) BCl₃, (b) PH₃, dan (c) CCl₄!"
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Molekul Hipervalen",
-      "tipe": "hitungan",
-      "soal": "Gunakan rumus domain elektron untuk menentukan notasi AXₙEₘ, posisi PEB, dan bentuk molekul dari BrF₅ (EV Br = 7) dan XeF₂ (EV Xe = 8)!"
+      "kategori": "Domain 5 dan 6",
+      "tipe": "konsep",
+      "soal": "Tentukan jumlah PEI (n), jumlah PEB (m), notasi AXₙEₘ, serta bentuk molekul dari PCl₅ (EV P = 5) dan SF₆ (EV S = 6), beserta besar sudut ikatan idealnya!"
     },
     {
       "id": "latihan-mandiri-3",
@@ -407,13 +550,13 @@
       "id": "latihan-mandiri-4",
       "kategori": "Posisi PEB Domain 5",
       "tipe": "konsep",
-      "soal": "Pada molekul SF₄ (AX₄E, geometri domain trigonal bipiramida), mengapa pasangan elektron bebas lebih memilih menempati posisi ekuatorial daripada posisi aksial? Hitung banyaknya tolakan sudut 90° pada kedua kemungkinan tersebut!"
+      "soal": "Pada molekul SF₄ (AX₄E, geometri domain trigonal bipiramida), mengapa pasangan elektron bebas lebih memilih menempati posisi ekuatorial daripada posisi aksial? Bandingkan posisi tetangga sudut 90° pada kedua kemungkinan tersebut!"
     },
     {
       "id": "latihan-mandiri-5",
       "kategori": "Ion Poliatomik",
-      "tipe": "hitungan",
-      "soal": "Tentukan jumlah PEI, PEB, notasi VSEPR, dan perkiraan sudut ikatan untuk ion karbonat (CO₃²⁻) dan ion triiodida (I₃⁻, dengan satu atom I sebagai pusat)!"
+      "tipe": "konsep",
+      "soal": "Tentukan jumlah PEI, PEB, notasi VSEPR, dan perkiraan sudut ikatan untuk ion nitrat (NO₃⁻) dan ion sulfat (SO₄²⁻), lalu jelaskan mengapa keduanya memiliki bentuk geometri yang berbeda!"
     }
   ],
   "evaluasi": [
@@ -495,22 +638,22 @@
       "answer": 3
     },
     {
-      "q": "Molekul XeF₄ (EV Xe = 8) memiliki 4 PEI dan 2 PEB (notasi AX₄E₂). Bentuk geometri molekul XeF₄ adalah ....",
+      "q": "Molekul SF₆ (EV S = 6) memiliki 6 PEI dan 0 PEB (notasi AX₆). Bentuk geometri molekul SF₆ dan sudut ikatannya adalah ....",
       "options": [
-        "Segiempat planar",
-        "Tetrahedral",
-        "Jungkat-jungkit",
-        "Piramida trigonal",
-        "Bentuk-T"
+        "Oktahedral, 90°",
+        "Tetrahedral, 109,5°",
+        "Trigonal bipiramida, 90° dan 120°",
+        "Piramida trigonal, 107°",
+        "Trigonal planar, 120°"
       ],
       "answer": 0
     },
     {
-      "q": "Molekul berikut yang memiliki bentuk geometri linear meskipun atom pusatnya dikelilingi 5 domain elektron (AX₂E₃) adalah ....",
+      "q": "Molekul berikut yang memiliki 5 domain elektron tanpa PEB (notasi AX₅) dengan bentuk trigonal bipiramida adalah ....",
       "options": [
         "H₂O",
         "SO₂",
-        "XeF₂",
+        "PCl₅",
         "ClF₃",
         "NH₃"
       ],

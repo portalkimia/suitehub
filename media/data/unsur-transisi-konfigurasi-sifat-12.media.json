@@ -19,7 +19,7 @@
       "blok d",
       "pengecualian Cr dan Cu",
       "paramagnetik",
-      "momen magnetik",
+      "sifat magnetik",
       "transisi d-d",
       "katalis",
       "tanur tinggi"
@@ -27,7 +27,7 @@
     "tujuanPembelajaran": [
       "Menuliskan konfigurasi elektron atom netral dan ion unsur transisi Periode 4 (₂₁Sc hingga ₃₀Zn) beserta pengecualian kestabilan setengah penuh dan penuh.",
       "Menjelaskan penyebab keragaman bilangan oksidasi, titik leleh tinggi, warna larutan ion transisi, serta aktivitas katalitiknya.",
-      "Menentukan sifat kemagnetan (diamagnetik, paramagnetik, feromagnetik) dan menghitung momen magnetik spin (μ) berdasarkan jumlah elektron tak berpasangan."
+      "Menentukan sifat kemagnetan (diamagnetik, paramagnetik, feromagnetik) dan membandingkan kekuatan paramagnetik relatif berdasarkan jumlah elektron tak berpasangan pada orbital 3d."
     ]
   },
   "ayatOfTheDay": {
@@ -54,8 +54,8 @@
       },
       {
         "id": "ut-mag",
-        "label": "Kemagnetan & Momen Spin",
-        "ringkasan": "Elektron tak berpasangan memicu sifat paramagnetik/feromagnetik dengan momen μ = √(n(n + 2)) BM.",
+        "label": "Kemagnetan & Elektron Tunggal",
+        "ringkasan": "Semakin banyak elektron tak berpasangan di orbital 3d, semakin kuat sifat paramagnetiknya (n = 0 → diamagnetik).",
         "targetStepIndex": 2
       },
       {
@@ -79,9 +79,9 @@
       "keterangan": "Saat mengion menjadi kation Mˣ⁺, elektron dilepaskan lebih dahulu dari subkulit 4s baru 3d."
     },
     {
-      "label": "Momen Magnetik Spin-Only (μ)",
-      "rumus": "μ = √(n(n + 2))",
-      "keterangan": "Satuan Bohr Magneton (BM); n = jumlah elektron tak berpasangan pada orbital 3d."
+      "label": "Prediksi Sifat Kemagnetan Ion Transisi",
+      "rumus": "n = 0 → Diamagnetik  ||  n ≥ 1 → Paramagnetik",
+      "keterangan": "n = jumlah elektron tak berpasangan pada 5 kotak orbital 3d (makin besar n, makin kuat tarikan medan magnet)."
     },
     {
       "label": "Reaksi Utama Tanur Tinggi (Ekstraksi Besi)",
@@ -90,10 +90,26 @@
     }
   ],
   "konstanta": [
-    { "simbol": "Ar [Ar]", "nilai": "18 elektron", "catatan": "1s² 2s² 2p⁶ 3s² 3p⁶" },
-    { "simbol": "Deret 3d", "nilai": "₂₁Sc – ₃₀Zn", "catatan": "Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn" },
-    { "simbol": "μ (n = 1)", "nilai": "√3 ≈ 1,73 BM", "catatan": "Contoh: Ti³⁺ (3d¹), Cu²⁺ (3d⁹)" },
-    { "simbol": "μ (n = 5)", "nilai": "√35 ≈ 5,92 BM", "catatan": "Contoh: Mn²⁺ (3d⁵), Fe³⁺ (3d⁵)" }
+    {
+      "simbol": "Ar [Ar]",
+      "nilai": "18 elektron",
+      "catatan": "1s² 2s² 2p⁶ 3s² 3p⁶"
+    },
+    {
+      "simbol": "Deret 3d",
+      "nilai": "₂₁Sc – ₃₀Zn",
+      "catatan": "Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn"
+    },
+    {
+      "simbol": "n = 0",
+      "nilai": "Diamagnetik",
+      "catatan": "Contoh: Sc³⁺ (3d⁰), Cu⁺ (3d¹⁰), Zn²⁺ (3d¹⁰)"
+    },
+    {
+      "simbol": "n = 5 (maks 3d)",
+      "nilai": "Paramagnetik kuat",
+      "catatan": "Contoh: Mn²⁺ (3d⁵), Fe³⁺ (3d⁵)"
+    }
   ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa larutan garam natrium dan kalsium selalu bening tak berwarna, sedangkan garam tembaga berwarna biru, nikel hijau, dan kalium permanganat berwarna ungu pekat?",
@@ -157,7 +173,9 @@
       ],
       "visual": {
         "tipe": "periodicTrendsSim",
-        "config": { "mode": "quantum" },
+        "config": {
+          "mode": "quantum"
+        },
         "caption": "Klik tombol 24 Cr, 26 Fe, dan 29 Cu untuk melihat pengisian kotak orbital 3d serta alasan kestabilan setengah penuh dan penuh."
       }
     },
@@ -173,51 +191,125 @@
         {
           "tipe": "comparisonTable",
           "judul": "Konfigurasi, Bilangan Oksidasi Umum, dan Warna Ion Transisi Periode 4",
-          "kolom": ["Unsur", "Konfigurasi Atom", "Biloks Penting", "Contoh Ion & Warna Larutan"],
+          "kolom": [
+            "Unsur",
+            "Konfigurasi Atom",
+            "Biloks Penting",
+            "Contoh Ion & Warna Larutan"
+          ],
           "baris": [
-            ["₂₁Sc", "[Ar] 4s² 3d¹", "+3", "Sc³⁺ (3d⁰): tak berwarna"],
-            ["₂₂Ti", "[Ar] 4s² 3d²", "+2, +3, +4", "Ti³⁺ (3d¹): ungu; Ti⁴⁺ (3d⁰): tak berwarna"],
-            ["₂₃V", "[Ar] 4s² 3d³", "+2, +3, +4, +5", "V²⁺ (ungu), V³⁺ (hijau), VO²⁺ (biru), VO₂⁺ (kuning)"],
-            ["₂₄Cr", "[Ar] 4s¹ 3d⁵", "+2, +3, +6", "Cr³⁺ (hijau), CrO₄²⁻ (kuning), Cr₂O₇²⁻ (jingga)"],
-            ["₂₅Mn", "[Ar] 4s² 3d⁵", "+2, +4, +6, +7", "Mn²⁺ (merah muda pucat), MnO₄²⁻ (hijau), MnO₄⁻ (ungu)"],
-            ["₂₆Fe", "[Ar] 4s² 3d⁶", "+2, +3", "Fe²⁺ (3d⁶, hijau pucat); Fe³⁺ (3d⁵, kuning-cokelat)"],
-            ["₂₇Co", "[Ar] 4s² 3d⁷", "+2, +3", "Co²⁺ (3d⁷, merah muda)"],
-            ["₂₈Ni", "[Ar] 4s² 3d⁸", "+2", "Ni²⁺ (3d⁸, hijau)"],
-            ["₂₉Cu", "[Ar] 4s¹ 3d¹⁰", "+1, +2", "Cu⁺ (3d¹⁰, tak berwarna); Cu²⁺ (3d⁹, biru)"],
-            ["₃₀Zn", "[Ar] 4s² 3d¹⁰", "+2", "Zn²⁺ (3d¹⁰, tak berwarna)"]
+            [
+              "₂₁Sc",
+              "[Ar] 4s² 3d¹",
+              "+3",
+              "Sc³⁺ (3d⁰): tak berwarna"
+            ],
+            [
+              "₂₂Ti",
+              "[Ar] 4s² 3d²",
+              "+2, +3, +4",
+              "Ti³⁺ (3d¹): ungu; Ti⁴⁺ (3d⁰): tak berwarna"
+            ],
+            [
+              "₂₃V",
+              "[Ar] 4s² 3d³",
+              "+2, +3, +4, +5",
+              "V²⁺ (ungu), V³⁺ (hijau), VO²⁺ (biru), VO₂⁺ (kuning)"
+            ],
+            [
+              "₂₄Cr",
+              "[Ar] 4s¹ 3d⁵",
+              "+2, +3, +6",
+              "Cr³⁺ (hijau), CrO₄²⁻ (kuning), Cr₂O₇²⁻ (jingga)"
+            ],
+            [
+              "₂₅Mn",
+              "[Ar] 4s² 3d⁵",
+              "+2, +4, +6, +7",
+              "Mn²⁺ (merah muda pucat), MnO₄²⁻ (hijau), MnO₄⁻ (ungu)"
+            ],
+            [
+              "₂₆Fe",
+              "[Ar] 4s² 3d⁶",
+              "+2, +3",
+              "Fe²⁺ (3d⁶, hijau pucat); Fe³⁺ (3d⁵, kuning-cokelat)"
+            ],
+            [
+              "₂₇Co",
+              "[Ar] 4s² 3d⁷",
+              "+2, +3",
+              "Co²⁺ (3d⁷, merah muda)"
+            ],
+            [
+              "₂₈Ni",
+              "[Ar] 4s² 3d⁸",
+              "+2",
+              "Ni²⁺ (3d⁸, hijau)"
+            ],
+            [
+              "₂₉Cu",
+              "[Ar] 4s¹ 3d¹⁰",
+              "+1, +2",
+              "Cu⁺ (3d¹⁰, tak berwarna); Cu²⁺ (3d⁹, biru)"
+            ],
+            [
+              "₃₀Zn",
+              "[Ar] 4s² 3d¹⁰",
+              "+2",
+              "Zn²⁺ (3d¹⁰, tak berwarna)"
+            ]
           ]
         }
       ]
     },
     {
       "id": "k3",
-      "judul": "Sifat Kemagnetan & Perhitungan Momen Magnetik Spin (μ)",
+      "judul": "Sifat Kemagnetan & Jumlah Elektron Tak Berpasangan",
       "layout": "wide",
       "paragraf": [
-        "Interaksi unsur atau ion transisi terhadap medan magnet luar ditentukan oleh ==keberadaan elektron tak berpasangan di orbital 3d==. Makin banyak elektron tak berpasangan (n), makin kuat tarikan medan magnetnya."
+        "Interaksi unsur atau ion transisi terhadap medan magnet luar ditentukan oleh ==keberadaan elektron tak berpasangan di orbital 3d==. Semakin banyak elektron tak berpasangan (n) sesuai aturan Hund, semakin kuat pula tarikan medan magnet terhadap ion tersebut."
       ],
       "blok": [
         {
-          "tipe": "formulaBox",
-          "judul": "Momen Magnetik Spin-Only (Bohr Magneton)",
-          "syarat": "Berlaku untuk menentukan kekuatan paramagnetik dari cacah elektron tak berpasangan (n = 0..5)",
-          "rumus": "μ = √(n(n + 2)) || n = 0 → Diamagnetik  |  n ≥ 1 → Paramagnetik",
-          "kapanDipakai": "Membandingkan kuat sifat magnetik antar-ion transisi",
-          "keterangan": [
-            { "simbol": "μ", "arti": "momen magnetik spin-only", "satuan": "Bohr Magneton (BM)" },
-            { "simbol": "n", "arti": "jumlah elektron tak berpasangan pada 5 kotak orbital 3d", "satuan": "elektron" }
-          ],
-          "catatan": "Logam Fe, Co, dan Ni dalam keadaan padat memiliki interaksi domain magnetik kuat sehingga bersifat FEROMAGNETIK (dapat dijadikan magnet permanen)."
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Aturan Cepat Menentukan Kemagnetan dari Diagram Orbital 3d",
+          "isi": "Gambarkan kelima kotak orbital 3d dan isi elektron satu per satu (spin sejajar) sebelum berpasangan. Jika tidak ada elektron tunggal (n = 0, yaitu 3d⁰ atau 3d¹⁰), zat bersifat diamagnetik (sedikit ditolak magnet). Jika ada elektron tunggal (n = 1 sampai 5), zat bersifat paramagnetik (ditarik magnet). Padatan Fe, Co, dan Ni bersifat feromagnetik (magnet permanen kuat)."
         },
         {
           "tipe": "comparisonTable",
-          "judul": "Klasifikasi Kemagnetan & Nilai Momen Spin Contoh Ion",
-          "kolom": ["Jenis Magnetik", "Kondisi Orbital 3d", "Contoh Spesies", "Nilai n & μ"],
+          "judul": "Klasifikasi Kemagnetan & Jumlah Elektron Tak Berpasangan (n)",
+          "kolom": [
+            "Jenis Magnetik",
+            "Kondisi Orbital 3d",
+            "Contoh Spesies",
+            "Jumlah Elektron Tunggal (n)"
+          ],
           "baris": [
-            ["Diamagnetik", "Semua elektron berpasangan (0 tunggal)", "Sc³⁺ (3d⁰), Cu⁺ (3d¹⁰), Zn²⁺ (3d¹⁰)", "n = 0; μ = 0 BM"],
-            ["Paramagnetik lemah", "1–2 elektron tak berpasangan", "Cu²⁺ (3d⁹), Ni²⁺ (3d⁸)", "n = 1 (1,73 BM); n = 2 (2,83 BM)"],
-            ["Paramagnetik kuat", "4–5 elektron tak berpasangan", "Fe²⁺ (3d⁶), Fe³⁺ (3d⁵), Mn²⁺ (3d⁵)", "n = 4 (4,90 BM); n = 5 (5,92 BM)"],
-            ["Feromagnetik", "Penyelarasan domain magnetik permanen", "Padatan Fe, Co, Ni", "Magnet kuat permanen"]
+            [
+              "Diamagnetik",
+              "Semua elektron berpasangan (0 tunggal)",
+              "Sc³⁺ (3d⁰), Cu⁺ (3d¹⁰), Zn²⁺ (3d¹⁰)",
+              "n = 0"
+            ],
+            [
+              "Paramagnetik lemah",
+              "1–2 elektron tak berpasangan",
+              "Cu²⁺ (3d⁹), Ni²⁺ (3d⁸)",
+              "n = 1 (Cu²⁺); n = 2 (Ni²⁺)"
+            ],
+            [
+              "Paramagnetik kuat",
+              "4–5 elektron tak berpasangan",
+              "Fe²⁺ (3d⁶), Fe³⁺ (3d⁵), Mn²⁺ (3d⁵)",
+              "n = 4 (Fe²⁺); n = 5 (Mn²⁺, Fe³⁺)"
+            ],
+            [
+              "Feromagnetik",
+              "Penyelarasan domain magnetik permanen",
+              "Padatan Fe, Co, Ni",
+              "Magnet kuat permanen"
+            ]
           ]
         }
       ]
@@ -264,8 +356,16 @@
           "rumus": "C + O₂ → CO₂  ||  CO₂ + C → 2 CO || Fe₂O₃ + 3 CO → 2 Fe(l) + 3 CO₂ || CaO + SiO₂ → CaSiO₃ (terak)",
           "kapanDipakai": "Memahami ekstraksi besi dan penghilangan pengotor silikat",
           "keterangan": [
-            { "simbol": "CaCO₃", "arti": "batu kapur (fluks) yang terurai menjadi CaO + CO₂", "satuan": "padatan" },
-            { "simbol": "CaSiO₃", "arti": "terak (slag) yang mengapung melindungi lelehan besi kasar", "satuan": "cairan" }
+            {
+              "simbol": "CaCO₃",
+              "arti": "batu kapur (fluks) yang terurai menjadi CaO + CO₂",
+              "satuan": "padatan"
+            },
+            {
+              "simbol": "CaSiO₃",
+              "arti": "terak (slag) yang mengapung melindungi lelehan besi kasar",
+              "satuan": "cairan"
+            }
           ]
         },
         {
@@ -333,20 +433,20 @@
     },
     {
       "id": "cs-2",
-      "kategori": "perhitungan",
-      "judul": "Menghitung Momen Magnetik Spin-Only (μ)",
-      "soal": "Hitung momen magnetik spin-only (μ) dari ion ₂₅Mn²⁺ dan ₂₈Ni²⁺ dalam satuan Bohr Magneton (BM), lalu tentukan mana yang lebih kuat ditarik medan magnet!",
+      "kategori": "teori",
+      "judul": "Membandingkan Kekuatan Paramagnetik Ion ₂₅Mn²⁺ dan ₂₈Ni²⁺",
+      "soal": "Tentukan jumlah elektron tak berpasangan pada orbital 3d dari ion ₂₅Mn²⁺ dan ₂₈Ni²⁺, lalu tentukan ion mana yang lebih kuat ditarik medan magnet!",
       "diketahui": [
         "₂₅Mn = [Ar] 4s² 3d⁵ → Mn²⁺ = [Ar] 3d⁵",
         "₂₈Ni = [Ar] 4s² 3d⁸ → Ni²⁺ = [Ar] 3d⁸"
       ],
-      "strategi": "Hitung cacah elektron tunggal (n) pada 5 kotak orbital 3d sesuai aturan Hund, lalu substitusikan ke μ = √(n(n + 2)).",
+      "strategi": "Isikan elektron ke dalam 5 kotak orbital 3d sesuai aturan Hund, lalu bandingkan jumlah elektron tunggal (n).",
       "langkahPenyelesaian": [
-        "Mn²⁺ (3d⁵): 5 orbital masing-masing berisi 1 elektron → n = 5. μ = √(5 × (5 + 2)) = √35 ≈ 5,92 BM.",
-        "Ni²⁺ (3d⁸): 3 orbital berpasangan dan 2 orbital berisi 1 elektron → n = 2. μ = √(2 × (2 + 2)) = √8 ≈ 2,83 BM.",
-        "Karena μ(Mn²⁺) > μ(Ni²⁺), ion Mn²⁺ lebih kuat ditarik medan magnet."
+        "Mn²⁺ (3d⁵): 5 orbital masing-masing berisi 1 elektron tunggal → n = 5.",
+        "Ni²⁺ (3d⁸): 3 orbital terisi pasangan penuh (6 e⁻) dan 2 orbital masing-masing berisi 1 elektron tunggal → n = 2.",
+        "Karena jumlah elektron tak berpasangan Mn²⁺ (5) lebih besar dari Ni²⁺ (2), ion Mn²⁺ lebih kuat ditarik medan magnet."
       ],
-      "jawabanAkhir": "μ(Mn²⁺) ≈ 5,92 BM; μ(Ni²⁺) ≈ 2,83 BM; Mn²⁺ lebih kuat ditarik medan magnet."
+      "jawabanAkhir": "Mn²⁺ memiliki n = 5 dan Ni²⁺ memiliki n = 2; sehingga Mn²⁺ lebih kuat sifat paramagnetiknya."
     },
     {
       "id": "cs-3",
@@ -386,9 +486,9 @@
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
-      "kategori": "Momen Magnetik Ion Transisi",
-      "tipe": "hitungan",
-      "soal": "Hitung momen magnetik spin-only (μ dalam satuan BM) dari ion ₂₇Co²⁺ dan ion ₂₄Cr³⁺, lalu tentukan ion mana yang memiliki sifat paramagnetik lebih kuat!"
+      "kategori": "Sifat Paramagnetik Ion Transisi",
+      "tipe": "konsep",
+      "soal": "Tuliskan konfigurasi subkulit 3d dan jumlah elektron tak berpasangan dari ion ₂₇Co²⁺ serta ion ₂₄Cr³⁺, lalu tentukan ion mana yang sifat paramagnetiknya sama kuat atau lebih kuat!"
     },
     {
       "id": "latihan-mandiri-2",
@@ -406,7 +506,7 @@
       "id": "latihan-mandiri-4",
       "kategori": "Warna Ion Transisi",
       "tipe": "konsep",
-      "soal": "Jelaskan mengapa larutan CuSO₄ berwarna biru cerah sedangkan larutan ZnSO₄ dan CuCl (yang mengandung Cu⁺) berwarna bening atau putih tak berwarna!"
+      "soal": "Jelaskan mengapa larutan CuSO₄ berwarna biru cerah sedangkan larutan ZnSO₄ bening tak berwarna dan padatan/endapan CuCl (yang mengandung Cu⁺) berwarna putih!"
     },
     {
       "id": "latihan-mandiri-5",
@@ -461,7 +561,7 @@
       "answer": 4
     },
     {
-      "q": "Ion transisi dengan nilai momen magnetik spin-only μ paling besar (n = 5; μ ≈ 5,92 BM) di antara pilihan berikut adalah...",
+      "q": "Ion transisi dengan jumlah elektron tak berpasangan paling banyak (n = 5, sifat paramagnetik paling kuat) di antara pilihan berikut adalah...",
       "options": [
         "₂₂Ti²⁺",
         "₂₄Cr³⁺",
@@ -534,7 +634,7 @@
     },
     {
       "id": "refleksi-2",
-      "pertanyaan": "Bagaimana keterkaitan langsung antara cacah elektron tak berpasangan di subkulit 3d dengan warna larutan dan momen magnetik suatu ion transisi?"
+      "pertanyaan": "Bagaimana keterkaitan langsung antara cacah elektron tak berpasangan di subkulit 3d dengan warna larutan dan kekuatan sifat paramagnetik suatu ion transisi?"
     }
   ]
 }
