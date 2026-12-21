@@ -118,8 +118,8 @@
   "fenomena": {
     "pertanyaanPemantik": "Mengapa abu kayu hasil pembakaran di ruang terbuka terasa lebih ringan, sedangkan paku besi yang berkarat justru bertambah berat—padahal reaksi pembakaran dan korosi sama-sama mematuhi Hukum Kekekalan Massa?",
     "narasi": [
-      "Dua peristiwa itu tampak bertolak belakang hanya karena kita tidak menimbang gas yang ikut terlibat. Saat kayu terbakar, gas CO₂ dan uap H₂O terbang ke udara sehingga abu yang tertinggal lebih ringan. Saat besi berkarat, gas O₂ dari udara terikat ke permukaan besi sehingga karat (Fe₂O₃·xH₂O) bertambah berat.",
-      "Tidak hanya massa yang teratur: ketika gas-gas bereaksi pada suhu dan tekanan yang sama, volumenya pun mengikuti perbandingan bilangan bulat sederhana seperti 2 : 1 : 2 pada sintesis uap air. Keteraturan inilah yang melahirkan lima hukum dasar kimia."
+      "Dua peristiwa itu tampak bertolak belakang hanya karena kita tidak menimbang gas yang ikut terlibat. Saat kayu terbakar, ==gas CO₂ dan uap H₂O terbang ke udara== sehingga abu yang tertinggal lebih ringan. Saat besi berkarat, ==gas O₂ dari udara terikat ke permukaan besi== sehingga karat (Fe₂O₃·xH₂O) bertambah berat.",
+      "Tidak hanya massa yang teratur: ketika gas-gas bereaksi pada suhu dan tekanan yang sama, ==volumenya pun mengikuti perbandingan bilangan bulat sederhana== seperti 2 : 1 : 2 pada sintesis uap air. Keteraturan inilah yang melahirkan lima hukum dasar kimia."
     ],
     "gambar": {
       "src": "./assets/img/hukum-dasar-kimia-10/fenomena.webp",
@@ -164,15 +164,16 @@
       "judul": "Hukum Kekekalan Massa (Antoine Lavoisier, 1789)",
       "layout": "split",
       "paragraf": [
-        "Lavoisier membuktikan secara kuantitatif bahwa dalam suatu sistem tertutup, massa total zat sebelum reaksi selalu sama dengan massa total zat sesudah reaksi. Reaksi kimia tidak menciptakan atau memusnahkan atom—melainkan hanya menata ulang ikatan antaratom.",
-        "Perbedaan pembacaan timbangan di kehidupan nyata (kertas terbakar menjadi lebih ringan atau besi berkarat menjadi lebih berat) terjadi karena sistemnya terbuka terhadap pertukaran gas dengan udara."
+        "Lavoisier membuktikan secara kuantitatif bahwa dalam suatu sistem tertutup, ==massa total zat sebelum reaksi selalu sama dengan massa total zat sesudah reaksi==. Reaksi kimia tidak menciptakan atau memusnahkan atom—melainkan ==hanya menata ulang ikatan antaratom==.",
+        "Perbedaan pembacaan timbangan di kehidupan nyata (kertas terbakar menjadi lebih ringan atau besi berkarat menjadi lebih berat) terjadi karena ==sistemnya terbuka terhadap pertukaran gas dengan udara==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 1 · Neraca Massa Sistem Tertutup",
-          "rumus": "Σ m(reaktan awal) = Σ m(produk terbentuk) + Σ m(pereaksi sisa)",
-          "kapanDipakai": "Menghitung massa zat hilang/terbentuk di wadah tertutup",
+          "judul": "Rumus 1 · Neraca Massa",
+          "syarat": "Berlaku mutlak pada sistem tertutup (tidak ada gas keluar atau masuk wadah)",
+          "rumus": "Σ m(reaktan awal) = Σ m(produk) + Σ m(sisa)",
+          "kapanDipakai": "Menghitung massa produk atau sisa",
           "keterangan": [
             { "simbol": "m(reaktan)", "arti": "total massa seluruh zat sebelum reaksi", "satuan": "gram (g)" },
             { "simbol": "m(produk)", "arti": "total massa zat hasil reaksi", "satuan": "gram (g)" },
@@ -205,15 +206,16 @@
       "judul": "Hukum Perbandingan Tetap (Joseph Proust, 1799)",
       "layout": "split",
       "paragraf": [
-        "Proust menemukan bahwa perbandingan massa unsur-unsur penyusun suatu senyawa murni selalu tetap, tidak bergantung pada asal senyawa maupun cara pembuatannya. Air dari hujan, laut, maupun laboratorium selalu tersusun atas massa H : O = 1 : 8.",
-        "Akibatnya, bila kita mencampurkan dua unsur dengan rasio yang tidak tepat, reaksi tetap memakai perbandingan tetap tersebut dan kelebihan salah satu unsur akan tertinggal sebagai pereaksi sisa."
+        "Proust menemukan bahwa ==perbandingan massa unsur-unsur penyusun suatu senyawa murni selalu tetap==, tidak bergantung pada asal senyawa maupun cara pembuatannya. Air dari hujan, laut, maupun laboratorium selalu tersusun atas massa H : O = 1 : 8.",
+        "Akibatnya, bila kita mencampurkan dua unsur dengan rasio yang tidak tepat, reaksi tetap memakai perbandingan tetap tersebut dan ==kelebihan salah satu unsur akan tertinggal sebagai pereaksi sisa==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
           "judul": "Rumus 2 · Rasio Tetap & Kadar Persen Massa",
-          "rumus": "m(A) / m(B) = tetap      |      %A = (m(A) / m(AB)) × 100%",
-          "kapanDipakai": "Menentukan massa bereaksi, produk maksimum, dan zat sisa",
+          "syarat": "Berlaku untuk senyawa murni dengan rumus kimia sama",
+          "rumus": "[[m(A)|m(B)]] = tetap || %A = [[m(A)|m(AB)]] × 100%",
+          "kapanDipakai": "Massa bereaksi, produk, dan sisa",
           "keterangan": [
             { "simbol": "m(A), m(B)", "arti": "massa unsur A dan B yang benar-benar bereaksi", "satuan": "gram (g)" },
             { "simbol": "m(AB)", "arti": "massa senyawa murni yang terbentuk (mA + mB)", "satuan": "gram (g)" },
@@ -257,14 +259,15 @@
       "judul": "Hukum Kelipatan Perbandingan Berganda (John Dalton, 1803)",
       "layout": "wide",
       "paragraf": [
-        "Dua unsur yang sama sering kali dapat membentuk lebih dari satu jenis senyawa berbeda—misalnya karbon dan oksigen membentuk CO maupun CO₂, atau belerang dan oksigen membentuk SO₂ maupun SO₃. Dalton menunjukkan bahwa ketika massa salah satu unsur disamakan (dibuat tetap), perbandingan massa unsur pasangannya selalu berupa bilangan bulat sederhana."
+        "Dua unsur yang sama sering kali dapat membentuk lebih dari satu jenis senyawa berbeda—misalnya karbon dan oksigen membentuk CO maupun CO₂, atau belerang dan oksigen membentuk SO₂ maupun SO₃. Dalton menunjukkan bahwa ==ketika massa salah satu unsur disamakan (dibuat tetap), perbandingan massa unsur pasangannya selalu berupa bilangan bulat sederhana==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
           "judul": "Rumus 3 · Pembuktian Hukum Dalton",
-          "rumus": "Jika m(A)₁ = m(A)₂, maka m(B)₁ : m(B)₂ = bilangan bulat sederhana",
-          "kapanDipakai": "Membandingkan dua senyawa yang tersusun dari pasangan unsur sama",
+          "syarat": "Dua senyawa tersusun dari pasangan unsur sama dan massa unsur A dibuat tetap: m(A)₁ = m(A)₂",
+          "rumus": "m(B)₁ : m(B)₂ = bilangan bulat sederhana",
+          "kapanDipakai": "Membandingkan dua senyawa sejenis",
           "keterangan": [
             { "simbol": "m(A)₁, m(A)₂", "arti": "massa unsur pertama yang WAJIB disamakan terlebih dahulu", "satuan": "gram (g) atau %" },
             { "simbol": "m(B)₁, m(B)₂", "arti": "massa unsur kedua setelah massa A disesuaikan dengan faktor skala", "satuan": "gram (g) atau %" }
@@ -306,15 +309,16 @@
       "judul": "Hukum Perbandingan Volume (Joseph Gay-Lussac, 1808)",
       "layout": "split",
       "paragraf": [
-        "Gay-Lussac mengamati bahwa pada suhu dan tekanan yang sama (P, T konstan), volume gas-gas yang bereaksi dan volume gas hasil reaksi selalu berbanding sebagai bilangan bulat sederhana. Perbandingan volume tersebut tepat sama dengan perbandingan koefisien reaksi setaranya.",
-        "Sebagai contoh, pada reaksi 2 H₂(g) + O₂(g) → 2 H₂O(g), setiap 2 Liter gas hidrogen bereaksi tepat dengan 1 Liter gas oksigen menghasilkan 2 Liter uap air (bukan 3 Liter!)."
+        "Gay-Lussac mengamati bahwa pada suhu dan tekanan yang sama (P, T konstan), ==volume gas-gas yang bereaksi dan volume gas hasil reaksi selalu berbanding sebagai bilangan bulat sederhana==. Perbandingan volume tersebut ==tepat sama dengan perbandingan koefisien reaksi setaranya==.",
+        "Sebagai contoh, pada reaksi 2 H₂(g) + O₂(g) → 2 H₂O(g), setiap 2 Liter gas hidrogen bereaksi tepat dengan 1 Liter gas oksigen menghasilkan ==2 Liter uap air (bukan 3 Liter!)==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 4 · Hukum Gay-Lussac (Khusus Fasa Gas)",
-          "rumus": "V(A) / V(B) = koef(A) / koef(B)      (pada P dan T sama)",
-          "kapanDipakai": "Menghitung volume gas pereaksi/produk dari persamaan setara",
+          "judul": "Rumus 4 · Hukum Gay-Lussac",
+          "syarat": "Khusus spesi berfasa gas (g) pada suhu (T) dan tekanan (P) yang sama",
+          "rumus": "[[V(A)|V(B)]] = [[koef(A)|koef(B)]]",
+          "kapanDipakai": "Menghitung volume gas reaksi",
           "keterangan": [
             { "simbol": "V(A), V(B)", "arti": "volume gas A dan gas B pada suhu & tekanan sama", "satuan": "mL atau L" },
             { "simbol": "koef(A), koef(B)", "arti": "koefisien spesi gas dalam persamaan reaksi setara", "satuan": "bilangan bulat" }
@@ -347,15 +351,16 @@
       "judul": "Hipotesis Avogadro (1811) & Menentukan Rumus Molekul Gas",
       "layout": "split",
       "paragraf": [
-        "Gay-Lussac belum mampu menjelaskan mengapa 2 volume hidrogen + 1 volume oksigen menghasilkan 2 volume uap air (bukan 1 volume). Tiga tahun kemudian, Amedeo Avogadro mengusulkan bahwa pada suhu dan tekanan sama, gas-gas bervolume sama mengandung jumlah molekul yang sama pula, serta unsur gas seperti H₂ dan O₂ berupa molekul diatomik.",
-        "Gabungan Gay-Lussac dan Avogadro sangat ampuh di laboratorium untuk menentukan rumus molekul senyawa hidrokarbon gas (CₓHᵧ) hanya dari data volume gas pembakaran."
+        "Gay-Lussac belum mampu menjelaskan mengapa 2 volume hidrogen + 1 volume oksigen menghasilkan 2 volume uap air (bukan 1 volume). Tiga tahun kemudian, Amedeo Avogadro mengusulkan bahwa ==pada suhu dan tekanan sama, gas-gas bervolume sama mengandung jumlah molekul yang sama pula==, serta unsur gas seperti H₂ dan O₂ berupa molekul diatomik.",
+        "Gabungan Gay-Lussac dan Avogadro sangat ampuh di laboratorium untuk ==menentukan rumus molekul senyawa hidrokarbon gas (CₓHᵧ) hanya dari data volume gas pembakaran==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 5 · Hipotesis Avogadro & Rasio Tiga Besaran",
-          "rumus": "V₁ / V₂ = n₁ / n₂ = N₁ / N₂      (pada P, T sama; gas)",
-          "kapanDipakai": "Menghubungkan volume gas dengan jumlah molekul dan koefisien reaksi",
+          "judul": "Rumus 5 · Hipotesis Avogadro",
+          "syarat": "Khusus gas (g) yang diukur pada suhu (T) dan tekanan (P) yang sama",
+          "rumus": "[[V₁|V₂]] = [[n₁|n₂]] = [[N₁|N₂]]",
+          "kapanDipakai": "Rasio volume, mol, dan molekul gas",
           "keterangan": [
             { "simbol": "V₁, V₂", "arti": "volume dua gas berbeda pada P, T sama", "satuan": "mL atau L" },
             { "simbol": "n₁, n₂", "arti": "jumlah mol gas", "satuan": "mol" },
@@ -388,7 +393,7 @@
       "judul": "Ringkasan Terpadu 5 Hukum Dasar, Miskonsepsi & Aplikasi Nyata",
       "layout": "wide",
       "paragraf": [
-        "Kelima hukum dasar kimia saling melengkapi membentuk fondasi perhitungan stoikiometri. Gunakan tabel ringkasan dan kartu miskonsepsi di bawah untuk memastikan kamu tidak tertukar antara hukum berbasis massa dan hukum berbasis volume gas."
+        "Kelima hukum dasar kimia saling melengkapi membentuk fondasi perhitungan stoikiometri. Gunakan tabel ringkasan dan kartu miskonsepsi di bawah untuk memastikan kamu ==tidak tertukar antara hukum berbasis massa dan hukum berbasis volume gas==."
       ],
       "blok": [
         {
@@ -572,8 +577,8 @@
   "evaluasi": [
     {
       "q": "Dalam wadah tertutup rapat, 12 gram karbon tepat habis bereaksi dengan 32 gram oksigen menghasilkan gas CO₂. Massa gas CO₂ yang terbentuk adalah...",
-      "options": ["20 gram", "32 gram", "44 gram", "56 gram"],
-      "answer": 2
+      "options": ["20 gram", "32 gram", "40 gram", "44 gram", "56 gram"],
+      "answer": 3
     },
     {
       "q": "Pernyataan yang paling tepat mengenai bunyi Hukum Perbandingan Tetap (Proust) adalah...",
@@ -581,18 +586,19 @@
         "Massa total zat sebelum dan sesudah reaksi di ruang terbuka selalu sama",
         "Perbandingan massa unsur-unsur penyusun dalam suatu senyawa murni selalu tetap",
         "Volume gas yang bereaksi selalu sama dengan jumlah volume gas hasil reaksi",
-        "Dua unsur berbeda selalu bergabung dengan perbandingan massa 1 : 1"
+        "Dua unsur berbeda selalu bergabung dengan perbandingan massa 1 : 1",
+        "Pada suhu dan tekanan sama, gas bervolume sama mengandung jumlah molekul sama"
       ],
       "answer": 1
     },
     {
       "q": "Perbandingan massa hidrogen (H) dan oksigen (O) dalam air (H₂O) adalah 1 : 8. Jika 3 gram gas H₂ direaksikan dengan 16 gram gas O₂, massa air yang terbentuk adalah...",
-      "options": ["16 gram", "18 gram", "19 gram", "27 gram"],
+      "options": ["16 gram", "18 gram", "19 gram", "24 gram", "27 gram"],
       "answer": 1
     },
     {
       "q": "Masih pada soal sebelumnya (3 g H₂ + 16 g O₂ dengan rasio H : O = 1 : 8), zat pereaksi yang tersisa dan massanya adalah...",
-      "options": ["1 gram H₂", "1 gram O₂", "2 gram H₂", "Habis tak bersisa"],
+      "options": ["1 gram H₂", "1 gram O₂", "2 gram H₂", "2 gram O₂", "Habis tak bersisa"],
       "answer": 0
     },
     {
@@ -601,29 +607,30 @@
         "Hukum Kekekalan Massa (Lavoisier)",
         "Hukum Perbandingan Tetap (Proust)",
         "Hukum Kelipatan Perbandingan Berganda (Dalton)",
+        "Hukum Perbandingan Volume (Gay-Lussac)",
         "Hipotesis Avogadro"
       ],
       "answer": 2
     },
     {
       "q": "Nitrogen dan oksigen membentuk dua senyawa: Senyawa I (14 g N, 16 g O) dan Senyawa II (28 g N, 80 g O). Perbandingan massa oksigen pada Senyawa I : Senyawa II untuk massa N yang sama adalah...",
-      "options": ["1 : 5", "2 : 5", "1 : 2", "1 : 3"],
+      "options": ["1 : 5", "2 : 5", "1 : 2", "1 : 3", "3 : 5"],
       "answer": 1
     },
     {
       "q": "Pada suhu dan tekanan yang sama, 6 Liter gas N₂ bereaksi sempurna dengan gas H₂ menurut reaksi N₂(g) + 3 H₂(g) → 2 NH₃(g). Volume gas H₂ yang diperlukan adalah...",
-      "options": ["6 Liter", "12 Liter", "18 Liter", "24 Liter"],
-      "answer": 2
+      "options": ["6 Liter", "9 Liter", "12 Liter", "18 Liter", "24 Liter"],
+      "answer": 3
     },
     {
       "q": "Pada suhu dan tekanan yang sama, 5 Liter gas NO mengandung n molekul. Jumlah molekul yang terkandung dalam 15 Liter gas O₂ pada suhu dan tekanan yang sama adalah...",
-      "options": ["n molekul", "2n molekul", "3n molekul", "5n molekul"],
+      "options": ["n molekul", "2n molekul", "3n molekul", "4n molekul", "5n molekul"],
       "answer": 2
     },
     {
       "q": "Pada (P, T) sama, pembakaran sempurna 2 Liter gas metana (CH₄) mengikuti CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g). Volume total gas hasil reaksi (CO₂ + uap H₂O) adalah...",
-      "options": ["2 Liter", "3 Liter", "4 Liter", "6 Liter"],
-      "answer": 3
+      "options": ["2 Liter", "3 Liter", "4 Liter", "5 Liter", "6 Liter"],
+      "answer": 4
     },
     {
       "q": "Ketika 10 gram pita magnesium dibakar di cawan terbuka hingga berubah menjadi oksida MgO, massa padatan hasil pembakaran menjadi 16,6 gram. Fakta ini terjadi karena...",
@@ -631,7 +638,8 @@
         "Hukum Lavoisier gagal pada logam aktif seperti magnesium",
         "Atom magnesium bertambah banyak saat dipanaskan",
         "Gas oksigen (6,6 g) dari udara ikut berikatan membentuk MgO padat",
-        "Panas api memiliki massa sebesar 6,6 gram"
+        "Panas api memiliki massa sebesar 6,6 gram",
+        "Sebagian magnesium menguap sehingga pembacaan neraca berubah"
       ],
       "answer": 2
     }

@@ -133,8 +133,8 @@
   "fenomena": {
     "pertanyaanPemantik": "Satu sendok makan gula pasir (≈ 10 g sukrosa, Mr = 342 g/mol) memuat sekitar 1,76 × 10²² molekul. Bagaimana kimiawan menghitung partikel sebanyak itu secara eksak hanya dengan neraca analitik?",
     "narasi": [
-      "Di dapur maupun toko alat tulis, kita membeli telur per lusin (12 butir) dan kertas per rim (500 lembar) agar tidak menghitung satu per satu. Karena atom dan molekul teramat kecil, kimiawan memakai paket pengelompokan yang jauh lebih besar: 1 mol = 6,022 × 10²³ partikel.",
-      "Dua wadah yang sama-sama berisi 1 mol zat berbeda memuat jumlah partikel yang identik, tetapi massanya berbeda karena massa tiap jenis partikel berbeda. Prinsip ini pula yang menentukan dosis kapur pertanian CaCO₃ pada lahan gambut hingga jumlah gas N₂ pengembang kantung udara (airbag) mobil."
+      "Di dapur maupun toko alat tulis, kita membeli telur per lusin (12 butir) dan kertas per rim (500 lembar) agar tidak menghitung satu per satu. Karena atom dan molekul teramat kecil, kimiawan memakai paket pengelompokan yang jauh lebih besar: ==1 mol = 6,022 × 10²³ partikel==.",
+      "Dua wadah yang sama-sama berisi 1 mol zat berbeda ==memuat jumlah partikel yang identik, tetapi massanya berbeda== karena massa tiap jenis partikel berbeda. Prinsip ini pula yang menentukan dosis kapur pertanian CaCO₃ pada lahan gambut hingga jumlah gas N₂ pengembang kantung udara (airbag) mobil."
     ],
     "gambar": {
       "src": "./assets/img/konsep-mol-stoikiometri-10/fenomena.webp",
@@ -179,15 +179,16 @@
       "judul": "Mol sebagai Satuan Jumlah Zat & Tetapan Avogadro",
       "layout": "split",
       "paragraf": [
-        "Satu mol adalah satuan SI untuk jumlah zat yang memuat tepat 6,022 × 10²³ entitas dasar (atom, molekul, atau ion). Dalam perhitungan sekolah, tetapan Avogadro (Nₐ atau L) lazim dibulatkan menjadi 6,02 × 10²³ partikel/mol.",
-        "Analoginya seperti 'lusin' (12 buah): 1 lusin paku dan 1 lusin bata sama-sama berjumlah 12, tetapi massanya jauh berbeda. Demikian pula 1 mol atom Fe dan 1 mol molekul H₂O sama-sama berisi 6,02 × 10²³ partikel."
+        "Satu mol adalah ==satuan SI untuk jumlah zat yang memuat tepat 6,022 × 10²³ entitas dasar== (atom, molekul, atau ion). Dalam perhitungan sekolah, tetapan Avogadro (Nₐ atau L) lazim dibulatkan menjadi 6,02 × 10²³ partikel/mol.",
+        "Analoginya seperti 'lusin' (12 buah): 1 lusin paku dan 1 lusin bata sama-sama berjumlah 12, tetapi massanya jauh berbeda. Demikian pula ==1 mol atom Fe dan 1 mol molekul H₂O sama-sama berisi 6,02 × 10²³ partikel==."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
           "judul": "Rumus 1 · Konversi Mol ↔ Jumlah Partikel",
-          "rumus": "X = n × Nₐ      dan      n = X / Nₐ",
-          "kapanDipakai": "Menghitung cacah atom/molekul/ion",
+          "syarat": "Berlaku untuk seluruh entitas dasar (atom, molekul, maupun ion)",
+          "rumus": "X = n × Nₐ || n = [[X|Nₐ]]",
+          "kapanDipakai": "Menghitung cacah partikel",
           "keterangan": [
             { "simbol": "X", "arti": "jumlah partikel zat", "satuan": "atom / molekul / ion" },
             { "simbol": "n", "arti": "jumlah mol zat", "satuan": "mol" },
@@ -242,15 +243,16 @@
       "judul": "Massa Molar (Mm), Ar, dan Mr",
       "layout": "split",
       "paragraf": [
-        "Massa molar (Mm) adalah massa 1 mol suatu zat dalam satuan gram/mol. Secara numerik, nilai Mm sama dengan massa atom relatif (Ar) untuk unsur monoatomik atau massa molekul relatif (Mr) untuk molekul/senyawa.",
+        "Massa molar (Mm) adalah ==massa 1 mol suatu zat dalam satuan gram/mol==. Secara numerik, nilai Mm sama dengan massa atom relatif (Ar) untuk unsur monoatomik atau massa molekul relatif (Mr) untuk molekul/senyawa.",
         "Mengapa massa 1 mol CO₂ (44 g) lebih berat dari 1 mol H₂O (18 g)? Karena setiap molekul CO₂ terdiri atas atom C dan dua atom O yang massanya lebih besar dibanding atom-atom pada H₂O."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 2 · Konversi Mol ↔ Massa (Neraca)",
-          "rumus": "n = m / Mm      dan      m = n × Mm",
-          "kapanDipakai": "Jika massa zat (gram) diketahui atau dicari",
+          "judul": "Rumus 2 · Konversi Mol ↔ Massa",
+          "syarat": "Massa zat (m) wajib dalam satuan gram (g)",
+          "rumus": "n = [[m|Mm]] || m = n × Mm",
+          "kapanDipakai": "Konversi neraca ke mol",
           "keterangan": [
             { "simbol": "n", "arti": "jumlah mol zat", "satuan": "mol" },
             { "simbol": "m", "arti": "massa zat yang ditimbang", "satuan": "gram (g)" },
@@ -286,7 +288,7 @@
       "judul": "Volume Molar Gas: STP, RTP, IUPAC Modern & Gas Ideal",
       "layout": "wide",
       "paragraf": [
-        "Untuk fasa gas, volume sangat bergantung pada suhu (T) dan tekanan (P). Oleh karena itu, faktor konversi volume molar (Vₘ) tidak sama di semua kondisi—jangan pernah menyamakan suhu ruang 25 °C dengan suhu standar 0 °C."
+        "Untuk fasa gas, volume sangat bergantung pada suhu (T) dan tekanan (P). Oleh karena itu, faktor konversi ==volume molar (Vₘ) tidak sama di semua kondisi==—jangan pernah menyamakan suhu ruang 25 °C dengan suhu standar 0 °C."
       ],
       "blok": [
         {
@@ -304,8 +306,9 @@
         {
           "tipe": "formulaBox",
           "judul": "Rumus 3 · Persamaan Gas Ideal & Hukum Avogadro",
-          "rumus": "P × V = n × R × T      |      V₁ / n₁ = V₂ / n₂  (P, T sama)",
-          "kapanDipakai": "Gas pada kondisi non-STP/RTP atau membandingkan dua gas",
+          "syarat": "Khusus gas (g); suhu mutlak wajib dalam Kelvin (T = °C + 273)",
+          "rumus": "P × V = n × R × T || [[V₁|n₁]] = [[V₂|n₂]]",
+          "kapanDipakai": "Gas non-STP atau perbandingan 2 gas",
           "keterangan": [
             { "simbol": "P", "arti": "tekanan gas", "satuan": "atm" },
             { "simbol": "V", "arti": "volume gas", "satuan": "Liter (L)" },
@@ -313,7 +316,7 @@
             { "simbol": "R", "arti": "tetapan gas ideal (0,082)", "satuan": "L·atm/(mol·K)" },
             { "simbol": "T", "arti": "suhu mutlak (°C + 273)", "satuan": "Kelvin (K)" }
           ],
-          "catatan": "Suhu WAJIB dikonversi ke Kelvin! Memasukkan angka dalam °C (misalnya 0 °C) akan menghasilkan V = 0 L yang keliru secara fisika."
+          "catatan": "Rumus kedua (V₁/n₁ = V₂/n₂) dipakai saat dua gas dibandingkan pada suhu (T) dan tekanan (P) yang sama."
         },
         {
           "tipe": "callout",
@@ -335,15 +338,16 @@
       "judul": "Kemolaran Larutan (Molaritas) & Pengenceran",
       "layout": "split",
       "paragraf": [
-        "Dalam reaksi larutan di laboratorium, jumlah mol zat terlarut dinyatakan melalui kemolaran (M), yaitu banyaknya mol zat terlarut dalam tepat 1 liter larutan.",
-        "Saat mengencerkan larutan pekat dengan menambahkan akuades, jumlah mol zat terlarut sebelum dan sesudah pengenceran tidak berubah (n₁ = n₂). Prinsip inilah yang melahirkan rumus pengenceran."
+        "Dalam reaksi larutan di laboratorium, jumlah mol zat terlarut dinyatakan melalui kemolaran (M), yaitu ==banyaknya mol zat terlarut dalam tepat 1 liter larutan==.",
+        "Saat mengencerkan larutan pekat dengan menambahkan akuades, ==jumlah mol zat terlarut sebelum dan sesudah pengenceran tidak berubah (n₁ = n₂)==. Prinsip inilah yang melahirkan rumus pengenceran."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
           "judul": "Rumus 4 · Molaritas Larutan",
-          "rumus": "M = n / V(L)   =   (m / Mr) × (1000 / V(mL))",
-          "kapanDipakai": "Menghitung konsentrasi larutan atau massa zat terlarut",
+          "syarat": "V merupakan volume total larutan (hingga tanda batas labu ukur)",
+          "rumus": "M = [[n|V(L)]] || M = [[m|Mr]] × [[1000|V(mL)]]",
+          "kapanDipakai": "Konsentrasi larutan atau massa terlarut",
           "keterangan": [
             { "simbol": "M", "arti": "molaritas / kemolaran", "satuan": "mol/L atau M" },
             { "simbol": "n", "arti": "mol zat terlarut", "satuan": "mol" },
@@ -355,8 +359,9 @@
         {
           "tipe": "formulaBox",
           "judul": "Rumus 5 · Pengenceran Larutan",
+          "syarat": "Jumlah mol zat terlarut tetap (n₁ = n₂); satuan V₁ dan V₂ harus sama",
           "rumus": "M₁ × V₁ = M₂ × V₂",
-          "kapanDipakai": "Menambah air/pelarut ke larutan pekat",
+          "kapanDipakai": "Menambah pelarut ke larutan pekat",
           "keterangan": [
             { "simbol": "M₁, V₁", "arti": "konsentrasi dan volume awal (pekat)", "satuan": "M, mL atau L" },
             { "simbol": "M₂, V₂", "arti": "konsentrasi dan volume akhir (encer)", "satuan": "M, mL atau L" }
@@ -379,14 +384,15 @@
       "judul": "Stoikiometri Persamaan Reaksi, Pereaksi Pembatas & Persen Hasil",
       "layout": "wide",
       "paragraf": [
-        "Pada persamaan reaksi yang sudah setara, perbandingan koefisien reaksi menyatakan perbandingan mol zat-zat yang bereaksi dan terbentuk. Bila dua reaktan tersedia sekaligus, salah satunya biasanya habis lebih dulu (pereaksi pembatas) sehingga menghentikan reaksi."
+        "Pada persamaan reaksi yang sudah setara, ==perbandingan koefisien reaksi menyatakan perbandingan mol zat-zat yang bereaksi dan terbentuk==. Bila dua reaktan tersedia sekaligus, salah satunya biasanya habis lebih dulu (==pereaksi pembatas==) sehingga menghentikan reaksi."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 6 · Perbandingan Koefisien & Pereaksi Pembatas",
-          "rumus": "n(dicari) = (koef dicari / koef diketahui) × n(diketahui)",
-          "kapanDipakai": "Menghubungkan mol antar zat dalam persamaan reaksi setara",
+          "judul": "Rumus 6 · Perbandingan Koefisien Reaksi",
+          "syarat": "Persamaan reaksi wajib sudah setara terlebih dahulu",
+          "rumus": "n(dicari) = [[koef dicari|koef diketahui]] × n(diketahui)",
+          "kapanDipakai": "Menghubungkan mol antar zat",
           "keterangan": [
             { "simbol": "koef", "arti": "angka koefisien pada persamaan reaksi setara", "satuan": "bilangan bulat" },
             { "simbol": "n/koef", "arti": "hasil bagi uji pereaksi pembatas (nilai terkecil = pembatas)", "satuan": "mol" }
@@ -406,9 +412,10 @@
         },
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 7 · Persen Hasil & Persen Kemurnian Cuplikan",
-          "rumus": "% Hasil = (m aktual / m teoretis) × 100%   |   % Kemurnian = (m murni / m cuplikan) × 100%",
-          "kapanDipakai": "Reaksi industri, batu kapur tidak murni, dan analisis rendemen",
+          "judul": "Rumus 7 · Persen Hasil & Persen Kemurnian",
+          "syarat": "Bandingkan satuan massa yang sama (gram dengan gram)",
+          "rumus": "% Hasil = [[m aktual|m teoretis]] × 100% || % Kemurnian = [[m murni|m cuplikan]] × 100%",
+          "kapanDipakai": "Reaksi industri & analisis sampel kotor",
           "keterangan": [
             { "simbol": "m aktual", "arti": "massa produk nyata dari percobaan", "satuan": "g" },
             { "simbol": "m teoretis", "arti": "massa produk maksimum hasil hitungan stoikiometri", "satuan": "g" },
@@ -430,14 +437,15 @@
       "judul": "Rumus Empiris, Rumus Molekul, Miskonsepsi & Aplikasi Nyata",
       "layout": "visual-top",
       "paragraf": [
-        "Rumus empiris (RE) adalah perbandingan bilangan bulat paling sederhana dari atom-atom penyusun suatu senyawa, sedangkan rumus molekul (RM) menunjukkan jumlah atom sebenarnya dalam satu molekul. Dua senyawa berbeda dapat memiliki RE sama (misalnya glukosa C₆H₁₂O₆ dan asam asetat C₂H₄O₂ sama-sama ber-RE CH₂O)."
+        "==Rumus empiris (RE) adalah perbandingan bilangan bulat paling sederhana== dari atom-atom penyusun suatu senyawa, sedangkan ==rumus molekul (RM) menunjukkan jumlah atom sebenarnya== dalam satu molekul. Dua senyawa berbeda dapat memiliki RE sama (misalnya glukosa C₆H₁₂O₆ dan asam asetat C₂H₄O₂ sama-sama ber-RE CH₂O)."
       ],
       "blok": [
         {
           "tipe": "formulaBox",
-          "judul": "Rumus 8 · Menentukan Rumus Molekul dari Rumus Empiris",
-          "rumus": "k = Mr(senyawa) / Mr(RE)      →      RM = (RE)ₖ",
-          "kapanDipakai": "Mencari rumus sebenarnya dari data % massa dan Mr",
+          "judul": "Rumus 8 · Rumus Molekul dari Rumus Empiris",
+          "syarat": "Faktor pengali k berupa bilangan bulat positif",
+          "rumus": "k = [[Mr(senyawa)|Mr(RE)]] || RM = (RE)ₖ",
+          "kapanDipakai": "Dari data % massa dan Mr",
           "keterangan": [
             { "simbol": "RE", "arti": "rumus empiris (rasio mol terkecil)", "satuan": "rumus kimia" },
             { "simbol": "Mr(RE)", "arti": "massa molekul relatif rumus empiris", "satuan": "g/mol" },
@@ -624,12 +632,12 @@
   "evaluasi": [
     {
       "q": "Jumlah mol yang terdapat dalam 88 gram gas karbon dioksida (CO₂, Mr = 44 g/mol) adalah...",
-      "options": ["0,5 mol", "1,0 mol", "2,0 mol", "4,0 mol"],
+      "options": ["0,5 mol", "1,0 mol", "2,0 mol", "3,0 mol", "4,0 mol"],
       "answer": 2
     },
     {
       "q": "Sebanyak 0,5 mol gas nitrogen (N₂) diukur pada keadaan standar STP (0 °C, 1 atm) menempati volume sebesar...",
-      "options": ["5,6 Liter", "11,2 Liter", "12,2 Liter", "22,4 Liter"],
+      "options": ["5,6 Liter", "11,2 Liter", "12,2 Liter", "22,4 Liter", "44,8 Liter"],
       "answer": 1
     },
     {
@@ -638,28 +646,29 @@
         "3,01 × 10²³ molekul",
         "6,02 × 10²³ molekul",
         "1,204 × 10²⁴ molekul",
-        "1,806 × 10²⁴ molekul"
+        "1,806 × 10²⁴ molekul",
+        "2,408 × 10²⁴ molekul"
       ],
       "answer": 2
     },
     {
       "q": "Massa dari 3,01 × 10²² atom besi (Ar Fe = 56 g/mol; Nₐ = 6,02 × 10²³) adalah...",
-      "options": ["2,8 gram", "5,6 gram", "28 gram", "56 gram"],
+      "options": ["2,8 gram", "5,6 gram", "11,2 gram", "28 gram", "56 gram"],
       "answer": 0
     },
     {
       "q": "Kemolaran (M) larutan yang dibuat dengan melarutkan 4 gram NaOH (Mr = 40 g/mol) ke dalam air hingga volume tepat 500 mL adalah...",
-      "options": ["0,1 M", "0,2 M", "0,5 M", "1,0 M"],
+      "options": ["0,1 M", "0,2 M", "0,4 M", "0,5 M", "1,0 M"],
       "answer": 1
     },
     {
       "q": "Pada suhu kamar (RTP: 25 °C, 1 atm), volume dari 0,5 mol gas oksigen (O₂) adalah...",
-      "options": ["11,2 Liter", "12,2 Liter", "22,4 Liter", "24,4 Liter"],
+      "options": ["11,2 Liter", "12,2 Liter", "22,4 Liter", "24,4 Liter", "48,8 Liter"],
       "answer": 1
     },
     {
       "q": "Sebanyak 50 mL larutan HCl 2 M akan diencerkan menjadi HCl 0,5 M. Volume akuades yang harus ditambahkan adalah...",
-      "options": ["50 mL", "100 mL", "150 mL", "200 mL"],
+      "options": ["50 mL", "100 mL", "150 mL", "200 mL", "250 mL"],
       "answer": 2
     },
     {
@@ -668,18 +677,19 @@
         "N₂ adalah pereaksi pembatas dan terbentuk 4 mol NH₃",
         "H₂ adalah pereaksi pembatas dan terbentuk 2 mol NH₃",
         "Keduanya habis bereaksi secara stoikiometris",
-        "H₂ tersisa sebanyak 1 mol"
+        "H₂ tersisa sebanyak 1 mol",
+        "N₂ tersisa sebanyak 2 mol"
       ],
       "answer": 1
     },
     {
       "q": "Dalam 1 mol molekul asam sulfat (H₂SO₄), jumlah total mol atom oksigen (O) yang terkandung adalah...",
-      "options": ["1 mol atom O", "2 mol atom O", "4 mol atom O", "7 mol atom O"],
-      "answer": 2
+      "options": ["1 mol atom O", "2 mol atom O", "3 mol atom O", "4 mol atom O", "7 mol atom O"],
+      "answer": 3
     },
     {
       "q": "Suatu senyawa mempunyai rumus empiris CH₂ (Mr(RE) = 14) dan massa molekul relatif Mr = 56. Rumus molekul senyawa tersebut adalah...",
-      "options": ["C₂H₄", "C₃H₆", "C₄H₈", "C₅H₁₀"],
+      "options": ["C₂H₄", "C₃H₆", "C₄H₈", "C₅H₁₀", "C₆H₁₂"],
       "answer": 2
     }
   ],
