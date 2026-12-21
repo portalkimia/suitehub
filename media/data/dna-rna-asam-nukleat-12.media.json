@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "dna-rna-asam-nukleat-12",
+  "meta": {
+    "judul": "DNA, RNA, & Kimia Asam Nukleat",
+    "subjudul": "Memahami komponen nukleotida vs nukleosida, ikatan fosfodiester, pasangan basa Watson–Crick (A–T 2 ikatan H, G–C 3 ikatan H), aturan Chargaff, perbedaan DNA vs RNA, dan dogma sentral.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Benzena, Polimer & Biomolekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Ikatan kovalen dan ikatan hidrogen antarmolekul",
+      "Reaksi kondensasi gugus ester dan fosfat",
+      "Konsep polimer kondensasi dan orientasi gugus fungsi"
+    ],
+    "kataKunci": [
+      "asam nukleat",
+      "nukleotida",
+      "nukleosida",
+      "ikatan fosfodiester",
+      "pasangan basa",
+      "ikatan hidrogen",
+      "DNA dan RNA",
+      "aturan Chargaff"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan struktur nukleotida, nukleosida, basa purin/pirimidin, serta tulang punggung ikatan fosfodiester.",
+      "Menjelaskan pasangan basa komplementer antiparalel DNA (A=T dengan 2 ikatan H dan G≡C dengan 3 ikatan H) beserta aturan Chargaff.",
+      "Membandingkan struktur serta kestabilan kimia DNA dan RNA dan menerapkannya pada proses replikasi dan transkripsi."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "فَلْيَنظُرِ الْإِنسَانُ مِمَّ خُلِقَ",
+    "arti": "Maka hendaklah manusia memperhatikan dari apakah dia diciptakan.",
+    "sumber": "QS. At-Tariq (86): 5",
+    "tadabbur": "Seluruh cetak biru sifat fisik dan metabolisme tubuh manusia dikodekan dalam untai ganda DNA yang hanya tersusun dari empat huruf basa nitrogen (A, T, G, C). Keteraturan pasangan ikatan hidrogen A=T dan G≡C menjaga informasi genetik dapat disalin dengan ketelitian luar biasa dari generasi ke generasi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep DNA, RNA, & Asam Nukleat",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasan lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "na-nuk",
+        "label": "Nukleotida & Ikatan Fosfodiester",
+        "ringkasan": "Nukleotida = fosfat + gula pentosa + basa; dihubungkan ikatan fosfodiester 3′→5′.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "na-wc",
+        "label": "Pasangan Basa A–T (2 H) & G–C (3 H)",
+        "ringkasan": "Untai ganda antiparalel; %GC tinggi membuat titik leleh (Tm) DNA lebih tinggi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "na-char",
+        "label": "Aturan Chargaff & Komposisi Basa",
+        "ringkasan": "Pada DNA untai ganda: %A = %T dan %G = %C, serta purin = pirimidin = 50%.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "na-rna",
+        "label": "DNA vs RNA & Transkripsi",
+        "ringkasan": "DNA (deoksiribosa, T, untai ganda) vs RNA (ribosa, U, untai tunggal).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "na-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Bedakan ikatan fosfodiester (intrarantai) vs ikatan hidrogen (antaruntai); orientasi 5′→3′.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Aturan Chargaff (DNA Untai Ganda)",
+      "rumus": "%A = %T  dan  %G = %C || %A + %G = %T + %C = 50%",
+      "keterangan": "Berlaku pada DNA untai ganda karena pasangan Watson–Crick selalu 1 : 1."
+    },
+    {
+      "label": "Jumlah Ikatan Hidrogen Antarbasa DNA",
+      "rumus": "Total ikatan H = 2 · (jumlah pasang A–T) + 3 · (jumlah pasang G–C)",
+      "keterangan": "Pasangan A–T memiliki 2 ikatan hidrogen; pasangan G–C memiliki 3 ikatan hidrogen."
+    },
+    {
+      "label": "Persentase Kandungan GC",
+      "rumus": "%GC = [[Jumlah basa G + C|Total basa pada untai]] × 100%",
+      "keterangan": "Semakin besar %GC, semakin tinggi suhu leleh (Tm) DNA."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Pasangan A=T", "nilai": "2 ikatan hidrogen", "catatan": "Adenin (purin) berpasangan dengan Timin (pirimidin)" },
+    { "simbol": "Pasangan G≡C", "nilai": "3 ikatan hidrogen", "catatan": "Guanin (purin) berpasangan dengan Sitosin (pirimidin)" },
+    { "simbol": "Pasangan RNA", "nilai": "A = U (2 ikatan H)", "catatan": "Urasil menggantikan Timin saat transkripsi" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana dua sel yang berbeda fungsi—misalnya sel otot dan sel saraf—membaca instruksi kimia yang sama dari molekul DNA, dan mengapa DNA lebih awet disimpan daripada mRNA?",
+    "narasi": [
+      "==Asam nukleat== (DNA dan RNA) merupakan polimer biologis dari monomer ==nukleotida== yang berperan menyimpan dan menerjemahkan informasi genetik. Dua untai DNA membentuk tangga berpilin (==double helix==) dengan anak tangga berupa pasangan basa spesifik: ==A dengan T (2 ikatan hidrogen)== dan ==G dengan C (3 ikatan hidrogen)==.",
+      "Sementara itu, ==RNA== menggunakan gula ribosa yang memiliki gugus 2′-OH reaktif dan basa ==urasil (U)== menggantikan timin (T). Sifat untai tunggal dan gugus 2′-OH menjadikan RNA cocok sebagai pembawa pesan sementara (mRNA) yang mudah didaur ulang setelah sintesis protein selesai."
+    ],
+    "gambar": {
+      "src": "./assets/img/dna-rna-asam-nukleat-12/fenomena.webp",
+      "alt": "Diagram struktur heliks ganda DNA antiparalel yang menunjukkan tulang punggung fosfodiester, pasangan basa A=T (2 ikatan H) dan G≡C (3 ikatan H), serta perbandingan untai tunggal RNA.",
+      "caption": "Arsitektur molekuler asam nukleat: tulang punggung fosfodiester 5′→3′, ikatan hidrogen Watson–Crick pada DNA, dan perbedaan gula serta basa pada RNA.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "na-hs-phos",
+          "x": 12,
+          "y": 24,
+          "label": "Tulang Punggung Fosfodiester (5′→3′)",
+          "penjelasan": "Ikatan kovalen fosfodiester menghubungkan gugus 3′-OH suatu gula dengan 5′-fosfat nukleotida berikutnya membentuk kerangka untai yang kuat."
+        },
+        {
+          "id": "na-hs-at",
+          "x": 14,
+          "y": 78,
+          "label": "Pasangan Adenin–Timin (2 Ikatan H)",
+          "penjelasan": "Purin Adenin (A) berpasangan dengan pirimidin Timin (T) melalui tepat dua ikatan hidrogen antar-untai."
+        },
+        {
+          "id": "na-hs-gc",
+          "x": 86,
+          "y": 22,
+          "label": "Pasangan Guanin–Sitosin (3 Ikatan H)",
+          "penjelasan": "Purin Guanin (G) dan pirimidin Sitosin (C) membentuk tiga ikatan hidrogen sehingga segmen kaya GC memiliki kestabilan termal lebih tinggi."
+        },
+        {
+          "id": "na-hs-rna",
+          "x": 88,
+          "y": 80,
+          "label": "RNA (Ribosa 2′-OH & Basa Urasil)",
+          "penjelasan": "RNA beruntai tunggal memakai ribosa dan urasil (U), bekerja dalam transkripsi dan translasi membentuk protein."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Nukleosida, Nukleotida, & Ikatan Fosfodiester",
+      "layout": "split",
+      "paragraf": [
+        "Setiap satuan monomer ==nukleotida== tersusun atas tiga bagian: (1) ==gugus fosfat== (PO₄³⁻), (2) ==gula pentosa== beratom 5 karbon, dan (3) ==basa nitrogen== aromatik. Jika gugus fosfat tidak ada (hanya gula + basa), senyawa itu disebut ==nukleosida==.",
+        "Basa nitrogen terbagi menjadi ==purin== bercincin ganda (Adenin A dan Guanin G) serta ==pirimidin== bercincin tunggal (Sitosin C, Timin T, dan Urasil U). Dalam satu untai asam nukleat, nukleotida saling terikat oleh ==ikatan kovalen fosfodiester== antara karbon 3′ satu gula dengan karbon 5′ gula berikutnya."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Membedakan Peran Ikatan Kovalen vs Nonkovalen di DNA",
+          "langkah": [
+            "Ikatan N-glikosidik: mengikat basa nitrogen ke atom C-1′ gula pentosa dalam satu nukleotida.",
+            "Ikatan fosfodiester (kovalen kuat): menyambung tulang punggung gula–fosfat secara memanjang dalam SATU untai (arah 5′→3′).",
+            "Ikatan hidrogen (nonkovalen dapat diputus panas): menggandeng pasangan basa komplementer ANTAR-UNTAI pada heliks ganda."
+          ],
+          "kesimpulan": "Pemanasan DNA hingga titik leleh (denaturasi/melting) memutus ikatan hidrogen antarbasa tanpa memutus tulang punggung fosfodiester!"
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "macromolecules" },
+        "caption": "Pilih tab DNA / RNA untuk meninjau ringkasan pasangan basa Watson–Crick dan perbedaan basa RNA."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Pasangan Basa Watson–Crick & Untai Antiparalel",
+      "layout": "wide",
+      "paragraf": [
+        "Model heliks ganda James Watson dan Francis Crick (didukung difraksi sinar-X Rosalind Franklin) menjelaskan bahwa kedua untai DNA berjalan ==antiparalel==: jika satu untai berarah ==5′→3′==, maka pasangannya berjalan berlawanan arah ==3′→5′==.",
+        "Diameter heliks ganda tetap seragam (~2 nm) karena selalu memasangkan satu basa purin besar dengan satu basa pirimidin kecil: ==Adenin berpasangan dengan Timin (A=T) melalui 2 ikatan hidrogen==, sedangkan ==Guanin berpasangan dengan Sitosin (G≡C) melalui 3 ikatan hidrogen==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Ikatan Hidrogen & Komplemen Antiparalel DNA",
+          "syarat": "DNA untai ganda ideal mengikuti pasangan Watson–Crick (A=T, G≡C)",
+          "rumus": "Total ikatan H = 2 · (pasang A–T) + 3 · (pasang G–C) || %GC = [[G + C|Total basa]] × 100%",
+          "kapanDipakai": "Menghitung stabilitas ikatan H dan persentase GC suatu fragmen DNA",
+          "keterangan": [
+            { "simbol": "A=T", "arti": "pasangan adenin–timin dengan 2 ikatan hidrogen", "satuan": "2 H-bond" },
+            { "simbol": "G≡C", "arti": "pasangan guanin–sitosin dengan 3 ikatan hidrogen", "satuan": "3 H-bond" }
+          ],
+          "catatan": "Bila untai pertama ditulis 5′–ATGCCA–3′, komplemen sejajarnya 3′–TACGGT–5′, dan jika dibaca balik ke arah baku 5′→3′ (reverse complement) ditulis 5′–TGGCAT–3′!"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Aturan Chargaff & Perhitungan Komposisi Basa",
+      "layout": "wide",
+      "paragraf": [
+        "Erwin Chargaff menemukan keteraturan kuantitatif pada DNA untai ganda dari berbagai spesies: ==kadar molar Adenin selalu sama dengan Timin ([A] = [T])== dan ==kadar Guanin selalu sama dengan Sitosin ([G] = [C])==.",
+        "Akibatnya, total basa purin (%A + %G) selalu tepat sama dengan total basa pirimidin (%T + %C), yakni masing-masing ==50%== pada DNA untai ganda."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Aturan Chargaff (DNA Untai Ganda)",
+          "syarat": "Hanya berlaku untuk DNA beruntai ganda komplementer (tidak berlaku untuk RNA/DNA untai tunggal)",
+          "rumus": "%A = %T  ,  %G = %C || %A + %G = 50%  ,  %T + %C = 50%",
+          "kapanDipakai": "Menentukan persentase atau jumlah seluruh basa jika satu basa diketahui",
+          "keterangan": [
+            { "simbol": "%A, %T", "arti": "persentase adenin dan timin yang selalu setara", "satuan": "%" },
+            { "simbol": "%G, %C", "arti": "persentase guanin dan sitosin yang selalu setara", "satuan": "%" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Perbandingan DNA vs RNA & Dogma Sentral",
+      "layout": "wide",
+      "paragraf": [
+        "Informasi genetik mengalir dari ==DNA → RNA → Protein== (Dogma Sentral Biologi Molekuler): DNA disalin menjadi DNA (==replikasi==), ditranskripsi menjadi mRNA (==transkripsi==), lalu diterjemahkan ribosom menggunakan tRNA menjadi rantai polipeptida (==translasi==)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Struktur & Fungsi DNA vs RNA",
+          "kolom": ["Aspek Pembanding", "DNA", "RNA"],
+          "baris": [
+            ["Gula pentosa", "==2-Deoksiribosa== (tanpa O di atom C-2′)", "==Ribosa== (memiliki gugus –OH di C-2′)"],
+            ["Basa nitrogen", "Purin: A, G · Pirimidin: C, ==Timin (T)==", "Purin: A, G · Pirimidin: C, ==Urasil (U)=="],
+            ["Struktur untai", "Umumnya ==untai ganda== heliks antiparalel", "Umumnya ==untai tunggal== (dapat melipat lokal)"],
+            ["Kestabilan kimia", "Lebih stabil terhadap hidrolisis basa", "Lebih mudah terhidrolisis karena gugus 2′-OH"],
+            ["Fungsi utama", "Penyimpan jangka panjang informasi genetik", "Ekspresi genetik: mRNA, tRNA, rRNA, dan ribozim"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Asam Nukleat & Aplikasi Bioteknologi",
+      "layout": "wide",
+      "paragraf": [
+        "Ketelitian membaca arah untai 5′→3′ dan membedakan jenis ikatan adalah kunci memahami bioteknologi modern seperti PCR dan sekuensing DNA."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum DNA & RNA",
+          "item": [
+            {
+              "salah": "Aturan Chargaff (%A = %T, %G = %C) berlaku untuk semua jenis asam nukleat termasuk mRNA.",
+              "benar": "Aturan Chargaff hanya berlaku untuk asam nukleat beruntai ganda komplementer.",
+              "alasan": "Pada mRNA atau virus DNA untai tunggal, basa tidak berpasangan satu lawan satu sehingga %A tidak harus sama dengan %U."
+            },
+            {
+              "salah": "Pemanasan pada proses PCR (95 °C) memutus ikatan fosfodiester agar DNA terpisah menjadi untai tunggal.",
+              "benar": "Pemanasan 95 °C hanya memutus ikatan hidrogen antarbasa (denaturasi); ikatan fosfodiester tetap utuh.",
+              "alasan": "Ikatan kovalen fosfodiester jauh lebih kuat daripada ikatan hidrogen sehingga urutan nukleotida tiap untai terjaga utuh."
+            },
+            {
+              "salah": "Jika untai 5′–AGTC–3′, maka untai pasangannya dalam arah 5′→3′ ditulis 5′–TCAG–3′.",
+              "benar": "Pasangan sejajarnya adalah 3′–TCAG–5′, sehingga jika dibaca dari ujung 5′ ke 3′ menjadi 5′–GACT–3′.",
+              "alasan": "Kedua untai bersifat antiparalel; membalik arah baca dari 3′→5′ ke 5′→3′ membalik urutan hurufnya."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Kimia Asam Nukleat",
+          "item": [
+            {
+              "tag": "Forensik & Medis",
+              "konteks": "PCR (Polymerase Chain Reaction)",
+              "penjelasan": "Memanfaatkan pemutusan ikatan hidrogen DNA pada 95 °C, penempelan primer antiparalel, dan enzim polimerase tahan panas untuk menggandakan DNA jutaan kali."
+            },
+            {
+              "tag": "Vaksin",
+              "konteks": "Teknologi Vaksin mRNA",
+              "penjelasan": "mRNA sintetik dibungkus nanopartikel lipid agar terlindung dari hidrolisis, lalu dibaca ribosom sel untuk memicu kekebalan spesifik tanpa mengubah DNA inti."
+            },
+            {
+              "tag": "Biologi Molekuler",
+              "konteks": "Suhu Leleh (Tm) untuk Desain Primer",
+              "penjelasan": "Primer kaya G–C (3 ikatan hidrogen) dirancang agar menempel stabil pada suhu annealing yang terukur."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Urutan Komplemen, %GC, & Jumlah Ikatan Hidrogen DNA",
+      "soal": "Diketahui sepenggal untai DNA berarah 5′–ATGGCCAT–3′. Tentukan untai komplemen sejajarnya (3′→5′), persentase GC (%GC), dan total ikatan hidrogen antarbasa pada dupleks DNA tersebut!",
+      "diketahui": [
+        "Untai 1: 5′–A T G G C C A T–3′ (panjang = 8 basa)",
+        "A–T = 2 ikatan H; G–C = 3 ikatan H"
+      ],
+      "strategi": "Pasangkan A↔T dan G↔C secara antiparalel, hitung fraksi G+C, lalu jumlahkan ikatan H tiap pasangan.",
+      "langkahPenyelesaian": [
+        "Komplemen sejajar: 3′–T A C C G G T A–5′ (jika dibaca 5′→3′: 5′–ATGGCCAT–3′).",
+        "Jumlah basa G dan C pada satu untai = 4 dari 8 basa → %GC = (4 / 8) × 100% = 50%.",
+        "Pasangan A–T = 4 pasang (4 × 2 = 8 ikatan H); pasangan G–C = 4 pasang (4 × 3 = 12 ikatan H).",
+        "Total ikatan hidrogen = 8 + 12 = 20 ikatan hidrogen."
+      ],
+      "jawabanAkhir": "3′–TACCGGTA–5′ · %GC = 50% · Total = 20 ikatan hidrogen."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Komposisi Basa dengan Aturan Chargaff",
+      "soal": "Sebuah molekul DNA untai ganda memiliki total 2.000 nukleotida dengan kandungan Adenin (A) sebesar 22%. Hitung persentase dan jumlah nukleotida T, G, dan C!",
+      "diketahui": [
+        "Total basa = 2.000 nukleotida",
+        "%A = 22%"
+      ],
+      "strategi": "Terapkan aturan Chargaff %A = %T dan %G = %C serta total 100%.",
+      "langkahPenyelesaian": [
+        "%T = %A = 22% → jumlah A = T = 0,22 × 2.000 = 440 nukleotida.",
+        "%G + %C = 100% − (22% + 22%) = 56% → %G = %C = 28%.",
+        "Jumlah G = C = 0,28 × 2.000 = 560 nukleotida."
+      ],
+      "jawabanAkhir": "T = 22% (440) · G = 28% (560) · C = 28% (560)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Mengapa RNA Lebih Mudah Terhidrolisis daripada DNA?",
+      "soal": "Jelaskan tiga perbedaan struktur antara DNA dan RNA, lalu terangkan mengapa RNA jauh lebih mudah terhidrolisis dalam larutan basa dibanding DNA!",
+      "diketahui": [
+        "Struktur nukleotida DNA (deoksiribosa) vs RNA (ribosa)"
+      ],
+      "strategi": "Bandingkan gula pentosa (posisi 2′), basa pirimidin, dan jumlah untai, lalu analisis peran gugus 2′-OH.",
+      "langkahPenyelesaian": [
+        "Perbedaan: (1) DNA memakai gula 2-deoksiribosa sedangkan RNA memakai ribosa; (2) DNA memakai timin (T) sedangkan RNA memakai urasil (U); (3) DNA umumnya untai ganda sedangkan RNA untai tunggal.",
+        "Dalam suasana basa, gugus 2′-OH pada ribosa RNA mudah terdeprotonasi menjadi nukleofil –O⁻ yang menyerang atom fosfor ikatan fosfodiester di sebelahnya sehingga memutus rantai RNA."
+      ],
+      "jawabanAkhir": "DNA lebih stabil karena tidak memiliki gugus 2′-OH reaktif pada gulanya (2-deoksiribosa)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Kestabilan Termal (Tm) DNA Bakteri Termofilik",
+      "soal": "Dua sampel DNA untai ganda memiliki panjang sama: DNA bakteri X memiliki %GC = 35% dan DNA bakteri Y (hidup di sumber air panas) memiliki %GC = 68%. Mana yang memiliki suhu leleh (Tm) lebih tinggi?",
+      "diketahui": [
+        "DNA X: %GC = 35%, %AT = 65%",
+        "DNA Y: %GC = 68%, %AT = 32%"
+      ],
+      "strategi": "Bandingkan jumlah ikatan hidrogen per pasangan basa G≡C (3 ikatan H) vs A=T (2 ikatan H).",
+      "langkahPenyelesaian": [
+        "Setiap pasangan G–C menyumbang 3 ikatan hidrogen (plus interaksi penumpukan basa lebih kuat), sedangkan A–T hanya 2 ikatan hidrogen.",
+        "Karena DNA Y memiliki jauh lebih banyak pasangan G–C (68%), diperlukan energi termal lebih tinggi untuk memisahkan kedua untainya."
+      ],
+      "jawabanAkhir": "DNA bakteri Y (%GC = 68%) memiliki suhu leleh Tm lebih tinggi."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Komplemen & Ikatan Hidrogen",
+      "tipe": "hitungan",
+      "soal": "Diberikan satu untai DNA berarah 5′–AAGCGTAC–3′. Tentukan urutan untai komplemennya (tulis dalam arah 3′→5′ dan 5′→3′), hitung %GC, dan hitung total ikatan hidrogen antarbasa pada dupleks tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Aturan Chargaff",
+      "tipe": "hitungan",
+      "soal": "Sebuah segmen DNA untai ganda tersusun dari 1.500 pasang basa (3.000 nukleotida total) dengan kadar Sitosin (C) sebesar 18%. Hitung jumlah basa Guanin (G), Adenin (A), dan Timin (T) pada segmen tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Nukleotida vs Nukleosida",
+      "tipe": "konsep",
+      "soal": "Bedakan istilah nukleosida dan nukleotida, lalu jelaskan perbedaan fungsi ikatan fosfodiester dengan ikatan hidrogen dalam struktur heliks ganda DNA!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Struktur & Stabilitas DNA vs RNA",
+      "tipe": "konsep",
+      "soal": "Jelaskan alasan kimia mengapa DNA cocok menjadi arsip genetik jangka panjang sel, sedangkan mRNA berperan sebagai pembawa pesan sementara yang mudah terurai!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Transkripsi DNA ke mRNA",
+      "tipe": "konsep",
+      "soal": "Jika untai cetakan (template) DNA memiliki urutan basa 3′–TACGGATTC–5′, tuliskan urutan mRNA hasil transkripsinya beserta arahnya (5′→3′) dan jelaskan mengapa basa timin tidak muncul pada mRNA!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Tiga komponen kimia utama penyusun satu unit monomer nukleotida adalah ....",
+      "options": [
+        "Asam amino, gliserol, dan gugus fosfat",
+        "Gula heksosa, asam lemak, dan basa",
+        "Gula pentosa dan basa nitrogen saja",
+        "Ikatan peptida, ribosa, dan sulfat",
+        "Gula pentosa, basa nitrogen, dan gugus fosfat"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Ikatan kovalen yang menyambung gula dan fosfat membentuk tulang punggung satu untai DNA maupun RNA adalah ikatan ....",
+      "options": [
+        "Ikatan hidrogen",
+        "Ikatan peptida",
+        "Ikatan fosfodiester",
+        "Ikatan glikosidik α-1,4",
+        "Ikatan disulfida"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jumlah ikatan hidrogen pada pasangan basa A–T dan G–C dalam untai ganda DNA berturut-turut adalah ....",
+      "options": ["1 dan 2", "2 dan 3", "3 dan 2", "3 dan 4", "2 dan 2"],
+      "answer": 1
+    },
+    {
+      "q": "Suatu sampel DNA untai ganda mengandung 30% basa Guanin (G). Menurut aturan Chargaff, persentase basa Timin (T) di dalam DNA tersebut adalah ....",
+      "options": ["20%", "30%", "40%", "60%", "70%"],
+      "answer": 0
+    },
+    {
+      "q": "Basa nitrogen pirimidin yang hanya ditemukan pada RNA (menggantikan timin pada DNA) adalah ....",
+      "options": ["Adenin", "Guanin", "Sitosin", "Urasil", "Deoksiribosa"],
+      "answer": 3
+    },
+    {
+      "q": "Sepenggal DNA untai ganda memiliki urutan salah satu untainya 5′–ATGC–3′. Total ikatan hidrogen antarbasa pada segmen 4 pasang basa tersebut adalah ....",
+      "options": ["8", "9", "10", "11", "12"],
+      "answer": 2
+    },
+    {
+      "q": "Perbedaan utama gula pentosa pada DNA dibandingkan RNA adalah bahwa 2-deoksiribosa pada DNA ....",
+      "options": [
+        "Memiliki 6 atom karbon",
+        "Berbentuk rantai lurus permanen",
+        "Mengandung gugus aldehida pada C-3′",
+        "Mengikat basa nitrogen di gugus fosfat",
+        "Kehilangan satu atom oksigen pada atom karbon nomor 2′"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Untai komplemen sejajar yang berpasangan antiparalel dengan segmen DNA 5′–GCTA–3′ adalah ....",
+      "options": ["5′–CGAT–3′", "3′–GCTA–5′", "5′–TAGC–3′", "3′–CGAT–5′", "3′–AUCG–5′"],
+      "answer": 3
+    },
+    {
+      "q": "Dua molekul DNA untai ganda memiliki panjang basa sama, namun DNA X memiliki %GC = 64% dan DNA Y memiliki %GC = 38%. Pernyataan yang tepat adalah ....",
+      "options": [
+        "Suhu leleh (Tm) DNA X lebih tinggi daripada DNA Y",
+        "Suhu leleh (Tm) DNA Y lebih tinggi daripada DNA X",
+        "Jumlah ikatan hidrogen DNA Y lebih banyak daripada DNA X",
+        "DNA X tidak mengandung ikatan fosfodiester",
+        "Kedua DNA selalu terpisah pada suhu yang sama persis"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Proses penyalinan informasi genetik dari cetakan untai DNA menjadi untai mRNA di dalam sel disebut ....",
+      "options": ["Replikasi", "Transkripsi", "Translasi", "Saponifikasi", "Denaturasi"],
+      "answer": 1
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa perbedaan kekuatan ikatan antara ikatan kovalen fosfodiester (intrarantai) dan ikatan hidrogen (antaruntai) sangat penting agar DNA bisa dibuka untuk disalin tanpa merusak urutan gennya?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana konsep komplemen antiparalel (5′→3′ vs 3′→5′) membantu memastikan ketepatan baca urutan basa pada replikasi maupun transkripsi?"
+    }
+  ]
+}

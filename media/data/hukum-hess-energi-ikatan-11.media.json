@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "id": "hukum-hess-energi-ikatan-11",
+  "meta": {
+    "judul": "Hukum Hess, Entalpi Pembentukan Standar (ΔHf°), dan Energi Ikatan",
+    "subjudul": "Menentukan perubahan entalpi reaksi secara tidak langsung menggunakan siklus Hukum Hess, data ΔHf° (Produk − Reaktan), serta energi ikatan rata-rata (Putus − Bentuk) untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Termokimia",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Reaksi eksoterm, endoterm, dan aturan persamaan termokimia",
+      "Definisi entalpi pembentukan standar (ΔHf°)",
+      "Struktur ikatan kovalen tunggal dan rangkap dalam molekul"
+    ],
+    "kataKunci": [
+      "Hukum Hess",
+      "fungsi keadaan",
+      "diagram siklus",
+      "entalpi pembentukan standar",
+      "energi ikatan rata-rata",
+      "pemutusan ikatan",
+      "pembentukan ikatan"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan konsep entalpi sebagai fungsi keadaan yang mendasari Hukum Hess.",
+      "Menghitung ΔH reaksi menggunakan penjumlahan aljabar persamaan termokimia dan diagram siklus Hukum Hess.",
+      "Menghitung ΔH° reaksi secara tepat dari data ΔHf° (Produk − Reaktan) dan data energi ikatan rata-rata (Putus/Reaktan − Bentuk/Produk) tanpa tertukar arah pengurangannya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+    "arti": "Sungguh, Kami menciptakan segala sesuatu menurut ukuran.",
+    "sumber": "QS. Al-Qamar (54): 49",
+    "tadabbur": "Setiap ikatan kimia dan perubahan entalpi di alam memiliki ukuran energi yang tetap dan konsisten. Meski sebuah reaksi berjalan melalui satu langkah maupun banyak tahap perantara, total selisih energinya tetap sama persis karena entalpi ditentukan oleh keadaan awal dan akhir yang terukur."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Tiga Cara Penentuan ΔH Reaksi",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "hh-state",
+        "label": "Entalpi sebagai Fungsi Keadaan",
+        "ringkasan": "ΔH tidak bergantung pada rute reaksi (jalur langsung atau bertahap), hanya pada keadaan awal dan akhir.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "hh-hess",
+        "label": "Hukum Hess (Siklus & Aljabar)",
+        "ringkasan": "Menjumlahkan tahap-tahap reaksi setelah membalik atau mengalikan koefisiennya menuju reaksi target.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "hh-dhf",
+        "label": "Metode Data ΔHf° (Produk − Reaktan)",
+        "ringkasan": "ΔH°rxn = Σ[n·ΔHf°(produk)] − Σ[m·ΔHf°(reaktan)]; ΔHf° unsur bebas stabil bernilai 0.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "hh-bond",
+        "label": "Metode Energi Ikatan (Putus − Bentuk)",
+        "ringkasan": "ΔH°rxn = ΣD(reaktan/putus) − ΣD(produk/bentuk); pemutusan ikatan butuh energi (+), pembentukan melepas (−).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "hh-misc",
+        "label": "Anti-Miskonsepsi & Perbandingan",
+        "ringkasan": "Jangan menukar arah pengurangan antara rumus ΔHf° dan energi ikatan rata-rata.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Hukum Hess (Penjumlahan Tahap)",
+      "rumus": "ΔH_langsung = ΔH₁ + ΔH₂ + ... + ΔHₙ",
+      "keterangan": "Berlaku pada diagram siklus maupun manipulasi aljabar persamaan termokimia."
+    },
+    {
+      "label": "ΔH° Reaksi dari Entalpi Pembentukan Standar (ΔHf°)",
+      "rumus": "ΔH°rxn = Σ [n · ΔHf°(produk)] − Σ [m · ΔHf°(reaktan)]",
+      "keterangan": "Ingat: Produk DIKURANGI Reaktan! Unsur bebas paling stabil memiliki ΔHf° = 0."
+    },
+    {
+      "label": "ΔH° Reaksi dari Energi Ikatan Rata-Rata (D)",
+      "rumus": "ΔH°rxn = Σ D(ikatan putus / reaktan) − Σ D(ikatan bentuk / produk)",
+      "keterangan": "Ingat: Reaktan (Putus) DIKURANGI Produk (Bentuk)! Berlaku paling baik untuk spesi berfasa gas."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "ΔHf° unsur bebas",
+      "nilai": "0 kJ/mol",
+      "catatan": "Contoh: O₂(g), H₂(g), N₂(g), Cl₂(g), C(grafit)"
+    },
+    {
+      "simbol": "ΔHf° standar umum",
+      "nilai": "CO₂(g) = −393,5 · H₂O(l) = −285,8 · H₂O(g) = −241,8",
+      "catatan": "Dalam satuan kJ/mol pada 298 K, 1 atm"
+    },
+    {
+      "simbol": "D(H–H) & D(Cl–Cl)",
+      "nilai": "436 kJ/mol & 242 kJ/mol",
+      "catatan": "Energi disosiasi ikatan gas"
+    },
+    {
+      "simbol": "D(H–Cl)",
+      "nilai": "431 kJ/mol",
+      "catatan": "Semua nilai energi ikatan D bertanda positif"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Pembakaran karbon menjadi gas CO murni nyaris mustahil dihentikan di tengah jalan tanpa ikut menghasilkan CO₂, sehingga ΔHf° CO(g) tidak bisa diukur langsung di kalorimeter. Bagaimana ahli kimia menghitung ΔH-nya secara tepat?",
+    "narasi": [
+      "Germain Henri Hess pada tahun 1840 menemukan bahwa ==entalpi merupakan fungsi keadaan==: besar perubahan entalpi reaksi dari reaktan menjadi produk ==tidak bergantung pada jumlah atau rute tahapan perantara yang dilalui==, selama keadaan awal dan keadaan akhirnya sama.",
+      "Prinsip ==Hukum Hess== ini memungkinkan kita menghitung ΔH reaksi yang terlalu lambat, terlalu eksplosif, atau bercampur produk sampingan—cukup dengan merangkai jalur reaksi tidak langsung menggunakan siklus entalpi, data ==ΔHf°==, maupun ==energi ikatan rata-rata==."
+    ],
+    "gambar": {
+      "src": "./assets/img/hukum-hess-energi-ikatan-11/fenomena.webp",
+      "alt": "Diagram siklus Hukum Hess yang menghubungkan kotak keadaan awal (hijau kiri) menuju kotak keadaan akhir (biru kanan) melalui panah langsung di atas dan melalui kotak keadaan antara (kuning bawah).",
+      "caption": "Diagram siklus Hukum Hess: jalur langsung dari keadaan awal ke akhir (ΔH₁) memiliki perubahan entalpi yang tepat sama dengan jumlah jalur bertahap melalui keadaan antara (ΔH₂ + ΔH₃).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hh-hs-start",
+          "x": 15,
+          "y": 24,
+          "label": "Keadaan Awal (Reaktan)",
+          "penjelasan": "Titik awal reaksi dengan tingkat entalpi H_awal tertentu (misalnya C(s) + O₂(g)) sebelum bereaksi melalui jalur mana pun."
+        },
+        {
+          "id": "hh-hs-direct",
+          "x": 50,
+          "y": 25,
+          "label": "Jalur Langsung (ΔH₁)",
+          "penjelasan": "Perubahan entalpi total jika reaksi berjalan langsung satu tahap dari reaktan menuju produk akhir."
+        },
+        {
+          "id": "hh-hs-end",
+          "x": 85,
+          "y": 24,
+          "label": "Keadaan Akhir (Produk)",
+          "penjelasan": "Titik akhir reaksi (H_akhir). Karena H adalah fungsi keadaan, nilai ΔH = H_akhir − H_awal identik di semua rute."
+        },
+        {
+          "id": "hh-hs-indirect",
+          "x": 50,
+          "y": 78,
+          "label": "Keadaan Antara & Jalur Bertahap (ΔH₂ + ΔH₃)",
+          "penjelasan": "Rute dua tahap melalui zat antara (misalnya CO). Menurut Hukum Hess, ΔH₁ = ΔH₂ + ΔH₃."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Entalpi sebagai Fungsi Keadaan & Hukum Hess",
+      "layout": "wide",
+      "paragraf": [
+        "Bayangkan mendaki puncak gunung dari kaki bukit di ketinggian 200 m menuju puncak 1.200 m. Baik melalui jalur langsung yang curam maupun jalur memutar yang landai, ==perubahan ketinggian bersihnya tetap sama: +1.000 m==. Besaran yang hanya bergantung pada posisi awal dan posisi akhir inilah yang disebut ==fungsi keadaan==.",
+        "Entalpi (H) juga merupakan fungsi keadaan. Oleh karena itu, ==Hukum Hess menyatakan bahwa perubahan entalpi suatu reaksi kimia selalu tetap sama, tidak bergantung apakah reaksi berlangsung dalam satu tahap atau beberapa tahap==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Prinsip · Penjumlahan Siklus Hukum Hess",
+          "syarat": "Keadaan awal dan keadaan akhir jalur langsung serta jalur bertahap identik (termasuk wujud zatnya)",
+          "rumus": "ΔH_langsung = ΔH_tahap 1 + ΔH_tahap 2 + ... || Dalam siklus tertutup searah: Σ ΔH_siklus = 0",
+          "kapanDipakai": "Menghitung ΔH reaksi dari diagram siklus atau diagram tingkat energi bertingkat",
+          "keterangan": [
+            { "simbol": "ΔH_langsung", "arti": "perubahan entalpi rute satu langkah dari awal ke akhir", "satuan": "kJ atau kJ/mol" },
+            { "simbol": "ΔH_tahap", "arti": "perubahan entalpi tiap panah perantara; jika panah berlawanan arah, balik tandanya", "satuan": "kJ atau kJ/mol" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Strategi Aljabar Manipulasi Persamaan Termokimia",
+      "layout": "wide",
+      "paragraf": [
+        "Jika soal tidak menampilkan gambar siklus melainkan menyajikan daftar beberapa persamaan termokimia, kita dapat menyusunnya secara aljabar menuju ==reaksi target==. Zat perantara yang tidak muncul pada reaksi target harus saling meniadakan ketika persamaan-persamaan dijumlahkan."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "4 Langkah Jitu Menyelesaikan Soal Hukum Hess Metode Aljabar",
+          "langkah": [
+            "Tuliskan ==persamaan reaksi target== yang ingin dicari nilai ΔH-nya secara jelas.",
+            "Pilih zat kunci yang hanya muncul pada satu persamaan data. Cocokkan posisi (kiri/kanan panah) dan koefisiennya terhadap reaksi target.",
+            "Jika posisi terbalik → balik persamaan dan ==kalikan ΔH dengan (−1)==; jika koefisien berbeda → kalikan atau bagi seluruh persamaan beserta ΔH dengan faktor yang sama.",
+            "Jumlahkan seluruh persamaan yang telah disesuaikan; pastikan spesi perantara di ruas kiri dan kanan habis dicoret, lalu ==jumlahkan nilai ΔH-nya==."
+          ],
+          "kesimpulan": "Jika hasil penjumlahan persamaan sudah tepat sama dengan reaksi target, maka nilai ΔH hasil penjumlahan pasti benar."
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika sebuah persamaan termokimia dengan ΔH = −566 kJ dibalik arahnya dan dibagi dua koefisiennya, berapakah nilai ΔH barunya?",
+          "petunjuk": "Membalik arah mengubah tanda menjadi +566 kJ, lalu membagi dua menghasilkan +283 kJ."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Menghitung ΔH° Reaksi dari Data Entalpi Pembentukan Standar (ΔHf°)",
+      "layout": "split",
+      "paragraf": [
+        "Kita dapat membayangkan setiap reaksi berlangsung lewat rute dua tahap Hukum Hess: pertama seluruh reaktan diuraikan kembali menjadi unsur-unsur bebas stabilnya (−Σ ΔHf° reaktan), lalu unsur-unsur itu dirangkai menjadi produk (+Σ ΔHf° produk).",
+        "Penggabungan kedua tahap tersebut menghasilkan rumus paling penting dari data ΔHf°: ==ΔH°rxn = Σ[n · ΔHf°(produk)] − Σ[m · ΔHf°(reaktan)]==. Ingat selalu: ==Produk dikurangi Reaktan==, serta nilai ΔHf° unsur bebas stabil (O₂, H₂, N₂, C grafit) sama dengan nol."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Menghitung ΔH° dari Data ΔHf°",
+          "syarat": "Semua data ΔHf° pada 298 K dan 1 atm; koefisien reaksi wajib setara; ΔHf° unsur bebas stabil = 0",
+          "rumus": "ΔH°rxn = Σ [n · ΔHf°(produk)] − Σ [m · ΔHf°(reaktan)]",
+          "kapanDipakai": "Menghitung perubahan entalpi reaksi standar jika diketahui tabel nilai ΔHf° tiap senyawa",
+          "keterangan": [
+            { "simbol": "n, m", "arti": "koefisien reaksi masing-masing zat produk dan reaktan", "satuan": "mol" },
+            { "simbol": "ΔHf°", "arti": "entalpi pembentukan standar tiap zat sesuai wujud fasanya", "satuan": "kJ/mol" }
+          ],
+          "catatan": "Perhatikan wujud zat! Nilai ΔHf° H₂O(l) = −285,8 kJ/mol berbeda dengan ΔHf° H₂O(g) = −241,8 kJ/mol."
+        }
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": {
+          "deltaH": -890,
+          "ea": 92,
+          "eaCatalyst": 52
+        },
+        "caption": "Pembakaran metana (ΔH° = −890 kJ/mol): selisih ΔHf° produk (CO₂ + 2 H₂O) lebih rendah daripada reaktan (CH₄ + 2 O₂)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Menghitung ΔH Reaksi dari Data Energi Ikatan Rata-Rata (D)",
+      "layout": "split",
+      "paragraf": [
+        "Reaksi kimia sejatinya adalah penataan ulang atom: ==ikatan kimia pada reaktan diputuskan== menjadi atom-atom gas bebas, kemudian atom-atom tersebut saling bergabung membentuk ==ikatan baru pada produk==.",
+        "Memutuskan ikatan selalu ==membutuhkan energi (endoterm, +D)==, sedangkan membentuk ikatan baru selalu ==melepaskan energi (eksoterm, −D)==. Oleh karena itu, berlawanan dengan rumus ΔHf°, rumus energi ikatan adalah ==ΔHrxn = ΣD(ikatan putus / reaktan) − ΣD(ikatan bentuk / produk)==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Menghitung ΔH dari Data Energi Ikatan Rata-Rata",
+          "syarat": "Semua spesi idealnya berfasa gas; gambarkan struktur ikatan agar jumlah tiap ikatan tidak salah hitung",
+          "rumus": "ΔHrxn = Σ D(ikatan putus / reaktan) − Σ D(ikatan bentuk / produk)",
+          "kapanDipakai": "Memperkirakan ΔH reaksi gas dari tabel energi ikatan rata-rata (C–H, C=C, H–H, O=O, dsb.)",
+          "keterangan": [
+            { "simbol": "D", "arti": "energi rata-rata untuk memutus 1 mol ikatan kovalen tertentu di fasa gas", "satuan": "kJ/mol" },
+            { "simbol": "ΣD(reaktan)", "arti": "total energi yang diserap untuk memutus seluruh ikatan pada reaktan", "satuan": "kJ" },
+            { "simbol": "ΣD(produk)", "arti": "total energi yang dilepas saat membentuk seluruh ikatan pada produk", "satuan": "kJ" }
+          ],
+          "catatan": "Jika energi ikatan yang dilepas saat pembentukan produk lebih besar daripada energi pemutusan reaktan, maka ΔH < 0 (reaksi eksoterm)."
+        }
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": {
+          "deltaH": -184,
+          "ea": 88,
+          "eaCatalyst": 48
+        },
+        "caption": "Reaksi H₂(g) + Cl₂(g) → 2 HCl(g): energi pemutusan (678 kJ) lebih kecil dari energi pembentukan ikatan H–Cl (862 kJ), menghasilkan ΔH = −184 kJ."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Rumus ΔHf° vs Energi Ikatan",
+      "layout": "wide",
+      "paragraf": [
+        "Jebakan paling fatal dalam bab termokimia adalah tertukarnya urutan pengurangan antara metode data ΔHf° dan metode data energi ikatan rata-rata."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Perbedaan Rumus ΔHf° dan Energi Ikatan Rata-Rata",
+          "kolom": ["Metode Data", "Arah Pengurangan", "Keadaan Acuan Perantara", "Catatan Penting"],
+          "baris": [
+            ["Entalpi Pembentukan (ΔHf°)", "==Produk − Reaktan==", "Unsur-unsur bebas stabil (298 K, 1 atm)", "Nilai ΔHf° bisa negatif, positif, atau nol (unsur bebas)"],
+            ["Energi Ikatan Rata-Rata (D)", "==Reaktan (Putus) − Produk (Bentuk)==", "Atom-atom gas terisolasi", "Semua nilai D selalu positif; hanya akurat untuk fasa gas"]
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Hukum Hess & Energi Ikatan",
+          "item": [
+            {
+              "salah": "Rumus ΔH dari energi ikatan sama seperti ΔHf°, yaitu ΣD(produk) − ΣD(reaktan).",
+              "benar": "==Energi ikatan memakai ΣD(reaktan/putus) − ΣD(produk/bentuk)==, kebalikan dari ΔHf°!",
+              "alasan": "Pemutusan ikatan reaktan menyerap energi (+D), sedangkan pembentukan ikatan produk melepas energi (−D). Jadi total = (+ΣD_reaktan) + (−ΣD_produk)."
+            },
+            {
+              "salah": "Pada reaksi C₂H₄ + H₂ → C₂H₆, hanya ikatan C=C dan H–H yang perlu dihitung tanpa memeriksa ikatan C–H yang baru terbentuk.",
+              "benar": "==Gambar struktur lengkap semua molekul== agar perubahan jumlah ikatan C–H (dari 4 menjadi 6) dan C=C menjadi C–C terhitung utuh!",
+              "alasan": "Pada etena ada 4 C–H dan 1 C=C, sedangkan pada etana terbentuk 6 C–H dan 1 C–C (terjadi pembentukan 2 ikatan C–H baru)."
+            },
+            {
+              "salah": "Hasil ΔH dari energi ikatan rata-rata harus sama persis hingga angka desimal dengan data ΔHf° eksperimen.",
+              "benar": "==Energi ikatan rata-rata memberi nilai pendekatan==, sedikit berbeda dari hasil eksperimen tepat.",
+              "alasan": "Kekuatan ikatan misalnya C–H berbeda tipis antara CH₄, C₂H₆, dan CH₃Cl; tabel energi ikatan menggunakan nilai rata-rata."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Hukum Hess Metode Aljabar (Pembentukan Gas CO)",
+      "soal": "Diketahui dua persamaan termokimia:\n(1) C(s) + O₂(g) → CO₂(g)   ΔH₁ = −393,5 kJ\n(2) 2 CO(g) + O₂(g) → 2 CO₂(g)   ΔH₂ = −566,0 kJ\nHitunglah ΔH untuk reaksi pembentukan 1 mol gas CO: C(s) + ½ O₂(g) → CO(g)!",
+      "diketahui": [
+        "Persamaan (1): C(s) + O₂(g) → CO₂(g)   ΔH₁ = −393,5 kJ",
+        "Persamaan (2): 2 CO(g) + O₂(g) → 2 CO₂(g)   ΔH₂ = −566,0 kJ"
+      ],
+      "strategi": "Sesuaikan posisi C(s) di kiri (persamaan 1 tetap) dan 1 mol CO(g) di kanan (persamaan 2 dibalik lalu dibagi 2), kemudian jumlahkan.",
+      "langkahPenyelesaian": [
+        "Persamaan (1) tetap: C(s) + O₂(g) → CO₂(g)   ΔH = −393,5 kJ.",
+        "Persamaan (2) dibalik dan dibagi 2: CO₂(g) → CO(g) + ½ O₂(g)   ΔH = +566,0 / 2 = +283,0 kJ.",
+        "Jumlahkan kedua persamaan (CO₂ habis, O₂ tersisa ½ di kiri): C(s) + ½ O₂(g) → CO(g).",
+        "ΔH_total = −393,5 + 283,0 = −110,5 kJ."
+      ],
+      "jawabanAkhir": "ΔH = −110,5 kJ/mol."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung ΔH° Pembakaran Metana dari Data ΔHf°",
+      "soal": "Diketahui ΔHf° (kJ/mol): CH₄(g) = −74,8; CO₂(g) = −393,5; dan H₂O(l) = −285,8. Hitunglah ΔH° pembakaran standar 1 mol gas metana sesuai reaksi: CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l)!",
+      "diketahui": [
+        "ΔHf° CH₄(g) = −74,8 kJ/mol; ΔHf° O₂(g) = 0 (unsur bebas)",
+        "ΔHf° CO₂(g) = −393,5 kJ/mol; ΔHf° H₂O(l) = −285,8 kJ/mol"
+      ],
+      "strategi": "Gunakan rumus ΔH°rxn = Σ[n·ΔHf°(produk)] − Σ[m·ΔHf°(reaktan)].",
+      "langkahPenyelesaian": [
+        "ΣΔHf°(produk) = 1(−393,5) + 2(−285,8) = −393,5 − 571,6 = −965,1 kJ.",
+        "ΣΔHf°(reaktan) = 1(−74,8) + 2(0) = −74,8 kJ.",
+        "ΔH°rxn = (−965,1) − (−74,8) = −965,1 + 74,8 = −890,3 kJ."
+      ],
+      "jawabanAkhir": "ΔH° = −890,3 kJ/mol."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung ΔH dari Data Energi Ikatan Rata-Rata (Putus − Bentuk)",
+      "soal": "Diketahui energi ikatan rata-rata: D(H–H) = 436 kJ/mol, D(Cl–Cl) = 242 kJ/mol, dan D(H–Cl) = 431 kJ/mol. Hitunglah ΔH reaksi H₂(g) + Cl₂(g) → 2 HCl(g) dan ΔH per mol HCl yang terbentuk!",
+      "diketahui": [
+        "Ikatan putus (reaktan): 1 ikatan H–H dan 1 ikatan Cl–Cl",
+        "Ikatan terbentuk (produk): 2 ikatan H–Cl"
+      ],
+      "strategi": "Gunakan rumus ΔH = ΣD(ikatan putus/reaktan) − ΣD(ikatan bentuk/produk).",
+      "langkahPenyelesaian": [
+        "ΣD(putus) = 1(436) + 1(242) = 678 kJ.",
+        "ΣD(bentuk) = 2(431) = 862 kJ.",
+        "ΔH reaksi = 678 − 862 = −184 kJ (untuk pembentukan 2 mol HCl).",
+        "ΔH per mol HCl = −184 / 2 = −92 kJ/mol."
+      ],
+      "jawabanAkhir": "ΔH reaksi = −184 kJ (atau −92 kJ/mol HCl)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Energi Ikatan pada Reaksi Hidrogenasi Etena",
+      "soal": "Pada industri petrokimia, gas etena (C₂H₄) dihidrogenasi menjadi etana (C₂H₆): H₂C=CH₂(g) + H₂(g) → H₃C–CH₃(g). Hitung ΔH reaksi jika D(C=C) = 614, D(C–C) = 348, D(C–H) = 413, dan D(H–H) = 436 (kJ/mol)!",
+      "diketahui": [
+        "Reaktan C₂H₄ + H₂ memiliki: 4(C–H) + 1(C=C) + 1(H–H)",
+        "Produk C₂H₆ memiliki: 6(C–H) + 1(C–C)"
+      ],
+      "strategi": "Hitung seluruh ikatan yang putus di reaktan dikurangi seluruh ikatan yang terbentuk di produk.",
+      "langkahPenyelesaian": [
+        "ΣD(reaktan/putus) = 4(413) + 614 + 436 = 1.652 + 614 + 436 = 2.702 kJ.",
+        "ΣD(produk/bentuk) = 6(413) + 348 = 2.478 + 348 = 2.826 kJ.",
+        "ΔH = 2.702 − 2.826 = −124 kJ/mol."
+      ],
+      "jawabanAkhir": "ΔH = −124 kJ/mol (reaksi eksoterm)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hukum Hess (Aljabar)",
+      "tipe": "hitungan",
+      "soal": "Diketahui persamaan termokimia: (1) S(s) + O₂(g) → SO₂(g)   ΔH = −297 kJ; dan (2) 2 SO₂(g) + O₂(g) → 2 SO₃(g)   ΔH = −198 kJ. Gunakan Hukum Hess untuk menghitung ΔH reaksi pembentukan 1 mol gas SO₃: S(s) + 3/2 O₂(g) → SO₃(g)!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Perhitungan Data ΔHf°",
+      "tipe": "hitungan",
+      "soal": "Diketahui ΔHf° (kJ/mol): C₂H₂(g) = +227, CO₂(g) = −393,5, dan H₂O(l) = −285,8. Hitunglah ΔH° pembakaran standar 1 mol gas etuna menurut reaksi: C₂H₂(g) + 5/2 O₂(g) → 2 CO₂(g) + H₂O(l)!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Perhitungan Energi Ikatan",
+      "tipe": "hitungan",
+      "soal": "Hitunglah ΔH reaksi hidrogenasi etuna menjadi etena: HC≡CH(g) + H₂(g) → H₂C=CH₂(g) menggunakan data energi ikatan rata-rata: D(C≡C) = 839 kJ/mol, D(C=C) = 614 kJ/mol, D(C–H) = 413 kJ/mol, dan D(H–H) = 436 kJ/mol!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Perbandingan Arah Pengurangan Rumus",
+      "tipe": "konsep",
+      "soal": "Mengapa rumus perhitungan ΔH dari data ΔHf° menggunakan (Produk − Reaktan), sedangkan dari data energi ikatan rata-rata justru menggunakan (Reaktan − Produk)? Jelaskan alasan fisisnya!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Akurasi Energi Ikatan Rata-Rata",
+      "tipe": "konsep",
+      "soal": "Mengapa nilai ΔH hasil perhitungan dari tabel energi ikatan rata-rata sering sedikit berbeda dibandingkan nilai ΔH yang dihitung dari data ΔHf° atau diukur langsung melalui kalorimeter?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Inti pernyataan Hukum Hess adalah bahwa perubahan entalpi suatu reaksi kimia ....",
+      "options": [
+        "hanya bergantung pada keadaan awal dan keadaan akhir, tidak bergantung pada jalannya reaksi",
+        "selalu bernilai negatif apabila berlangsung melalui dua tahap perantara",
+        "bergantung pada ada tidaknya katalisator di dalam wadah reaksi",
+        "berbanding terbalik dengan jumlah tahapan reaksi yang dilalui",
+        "selalu bernilai nol untuk reaksi eksoterm maupun endoterm"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Rumus yang tepat untuk menghitung ΔH° reaksi dari tabel data entalpi pembentukan standar (ΔHf°) adalah ....",
+      "options": [
+        "Σ [m · ΔHf°(reaktan)] − Σ [n · ΔHf°(produk)]",
+        "Σ [n · ΔHf°(produk)] − Σ [m · ΔHf°(reaktan)]",
+        "Σ [n · ΔHf°(produk)] + Σ [m · ΔHf°(reaktan)]",
+        "Σ D(produk) − Σ D(reaktan)",
+        "−Σ [n · ΔHf°(produk)] / Σ [m · ΔHf°(reaktan)]"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Rumus yang tepat untuk menghitung ΔH° reaksi dari tabel data energi ikatan rata-rata (D) adalah ....",
+      "options": [
+        "Σ D(produk) − Σ D(reaktan)",
+        "Σ D(reaktan) + Σ D(produk)",
+        "Σ D(ikatan putus/reaktan) − Σ D(ikatan bentuk/produk)",
+        "Σ D(produk) / Σ D(reaktan)",
+        "−Σ D(reaktan) − Σ D(produk)"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Diketahui diagram tahap reaksi: A → B dengan ΔH₁ = −40 kJ, dan B → C dengan ΔH₂ = +15 kJ. Perubahan entalpi untuk reaksi langsung A → C adalah ....",
+      "options": [
+        "−55 kJ",
+        "+55 kJ",
+        "+25 kJ",
+        "−25 kJ",
+        "−15 kJ"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Diketahui ΔHf° (kJ/mol): Fe₂O₃(s) = −824, CO(g) = −110, dan CO₂(g) = −393. Perubahan entalpi standar untuk reaksi Fe₂O₃(s) + 3 CO(g) → 2 Fe(s) + 3 CO₂(g) adalah ....",
+      "options": [
+        "+25 kJ",
+        "−1.154 kJ",
+        "−514 kJ",
+        "+1.154 kJ",
+        "−25 kJ"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Proses pemutusan ikatan kovalen di dalam molekul-molekul reaktan selalu merupakan tahapan yang ....",
+      "options": [
+        "menyerap energi (endoterm, +D)",
+        "melepaskan energi (eksoterm, −D)",
+        "tidak memerlukan maupun melepas energi (ΔH = 0)",
+        "hanya berlangsung pada tekanan di bawah 1 atm",
+        "menurunkan energi aktivasi reaksi menjadi nol"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Diketahui D(H–H) = 436 kJ/mol, D(Br–Br) = 193 kJ/mol, dan D(H–Br) = 366 kJ/mol. Nilai ΔH reaksi H₂(g) + Br₂(g) → 2 HBr(g) adalah ....",
+      "options": [
+        "+103 kJ",
+        "−103 kJ",
+        "−263 kJ",
+        "+263 kJ",
+        "−366 kJ"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Spesi berikut yang memiliki nilai entalpi pembentukan standar (ΔHf°) tepat sama dengan 0 kJ/mol pada kondisi standar (298 K, 1 atm) adalah ....",
+      "options": [
+        "H₂O(l)",
+        "CO₂(g)",
+        "N₂(g)",
+        "O₃(g)",
+        "NH₃(g)"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Diketahui ΔHf° (kJ/mol): C₂H₄(g) = +52, CO₂(g) = −394, dan H₂O(l) = −286. Perubahan entalpi pembakaran 1 mol C₂H₄(g) sesuai reaksi C₂H₄(g) + 3 O₂(g) → 2 CO₂(g) + 2 H₂O(l) adalah ....",
+      "options": [
+        "−1.308 kJ/mol",
+        "−732 kJ/mol",
+        "+1.412 kJ/mol",
+        "−1.412 kJ/mol",
+        "−628 kJ/mol"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Diketahui energi ikatan rata-rata (kJ/mol): D(N≡N) = 945, D(H–H) = 436, dan D(N–H) = 391. Perubahan entalpi untuk reaksi N₂(g) + 3 H₂(g) → 2 NH₃(g) adalah ....",
+      "options": [
+        "+93 kJ",
+        "−46,5 kJ",
+        "+1.381 kJ",
+        "−186 kJ",
+        "−93 kJ"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara kamu mengingat agar tidak tertukar antara rumus ΔHf° (Produk − Reaktan) dengan rumus Energi Ikatan (Reaktan − Produk)?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Dari tiga metode penentuan ΔH (Hukum Hess aljabar, data ΔHf°, dan energi ikatan), metode mana yang paling mudah kamu kuasai dan mana yang perlu latihan tambahan?"
+    }
+  ]
+}

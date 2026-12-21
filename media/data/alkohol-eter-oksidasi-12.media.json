@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "id": "alkohol-eter-oksidasi-12",
+  "meta": {
+    "judul": "Alkohol, Eter, dan Reaksi Oksidasi Bertahap",
+    "subjudul": "Menguasai klasifikasi alkohol primer/sekunder/tersier, perbedaan sifat fisis alkohol vs eter, reaksi oksidasi selektif, uji Lucas & Na, serta dehidrasi alkohol untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Isomer gugus fungsi CₙH₂ₙ₊₂O",
+      "Ikatan hidrogen dan gaya antarmolekul",
+      "Konsep oksidasi dan bilangan oksidasi karbon sederhana"
+    ],
+    "kataKunci": [
+      "alkohol primer sekunder tersier",
+      "eter alkoksi alkana",
+      "ikatan hidrogen",
+      "oksidasi bertahap",
+      "uji Lucas",
+      "logam Na dan PCl₅",
+      "dehidrasi alkohol"
+    ],
+    "tujuanPembelajaran": [
+      "Mengklasifikasikan alkohol menjadi primer (1°), sekunder (2°), dan tersier (3°) berdasarkan atom karbon pembawa gugus –OH serta membedakan penamaan alkohol dan eter.",
+      "Menjelaskan perbedaan mencolok titik didih dan kelarutan alkohol vs eter melalui peran donor dan akseptor ikatan hidrogen.",
+      "Memprediksi hasil reaksi oksidasi, uji Lucas, uji logam Na/PCl₅, serta produk dehidrasi bergantung suhu pada alkohol dan eter."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ ۖ قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ وَإِثْمُهُمَا أَكْبَرُ مِنْ نَّفْعِهِمَا",
+    "arti": "Mereka menanyakan kepadamu (Muhammad) tentang khamr dan judi. Katakanlah, \"Pada keduanya terdapat dosa besar dan beberapa manfaat bagi manusia. Tetapi dosanya lebih besar daripada manfaatnya.\"",
+    "sumber": "QS. Al-Baqarah (2): 219",
+    "tadabbur": "Alkohol seperti etanol dan metanol memiliki banyak manfaat halal sebagai pelarut laboratorium, antiseptik medis, dan bahan baku industri, namun penyalahgunaannya sebagai minuman memabukkan (khamr) maupun keracunan metabolit oksidasinya (metanol menjadi formaldehida dan asam format) menimbulkan kerusakan besar bagi akal dan tubuh."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Alkohol, Eter & Oksidasi",
+    "deskripsi": "Klik simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ae-klas",
+        "label": "Klasifikasi 1° / 2° / 3° & Eter",
+        "ringkasan": "Ditentukan jumlah C yang menempel pada C–OH; eter (R–O–R′) berisomer gugus fungsi dengan alkohol (CₙH₂ₙ₊₂O).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ae-fis",
+        "label": "Ikatan Hidrogen & Titik Didih",
+        "ringkasan": "Alkohol donor sekaligus akseptor ikatan hidrogen (Td tinggi); eter hanya akseptor dengan air (Td rendah).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ae-ox",
+        "label": "Oksidasi 1°, 2°, 3°",
+        "ringkasan": "1° → aldehida → asam karboksilat; 2° → keton (berhenti); 3° → tahan oksidasi ringan/sedang.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ae-uji",
+        "label": "Uji Lucas, Na, PCl₅ & Dehidrasi",
+        "ringkasan": "Lucas (ZnCl₂/HCl) membedakan laju 3° (seketika) > 2° (menit) > 1° (tak keruh); Na/PCl₅ membedakan alkohol vs eter.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ae-miskon",
+        "label": "Anti-Miskonsepsi & Konteks",
+        "ringkasan": "Bahaya metanol (oksidasi toksik), fenol bukan alkohol alifatik, dan kontrol suhu dehidrasi 140 °C vs 180 °C.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Jalur Oksidasi Alkohol 1° / 2° / 3°",
+      "rumus": "1°: R–CH₂OH →[O] R–CHO →[O] R–COOH || 2°: R₂CHOH →[O] R₂C=O || 3°: R₃COH →[O] Tidak bereaksi",
+      "keterangan": "Oksidator umum: K₂Cr₂O₇/H₂SO₄ (jingga berubah hijau Cr³⁺) atau KMnO₄; PCC menghentikan oksidasi 1° di tahap aldehida."
+    },
+    {
+      "label": "Uji Pembeda Alkohol vs Eter",
+      "rumus": "2 R–OH + 2 Na → 2 R–ONa + H₂(g) || R–OH + PCl₅ → R–Cl + POCl₃ + HCl(g)",
+      "keterangan": "Eter (R–O–R′) tidak bereaksi dengan logam Na maupun menghasilkan gas HCl dengan PCl₅."
+    },
+    {
+      "label": "Kendali Suhu Dehidrasi Etanol (H₂SO₄ Pekat)",
+      "rumus": "130–140 °C : 2 C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O || 170–180 °C : C₂H₅OH → CH₂=CH₂ + H₂O",
+      "keterangan": "Suhu lebih rendah membentuk eter (kondensasi antar-2-molekul); suhu tinggi membentuk alkena (eliminasi intramolekul)."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Etanol (Mr = 46)",
+      "nilai": "Td = 78,4 °C · Larut sempurna di air",
+      "catatan": "Donor + akseptor ikatan hidrogen (1°)"
+    },
+    {
+      "simbol": "Metoksimetana (Mr = 46)",
+      "nilai": "Td = −24,8 °C · Gas di suhu ruang",
+      "catatan": "Eter tanpa O–H (hanya gaya dipol-dipol)"
+    },
+    {
+      "simbol": "Uji Lucas (ZnCl₂/HCl)",
+      "nilai": "3° (< 1 mnt) · 2° (2–5 mnt) · 1° (> 10 mnt / negatif)",
+      "catatan": "Mengikuti kestabilan karbokation SN1"
+    },
+    {
+      "simbol": "K₂Cr₂O₇ / H⁺",
+      "nilai": "Jingga (Cr₂O₇²⁻) → Hijau (Cr³⁺)",
+      "catatan": "Positif untuk alkohol 1° dan 2°; tetap jingga pada 3°"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa etanol (C₂H₆O) berwujud cair dengan titik didih 78,4 °C sedangkan isomernya metoksimetana berwujud gas pada suhu ruang, dan mengapa uji alkohol napas pengemudi memanfaatkan perubahan warna larutan dikromat?",
+    "narasi": [
+      "Meskipun sama-sama memiliki rumus molekul ==C₂H₆O==, ==etanol (CH₃CH₂–OH)== dan ==metoksimetana (CH₃–O–CH₃)== memiliki perbedaan titik didih lebih dari 100 °C karena gugus –OH pada alkohol membentuk ==ikatan hidrogen kuat antarmolekul==, sedangkan eter tidak memilikinya.",
+      "Selain itu, alkohol primer seperti etanol mudah dioksidasi oleh ion ==dikromat jingga (Cr₂O₇²⁻) menjadi ion Cr³⁺ hijau== sembari berubah menjadi asam etanoat — prinsip kimia yang pernah dipakai pada tabung uji alkohol napas (breathalyzer) generasi awal."
+    ],
+    "gambar": {
+      "src": "./assets/img/alkohol-eter-oksidasi-12/fenomena.webp",
+      "alt": "Tiga tabung reaksi uji oksidasi alkohol oleh dikromat asam: tabung kiri (alkohol primer) dan tengah (alkohol sekunder) berubah menjadi hijau Cr³⁺, sedangkan tabung kanan (alkohol tersier) tetap berwarna jingga.",
+      "caption": "Perbedaan respons oksidasi dengan K₂Cr₂O₇/H⁺: alkohol primer (1°) dan sekunder (2°) mereduksi dikromat jingga menjadi Cr³⁺ hijau, sedangkan alkohol tersier (3°) tidak bereaksi.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ae-hs-p1",
+          "x": 14,
+          "y": 78,
+          "label": "Alkohol Primer (1° → Hijau)",
+          "penjelasan": "Memiliki dua atom H pada C-α sehingga mudah teroksidasi menjadi aldehida lalu asam karboksilat, mereduksi Cr₂O₇²⁻ menjadi Cr³⁺ hijau."
+        },
+        {
+          "id": "ae-hs-p2",
+          "x": 50,
+          "y": 14,
+          "label": "Alkohol Sekunder (2° → Keton)",
+          "penjelasan": "Memiliki satu atom H pada C-α sehingga teroksidasi membentuk keton (berwarna hijau), lalu berhenti tanpa oksidasi lanjut."
+        },
+        {
+          "id": "ae-hs-p3",
+          "x": 86,
+          "y": 78,
+          "label": "Alkohol Tersier (3° → Tetap Jingga)",
+          "penjelasan": "Karbon pembawa gugus –OH tidak mengikat atom H sama sekali, sehingga tahan terhadap oksidasi dikromat."
+        },
+        {
+          "id": "ae-hs-ox",
+          "x": 86,
+          "y": 20,
+          "label": "Oksidator K₂Cr₂O₇/H⁺",
+          "penjelasan": "Bertindak sebagai indikator visual reaksi redoks organik melalui perubahan bilangan oksidasi kromium dari +6 (jingga) ke +3 (hijau)."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Klasifikasi Alkohol (1°, 2°, 3°) & Tata Nama Alkohol vs Eter",
+      "layout": "wide",
+      "paragraf": [
+        "Alkohol (alkanol, R–OH) diklasifikasikan berdasarkan ==jumlah atom karbon yang terikat langsung pada atom karbon pembawa gugus –OH (C-α)== — bukan berdasarkan total atom C molekul atau jumlah gugus –OH. Alkohol ==primer (1°)== memiliki 1 C tetangga pada C-α (contoh: etanol, propan-1-ol); ==sekunder (2°)== memiliki 2 C tetangga (contoh: propan-2-ol); dan ==tersier (3°)== memiliki 3 C tetangga (contoh: 2-metilpropan-2-ol).",
+        "Sementara itu, ==eter (alkoksi alkana, R–O–R′)== memiliki atom oksigen yang diapit dua gugus karbon. Pada tata nama IUPAC, gugus alkil terpendek bersama oksigen menjadi awalan ==alkoksi-== dan rantai terpanjang menjadi ==alkana== induk (contoh: CH₃–O–CH₂CH₃ bernama ==metoksietana==; nama trivialnya etil metil eter)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Klasifikasi Alkohol dan Perbandingannya dengan Eter",
+          "kolom": ["Jenis Senyawa", "Struktur Ciri", "Jumlah H pada C-α", "Contoh & Nama IUPAC"],
+          "baris": [
+            ["Alkohol Primer (1°)", "R–CH₂–OH", "2 atom H", "Etanol (CH₃CH₂OH); Butan-1-ol"],
+            ["Alkohol Sekunder (2°)", "R₂CH–OH", "1 atom H", "Propan-2-ol (CH₃CH(OH)CH₃)"],
+            ["Alkohol Tersier (3°)", "R₃C–OH", "0 atom H", "2-metilpropan-2-ol ((CH₃)₃COH)"],
+            ["Eter", "R–O–R′", "Tidak ada –OH", "Metoksietana (CH₃–O–CH₂CH₃)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Sifat Fisis: Peran Donor & Akseptor Ikatan Hidrogen",
+      "layout": "split",
+      "paragraf": [
+        "Gugus hidroksil (–OH) pada alkohol memiliki atom H yang terikat pada O elektronegatif, sehingga alkohol bertindak sebagai ==donor sekaligus akseptor ikatan hidrogen==. Akibatnya, titik didih alkohol jauh lebih tinggi daripada eter dan alkana ber-Mr sebanding.",
+        "Sebaliknya, ==eter (R–O–R′) tidak memiliki ikatan O–H==, sehingga sesama molekul eter tidak bisa membentuk ikatan hidrogen. Namun, pasangan elektron bebas pada atom O eter memungkinkannya menjadi ==akseptor ikatan hidrogen== dari molekul air (H₂O), sehingga eter pendek seperti dimetil eter dan dietil eter masih dapat larut sebagian dalam air."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Pengaruh Panjang Rantai Hidrofobik terhadap Kelarutan",
+          "isi": "Metanol, etanol, dan propan-1-ol larut sempurna dalam air karena gugus –OH polarnya mendominasi. Namun seiring bertambah panjangnya rantai alkil nonpolar (seperti heksan-1-ol ke atas), sifat hidrofobik rantai karbon mengalahkan ikatan hidrogen –OH sehingga kelarutan dalam air menurun drastis."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "functional-groups" },
+        "caption": "Bandingkan hasil uji logam Na, Tollens, dan Fehling antara alkohol, eter, aldehida, dan keton."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Oksidasi Bertahap Alkohol Primer, Sekunder, dan Tersier",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam kimia organik, oksidasi alkohol adalah proses ==meningkatkan jumlah ikatan C–O sekaligus mengurangi jumlah ikatan C–H pada atom C-α==. Karena itu, keberadaan atom H pada C-α menjadi kunci mutlak apakah alkohol dapat dioksidasi atau tidak.",
+        "==Alkohol primer (1°)== memiliki 2 H pada C-α sehingga mengalami oksidasi dua tahap: mula-mula menjadi ==aldehida (R–CHO)==, lalu berlanjut menjadi ==asam karboksilat (R–COOH)== bila memakai oksidator kuat berair (K₂Cr₂O₇/H⁺ atau KMnO₄). Untuk berhenti di tahap aldehida, digunakan oksidator tanpa air (PCC dalam CH₂Cl₂) atau distilasi segera agar aldehida (ber-Td lebih rendah) keluar dari campuran.",
+        "==Alkohol sekunder (2°)== hanya memiliki 1 H pada C-α sehingga teroksidasi menjadi ==keton (R–CO–R′)== dan berhenti. ==Alkohol tersier (3°)== tidak memiliki H pada C-α sehingga ==tidak teroksidasi== oleh dikromat atau permanganat dingin."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Skema · Persamaan Oksidasi Bertahap Alkohol",
+          "syarat": "Oksidator umum K₂Cr₂O₇/H₂SO₄ atau KMnO₄; simbol [O] menyatakan atom oksigen dari oksidator",
+          "rumus": "1° : R–CH₂OH + [O] → R–CHO + H₂O || Lanjut 1° : R–CHO + [O] → R–COOH || 2° : R₂CHOH + [O] → R₂C=O + H₂O || 3° : R₃COH + [O] → Tidak bereaksi",
+          "kapanDipakai": "Memprediksi produk oksidasi alkohol maupun menyimpulkan golongan alkohol awal dari produknya",
+          "keterangan": [
+            { "simbol": "PCC", "arti": "piridinium klorokromat (menghentikan 1° di aldehida)", "satuan": "oksidator selektif" },
+            { "simbol": "K₂Cr₂O₇/H⁺", "arti": "oksidator kuat (jingga → hijau Cr³⁺)", "satuan": "oksidasi tuntas" }
+          ],
+          "catatan": "Keton tahan oksidasi lanjut dalam kondisi biasa karena tidak ada ikatan C–H tersisa pada karbon karbonil."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Uji Pembeda (Logam Na, PCl₅, Uji Lucas) & Dehidrasi Alkohol",
+      "layout": "split",
+      "paragraf": [
+        "Untuk membedakan ==alkohol vs eter==, gunakan logam natrium (Na) atau PCl₅: alkohol melepaskan gelembung gas H₂ dengan Na dan menghasilkan kabut gas HCl dengan PCl₅, sedangkan eter inert terhadap keduanya.",
+        "Untuk membedakan ==alkohol 1°, 2°, dan 3°== dengan cepat, digunakan ==Uji Lucas (HCl pekat + katalis ZnCl₂ anhidrat)== yang mengubah alkohol menjadi alkil klorida yang keruh tak larut lewat mekanisme SN1: ==alkohol 3° keruh seketika (< 1 menit)==, ==alkohol 2° keruh dalam 2–5 menit==, sedangkan ==alkohol 1° tidak keruh pada suhu ruang==.",
+        "Selain oksidasi, pemanasan alkohol dengan H₂SO₄ pekat memicu ==dehidrasi (pelepasan air)== yang produknya dikendalikan suhu: pada suhu ==130–140 °C== (alkohol primer berlebih) terbentuk ==eter==, sedangkan pada ==170–180 °C== terbentuk ==alkena== (mengikuti kaidah Zaitsev)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Stoikiometri Uji Logam Na (2 R–OH + 2 Na → 2 R–ONa + H₂)",
+          "syarat": "Alkohol monohidroksi (1 gugus –OH) bereaksi habis dengan logam natrium berlebih",
+          "rumus": "n(R–OH) = 2 · n(H₂) = 2 · [[ V(H₂ STP) | 22,4 ]] || Mr(R–OH) = [[ m(alkohol) | n(R–OH) ]]",
+          "kapanDipakai": "Menentukan volume gas H₂ yang dibebaskan atau menghitung Mr alkohol dari data reaksi logam Na",
+          "keterangan": [
+            { "simbol": "n(R–OH)", "arti": "jumlah mol alkohol bereaksi", "satuan": "mol" },
+            { "simbol": "V(H₂ STP)", "arti": "volume gas hidrogen pada 0 °C, 1 atm", "satuan": "liter (L)" },
+            { "simbol": "m(alkohol)", "arti": "massa sampel alkohol murni", "satuan": "gram (g)" }
+          ],
+          "catatan": "Setiap 1 mol gugus –OH hanya menghasilkan 0,5 mol gas H₂ (bukan 1 mol!)."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Alur Diagnosa Sampel Cairan Tak Dikenal (CₙH₂ₙ₊₂O)",
+          "langkah": [
+            "Langkah 1 (Alkohol vs Eter): Tambahkan potongan kecil logam Na. Jika timbul gelembung H₂ → Alkohol; jika tidak ada reaksi → Eter.",
+            "Langkah 2 (Cek 3° vs 1°/2°): Lakukan uji oksidasi K₂Cr₂O₇/H⁺. Jika tetap jingga → Alkohol 3°; jika berubah hijau → Alkohol 1° atau 2°.",
+            "Langkah 3 (Pisahkan 1° vs 2°): Cek hasil oksidasi (uji Tollens/Fehling pada distilat produk oksidasi → positif hanya jika produk berupa aldehida dari alkohol 1°, negatif jika keton dari alkohol 2°) atau uji Lucas."
+          ],
+          "kesimpulan": "Gabungan uji Na + oksidasi/Lucas memastikan identitas alkohol 1°, 2°, 3°, atau eter tanpa ambigu."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "functional-groups" },
+        "caption": "Gunakan simulator untuk meninjau ulang hasil uji logam Na pada alkohol vs eter serta uji karbonil hasil oksidasinya."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Konteks Kesehatan (Bahaya Metanol vs Etanol)",
+      "layout": "wide",
+      "paragraf": [
+        "Walaupun metanol (CH₃OH) dan etanol (CH₃CH₂OH) sama-sama alkohol primer yang bening dan berbau mirip, ==metanol sangat beracun bahkan mematikan== dalam dosis kecil karena enzim hati (alkohol dehidrogenase) mengoksidasinya menjadi ==formaldehida (HCHO)== dan ==asam format (HCOOH)== yang merusak saraf optik (kebutaan permanen) dan memicu asidosis fatal."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "4 Miskonsepsi Umum Alkohol dan Eter",
+          "item": [
+            {
+              "salah": "Gliserol (memiliki 3 gugus –OH) adalah alkohol tersier.",
+              "benar": "Golongan 1°/2°/3° ditentukan oleh jumlah karbon yang menempel pada MASING-MASING C–OH, bukan jumlah gugus –OH.",
+              "alasan": "Gliserol (propana-1,2,3-triol) adalah polialkohol yang memiliki dua gugus –OH primer (di C1 dan C3) dan satu gugus –OH sekunder (di C2)."
+            },
+            {
+              "salah": "Fenol (C₆H₅OH) tergolong alkohol alifatik karena memiliki gugus –OH.",
+              "benar": "Fenol bukan alkohol biasa; gugus –OH terikat langsung pada cincin aromatik benzena.",
+              "alasan": "Fenol jauh lebih asam daripada etanol karena ion fenoksida terstabilkan oleh resonansi cincin benzena."
+            },
+            {
+              "salah": "Eter tidak bisa berinteraksi dengan air sama sekali karena tidak punya gugus –OH.",
+              "benar": "Eter tidak bisa menjadi DONOR ikatan hidrogen, tetapi dapat menjadi AKSEPTOR ikatan hidrogen dari air.",
+              "alasan": "Pasangan elektron bebas pada atom O eter menarik atom H parsial positif dari molekul H₂O."
+            },
+            {
+              "salah": "Dehidrasi etanol dengan H₂SO₄ pekat selalu menghasilkan gas etena tanpa memandang suhu.",
+              "benar": "Pada suhu ±140 °C dengan etanol berlebih justru terbentuk dietil eter; baru pada ±180 °C dominan etena.",
+              "alasan": "Suhu rendah memfavoritkan substitusi antarmolekul, sedangkan suhu tinggi memfavoritkan eliminasi intramolekul (entropi lebih tinggi)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Klasifikasi & Prediksi Oksidasi Isomer Butanol",
+      "soal": "Empat isomer alkohol C₄H₁₀O adalah butan-1-ol, butan-2-ol, 2-metilpropan-1-ol, dan 2-metilpropan-2-ol. Kelompokkan menjadi primer/sekunder/tersier dan tentukan mana yang TIDAK bereaksi dengan K₂Cr₂O₇/H⁺!",
+      "diketahui": [
+        "butan-1-ol: CH₃CH₂CH₂CH₂OH",
+        "butan-2-ol: CH₃CH₂CH(OH)CH₃",
+        "2-metilpropan-1-ol: (CH₃)₂CHCH₂OH",
+        "2-metilpropan-2-ol: (CH₃)₃COH"
+      ],
+      "strategi": "Hitung jumlah atom C yang terikat langsung pada C pembawa gugus –OH.",
+      "langkahPenyelesaian": [
+        "butan-1-ol & 2-metilpropan-1-ol: gugus –CH₂OH mengikat 1 C tetangga → Alkohol Primer (1°) → teroksidasi menjadi aldehida lalu asam karboksilat.",
+        "butan-2-ol: gugus –CH(OH)– mengikat 2 C tetangga → Alkohol Sekunder (2°) → teroksidasi menjadi butanon.",
+        "2-metilpropan-2-ol: C pembawa –OH mengikat 3 gugus metil (0 atom H) → Alkohol Tersier (3°) → tidak teroksidasi."
+      ],
+      "jawabanAkhir": "1°: butan-1-ol & 2-metilpropan-1-ol; 2°: butan-2-ol; 3°: 2-metilpropan-2-ol (tidak bereaksi dengan dikromat)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Diagnosa Sampel Alkohol dengan Uji Lucas dan Oksidasi",
+      "soal": "Tiga botol berisi propan-1-ol, propan-2-ol, dan 2-metilpropan-2-ol kehilangan labelnya. Bagaimana membedakan ketiganya menggunakan Uji Lucas dan uji K₂Cr₂O₇/H⁺?",
+      "diketahui": [
+        "propan-1-ol (1°), propan-2-ol (2°), 2-metilpropan-2-ol (3°)",
+        "Reagen Lucas = HCl pekat + ZnCl₂ anhidrat"
+      ],
+      "strategi": "Gunakan perbedaan laju pembentukan kekeruhan pada uji Lucas sebagai pembeda utama.",
+      "langkahPenyelesaian": [
+        "2-metilpropan-2-ol (3°): uji Lucas langsung keruh seketika (< 1 menit) dan tidak mengubah warna jingga dikromat.",
+        "propan-2-ol (2°): uji Lucas keruh dalam ~2–5 menit; mengubah dikromat menjadi hijau (produknya propanon, negatif Tollens).",
+        "propan-1-ol (1°): uji Lucas tidak keruh pada suhu ruang; mengubah dikromat menjadi hijau (produknya propanal lalu asam propanoat)."
+      ],
+      "jawabanAkhir": "3° keruh seketika & dikromat tetap jingga; 2° keruh 2–5 menit & hijau; 1° tak keruh suhu ruang & hijau."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Reaksi Alkohol dengan Logam Natrium",
+      "soal": "Sebanyak 11,5 g etanol (Mr = 46) direaksikan habis dengan logam natrium berlebih. Hitung volume gas H₂ yang dihasilkan pada keadaan STP (22,4 L/mol)!",
+      "diketahui": [
+        "Massa etanol = 11,5 g; Mr = 46",
+        "Persamaan: 2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂(g)"
+      ],
+      "strategi": "Hitung mol etanol, gunakan rasio koefisien 2 : 1 untuk mencari mol H₂, lalu kalikan 22,4 L/mol.",
+      "langkahPenyelesaian": [
+        "n(etanol) = 11,5 / 46 = 0,25 mol.",
+        "n(H₂) = (1/2) × 0,25 = 0,125 mol.",
+        "V(H₂ STP) = 0,125 × 22,4 = 2,80 liter."
+      ],
+      "jawabanAkhir": "Volume gas H₂ = 2,80 L (STP)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengendalikan Produk Dehidrasi Etanol di Industri",
+      "soal": "Bagaimana industri kimia menggunakan bahan baku yang sama (etanol dan H₂SO₄ pekat) untuk memproduksi dietil eter di satu lini dan gas etena di lini lainnya?",
+      "diketahui": [
+        "Reaksi 1 (kondensasi): 2 C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O",
+        "Reaksi 2 (eliminasi): C₂H₅OH → CH₂=CH₂ + H₂O"
+      ],
+      "strategi": "Kendalikan suhu reaktor serta rasio berlebih etanol.",
+      "langkahPenyelesaian": [
+        "Untuk memproduksi dietil eter: jaga suhu reaktor di kisaran 130–140 °C dengan suplai etanol berlebih.",
+        "Untuk memproduksi etena: naikkan suhu reaktor ke 170–180 °C dengan H₂SO₄ berlebih."
+      ],
+      "jawabanAkhir": "Suhu 130–140 °C menghasilkan dietil eter; suhu 170–180 °C menghasilkan gas etena."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Tata Nama & Klasifikasi",
+      "tipe": "konsep",
+      "soal": "Tentukan nama IUPAC dan golongan (1°, 2°, 3°, atau eter) untuk senyawa: (a) CH₃–CH₂–CH(OH)–CH₂–CH₃, (b) (CH₃)₂C(OH)–CH₂–CH₃, dan (c) CH₃–CH₂–O–CH₂–CH₂–CH₃."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Oksidasi Bertahap",
+      "tipe": "konsep",
+      "soal": "Tuliskan nama IUPAC produk oksidasi tuntas dengan K₂Cr₂O₇/H⁺ berlebih untuk senyawa: (a) propan-1-ol, (b) butan-2-ol, dan (c) 2-metilbutan-2-ol."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Titik Didih & Ikatan Hidrogen",
+      "tipe": "konsep",
+      "soal": "Urutkan senyawa berikut dari titik didih paling rendah ke paling tinggi dan jelaskan alasannya: propana (Mr = 44), metoksietana (Mr = 60), dan propan-1-ol (Mr = 60)."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Stoikiometri Reaksi Logam Na",
+      "tipe": "hitungan",
+      "soal": "Suatu sampel alkohol monohidroksi jenuh bermassa 15,0 g bereaksi habis dengan logam natrium menghasilkan 2,80 liter gas H₂ pada keadaan STP (22,4 L/mol). Hitung massa molekul relatif (Mr) alkohol tersebut dan perkirakan rumus molekulnya!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Uji Pembeda Laboratorium",
+      "tipe": "konsep",
+      "soal": "Jelaskan dua uji kimia berbeda untuk membuktikan bahwa suatu cairan C₃H₈O adalah propan-2-ol dan bukan metoksietana."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Senyawa berikut yang tergolong alkohol SEKUNDER (2°) adalah ....",
+      "options": [
+        "Etanol",
+        "2-metilpropan-1-ol",
+        "Propan-2-ol",
+        "2-metilpropan-2-ol",
+        "Etoksietana"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nama IUPAC untuk senyawa eter dengan struktur CH₃–CH₂–O–CH₂–CH₂–CH₃ adalah ....",
+      "options": [
+        "1-etoksipropana",
+        "Propoksietana",
+        "Etil propil eter",
+        "Metoksibutana",
+        "1-pentanol"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Oksidasi lengkap alkohol primer (R–CH₂OH) dengan pereaksi K₂Cr₂O₇ dalam suasana asam berlebih menghasilkan ....",
+      "options": [
+        "Keton",
+        "Asam karboksilat",
+        "Eter",
+        "Alkana",
+        "Alkohol tersier"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Oksidasi propan-2-ol dengan KMnO₄ atau K₂Cr₂O₇/H⁺ akan berhenti menghasilkan senyawa ....",
+      "options": [
+        "Propanal",
+        "Asam propanoat",
+        "Metoksietana",
+        "Propanon",
+        "Propena"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Alkohol yang TIDAK mengalami perubahan warna saat dipanaskan ringan dengan larutan K₂Cr₂O₇/H⁺ (warna tetap jingga) adalah ....",
+      "options": [
+        "Metanol",
+        "Butan-1-ol",
+        "Butan-2-ol",
+        "2-metilpropan-1-ol",
+        "2-metilpropan-2-ol"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pada Uji Lucas (HCl pekat + ZnCl₂ anhidrat) pada suhu ruang, alkohol yang langsung membentuk lapisan keruh SEKETIKA dalam hitungan detik adalah ....",
+      "options": [
+        "2-metilbutan-2-ol (3°)",
+        "Butan-1-ol (1°)",
+        "Pentan-1-ol (1°)",
+        "Etanol (1°)",
+        "Butan-2-ol (2°)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pereaksi yang dapat digunakan secara langsung untuk membedakan etanol dari isomernya metoksimetana melalui pelepasan gelembung gas H₂ adalah ....",
+      "options": [
+        "Larutan NaCl",
+        "Logam Natrium (Na)",
+        "Air bromin (Br₂)",
+        "Gas metana",
+        "Kalsium karbonat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pemanasan etanol bersama H₂SO₄ pekat pada suhu 170–180 °C menghasilkan produk utama berupa ....",
+      "options": [
+        "Dietil eter",
+        "Etanal",
+        "Etena",
+        "Asam etanoat",
+        "Metoksietana"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pernyataan yang BENAR mengenai interaksi hidrogen pada molekul eter (R–O–R′) adalah ....",
+      "options": [
+        "Eter membentuk ikatan hidrogen kuat antarsesama molekul eter",
+        "Eter memiliki titik didih lebih tinggi daripada alkohol ber-Mr sama",
+        "Eter tidak dapat larut dalam air sedikit pun",
+        "Eter tidak memiliki gugus O–H sehingga bukan donor, tetapi dapat menjadi akseptor ikatan hidrogen dari air",
+        "Eter bereaksi cepat dengan PCl₅ membebaskan gas HCl"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Reaksi alkohol (R–OH) dengan fosfor pentaklorida (PCl₅) menghasilkan haloalkana (R–Cl), POCl₃, dan produk gas yang memerahkan lakmus biru berupa ....",
+      "options": [
+        "Gas H₂",
+        "Gas O₂",
+        "Gas Cl₂",
+        "Gas CO₂",
+        "Gas HCl"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa keberadaan atom hidrogen pada atom C pembawa gugus –OH (C-α) menentukan apakah suatu alkohol bisa dioksidasi hingga asam karboksilat, berhenti di keton, atau tidak bereaksi sama sekali?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana konsep ikatan hidrogen menjelaskan mengapa etanol dan metoksimetana berwujud sangat berbeda pada suhu ruang meski rumus molekulnya sama-sama C₂H₆O?"
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "konfigurasi-kuantum",
+  "meta": {
+    "judul": "Konfigurasi Elektron Mekanika Kuantum",
+    "subjudul": "Menyusun distribusi elektron pada subkulit s–p–d–f menggunakan prinsip Aufbau, larangan Pauli, aturan Hund, anomali Cr dan Cu, serta pembentukan ion logam transisi.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Konfigurasi elektron model Bohr (kulit K, L, M, N)",
+      "Pengertian empat bilangan kuantum (n, l, m, s)",
+      "Pengertian nomor atom Z dan muatan ion"
+    ],
+    "kataKunci": [
+      "prinsip Aufbau",
+      "larangan Pauli",
+      "aturan Hund",
+      "orbital subkulit",
+      "kestabilan setengah penuh",
+      "anomali Cr dan Cu",
+      "konfigurasi kation transisi",
+      "notasi gas mulia"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan hubungan keempat bilangan kuantum dengan kapasitas elektron tiap subkulit (s, p, d, f) dan urutan tingkat energi (n + l).",
+      "Menyusun konfigurasi elektron lengkap, singkat (gas mulia), dan diagram orbital berdasarkan prinsip Aufbau, larangan Pauli, dan aturan Hund.",
+      "Menjelaskan pengecualian konfigurasi kromium (₂₄Cr) dan tembaga (₂₉Cu) berdasarkan kestabilan subkulit setengah penuh dan penuh.",
+      "Menentukan konfigurasi elektron kation (termasuk unsur transisi blok d dengan pelepasan elektron 4s terlebih dahulu) dan anion, serta memprediksi sifat kemagnetannya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَمَا يَعْزُبُ عَن رَّبِّكَ مِن مِّثْقَالِ ذَرَّةٍ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَلَا أَصْغَرَ مِن ذَٰلِكَ وَلَا أَكْبَرَ إِلَّا فِي كِتَابٍ مُّبِينٍ",
+    "arti": "Tidak luput dari pengetahuan Tuhanmu biarpun sebesar zarrah (atom) di bumi ataupun di langit. Tidak ada yang lebih kecil dan tidak pula yang lebih besar dari itu, melainkan semuanya tercatat dalam kitab yang nyata (Lauh Mahfuzh).",
+    "sumber": "QS. Yunus (10): 61",
+    "tadabbur": "Model mekanika kuantum menyingkap bahwa di dalam partikel sekecil atom pun terdapat struktur subkulit dan orbital yang tersusun menurut aturan matematis yang presisi. Tidak ada satu elektron pun yang menempati ruang secara acak; semuanya tunduk pada hukum energi dan prinsip larangan yang ditetapkan Sang Pencipta."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Konfigurasi Elektron Mekanika Kuantum",
+    "deskripsi": "Klik setiap simpul untuk melihat ringkasan aturan pengisian orbital, lalu tekan Pelajari untuk melompat ke sub-materi terkait.",
+    "nodes": [
+      {
+        "id": "qk-subkulit",
+        "label": "Subkulit & Orbital s–p–d–f",
+        "ringkasan": "Tiap orbital menampung maks. 2 elektron; subkulit s (2), p (6), d (10), dan f (14).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "qk-aufbau",
+        "label": "Prinsip Aufbau & Nilai (n + l)",
+        "ringkasan": "Pengisian dimulai dari subkulit berenergi terendah; 4s (n+l=4) diisi sebelum 3d (n+l=5).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "qk-pauli-hund",
+        "label": "Pauli, Hund & Magnetik",
+        "ringkasan": "Spin berlawanan dalam satu orbital, pengisian paralel terlebih dahulu di subkulit degenerat.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "qk-anomali",
+        "label": "Anomali Cr & Cu + Gas Mulia",
+        "ringkasan": "₂₄Cr ([Ar] 4s¹ 3d⁵) dan ₂₉Cu ([Ar] 4s¹ 3d¹⁰) lebih stabil dengan subkulit d setengah penuh/penuh.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "qk-ion",
+        "label": "Konfigurasi Ion Transisi",
+        "ringkasan": "Pembentukan kation melepas elektron dari kulit terluar (4s) terlebih dahulu sebelum 3d.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Kapasitas Orbital & Subkulit",
+      "rumus": "Jumlah orbital subkulit = 2l + 1 || Maks. elektron subkulit = 2(2l + 1)",
+      "keterangan": "s (l=0): 1 orbital, 2 e⁻; p (l=1): 3 orbital, 6 e⁻; d (l=2): 5 orbital, 10 e⁻; f (l=3): 7 orbital, 14 e⁻."
+    },
+    {
+      "label": "Aturan Tingkat Energi Aufbau (Madelung)",
+      "rumus": "Tingkat energi relatif ∝ (n + l)",
+      "keterangan": "Subkulit dengan (n + l) lebih kecil diisi lebih dulu; jika sama, pilih n yang lebih kecil."
+    },
+    {
+      "label": "Urutan Baku Pengisian Subkulit",
+      "rumus": "1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p",
+      "keterangan": "Gunakan inti gas mulia terdekat: [He]=2, [Ne]=10, [Ar]=18, [Kr]=36, [Xe]=54, [Rn]=86."
+    },
+    {
+      "label": "Pelepasan Elektron Kation Blok d",
+      "rumus": "e⁻ keluar pertama dari ns (n terbesar) → baru (n − 1)d",
+      "keterangan": "Contoh: ₂₆Fe ([Ar] 4s² 3d⁶) → Fe²⁺ ([Ar] 3d⁶) → Fe³⁺ ([Ar] 3d⁵)."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Subkulit s (l=0)", "nilai": "1 orbital · maks 2 e⁻", "catatan": "Bentuk bola simetris" },
+    { "simbol": "Subkulit p (l=1)", "nilai": "3 orbital · maks 6 e⁻", "catatan": "m = −1, 0, +1 (cuping)" },
+    { "simbol": "Subkulit d (l=2)", "nilai": "5 orbital · maks 10 e⁻", "catatan": "m = −2 s.d. +2 (4 cuping)" },
+    { "simbol": "Subkulit f (l=3)", "nilai": "7 orbital · maks 14 e⁻", "catatan": "m = −3 s.d. +3 (kompleks)" },
+    { "simbol": "₂₄Cr (anomali)", "nilai": "[Ar] 4s¹ 3d⁵", "catatan": "Setengah penuh 3d⁵ stabil" },
+    { "simbol": "₂₉Cu (anomali)", "nilai": "[Ar] 4s¹ 3d¹⁰", "catatan": "Penuh 3d¹⁰ stabil" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa logam besi (Fe) dapat ditarik kuat oleh magnet, kromium (Cr) berwarna berkilau tahan korosi, sedangkan seng (Zn) sama sekali tidak tertarik magnet?",
+    "narasi": [
+      "Model kulit Niels Bohr tidak mampu menjelaskan perbedaan sifat magnetik antara besi (₂₆Fe), kromium (₂₄Cr), dan seng (₃₀Zn), karena ketiganya sama-sama berada di periode keempat. Rahasia sifat tersebut ternyata tersembunyi pada ==cara elektron mengisi subkulit s, p, d, f dan berpasangan di dalam tiap orbital==.",
+      "Dalam mekanika kuantum, elektron menempati ruang probabilitas bernama ==orbital== menurut tangga energi tertentu—digambarkan sebagai susunan subkulit bertingkat dan panah kenaikan energi. Keberadaan elektron tak berpasangan di subkulit 3d inilah yang menentukan apakah suatu zat bersifat paramagnetik, feromagnetik, atau diamagnetik."
+    ],
+    "gambar": {
+      "src": "./assets/img/konfigurasi-kuantum/fenomena.webp",
+      "alt": "Diagram blok subkulit bertingkat mekanika kuantum dengan empat baris kotak subkulit berwarna kuning dan biru muda di sisi kiri serta panah diagonal menanjak di sisi kanan yang melambangkan kenaikan tingkat energi orbital.",
+      "caption": "Representasi skematis hierarki kulit dan subkulit atom (s, p, d, f) beserta arah kenaikan tingkat energi menurut aturan Aufbau.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "qk-hs-1s",
+          "x": 15,
+          "y": 73,
+          "label": "Subkulit Dasar (n = 1, 1s)",
+          "penjelasan": "Tingkat energi paling rendah yang hanya memiliki satu jenis subkulit (1s) dengan kapasitas maksimum 2 elektron."
+        },
+        {
+          "id": "qk-hs-n4",
+          "x": 15,
+          "y": 29,
+          "label": "Kulit Energi Lebih Tinggi (n = 4)",
+          "penjelasan": "Kulit n = 4 terpecah menjadi empat subkulit (4s, 4p, 4d, 4f) sehingga rentang energinya tumpang tindih dengan kulit n = 3."
+        },
+        {
+          "id": "qk-hs-4f",
+          "x": 52,
+          "y": 29,
+          "label": "Subkulit Energi Tinggi (4f)",
+          "penjelasan": "Subkulit f memiliki 7 orbital (maks. 14 elektron) dan baru terisi setelah subkulit 6s pada unsur ber-Z besar (lantanida)."
+        },
+        {
+          "id": "qk-hs-arrow",
+          "x": 82,
+          "y": 26,
+          "label": "Arah Kenaikan Energi Aufbau",
+          "penjelasan": "Elektron selalu mengisi orbital dari energi terendah ke tertinggi berdasarkan penjumlahan bilangan kuantum utama dan azimut (n + l)."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Dari Kulit Bohr ke Subkulit & Orbital Mekanika Kuantum",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam model mekanika kuantum (Schrödinger), setiap kulit utama (n) terpecah menjadi beberapa ==subkulit (l = 0 sampai n − 1)== yang ditandai huruf ==s, p, d, f==. Tiap subkulit tersusun atas sekumpulan ==orbital (bilangan kuantum magnetik m)== dengan batas maksimum 2 elektron per orbital.",
+        "Oleh karena itu, kapasitas total kulit tetap sama dengan rumus 2n², tetapi kini terdistribusi rapi ke dalam subkulit-subkulit yang energinya tidak seragam pada atom berelektron banyak."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Jumlah Orbital & Kapasitas Subkulit",
+          "syarat": "Berlaku untuk bilangan kuantum azimut l = 0 (s), 1 (p), 2 (d), 3 (f) dengan n > l",
+          "rumus": "Orbital = 2l + 1 || e⁻(maks) = 2(2l + 1)",
+          "kapanDipakai": "Menentukan kapasitas elektron subkulit s, p, d, dan f",
+          "keterangan": [
+            { "simbol": "l", "arti": "bilangan kuantum azimut (0, 1, 2, 3)", "satuan": "tanpa satuan" },
+            { "simbol": "2l + 1", "arti": "banyaknya kotak orbital dalam satu subkulit", "satuan": "orbital" },
+            { "simbol": "e⁻(maks)", "arti": "kapasitas maksimum elektron (2 elektron per orbital)", "satuan": "elektron" }
+          ]
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Rincian Kapasitas Subkulit s, p, d, dan f",
+          "kolom": ["Subkulit", "Nilai l", "Nilai m", "Jumlah Orbital", "Maks. Elektron"],
+          "baris": [
+            ["s (sharp)", "0", "0", "1 kotak", "2 elektron"],
+            ["p (principal)", "1", "−1, 0, +1", "3 kotak", "6 elektron"],
+            ["d (diffuse)", "2", "−2, −1, 0, +1, +2", "5 kotak", "10 elektron"],
+            ["f (fundamental)", "3", "−3, −2, −1, 0, +1, +2, +3", "7 kotak", "14 elektron"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Prinsip Aufbau & Aturan (n + l): Mengapa 4s Diisi Sebelum 3d?",
+      "layout": "wide",
+      "paragraf": [
+        "Prinsip Aufbau (bahasa Jerman: *membangun*) menyatakan bahwa ==elektron mengisi subkulit secara berurutan dari tingkat energi terendah menuju tingkat energi lebih tinggi==.",
+        "Mengapa subkulit 4s diisi lebih dulu daripada 3d? Penjelasannya terletak pada ==aturan (n + l) (Madelung)==: subkulit dengan nilai (n + l) lebih kecil memiliki energi lebih rendah. Subkulit 4s memiliki n + l = 4 + 0 = 4, sedangkan 3d memiliki n + l = 3 + 2 = 5."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Aturan Penentuan Urutan Energi (n + l)",
+          "syarat": "Berlaku untuk pengisian elektron keadaan dasar (ground state) pada atom netral",
+          "rumus": "Energi ∝ (n + l) || Jika (n + l) sama, pilih n lebih kecil",
+          "kapanDipakai": "Membandingkan urutan pengisian dua subkulit",
+          "keterangan": [
+            { "simbol": "n", "arti": "bilangan kuantum utama (nomor kulit 1, 2, 3, ...)", "satuan": "bilangan bulat" },
+            { "simbol": "l", "arti": "bilangan kuantum azimut (s=0, p=1, d=2, f=3)", "satuan": "bilangan bulat" }
+          ],
+          "catatan": "Contoh tie-breaker: 3p (3+1 = 4) dan 4s (4+0 = 4) sama-sama bernilai 4, sehingga 3p diisi lebih dulu karena nilai n = 3 lebih kecil daripada n = 4."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Jembatan Hafalan Urutan Energi Aufbau",
+          "langkah": [
+            "Urutan lengkap: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s² 4f¹⁴ 5d¹⁰ 6p⁶ 7s² 5f¹⁴ 6d¹⁰ 7p⁶.",
+            "Perhatikan pergeseran kulit: setelah 3p⁶ selalu masuk ke 4s² dahulu, baru kembali ke 3d¹⁰.",
+            "Demikian pula setelah 4p⁶ masuk 5s² baru 4d¹⁰, dan setelah 6s² masuk 4f¹⁴ baru 5d¹⁰."
+          ],
+          "kesimpulan": "Urutan penulisan boleh diurutkan berdasarkan energi (4s² 3d⁶) atau nomor kulit (3d⁶ 4s²), asalkan isi elektronnya sama."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Asas Larangan Pauli, Aturan Hund, & Sifat Kemagnetan",
+      "layout": "split",
+      "paragraf": [
+        "==Asas Larangan Pauli== menegaskan bahwa tidak ada dua elektron dalam satu atom yang memiliki keempat bilangan kuantum (n, l, m, s) sama persis. Konsekuensinya, satu orbital maksimal menampung dua elektron dengan ==spin berlawanan (↑↓, yakni s = +½ dan −½)==.",
+        "==Aturan Hund== menyatakan bahwa pada orbital-orbital setingkat energi (degenerat, seperti 3 kotak p atau 5 kotak d), ==elektron masuk satu per satu ke orbital kosong dengan arah spin sejajar (↑) terlebih dahulu sebelum mulai berpasangan== untuk meminimalkan tolakan antarelektron."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Hubungan Diagram Orbital dengan Sifat Kemagnetan Zat",
+          "kolom": ["Jenis Sifat Magnetik", "Ciri Diagram Orbital", "Contoh Unsur / Ion"],
+          "baris": [
+            ["Diamagnetik", "Semua elektron berpasangan (↑↓), tidak ada elektron tunggal", "₂He, ₁₀Ne, ₃₀Zn ([Ar] 4s² 3d¹⁰)"],
+            ["Paramagnetik", "Memiliki minimal 1 elektron tak berpasangan (↑), tertarik lemah medan magnet", "₇N (3 e⁻ tunggal), ₂₄Cr (6 e⁻ tunggal), ₂₉Cu (1 e⁻ tunggal)"],
+            ["Feromagnetik", "Paramagnetik kuat dengan domain spin sejajar permanen", "₂₆Fe (4 e⁻ tunggal di 3d), ₂₇Co, ₂₈Ni"]
+          ]
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Berapakah jumlah elektron tak berpasangan pada atom karbon (₆C: 1s² 2s² 2p²) dan oksigen (₈O: 1s² 2s² 2p⁴)?",
+          "petunjuk": "Pada ₆C, dua elektron di 2p menempati dua kotak berbeda (↑)(↑)( ), jadi 2 elektron tunggal. Pada ₈O, elektron keempat mulai berpasangan di kotak pertama: (↑↓)(↑)(↑), jadi tetap 2 elektron tunggal."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": {
+          "mode": "quantum"
+        },
+        "caption": "Klik atom C, N, O, Cr, Fe, atau Cu untuk mengamati pengisian diagram orbital menurut aturan Hund serta nilai n, l, m, s elektron terakhir."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Penyingkatan Gas Mulia & Pengecualian Kestabilan Cr dan Cu",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk unsur bernomor atom besar, penulisan konfigurasi dapat dipersingkat memakai lambang ==gas mulia== di dalam tanda kurung siku: ==[He] = 1s² (2), [Ne] = 2p⁶ (10), [Ar] = 3p⁶ (18), [Kr] = 4p⁶ (36), [Xe] = 5p⁶ (54)==.",
+        "Selain itu, terdapat anomali penting pada golongan transisi: ==subkulit d yang terisi setengah penuh (d⁵) atau penuh (d¹⁰) memiliki energi pertukaran yang lebih rendah dan simetri elektron lebih stabil== dibanding susunan d⁴ atau d⁹."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Pengecualian Konfigurasi Elektron yang Wajib Dikuasai",
+          "kolom": ["Unsur", "Prediksi Naif Aufbau", "Konfigurasi Sebenarnya (Eksperimen)", "Alasan Kestabilan"],
+          "baris": [
+            ["₂₄Cr (Kromium)", "[Ar] 4s² 3d⁴", "==[Ar] 4s¹ 3d⁵==", "1 elektron 4s berpindah ke 3d agar 4s¹ (setengah penuh) dan 3d⁵ (setengah penuh); total 6 elektron tunggal!"],
+            ["₂₉Cu (Tembaga)", "[Ar] 4s² 3d⁹", "==[Ar] 4s¹ 3d¹⁰==", "1 elektron 4s berpindah ke 3d agar subkulit 3d¹⁰ penuh sempurna dan simetris."],
+            ["₄₂Mo (Molibdenum)", "[Kr] 5s² 4d⁴", "==[Kr] 5s¹ 4d⁵==", "Analog dengan Cr: kestabilan setengah penuh subkulit 4d⁵."],
+            ["₄₇Ag (Perak)", "[Kr] 5s² 4d⁹", "==[Kr] 5s¹ 4d¹⁰==", "Analog dengan Cu: kestabilan penuh subkulit 4d¹⁰."]
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Catatan Penting Notasi Urutan",
+          "isi": "Baik penulisan [Ar] 4s¹ 3d⁵ (urutan pengisian Aufbau) maupun [Ar] 3d⁵ 4s¹ (urutan kulit n) sama-sama benar. Namun saat menentukan elektron terluar yang akan dilepas menjadi ion, 4s selalu berada di kulit terluar (n = 4)!"
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Konfigurasi Elektron Ion: Aturan Pelepasan 4s Sebelum 3d",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk ==anion (−q)==, tambahkan q elektron langsung ke subkulit berenergi terendah yang masih belum penuh (contoh: ₁₇Cl `[Ne] 3s² 3p⁵` menjadi Cl⁻ `[Ne] 3s² 3p⁶ = [Ar]`).",
+        "Sebaliknya, untuk ==kation (+q) unsur blok d==, jangan melepas elektron dari 3d terlebih dahulu! Meskipun 4s diisi lebih awal dari 3d pada atom netral, setelah orbital 3d terisi, energi 3d turun menjadi lebih rendah daripada 4s dan ==kulit n = 4 tetap merupakan kulit paling luar==. Jadi, ==elektron dilepas dari 4s terlebih dahulu, baru dari 3d jika masih kurang==."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Konfigurasi Mekanika Kuantum",
+          "item": [
+            {
+              "salah": "Menulis konfigurasi ion ₂₆Fe²⁺ sebagai [Ar] 4s² 3d⁴ karena 3d diisi paling akhir.",
+              "benar": "₂₆Fe²⁺ = [Ar] 3d⁶ (atau [Ar] 4s⁰ 3d⁶)",
+              "alasan": "Elektron dilepaskan dari kulit terluar (n terbesar, yakni 4s²) terlebih dahulu, bukan dari 3d. Untuk Fe³⁺ barulah 1 elektron lagi dilepas dari 3d sehingga menjadi [Ar] 3d⁵."
+            },
+            {
+              "salah": "Menulis konfigurasi ₂₄Cr sebagai [Ar] 4s² 3d⁴ dan ₂₉Cu sebagai [Ar] 4s² 3d⁹.",
+              "benar": "₂₄Cr = [Ar] 4s¹ 3d⁵ dan ₂₉Cu = [Ar] 4s¹ 3d¹⁰",
+              "alasan": "Subkulit d setengah penuh (d⁵) dan penuh (d¹⁰) jauh lebih stabil secara energi sehingga satu elektron dari 4s berpindah ke 3d."
+            },
+            {
+              "salah": "Mengisi 2 elektron berpasangan di satu kotak 2p sebelum kotak 2p lainnya terisi (misal untuk ₇N: ↑↓ ↑ _).",
+              "benar": "₇N: 2p³ diisi (↑)(↑)(↑) masing-masing satu kotak dengan spin sejajar.",
+              "alasan": "Aturan Hund meminimalkan tolakan elektrostatik dengan menempatkan elektron pada orbital degenerat terpisah terlebih dahulu."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Peran Konfigurasi Kuantum dalam Teknologi & Material",
+          "item": [
+            {
+              "tag": "Katalis & Warna",
+              "konteks": "Ion Logam Transisi (Cr³⁺, Fe³⁺, Cu²⁺)",
+              "penjelasan": "Elektron tak berpasangan di subkulit 3d memungkinkan transisi elektron berenergi cahaya tampak sehingga batu rubi (Cr³⁺) berwarna merah dan larutan Cu²⁺ berwarna biru."
+            },
+            {
+              "tag": "Penyimpanan Data",
+              "konteks": "Material Feromagnetik Fe, Co, Ni",
+              "penjelasan": "Spin elektron tak berpasangan pada subkulit 3d unsur besi, kobalt, dan nikel menjadi dasar magnet permanen pada motor listrik dan pelat keras."
+            },
+            {
+              "tag": "Medis",
+              "konteks": "Agen Kontras MRI Gadolinium (₆₄Gd³⁺)",
+              "penjelasan": "Ion Gd³⁺ ([Xe] 4f⁷) memiliki 7 elektron tak berpasangan di subkulit 4f setengah penuh sehingga sangat paramagnetik untuk mempertajam citra MRI."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Konfigurasi Lengkap, Gas Mulia, & Diagram Orbital Fosforus (₁₅P)",
+      "soal": "Tuliskan konfigurasi elektron lengkap, notasi gas mulia, diagram orbital elektron valensi, dan jumlah elektron tak berpasangan untuk atom fosforus (₁₅P).",
+      "diketahui": [
+        "Nomor atom Z = 15 (atom netral memiliki 15 elektron)",
+        "Gas mulia terdekat sebelum 15 adalah ₁₀Ne (1s² 2s² 2p⁶)"
+      ],
+      "strategi": "Isi subkulit sesuai urutan Aufbau hingga total elektron 15, lalu terapkan aturan Hund pada subkulit 3p.",
+      "langkahPenyelesaian": [
+        "Konfigurasi lengkap: 1s² 2s² 2p⁶ 3s² 3p³ (jumlah pangkat = 2+2+6+2+3 = 15).",
+        "Notasi singkat gas mulia: [Ne] 3s² 3p³.",
+        "Diagram orbital valensi: 3s² = (↑↓) dan 3p³ = (↑)(↑)(↑) pada ketiga kotak m = −1, 0, +1.",
+        "Terdapat 3 elektron tak berpasangan sehingga atom P bersifat paramagnetik."
+      ],
+      "jawabanAkhir": "1s² 2s² 2p⁶ 3s² 3p³ ([Ne] 3s² 3p³) dengan 3 elektron tak berpasangan."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Anomali Setengah Penuh dan Penuh pada ₂₄Cr dan ₂₉Cu",
+      "soal": "Tuliskan konfigurasi elektron singkat (gas mulia) keadaan dasar untuk atom ₂₄Cr dan ₂₉Cu, serta hitung banyaknya elektron tak berpasangan masing-masing!",
+      "diketahui": [
+        "Z(Cr) = 24, Z(Cu) = 29; [Ar] mewakili 18 elektron (1s² s.d. 3p⁶)",
+        "Sisa elektron: Cr = 6 elektron; Cu = 11 elektron"
+      ],
+      "strategi": "Susun pengisian sementara ke 4s dan 3d, lalu periksa kemungkinan stabilisasi d⁵ atau d¹⁰.",
+      "langkahPenyelesaian": [
+        "Untuk ₂₄Cr: susunan naif [Ar] 4s² 3d⁴ kurang stabil; 1 elektron 4s pindah ke 3d menjadi [Ar] 4s¹ 3d⁵.",
+        "Diagram orbital Cr: 4s¹ (↑) dan 3d⁵ (↑)(↑)(↑)(↑)(↑) → total 6 elektron tak berpasangan.",
+        "Untuk ₂₉Cu: susunan naif [Ar] 4s² 3d⁹ kurang stabil; 1 elektron 4s pindah ke 3d menjadi [Ar] 4s¹ 3d¹⁰.",
+        "Diagram orbital Cu: 4s¹ (↑) dan 3d¹⁰ (↑↓)(↑↓)(↑↓)(↑↓)(↑↓) → hanya 1 elektron tak berpasangan (di 4s)."
+      ],
+      "jawabanAkhir": "₂₄Cr = [Ar] 4s¹ 3d⁵ (6 e⁻ tunggal); ₂₉Cu = [Ar] 4s¹ 3d¹⁰ (1 e⁻ tunggal)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Konfigurasi Elektron Kation Transisi: Fe²⁺, Fe³⁺, dan Cu²⁺",
+      "soal": "Susunlah konfigurasi elektron untuk ion ₂₆Fe²⁺, ₂₆Fe³⁺, dan ₂₉Cu²⁺, lalu tentukan ion mana yang memiliki elektron tak berpasangan terbanyak!",
+      "diketahui": [
+        "₂₆Fe = [Ar] 4s² 3d⁶",
+        "₂₉Cu = [Ar] 4s¹ 3d¹⁰",
+        "Aturan kation blok d: elektron dilepas dari 4s terlebih dahulu sebelum 3d."
+      ],
+      "strategi": "Kurangi elektron dari 4s dahulu sesuai muatan positifnya, baru lanjut ke 3d bila muatan melebihi isi 4s.",
+      "langkahPenyelesaian": [
+        "₂₆Fe²⁺ (lepas 2 e⁻): kedua elektron 4s² dilepas → [Ar] 3d⁶ → orbital 3d: (↑↓)(↑)(↑)(↑)(↑) → 4 e⁻ tunggal.",
+        "₂₆Fe³⁺ (lepas 3 e⁻): 2 e⁻ dari 4s² dan 1 e⁻ dari 3d⁶ → [Ar] 3d⁵ → orbital 3d: (↑)(↑)(↑)(↑)(↑) → 5 e⁻ tunggal.",
+        "₂₉Cu²⁺ (lepas 2 e⁻): 1 e⁻ dari 4s¹ dan 1 e⁻ dari 3d¹⁰ → [Ar] 3d⁹ → orbital 3d: (↑↓)(↑↓)(↑↓)(↑↓)(↑) → 1 e⁻ tunggal."
+      ],
+      "jawabanAkhir": "Fe²⁺ = [Ar] 3d⁶ (4 e⁻ tunggal); Fe³⁺ = [Ar] 3d⁵ (5 e⁻ tunggal, terbanyak); Cu²⁺ = [Ar] 3d⁹ (1 e⁻ tunggal)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Menentukan Nomor Atom & Kemagnetan dari Elektron Terakhir",
+      "soal": "Elektron terakhir suatu atom netral X memiliki bilangan kuantum n = 3, l = 2, m = 0, dan s = −½ (menggunakan urutan kotak m = −2, −1, 0, +1, +2 serta pengisian spin +½ terlebih dahulu). Tentukan konfigurasi elektron, nomor atom Z, dan sifat magnetik atom X!",
+      "diketahui": [
+        "n = 3, l = 2 → subkulit 3d (terisi setelah 4s²)",
+        "m = 0 dengan spin s = −½ → kotak tengah pada orbital 3d baru saja mendapat pasangan elektron kedua"
+      ],
+      "strategi": "Isi 5 kotak 3d dari m = −2 hingga +2 dengan ↑ dahulu (5 e⁻), lalu isi pasangan ↓ mulai dari m = −2 hingga m = 0.",
+      "langkahPenyelesaian": [
+        "Lima elektron pertama (↑) mengisi m = −2, −1, 0, +1, +2.",
+        "Elektron ke-6 (↓) di m = −2; ke-7 (↓) di m = −1; ke-8 (↓) di m = 0 → jadi subkulit terakhir adalah 3d⁸.",
+        "Konfigurasi lengkap sebelum 3d⁸: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁸ = [Ar] 4s² 3d⁸.",
+        "Nomor atom Z = 18 + 2 + 8 = 28 (unsur Nikel, ₂₈Ni). Sisa kotak m = +1 dan +2 masih tunggal (2 e⁻ tunggal) → paramagnetik/feromagnetik."
+      ],
+      "jawabanAkhir": "[Ar] 4s² 3d⁸, Z = 28 (Ni), bersifat feromagnetik/paramagnetik (2 elektron tunggal)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Aturan (n + l) & Aufbau",
+      "tipe": "hitungan",
+      "soal": "Hitung nilai (n + l) untuk subkulit 4p, 5s, dan 4d, lalu tentukan urutan pengisian ketiga subkulit tersebut dari energi terendah ke tertinggi!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Konfigurasi Anomali & Ion",
+      "tipe": "hitungan",
+      "soal": "Diketahui nomor atom mangan Z = 25 dan kobalt Z = 27. Hitung jumlah elektron dan tentukan jumlah elektron tak berpasangan pada ion Mn²⁺ dan Co³⁺!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Nomor Atom dari Bilangan Kuantum",
+      "tipe": "hitungan",
+      "soal": "Elektron terakhir atom netral Y memiliki bilangan kuantum n = 4, l = 1, m = −1, s = −½ (urutan m dari −1, 0, +1 dengan spin +½ lebih dulu). Hitung nomor atom Z unsur Y!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Anomali Kestabilan Cr & Cu",
+      "tipe": "konsep",
+      "soal": "Mengapa konfigurasi elektron atom tembaga (₂₉Cu) di alam adalah [Ar] 4s¹ 3d¹⁰ dan bukan [Ar] 4s² 3d⁹? Jelaskan kaitannya dengan energi dan kesimetrian subkulit!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Pelepasan Elektron Kation Transisi",
+      "tipe": "konsep",
+      "soal": "Mengapa saat atom ₂₆Fe ([Ar] 4s² 3d⁶) membentuk ion Fe²⁺, elektron dilepaskan dari subkulit 4s terlebih dahulu dan bukan dari subkulit 3d?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Berdasarkan nilai (n + l), subkulit berikut yang harus diisi paling awal oleh elektron adalah ....",
+      "options": ["3d", "4s", "4p", "4d", "5s"],
+      "answer": 1
+    },
+    {
+      "q": "Kapasitas maksimum elektron yang dapat menghuni subkulit d (l = 2) adalah ....",
+      "options": ["2 elektron", "6 elektron", "10 elektron", "14 elektron", "18 elektron"],
+      "answer": 2
+    },
+    {
+      "q": "Konfigurasi elektron keadaan dasar yang tepat untuk atom kromium (₂₄Cr) adalah ....",
+      "options": [
+        "[Ar] 4s² 3d⁴",
+        "[Ar] 4s¹ 3d⁵",
+        "[Ar] 4s⁰ 3d⁶",
+        "[Ar] 4s² 3d³ 4p¹",
+        "[Ne] 3s² 3p⁶ 3d⁶"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Konfigurasi elektron atom tembaga (₂₉Cu) dan jumlah elektron tak berpasangannya secara berurutan adalah ....",
+      "options": [
+        "[Ar] 4s¹ 3d¹⁰ dan 1 elektron tunggal",
+        "[Ar] 4s² 3d⁹ dan 1 elektron tunggal",
+        "[Ar] 4s¹ 3d¹⁰ dan 0 elektron tunggal",
+        "[Ar] 4s² 3d⁹ dan 2 elektron tunggal",
+        "[Ar] 4s² 3d¹⁰ dan 0 elektron tunggal"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Konfigurasi elektron yang benar untuk ion besi(III), ₂₆Fe³⁺, adalah ....",
+      "options": [
+        "[Ar] 4s² 3d³",
+        "[Ar] 4s¹ 3d⁴",
+        "[Ar] 4s² 3d⁶",
+        "[Ar] 3d⁵",
+        "[Ar] 3d⁶"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Aturan yang menyatakan bahwa elektron menempati orbital setingkat energi satu per satu dengan spin sejajar sebelum berpasangan disebut ....",
+      "options": [
+        "Prinsip Aufbau",
+        "Asas Larangan Pauli",
+        "Aturan Oktet Lewis",
+        "Prinsip Ketidakpastian Heisenberg",
+        "Aturan Hund"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Berdasarkan asas larangan Pauli, dalam satu atom yang sama tidak mungkin terdapat dua elektron yang memiliki ....",
+      "options": [
+        "bilangan kuantum n dan l yang sama",
+        "keempat bilangan kuantum (n, l, m, s) yang sama persis",
+        "arah spin s yang berlawanan pada orbital sama",
+        "nilai bilangan kuantum magnetik m = 0",
+        "tingkat energi subkulit yang sama"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Di antara spesi berikut, ion atau atom yang bersifat diamagnetik (semua elektron berpasangan) adalah ....",
+      "options": [
+        "₂₄Cr",
+        "₂₆Fe²⁺",
+        "₃₀Zn²⁺ ([Ar] 3d¹⁰)",
+        "₂₉Cu²⁺",
+        "₁₅P"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Konfigurasi elektron ion sulfida (₁₆S²⁻) isoelektronik dengan gas mulia berikut, yakni ....",
+      "options": [
+        "₂He",
+        "₁₀Ne",
+        "₃₆Kr",
+        "₁₈Ar",
+        "₅₄Xe"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Suatu ion X²⁺ memiliki konfigurasi elektron [Ar] 3d⁷. Nomor atom unsur X netral adalah ....",
+      "options": [
+        "25",
+        "26",
+        "28",
+        "29",
+        "27"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Aturan mana (Aufbau, Pauli, Hund, anomali Cr/Cu, atau pelepasan 4s pada kation transisi) yang paling sering menjebakmu sebelumnya, dan bagaimana kamu kini mengingatnya?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana konsep elektron tak berpasangan di subkulit d menjelaskan hubungan antara struktur mikroskopik atom dan sifat magnetik material di kehidupan nyata?"
+    }
+  ]
+}

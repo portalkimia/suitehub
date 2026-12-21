@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "id": "benzena-dan-turunannya-12",
+  "meta": {
+    "judul": "Benzena dan Turunannya: Resonansi Aromatik, Tata Nama (o, m, p), dan Substitusi Elektrofilik",
+    "subjudul": "Memahami kestabilan cincin benzena C₆H₆ (delokalisasi elektron pi), tata nama monosubstitusi, disubstitusi (orto, meta, para), polisubstitusi, reaksi substitusi elektrofilik aromatik (SEAr), serta efek gugus pengarah untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Benzena, Polimer & Biomolekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Hibridisasi sp² serta ikatan kovalen sigma dan pi",
+      "Tata nama gugus alkil dan gugus fungsi senyawa karbon",
+      "Perbedaan reaksi adisi dan substitusi pada hidrokarbon"
+    ],
+    "kataKunci": [
+      "benzena",
+      "aromatik",
+      "resonansi Kekulé",
+      "aturan Hückel",
+      "toluena",
+      "fenol",
+      "anilina",
+      "orto meta para",
+      "substitusi elektrofilik"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan struktur planar heksagonal benzena (C₆H₆), delokalisasi 6 elektron pi, serta alasan kestabilan benzena terhadap reaksi adisi.",
+      "Memberi nama turunan benzena monosubstitusi, disubstitusi (o-, m-, p-), dan polisubstitusi sesuai urutan prioritas gugus IUPAC.",
+      "Menuliskan lima reaksi substitusi elektrofilik aromatik (SEAr) dan menentukan posisi masuknya substituen kedua berdasarkan pengarah orto-para dan meta."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "يَخْرُجُ مِن بُطُونِهَا شَرَابٌ مُّخْتَلِفٌ أَلْوَانُهُ فِيهِ شِفَاءٌ لِّلنَّاسِ ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً لِّقَوْمٍ يَتَفَكَّرُونَ",
+    "arti": "Dari perut lebah itu keluar minuman (madu) yang bermacam-macam warnanya, di dalamnya terdapat obat yang menyembuhkan bagi manusia. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda (kebesaran Tuhan) bagi orang-orang yang memikirkan.",
+    "sumber": "QS. An-Nahl (16): 69",
+    "tadabbur": "Beragam senyawa penyembuh modern—mulai dari parasetamol, aspirin, hingga antioksidan alami dalam madu dan tumbuhan—berkerangka cincin aromatik benzena. Kestabilan resonansi cincin ini menjadi landasan ikhtiar riset farmasi bagi kemaslahatan manusia."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Benzena dan Turunannya",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "bz-struktur",
+        "label": "Struktur & Resonansi C₆H₆",
+        "ringkasan": "Enam C sp² planar dengan 6 e⁻ pi terdelokalisasi (4n+2); panjang ikatan C–C seragam 139 pm.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "bz-mono",
+        "label": "Monosubstitusi & Prioritas",
+        "ringkasan": "Toluena (–CH₃), fenol (–OH), anilina (–NH₂), asam benzoat (–COOH), stirena, nitrobenzena.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "bz-omp",
+        "label": "Disubstitusi (o, m, p) & Polisubstitusi",
+        "ringkasan": "1,2- = orto (o-); 1,3- = meta (m-); 1,4- = para (p-); gugus prioritas selalu nomor 1.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "bz-sear",
+        "label": "Reaksi SEAr & Gugus Pengarah",
+        "ringkasan": "Halogenasi, nitrasi, sulfonasi, alkilasi, asilasi mempertahankan aromatisitas; pengarah o/p vs meta.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "bz-qc",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Bukan pergantian fisik Kekulé, keasaman fenol, penomoran terkecil, serta obat & pengawet.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Aturan Aromatisitas Hückel",
+      "rumus": "Jumlah e⁻ π = 4n + 2  (untuk benzena: n = 1 → 6 e⁻ π)",
+      "keterangan": "Berlaku untuk cincin siklik datar terkonjugasi penuh di setiap atom cincin."
+    },
+    {
+      "label": "Energi Stabilisasi Resonansi",
+      "rumus": "E(resonansi) = |3 × ΔH(sikloheksena)| − |ΔH(benzena)| = 360 − 208 = 152 kJ/mol",
+      "keterangan": "Menjelaskan mengapa benzena lebih menyukai substitusi daripada adisi."
+    },
+    {
+      "label": "Konvensi Posisi Disubstitusi",
+      "rumus": "1,2- = orto (o-) || 1,3- = meta (m-) || 1,4- = para (p-)",
+      "keterangan": "Lokan 1,6 setara dengan 1,2 (o-); lokan 1,5 setara dengan 1,3 (m-)."
+    },
+    {
+      "label": "Substitusi Elektrofilik Aromatik (SEAr)",
+      "rumus": "C₆H₆ + E⁺ → C₆H₅–E + H⁺",
+      "keterangan": "Atom H cincin diganti elektrofil E⁺ tanpa merusak sistem delokalisasi π."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Mr Benzena (C₆H₆)",
+      "nilai": "78 g/mol",
+      "catatan": "Sudut ikatan 120° (sp² planar)"
+    },
+    {
+      "simbol": "Panjang Ikatan C–C",
+      "nilai": "139 pm (sama rata)",
+      "catatan": "Antara C–C (154 pm) dan C=C (134 pm)"
+    },
+    {
+      "simbol": "Pengarah Orto-Para",
+      "nilai": "–OH, –NH₂, –OCH₃, –R, –X",
+      "catatan": "Mengaktifkan cincin (kecuali halogen –X)"
+    },
+    {
+      "simbol": "Pengarah Meta",
+      "nilai": "–NO₂, –SO₃H, –COOH, –CHO, –CN",
+      "catatan": "Menarik elektron (deaktivator cincin)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa cincin heksagonal pada obat parasetamol, aspirin, dan pengawet natrium benzoat sangat stabil dan tidak mudah melunturkan air bromin seperti alkena biasa, padahal rumus molekul benzena C₆H₆ tampak sangat tak jenuh?",
+    "narasi": [
+      "Secara teoretis, benzena (C₆H₆) yang sering digambarkan dengan tiga ikatan rangkap terkonjugasi semestinya mudah mengalami adisi seperti alkena. Namun di laboratorium, ==benzena tidak melunturkan air bromin tanpa katalis== dan seluruh enam ikatan C–C-nya memiliki panjang identik (139 pm).",
+      "Kunci keistimewaan itu adalah ==delokalisasi enam elektron pi== membentuk awan elektron simetris di atas dan bawah bidang cincin (==resonansi aromatik==). Oleh karena itu, benzena memilih reaksi ==substitusi elektrofilik aromatik (SEAr)== agar kestabilan cincin tetap terjaga."
+    ],
+    "gambar": {
+      "src": "./assets/img/benzena-dan-turunannya-12/fenomena.webp",
+      "alt": "Ilustrasi cincin benzena heksagonal dengan awan elektron pi terdelokalisasi di tengah yang terhubung ke contoh senyawa turunan seperti toluena, aspirin, parasetamol, serta reaksi substitusi elektrofilik.",
+      "caption": "Resonansi elektron pi pada cincin benzena menjaga kestabilan aromatik dalam berbagai senyawa turunan farmasi maupun industri.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "bz-hs-ring",
+          "x": 12,
+          "y": 24,
+          "label": "Awan Elektron Pi Terdelokalisasi",
+          "penjelasan": "Keenam elektron pi bergerak merata di seluruh 6 atom karbon sp², menyamakan panjang semua ikatan C–C menjadi 139 pm."
+        },
+        {
+          "id": "bz-hs-toluene",
+          "x": 14,
+          "y": 76,
+          "label": "Toluena & Turunan Nitro (TNT)",
+          "penjelasan": "Gugus –CH₃ pada toluena adalah pengarah orto-para yang memudahkan nitrasi bertahap pada posisi 2, 4, dan 6."
+        },
+        {
+          "id": "bz-hs-pharma",
+          "x": 86,
+          "y": 24,
+          "label": "Turunan Farmasi (Aspirin & Parasetamol)",
+          "penjelasan": "Kerangka aromatik menopang gugus aktif –OH, –COOH, dan amida pada obat pereda nyeri dan penurun demam."
+        },
+        {
+          "id": "bz-hs-sear",
+          "x": 88,
+          "y": 76,
+          "label": "Substitusi Elektrofilik (SEAr)",
+          "penjelasan": "Dengan katalis seperti FeBr₃ atau H₂SO₄, benzena menukar satu atom H dengan elektrofil tanpa merusak cincin aromatik."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Struktur Kekulé, Delokalisasi Elektron Pi, & Aturan Hückel",
+      "layout": "wide",
+      "paragraf": [
+        "August Kekulé mengusulkan benzena sebagai cincin segi enam beraturan dengan ikatan tunggal dan rangkap berselang-seling. Akan tetapi, pengukuran difraksi sinar-X menunjukkan ==keenam ikatan C–C benzena sama panjang (139 pm)==—berada tepat di antara ikatan tunggal C–C (154 pm) dan rangkap C=C (134 pm).",
+        "Dua gambar Kekulé bukanlah dua molekul yang berubah-ubah bolak-balik, melainkan ==kontributor resonansi== dari satu molekul hibrida nyata. Keenam atom karbon berhibridisasi ==sp² (planar, sudut 120°)== sehingga enam orbital p tegak lurus bergabung membentuk awan elektron pi tertutup. Kestabilan luar biasa ini memenuhi ==aturan aromatisitas Hückel (4n + 2 elektron π)==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Syarat Aromatisitas Hückel & Energi Resonansi",
+          "syarat": "Molekul harus siklik, datar (planar), dan memiliki orbital p terkonjugasi penuh pada seluruh cincin",
+          "rumus": "Jumlah e⁻ π = 4n + 2  (n = 0, 1, 2, ... → untuk benzena n = 1, e⁻ π = 6) || Energi Resonansi = 3 × |ΔH(sikloheksena)| − |ΔH(benzena)| = 360 − 208 = 152 kJ/mol",
+          "kapanDipakai": "Menentukan sifat aromatik cincin dan menghitung kestabilan termodinamika benzena",
+          "keterangan": [
+            { "simbol": "n", "arti": "bilangan bulat non-negatif (0, 1, 2, ...)", "satuan": "bilangan bulat" },
+            { "simbol": "ΔH(benzena)", "arti": "kalor hidrogenasi eksperimental benzena", "satuan": "−208 kJ/mol" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Turunan Monosubstitusi Benzena & Urutan Prioritas Gugus",
+      "layout": "wide",
+      "paragraf": [
+        "Jika satu atom H pada benzena diganti oleh suatu gugus substituen, terbentuk turunan ==monosubstitusi== yang banyak memakai nama induk khusus (trivial yang diakui IUPAC). Sementara itu, jika cincin benzena C₆H₅– bertindak sebagai cabang pada rantai karbon yang lebih panjang atau lebih prioritas, gugus C₆H₅– disebut ==fenil== (dibedakan dari gugus ==benzil==, C₆H₅–CH₂–).",
+        "Apabila terdapat dua atau lebih substituen berbeda pada cincin benzena, gugus dengan ==prioritas tertinggi selalu mendapat nomor 1== dan menentukan nama induknya. Urutan prioritas utama dari tinggi ke rendah adalah: ==–COOH > –SO₃H > –CHO > –OH > –NH₂ > –CH₃ > –NO₂ / –X (F, Cl, Br, I)==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Daftar Turunan Monosubstitusi Benzena yang Wajib Dikuasai",
+          "kolom": ["Rumus Struktur", "Nama Lazim / IUPAC", "Gugus Substituen", "Karakter / Contoh Kegunaan"],
+          "baris": [
+            ["C₆H₅–COOH", "==Asam benzoat==", "Karboksil (–COOH)", "Asam lemah; bahan pengawet pangan (natrium benzoat)"],
+            ["C₆H₅–SO₃H", "Asam benzenasulfonat", "Sulfonat (–SO₃H)", "Asam kuat; bahan baku deterjen sintetis"],
+            ["C₆H₅–CHO", "Benzaldehida", "Aldehida (–CHO)", "Aroma khas kacang almond"],
+            ["C₆H₅–OH", "==Fenol==", "Hidroksil (–OH)", "Bersifat asam lemah (pKa ≈ 10); bahan antiseptik & resin"],
+            ["C₆H₅–NH₂", "==Anilina==", "Amina (–NH₂)", "Bersifat basa lemah; bahan dasar zat warna azo"],
+            ["C₆H₅–CH₃", "==Toluena== (metilbenzena)", "Metil (–CH₃)", "Pelarut organik & bahan awal TNT"],
+            ["C₆H₅–CH=CH₂", "Stirena (vinilbenzena)", "Vinil (–CH=CH₂)", "Monomer pembuatan plastik polistirena (PS)"],
+            ["C₆H₅–NO₂ / C₆H₅–Cl", "Nitrobenzena / Klorobenzena", "–NO₂ / –Cl", "Zat antara sintesis industri (tidak membentuk nama induk khusus)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Penomoran Disubstitusi (Orto, Meta, Para) & Polisubstitusi",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk turunan benzena dengan ==dua substituen (disubstitusi)==, selain memakai angka lokan, sistem tata nama juga menggunakan awalan ==orto (o-) untuk posisi 1,2-==, ==meta (m-) untuk posisi 1,3-==, dan ==para (p-) untuk posisi 1,4-==.",
+        "Karena cincin benzena simetris dan dapat diputar di ruang maupun di kertas, penomoran harus selalu mengambil ==jalur dengan angka lokan terkecil==. Dengan demikian, posisi 1,6- otomatis identik dengan 1,2- (orto), dan posisi 1,5- identik dengan 1,3- (meta). Untuk ==tiga atau lebih substituen (polisubstitusi)==, awalan o-/m-/p- TIDAK dipakai; penomoran wajib menggunakan angka."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Prosedur Penomoran Benzena Disubstitusi dan Polisubstitusi",
+          "langkah": [
+            "==Cek nama induk prioritas==: tentukan apakah salah satu gugus memberi nama induk khusus (misal –COOH → asam benzoat; –OH → fenol; –CH₃ → toluena). Gugus terkuat itu otomatis menjadi ==C-1==.",
+            "==Pilih arah putaran dengan nomor terkecil==: dari C-1, hitung searah atau berlawanan jarum jam agar substituen berikutnya mendapat angka sekecil mungkin. Contoh: gugus –OH di C-1 dan –Br di C-5 harus dinomori berlawanan menjadi ==3-bromofenol (m-bromofenol)==, BUKAN 5-bromofenol.",
+            "==Jika semua substituen setara (misal dua –Cl atau –NO₂)==: mulai C-1 dari salah satu substituen (atau menurut urutan abjad jika lokan sama, misal 1-bromo-4-klorobenzena) sehingga lokan sekecil mungkin. Contoh 3 substituen: TNT adalah ==2,4,6-trinitrotoluena== (–CH₃ = C-1; tiga –NO₂ di C-2, C-4, C-6)."
+          ],
+          "kesimpulan": "Posisi 1,2 = orto (o-); posisi 1,3 = meta (m-); posisi 1,4 = para (p-). Tiga substituen wajib pakai angka!"
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "5 Reaksi Substitusi Elektrofilik Aromatik (SEAr) & Gugus Pengarah",
+      "layout": "split",
+      "paragraf": [
+        "Berbeda dari alkena yang menjalani reaksi adisi, benzena mengalami ==substitusi elektrofilik aromatik (SEAr)== agar sistem 6 elektron pi aromatiknya tetap utuh. Lima reaksi utamanya meliputi ==halogenasi== (X₂ + katalis FeX₃), ==nitrasi== (HNO₃ pekat + H₂SO₄ pekat), ==sulfonasi== (SO₃ + H₂SO₄), ==alkilasi Friedel–Crafts== (R–Cl + AlCl₃), dan ==asilasi Friedel–Crafts== (R–CO–Cl + AlCl₃).",
+        "Jika benzena sudah memiliki satu substituen pertama, substituen itu mengarahkan posisi masuknya elektrofil kedua: ==gugus pengarah orto-para== (pemberi elektron seperti –OH, –NH₂, –CH₃, serta halogen –F/–Cl/–Br/–I) mengarahkan ke posisi 2 dan 4; sedangkan ==gugus pengarah meta== (penarik elektron kuat seperti –NO₂, –SO₃H, –COOH, –CHO, –CN) mengarahkan ke posisi 3."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan 5 Reaksi SEAr & Efek Gugus Pengarah",
+          "kolom": ["Jenis Reaksi", "Pereaksi & Katalis", "Produk Monosubstitusi", "Contoh Pengarah Tahap 2"],
+          "baris": [
+            ["Halogenasi", "Br₂ / FeBr₃ (atau Cl₂ / FeCl₃)", "Bromobenzena + HBr", "Toluena + Br₂ (FeBr₃) → o- & p-bromotoluena"],
+            ["Nitrasi", "==HNO₃ pekat / H₂SO₄ pekat==", "Nitrobenzena + H₂O", "Nitrobenzena + HNO₃/H₂SO₄ → ==m-dinitrobenzena=="],
+            ["Sulfonasi", "SO₃ / H₂SO₄ pekat", "Asam benzenasulfonat", "Fenol + H₂SO₄ → asam o- & p-hidroksibenzensulfonat"],
+            ["Alkilasi Friedel–Crafts", "CH₃Cl / AlCl₃", "Toluena + HCl", "Membentuk ikatan C–C alkil baru pada cincin"],
+            ["Asilasi Friedel–Crafts", "CH₃COCl / AlCl₃", "Asetofenon + HCl", "Memasukkan gugus asil (–COCH₃) tanpa penataan ulang"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Bandingkan adisi alkena pada tab Adisi Markovnikov dengan substitusi aromatik (SEAr) yang mempertahankan cincin pi benzena."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Aplikasi Turunan Benzena",
+      "layout": "wide",
+      "paragraf": [
+        "Perhatikan jebakan umum seputar struktur resonansi Kekulé, keasaman fenol, dan urutan tahap reaksi dua langkah pada benzena."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Benzena",
+          "item": [
+            {
+              "salah": "Dua struktur Kekulé benzena bergantian bergetar cepat sehingga sesaat ada 3 ikatan tunggal dan 3 ikatan rangkap.",
+              "benar": "Benzena adalah satu struktur hibrida resonansi tunggal dengan keenam ikatan C–C identik (139 pm).",
+              "alasan": "Struktur Kekulé hanyalah gambar batas teoretis di atas kertas, bukan dua isomer yang saling berubah secara fisik."
+            },
+            {
+              "salah": "Fenol (C₆H₅OH) bersifat netral sama seperti etanol (CH₃CH₂OH) karena sama-sama punya gugus –OH.",
+              "benar": "Fenol bersifat asam lemah dan dapat bereaksi dengan NaOH membentuk garam natrium fenoksida.",
+              "alasan": "Muatan negatif pada ion fenoksida (C₆H₅O⁻) terdelokalisasi ke dalam cincin aromatik sehingga jauh lebih stabil."
+            },
+            {
+              "salah": "Posisi 1,5-dimetilbenzena berbeda dengan 1,3-dimetilbenzena.",
+              "benar": "1,5- adalah penomoran keliru dari arah yang salah; penomoran terkecilnya adalah 1,3-dimetilbenzena (m-xilena).",
+              "alasan": "Aturan penomoran siklik wajib memilih arah putaran yang menghasilkan angka lokan paling kecil."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Peran Turunan Benzena di Dunia Nyata",
+          "item": [
+            {
+              "tag": "Kesehatan & Obat",
+              "konteks": "Aspirin & Parasetamol",
+              "penjelasan": "Asam asetilsalisilat (aspirin) dan asetaminofen (parasetamol) memanfaatkan kestabilan cincin benzena dengan gugus fungsi farmakologis."
+            },
+            {
+              "tag": "Pangan & Pengawet",
+              "konteks": "Asam Benzoat / Natrium Benzoat",
+              "penjelasan": "Digunakan dalam batas aman sebagai penghambat pertumbuhan jamur dan bakteri pada minuman serta saus olahan."
+            },
+            {
+              "tag": "Keselamatan Lab",
+              "konteks": "Toksisitas Benzena Murni",
+              "penjelasan": "Meskipun banyak turunannya bermanfaat, uap benzena murni bersifat karsinogenik sehingga praktikum atau sintesisnya harus di lemari asam berizin."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Tata Nama Benzena Disubstitusi & Polisubstitusi",
+      "soal": "Berikan nama IUPAC untuk: (a) cincin benzena yang mengikat –COOH di C-1 dan –OH di C-2, serta (b) cincin benzena yang mengikat –CH₃ di C-1 dan tiga gugus –NO₂ di C-2, C-4, serta C-6.",
+      "diketahui": [
+        "Prioritas gugus: –COOH > –OH > –CH₃ > –NO₂"
+      ],
+      "strategi": "Tentukan gugus prioritas tertinggi sebagai nama induk dan C-1, lalu nomori substituen lainnya dengan lokan terkecil.",
+      "langkahPenyelesaian": [
+        "(a) –COOH menjadi nama induk asam benzoat (C-1); –OH di C-2 berperan sebagai cabang hidroksi → asam 2-hidroksibenzoat (asam o-hidroksibenzoat / asam salisilat).",
+        "(b) –CH₃ memberi nama induk toluena (C-1); tiga gugus –NO₂ pada C-2, C-4, dan C-6 → 2,4,6-trinitrotoluena (TNT)."
+      ],
+      "jawabanAkhir": "(a) Asam 2-hidroksibenzoat (asam o-hidroksibenzoat); (b) 2,4,6-trinitrotoluena."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Memprediksi Produk Nitrasi pada Toluena vs Asam Benzoat",
+      "soal": "Prediksikan isomer produk utama apabila (a) toluena direaksikan dengan HNO₃/H₂SO₄ dan (b) asam benzoat direaksikan dengan HNO₃/H₂SO₄.",
+      "diketahui": [
+        "–CH₃ adalah gugus pendorong elektron (pengarah orto-para)",
+        "–COOH adalah gugus penarik elektron (pengarah meta)"
+      ],
+      "strategi": "Identifikasi sifat pengarah substituen pertama pada cincin sebelum memasukkan gugus nitro (–NO₂).",
+      "langkahPenyelesaian": [
+        "(a) Pada toluena, gugus –CH₃ mengarahkan –NO₂ masuk ke posisi 2 dan 4 → campuran o-nitrotoluena dan p-nitrotoluena.",
+        "(b) Pada asam benzoat, gugus –COOH mengarahkan –NO₂ ke posisi 3 → asam m-nitrobenzoat (asam 3-nitrobenzoat)."
+      ],
+      "jawabanAkhir": "(a) o-nitrotoluena dan p-nitrotoluena; (b) Asam m-nitrobenzoat."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Reaksi Nitrasi Benzena",
+      "soal": "Sebanyak 15,6 g benzena (C₆H₆, Mr = 78) direaksikan sempurna dengan campuran HNO₃ pekat dan katalis H₂SO₄ pekat menghasilkan nitrobenzena (C₆H₅NO₂, Mr = 123). Hitung massa nitrobenzena teoritis yang dihasilkan.",
+      "diketahui": [
+        "m(benzena) = 15,6 g",
+        "Mr C₆H₆ = 78",
+        "Mr C₆H₅NO₂ = 123"
+      ],
+      "strategi": "Hitung mol benzena, gunakan perbandingan koefisien 1 : 1 pada reaksi nitrasi, lalu kalikan dengan Mr nitrobenzena.",
+      "langkahPenyelesaian": [
+        "n(C₆H₆) = 15,6 / 78 = 0,20 mol.",
+        "Reaksi: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (rasio 1 : 1).",
+        "n(C₆H₅NO₂) = 0,20 mol → m = 0,20 × 123 = 24,6 g."
+      ],
+      "jawabanAkhir": "Massa nitrobenzena teoritis = 24,6 g."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengapa Benzena Tahan Uji Air Bromin Tanpa Katalis?",
+      "soal": "Ketika sikloheksena ditetesi air bromin (Br₂/CCl₄) dalam gelap, warna cokelat bromin langsung hilang. Namun, ketika benzena ditetesi air bromin tanpa katalis FeBr₃, warna cokelat tetap bertahan. Jelaskan penyebabnya.",
+      "diketahui": [
+        "Sikloheksena memiliki ikatan rangkap terisolasi C=C",
+        "Benzena memiliki 6 elektron pi terdelokalisasi (energi resonansi 152 kJ/mol)"
+      ],
+      "strategi": "Bandingkan kemudahan reaksi adisi pada alkena dengan kebutuhan energi untuk memutus sementara aromatisitas benzena.",
+      "langkahPenyelesaian": [
+        "Sikloheksena mudah mengalami adisi elektrofilik terhadap Br₂ karena menghasilkan ikatan tunggal yang lebih stabil tanpa kehilangan energi resonansi.",
+        "Adisi pada benzena akan merusak sistem aromatisitas yang sangat stabil, sehingga benzena tidak mau bereaksi kecuali dibantu katalis asam Lewis FeBr₃ untuk menjalani substitusi elektrofilik."
+      ],
+      "jawabanAkhir": "Energi stabilisasi resonansi membuat benzena tahan adisi dan hanya bereaksi substitusi dengan katalis FeBr₃."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Stoikiometri Halogenasi Benzena",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 3,9 g benzena (Mr = 78) direaksikan dengan gas Br₂ berlebih berkatalis FeBr₃ menghasilkan bromobenzena (Mr = 157). Hitung massa bromobenzena yang diperoleh jika rendemen reaksi sebesar 80%."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Energi Stabilisasi Resonansi",
+      "tipe": "hitungan",
+      "soal": "Hidrogenasi 1 mol sikloheksena melepaskan kalor 120 kJ/mol, sedangkan hidrogenasi eksperimental 1 mol benzena menjadi sikloheksana melepaskan kalor 208 kJ/mol. Hitung energi stabilisasi resonansi benzena dibandingkan model hipotetis 3 ikatan rangkap terisolasi."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Aturan Penomoran Cincin",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa nama '1,5-dimetilbenzena' dinyatakan keliru oleh aturan IUPAC, kemudian tuliskan nama IUPAC yang benar beserta nama menggunakan awalan orto/meta/para."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Sintesis Dua Tahap (Pengarah)",
+      "tipe": "konsep",
+      "soal": "Untuk menyintesis m-bromonitrobenzena dari benzena melalui reaksi brominasi (Br₂/FeBr₃) dan nitrasi (HNO₃/H₂SO₄), reaksi manakah yang harus dijalankan lebih dahulu? Jelaskan alasan kimiawinya."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Sifat Fenol & Tata Nama",
+      "tipe": "konsep",
+      "soal": "Bandingkan reaksi fenol (C₆H₅OH) dan etanol (CH₃CH₂OH) terhadap larutan NaOH, lalu tuliskan nama IUPAC dan nama o/m/p untuk senyawa benzena yang mengikat gugus –NH₂ pada C-1 dan gugus –Cl pada C-4."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Senyawa turunan benzena monosubstitusi yang mengikat gugus metil (–CH₃) secara langsung pada cincin disebut ....",
+      "options": [
+        "Toluena",
+        "Fenol",
+        "Anilina",
+        "Stirena",
+        "Asam benzoat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Dalam sistem penamaan disubstitusi benzena, posisi dua substituen pada atom karbon nomor 1 dan 3 disebut posisi ....",
+      "options": [
+        "Orto (o-)",
+        "Meta (m-)",
+        "Para (p-)",
+        "Cis",
+        "Trans"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Keenam ikatan C–C pada molekul benzena memiliki panjang yang sama rata (139 pm) karena ....",
+      "options": [
+        "Semua atom karbon berhibridisasi sp³",
+        "Ikatan rangkap dan tunggal bertukar tempat secara fisik",
+        "Keenam elektron pi terdelokalisasi merata di seluruh cincin",
+        "Benzena hanya tersusun atas ikatan ionik",
+        "Atom hidrogen terus berpindah mengelilingi cincin"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Reaksi substitusi elektrofilik antara benzena dengan campuran asam nitrat pekat (HNO₃) dan asam sulfat pekat (H₂SO₄) menghasilkan ....",
+      "options": [
+        "Asam benzenasulfonat",
+        "Klorobenzena",
+        "Anilina",
+        "Nitrobenzena",
+        "Fenol"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pereaksi dan katalis yang tepat untuk mengubah benzena menjadi metilbenzena (toluena) melalui alkilasi Friedel–Crafts adalah ....",
+      "options": [
+        "CH₄ dengan sinar UV",
+        "CO₂ dengan air panas",
+        "CH₃OH dengan larutan NaOH",
+        "HCl dengan serbuk Zn",
+        "CH₃Cl dengan katalis AlCl₃"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Jika cincin benzena mengikat gugus –COOH dan gugus –OH sekaligus, gugus yang memperoleh nomor prioritas 1 sebagai nama induk adalah ....",
+      "options": [
+        "–COOH (asam benzoat)",
+        "–OH (fenol)",
+        "Keduanya diberi nomor 0",
+        "Bergantung arah jarum jam pada gambar",
+        "Selalu gugus yang massa atomnya lebih kecil"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Apabila nitrobenzena direaksikan dengan gas Br₂ dan katalis FeBr₃, produk utama yang terbentuk adalah ....",
+      "options": [
+        "o-bromonitrobenzena",
+        "m-bromonitrobenzena",
+        "p-bromonitrobenzena",
+        "1,2,3-tribromobenzena",
+        "Fenol"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Gugus C₆H₅– yang berperan sebagai cabang pada suatu rantai karbon utama (misalnya pada 2-feniletanol) disebut gugus ....",
+      "options": [
+        "Benzil",
+        "Toluil",
+        "Fenil",
+        "Asetil",
+        "Karboksil"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Penamaan yang tepat secara IUPAC untuk cincin benzena yang memiliki gugus –OH dan gugus –Br pada posisi berseberangan lurus adalah ....",
+      "options": [
+        "1-bromo-2-hidroksibenzena",
+        "3-bromofenol",
+        "o-bromofenol",
+        "4-bromofenol (p-bromofenol)",
+        "1-hidroksi-5-bromobenzena"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Sebanyak 7,8 g benzena (Mr = 78) tepat habis bereaksi dengan campuran HNO₃/H₂SO₄ membentuk nitrobenzena (Mr = 123). Massa nitrobenzena teoritis yang dihasilkan adalah ....",
+      "options": [
+        "6,15 g",
+        "7,80 g",
+        "9,84 g",
+        "10,8 g",
+        "12,3 g"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa urutan melakukan reaksi (nitrasi dulu vs brominasi dulu) sangat menentukan apakah produk akhirnya berbentuk meta atau orto-para?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana konsep delokalisasi elektron pi menjelaskan perbedaan reaktivitas benzena dibandingkan alkena?"
+    }
+  ]
+}

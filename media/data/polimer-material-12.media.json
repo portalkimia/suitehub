@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "id": "polimer-material-12",
+  "meta": {
+    "judul": "Polimer dan Material: Adisi vs Kondensasi, Termoplastik vs Termoset, dan Daur Ulang",
+    "subjudul": "Memahami pembentukan makromolekul melalui polimerisasi adisi dan kondensasi, struktur homopolimer & kopolimer, klasifikasi sifat termal (termoplastik, termoset, elastomer), vulkanisasi karet, serta kode resin plastik 1–7 untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Benzena, Polimer & Biomolekul",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Reaksi adisi pada ikatan rangkap alkena",
+      "Gugus fungsi asam karboksilat, alkohol, ester, dan amina",
+      "Perhitungan massa molekul relatif (Mr) dan konsep mol"
+    ],
+    "kataKunci": [
+      "polimer",
+      "monomer",
+      "polimerisasi adisi",
+      "polimerisasi kondensasi",
+      "termoplastik",
+      "termoset",
+      "elastomer",
+      "vulkanisasi",
+      "kode resin"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan mekanisme, syarat monomer, dan produk samping antara polimerisasi adisi dan polimerisasi kondensasi.",
+      "Menganalisis hubungan struktur rantai polimer (linear, bercabang, berikatan silang 3D) dengan sifat termoplastik, termoset, dan elastomer karet tervulkanisasi.",
+      "Menghitung derajat polimerisasi (n) serta massa molar rantai polimer dan menafsirkan kode resin plastik 1–7 secara ilmiah."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالْأَرْضَ مَدَدْنَاهَا وَأَلْقَيْنَا فِيهَا رَوَاسِيَ وَأَنبَتْنَا فِيهَا مِن كُلِّ شَيْءٍ مَّوْزُونٍ",
+    "arti": "Dan Kami telah menghamparkan bumi dan menjadikan padanya gunung-gunung dan Kami tumbuhkan padanya segala sesuatu menurut ukuran.",
+    "sumber": "QS. Al-Hijr (15): 19",
+    "tadabbur": "Polimer alami seperti selulosa tumbuhan dan poliisoprena karet tersusun atas ribuan unit ulang menurut ukuran presisi. Memahami struktur rantai dan sifat materialnya mengajak kita merancang serta mendaur ulang polimer secara bertanggung jawab demi menjaga kelestarian bumi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Polimer dan Material",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "pm-monomer",
+        "label": "Monomer & Derajat Polimerisasi",
+        "ringkasan": "Polimer tersusun dari n unit ulang; homopolimer (1 jenis monomer) vs kopolimer (≥ 2 jenis monomer).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "pm-mekanisme",
+        "label": "Adisi vs Kondensasi",
+        "ringkasan": "Adisi membuka ikatan rangkap tanpa hasil samping; kondensasi melepas molekul kecil seperti H₂O.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "pm-termal",
+        "label": "Termoplastik, Termoset & Elastomer",
+        "ringkasan": "Termoplastik melunak saat dipanaskan; termoset berikatan silang 3D; vulkanisasi karet membentuk jembatan S–S.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "pm-resin",
+        "label": "Kode Resin 1–7 & Lingkungan",
+        "ringkasan": "Kode 1 (PET) hingga 7 (OTHER) menandai jenis polimer, bukan jaminan aman panas atau otomatis terdaur ulang.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "pm-qc",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Menghindari kekeliruan polimer adisi-kondensasi dan menelaah material kemasan, pipa, ban, serta biopolimer.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Derajat Polimerisasi (Polimer Adisi)",
+      "rumus": "n = [[Mr(polimer)|Mr(monomer)]] || Mr(polimer adisi) ≈ n · Mr(monomer)",
+      "keterangan": "Pada polimerisasi adisi, massa molar unit ulang tepat sama dengan massa molar monomernya."
+    },
+    {
+      "label": "Massa Molar Kondensasi Linear (1 Jenis Monomer Bifungsional)",
+      "rumus": "M(polimer) ≈ n · M(monomer) − (n − 1) · 18 || Jumlah H₂O dilepas = n − 1 molekul",
+      "keterangan": "Berlaku untuk n monomer asam hidroksi (HO–R–COOH) membentuk 1 rantai terbuka tanpa siklus."
+    },
+    {
+      "label": "Neraca Massa Polimerisasi Kondensasi",
+      "rumus": "m(monomer bereaksi) = m(polimer) + m(molekul kecil dilepas)",
+      "keterangan": "Molekul kecil umumnya berupa H₂O (Mr = 18), HCl (36,5), atau NH₃ (17)."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Etena (C₂H₄)",
+      "nilai": "Mr = 28 g/mol",
+      "catatan": "Unit ulang polietilena: –(CH₂–CH₂)–"
+    },
+    {
+      "simbol": "Vinil Klorida (CH₂=CHCl)",
+      "nilai": "Mr = 62,5 g/mol",
+      "catatan": "Unit ulang PVC: –(CH₂–CHCl)–"
+    },
+    {
+      "simbol": "Stirena (C₆H₅–CH=CH₂)",
+      "nilai": "Mr = 104 g/mol",
+      "catatan": "Unit ulang polistirena: –(CH₂–CH(C₆H₅))–"
+    },
+    {
+      "simbol": "Air Kondensasi (H₂O)",
+      "nilai": "Mr = 18 g/mol",
+      "catatan": "Produk samping utama reaksi kondensasi"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa botol air mineral (PET) mudah penyok dan melunak saat dituangi air panas, gagang panci (bakelit) tetap keras menahan panas kompor, sedangkan karet mentah menjadi jauh lebih kuat dan tahan aus sebagai ban setelah dicampur belerang?",
+    "narasi": [
+      "Ketiga bahan tersebut sama-sama tergolong ==polimer (makromolekul)== yang tersusun dari ribuan unit ulang monomer. Namun, perbedaan ==susunan rantai dan ikatan antarrantai== melahirkan sifat termal dan mekanik yang bertolak belakang.",
+      "Rantai linear atau bercabang tanpa ikatan silang permanen menghasilkan plastik ==termoplastik== yang melunak saat dipanaskan, jejaring ikatan silang kovalen tiga dimensi menghasilkan ==termoset== yang kaku tahan panas, sedangkan jembatan belerang pada karet tervulkanisasi menghasilkan ==elastomer== yang kenyal."
+    ],
+    "gambar": {
+      "src": "./assets/img/polimer-material-12/fenomena.webp",
+      "alt": "Perbandingan tiga jenis material polimer: botol plastik PET termoplastik, gagang panci bakelit termoset, ban karet vulkanisasi elastomer, serta simbol kode resin daur ulang.",
+      "caption": "Hubungan struktur rantai polimer dengan sifat material sehari-hari: termoplastik (PET), termoset (bakelit), elastomer (karet vulkanisasi), dan identifikasi kode resin.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "pm-hs-pet",
+          "x": 12,
+          "y": 24,
+          "label": "Botol PET (Termoplastik, Kode 1)",
+          "penjelasan": "Tersusun atas rantai tanpa ikatan silang kovalen antarrantai sehingga melunak saat dipanaskan dan dapat dicetak ulang."
+        },
+        {
+          "id": "pm-hs-bakelit",
+          "x": 14,
+          "y": 76,
+          "label": "Gagang Bakelit (Termoset)",
+          "penjelasan": "Memiliki jejaring ikatan silang kovalen tiga dimensi yang kaku sehingga tidak meleleh meskipun dipanaskan."
+        },
+        {
+          "id": "pm-hs-tire",
+          "x": 86,
+          "y": 24,
+          "label": "Ban Karet Vulkanisasi (Elastomer)",
+          "penjelasan": "Pemanasan karet alam (poliisoprena) dengan belerang membentuk jembatan –S–S– antarrantai sehingga kuat namun tetap lentur."
+        },
+        {
+          "id": "pm-hs-resin",
+          "x": 88,
+          "y": 76,
+          "label": "Kode Resin Daur Ulang (1–7)",
+          "penjelasan": "Angka di dalam segitiga menunjukkan jenis polimer (1 = PET, 2 = HDPE, 5 = PP) untuk memudahkan pemilahan material."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Monomer, Unit Ulang, Kopolimer, & Derajat Polimerisasi",
+      "layout": "wide",
+      "paragraf": [
+        "==Polimer== adalah makromolekul berantai panjang yang terbentuk dari penggabungan ribuan molekul kecil yang disebut ==monomer==. Jumlah unit ulang yang menyusun satu rantai polimer disebut ==derajat polimerisasi (n)==. Berdasarkan jenis monomernya, polimer dibedakan menjadi ==homopolimer== (tersusun dari satu jenis monomer, seperti polietilena, PVC, amilum, dan selulosa) serta ==kopolimer== (tersusun dari dua atau lebih monomer berbeda, seperti nilon-6,6 dan PET).",
+        "Berdasarkan asalnya, kita mengenal ==polimer alami== (amilum, selulosa, protein, karet alam/poliisoprena, asam nukleat) dan ==polimer sintetis== buatan industri (polietilena, polipropilena, PVC, teflon, nilon-6,6, dakron/PET, bakelit)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Derajat Polimerisasi (n)",
+          "syarat": "Untuk polimer adisi, massa molar unit ulang sama persis dengan massa molar monomernya",
+          "rumus": "n = [[Mr(polimer)|Mr(unit ulang)]] || Mr(polimer adisi) ≈ n × Mr(monomer)",
+          "kapanDipakai": "Menghitung jumlah unit monomer rata-rata dalam rantai atau massa molar polimer adisi",
+          "keterangan": [
+            { "simbol": "n", "arti": "derajat polimerisasi (jumlah unit ulang)", "satuan": "unit" },
+            { "simbol": "Mr(unit ulang)", "arti": "massa molekul relatif satu segmen berulang", "satuan": "g/mol" }
+          ],
+          "catatan": "Model perhitungan ini mengabaikan kontribusi gugus ujung rantai yang sangat kecil dibandingkan panjang total polimer."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Polimerisasi Adisi vs Polimerisasi Kondensasi",
+      "layout": "split",
+      "paragraf": [
+        "==Polimerisasi adisi== terjadi pada monomer berikatan rangkap (umumnya alkena atau turunannya seperti etena, propena, vinil klorida, stirena, tetrafluoroetena, dan isoprena). Ikatan pi (π) terbuka membentuk ikatan tunggal baru antarkarbon ==tanpa melepaskan molekul kecil sebagai hasil samping==.",
+        "Sebaliknya, ==polimerisasi kondensasi== menggabungkan monomer yang memiliki minimal dua gugus fungsi reaktif (==monomer bifungsional==, seperti –COOH, –OH, atau –NH₂) disertai ==pelepasan molekul kecil== seperti H₂O, HCl, atau NH₃. Contoh terkenalnya ialah nilon-6,6 (poliamida), dakron/PET (poliester), bakelit, protein, dan polisakarida."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Polimerisasi Adisi vs Kondensasi",
+          "kolom": ["Aspek", "Polimerisasi Adisi", "Polimerisasi Kondensasi"],
+          "baris": [
+            ["Syarat Monomer", "Memiliki ==ikatan rangkap C=C==", "Memiliki ==≥ 2 gugus fungsi reaktif=="],
+            ["Produk Samping", "==Tidak ada== molekul kecil dilepas", "==Melepas molekul kecil== (H₂O, HCl, NH₃)"],
+            ["Perubahan Rumus", "Rumus empiris polimer = monomer", "Massa rantai < jumlah massa monomer"],
+            ["Contoh Polimer", "PE, PP, PVC, PS, Teflon, karet alam", "Nilon-6,6, PET (Dakron), bakelit, amilum, protein"]
+          ]
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Neraca Massa Kondensasi Linear",
+          "syarat": "Penggabungan n molekul monomer bifungsional (misal asam hidroksi) membentuk 1 rantai terbuka tanpa siklus",
+          "rumus": "M(polimer) ≈ n · M(monomer) − (n − 1) · 18 || Jumlah H₂O dilepas = n − 1 molekul per rantai",
+          "kapanDipakai": "Menghitung molekul air dilepaskan dan massa molar polimer kondensasi rantai tunggal",
+          "keterangan": [
+            { "simbol": "n", "arti": "jumlah molekul monomer bergabung", "satuan": "molekul" },
+            { "simbol": "18", "arti": "massa molar molekul air (H₂O) yang dilepas", "satuan": "g/mol" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "macromolecules" },
+        "caption": "Pilih tab Polimer untuk membandingkan polimerisasi adisi dan kondensasi beserta kaitannya dengan biomakromolekul."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Klasifikasi Sifat Termal: Termoplastik, Termoset, & Elastomer",
+      "layout": "wide",
+      "paragraf": [
+        "Respons plastik terhadap panas ditentukan oleh ada atau tidaknya ==ikatan silang kovalen (cross-link)== antarrantai polimer. Rantai polimer linear atau bercabang yang hanya diikat gaya antarmolekul lemah bersifat ==termoplastik== (melunak bila dipanaskan), sedangkan rantai yang terkunci jejaring kovalen tiga dimensi bersifat ==termoset== (tidak meleleh saat dipanaskan).",
+        "Sementara itu, ==elastomer== memiliki rantai melingkar lentur dengan sedikit ikatan silang terkendali. Pada proses ==vulkanisasi== yang ditemukan Charles Goodyear, karet alam (cis-1,4-poliisoprena) dipanaskan bersama belerang (S₈) membentuk ==jembatan disulfida (–S–S–)== antarrantai sehingga karet tidak lengket saat panas dan segera kembali ke bentuk semula setelah diregangkan."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Termoplastik vs Termoset vs Elastomer",
+          "kolom": ["Jenis Material", "Struktur Rantai", "Perilaku Saat Dipanaskan", "Contoh Material"],
+          "baris": [
+            ["==Termoplastik==", "Linear atau bercabang (tanpa ikatan silang kovalen)", "Melunak/meleleh, dapat dicetak ulang", "PE, PP, PVC, PET, PS, Nilon"],
+            ["==Termoset==", "Jejaring ikatan silang kovalen 3D rapat", "Tetap keras; hangus jika suhu terlalu tinggi", "Bakelit, melamin, resin epoksi"],
+            ["==Elastomer==", "Rantai lentur dengan ikatan silang jarang", "Elastis, kembali ke bentuk awal saat ditarik", "Karet alam tervulkanisasi, SBR, neoprena"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Kode Resin Plastik (1–7), Mikroplastik, & Pengelolaan Limbah",
+      "layout": "wide",
+      "paragraf": [
+        "Di bagian bawah kemasan plastik umumnya tertera simbol segitiga berisi angka ==1 sampai 7== (Resin Identification Code). Kode ini dibuat untuk mengidentifikasi ==jenis polimer penyusunnya== agar memudahkan pemilahan material sebelum pemrosesan.",
+        "Pengelolaan sampah plastik menuntut prinsip ==reduce, reuse, recycle== serta kewaspadaan terhadap ==mikroplastik== (pecahan plastik berukuran < 5 mm akibat pelapukan fisik dan UV) yang dapat mencemari perairan serta rantai pangan."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "7 Kode Resin Plastik dan Contoh Penggunaannya",
+          "kolom": ["Kode", "Singkatan & Polimer", "Jenis Reaksi", "Contoh Produk Umum"],
+          "baris": [
+            ["1", "==PET / PETE== (Polietilena tereftalat)", "Kondensasi", "Botol air mineral bening, botol minuman ringan"],
+            ["2", "==HDPE== (Polietilena densitas tinggi)", "Adisi", "Galon/botol susu tebal, botol sampo & deterjen"],
+            ["3", "==PVC== (Polivinil klorida)", "Adisi", "Pipa air, kabel listrik, bungkus kabel"],
+            ["4", "==LDPE== (Polietilena densitas rendah)", "Adisi", "Kantong belanja tipis, plastik pembungkus"],
+            ["5", "==PP== (Polipropilena)", "Adisi", "Wadah makanan tahan panas tertentu, tutup botol"],
+            ["6", "==PS== (Polistirena)", "Adisi", "Wadah busa styrofoam, gelas plastik kaku"],
+            ["7", "==OTHER== (Lainnya)", "Bervariasi", "Polikarbonat, nilon, plastik berlapis campuran, PLA"]
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Pentingnya Membaca Kode Resin dengan Benar",
+          "isi": "Angka di dalam segitiga menunjukkan ==jenis resin plastiknya==, bukan jaminan otomatis bahwa produk tersebut diterima di semua fasilitas daur ulang setempat atau otomatis aman dipanaskan dalam microwave. Kelayakan pangan dan suhu aman selalu mengikuti petunjuk resmi produsen."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Inovasi Material Polimer",
+      "layout": "wide",
+      "paragraf": [
+        "Pastikan perbedaan polimerisasi adisi vs kondensasi serta arti kode daur ulang dipahami secara tepat."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Polimer",
+          "item": [
+            {
+              "salah": "Semua polimer sintetis dibuat melalui polimerisasi adisi alkena.",
+              "benar": "Banyak polimer sintetis penting seperti nilon-6,6, PET (dakron), dan bakelit dibuat lewat polimerisasi kondensasi.",
+              "alasan": "Polimer kondensasi terbentuk dari monomer bergugus fungsi (–COOH, –OH, –NH₂) dengan pelepasan H₂O atau molekul kecil lain."
+            },
+            {
+              "salah": "Plastik yang memiliki simbol segitiga berangka (1–7) berarti otomatis ramah lingkungan dan mudah terurai hayati.",
+              "benar": "Simbol 1–7 hanya identifikasi jenis resin; sebagian besar plastik sintetis (PE, PP, PVC, PS) sangat sulit terurai secara alami.",
+              "alasan": "Keteruraian hayati (biodegradabilitas) bergantung pada struktur ikatan kimia polimer (misal PLA) dan kondisi lingkungan mikroba."
+            },
+            {
+              "salah": "Pada vulkanisasi karet, belerang menggantikan seluruh atom karbon pada rantai karet.",
+              "benar": "Belerang membentuk jembatan silang –S–S– di antara rantai poliisoprena yang tetap utuh.",
+              "alasan": "Ikatan silang belerang cukup berjumlah kecil untuk menjaga kelenturan sekaligus mencegah rantai selip permanen."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Material Polimer Modern",
+          "item": [
+            {
+              "tag": "Tekstil & Kemasan",
+              "konteks": "Nilon-6,6 & Poliester PET",
+              "penjelasan": "Serat poliamida (nilon) dan poliester (dakron/PET) memiliki kekuatan tarik tinggi untuk kain, tali, serta botol kemasan."
+            },
+            {
+              "tag": "Konstruksi & Isolator",
+              "konteks": "PVC & Bakelit",
+              "penjelasan": "PVC kaku dan tahan korosi untuk pipa air; bakelit (termoset) aman dipakai untuk stopkontak dan gagang peralatan masak."
+            },
+            {
+              "tag": "Material Berkelanjutan",
+              "konteks": "Biopolimer PLA (Poliasam Laktat)",
+              "penjelasan": "Poliester dari fermentasi pati tumbuhan yang dapat dikomposkan pada fasilitas kompos industri bersuhu terkontrol."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Derajat Polimerisasi Polietilena",
+      "soal": "Suatu sampel polietilena (–(CH₂–CH₂)–ₙ) mempunyai massa molar rata-rata 56.000 g/mol (Ar C = 12, H = 1). Tentukan derajat polimerisasi (n) polimer tersebut.",
+      "diketahui": [
+        "Mr polietilena = 56.000 g/mol",
+        "Monomer etena = CH₂=CH₂"
+      ],
+      "strategi": "Hitung Mr monomer etena, lalu bagi Mr polimer dengan Mr monomer.",
+      "langkahPenyelesaian": [
+        "Mr(CH₂=CH₂) = 2(12) + 4(1) = 28 g/mol.",
+        "n = 56.000 / 28 = 2.000."
+      ],
+      "jawabanAkhir": "Derajat polimerisasi n = 2.000 unit ulang."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Massa Molar Polimer Kondensasi Linear",
+      "soal": "Sebanyak 10 molekul monomer asam laktat (Mr = 90) mengalami polimerisasi kondensasi linear membentuk satu rantai poliasam laktat (PLA). Hitung jumlah molekul air (Mr = 18) yang dilepaskan dan massa molar rantai PLA tersebut.",
+      "diketahui": [
+        "n = 10 molekul monomer",
+        "M(monomer) = 90 g/mol",
+        "M(H₂O) = 18 g/mol"
+      ],
+      "strategi": "Untuk kondensasi linear n monomer sejenis tanpa siklus, dilepaskan (n − 1) molekul H₂O.",
+      "langkahPenyelesaian": [
+        "Jumlah H₂O dilepas = n − 1 = 10 − 1 = 9 molekul.",
+        "M(PLA) = 10(90) − 9(18) = 900 − 162 = 738 g/mol."
+      ],
+      "jawabanAkhir": "Dilepaskan 9 molekul H₂O; massa molar rantai = 738 g/mol."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Mengidentifikasi Monomer & Jenis Polimerisasi",
+      "soal": "Tentukan monomer penyusun serta jenis reaksi polimerisasinya (adisi atau kondensasi) untuk: (a) PVC (–(CH₂–CHCl)–ₙ), (b) Teflon/PTFE (–(CF₂–CF₂)–ₙ), dan (c) Nilon-6,6.",
+      "diketahui": [
+        "Polimer adisi berasal dari monomer berikatan rangkap C=C",
+        "Polimer kondensasi berasal dari monomer dengan gugus fungsi reaktif"
+      ],
+      "strategi": "Kembalikan ikatan tunggal unit ulang pada polimer adisi menjadi C=C, sedangkan pada kondensasi kenali pasangan gugus amida/ester.",
+      "langkahPenyelesaian": [
+        "(a) PVC: monomer vinil klorida / kloroetena (CH₂=CHCl), polimerisasi adisi.",
+        "(b) Teflon (PTFE): monomer tetrafluoroetena (CF₂=CF₂), polimerisasi adisi.",
+        "(c) Nilon-6,6: monomer asam adipat (HOOC–(CH₂)₄–COOH) dan heksametilendiamina (H₂N–(CH₂)₆–NH₂), polimerisasi kondensasi (melepas H₂O)."
+      ],
+      "jawabanAkhir": "(a) CH₂=CHCl (adisi); (b) CF₂=CF₂ (adisi); (c) Asam adipat + heksametilendiamina (kondensasi)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Alasan Pemilihan Bakelit & Karet Vulkanisasi",
+      "soal": "Mengapa bakelit dipilih sebagai gagang panci dan rumah sakelar listrik, sedangkan karet alam mentah harus divulkanisasi terlebih dahulu sebelum dibuat menjadi ban kendaraan?",
+      "diketahui": [
+        "Bakelit termasuk polimer termoset",
+        "Vulkanisasi menambahkan belerang pada poliisoprena"
+      ],
+      "strategi": "Hubungkan sifat termal/mekanik kedua bahan dengan struktur ikatan silang antarrantainya.",
+      "langkahPenyelesaian": [
+        "Bakelit memiliki jejaring ikatan silang kovalen 3D rapat (termoset) sehingga tetap kaku, tidak meleleh ketika terkena panas kompor, dan isolator listrik yang aman.",
+        "Karet alam mentah mudah melunak saat panas dan getas saat dingin; pemanasan dengan belerang (vulkanisasi) membentuk jembatan –S–S– antarrantai sehingga ban kuat, tahan gesekan, dan elastis stabil."
+      ],
+      "jawabanAkhir": "Bakelit tahan panas karena jejaring ikatan silang 3D; vulkanisasi membentuk jembatan –S–S– agar karet kuat dan elastis stabil."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Derajat Polimerisasi PVC",
+      "tipe": "hitungan",
+      "soal": "Suatu polimer polivinil klorida (PVC, unit ulang –CH₂–CHCl–) mempunyai massa molar rata-rata 125.000 g/mol (Ar C = 12, H = 1, Cl = 35,5). Hitung derajat polimerisasi (n) polimer tersebut."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Massa Molar Kondensasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 20 molekul monomer asam hidroksi (Mr = 90) bergabung melalui polimerisasi kondensasi linear membentuk satu rantai tunggal poliester. Hitung jumlah molekul air (Mr = 18) yang dilepaskan dan massa molar rantai polimer yang terbentuk."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Monomer & Reaksi Polimerisasi",
+      "tipe": "konsep",
+      "soal": "Tentukan nama atau rumus monomer penyusun serta jenis reaksi polimerisasinya (adisi atau kondensasi) untuk: (a) polipropilena, (b) polistirena, dan (c) poliester PET (dakron)."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Termoplastik vs Termoset",
+      "tipe": "konsep",
+      "soal": "Jelaskan perbedaan struktur molekul antara polimer termoplastik dan termoset sehingga perilaku keduanya berbeda ketika dipanaskan."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Kode Resin & Lingkungan",
+      "tipe": "konsep",
+      "soal": "Mengapa botol air minum berkode resin 1 (PET) tidak dianjurkan dipakai berulang kali untuk air panas mendidih, dan apa perbedaan arti kode resin 1–7 dengan sifat biodegradabilitas?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Unit ulang yang terbentuk dari polimerisasi adisi monomer etena (CH₂=CH₂) menjadi polietilena adalah ....",
+      "options": [
+        "–CH₂–CH₂–",
+        "–CH=CH–",
+        "–CH₂–O–",
+        "–CO–NH–",
+        "–CH₂–CHCl–"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Kelompok polimer berikut yang seluruhnya terbentuk melalui reaksi polimerisasi kondensasi adalah ....",
+      "options": [
+        "Polietilena, PVC, dan Teflon",
+        "Nilon-6,6, dakron (PET), dan protein",
+        "Polipropilena, bakelit, dan PVC",
+        "Polistirena, teflon, dan karet alam",
+        "Polietilena, nilon-6,6, dan amilum"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Proses pemanasan getah karet alam (poliisoprena) bersama belerang untuk membentuk ikatan silang disulfida agar lebih kuat dan elastis disebut ....",
+      "options": [
+        "Esterifikasi",
+        "Saponifikasi",
+        "Vulkanisasi",
+        "Kopolimerisasi",
+        "Hidrogenasi"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ciri khas polimer termoset seperti bakelit ketika dipanaskan adalah ....",
+      "options": [
+        "Meleleh perlahan dan mudah dicetak menjadi bentuk baru",
+        "Larut sempurna dalam air hangat",
+        "Terurai cepat menjadi monomer gas pada suhu 40 °C",
+        "Tetap kaku dan tidak meleleh (hangus jika berlebih) karena memiliki ikatan silang 3D",
+        "Memanjang seperti karet lalu meleleh pada 50 °C"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Apabila 12 molekul monomer asam hidroksi (Mr = 90) mengalami polimerisasi kondensasi linear membentuk satu rantai tunggal tanpa siklus, jumlah molekul air (H₂O) yang dilepaskan adalah ....",
+      "options": [
+        "6 molekul",
+        "10 molekul",
+        "12 molekul",
+        "24 molekul",
+        "11 molekul"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Suatu sampel polistirena (unit ulang –CH₂–CH(C₆H₅)–, Mr monomer = 104) memiliki massa molar rata-rata 52.000 g/mol. Derajat polimerisasi (n) sampel tersebut adalah ....",
+      "options": [
+        "500",
+        "250",
+        "1.000",
+        "2.000",
+        "5.200"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Monomer yang digunakan untuk menyintesis polimer pelapis anti-lengket Teflon (PTFE) adalah ....",
+      "options": [
+        "Kloroetena (vinil klorida)",
+        "Tetrafluoroetena (CF₂=CF₂)",
+        "Propena (CH₂=CH–CH₃)",
+        "Stirena (feniletena)",
+        "Isoprena (2-metilbuta-1,3-diena)"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Polimer alami penyusun utama dinding sel tumbuhan (serat kapas dan kayu) yang tersusun dari monomer glukosa disebut ....",
+      "options": [
+        "Amilum",
+        "Glikogen",
+        "Selulosa",
+        "Polipeptida",
+        "Poliisoprena"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Kemasan plastik berkode resin 1 (PETE/PET) dan 2 (HDPE) berturut-turut umumnya dijumpai pada ....",
+      "options": [
+        "Pipa paralon dan busa styrofoam",
+        "Kantong plastik tipis dan gagang panci",
+        "Ban kendaraan dan serat nilon",
+        "Botol air mineral bening dan botol susu atau deterjen tebal",
+        "Gagang sakelar listrik dan kaca akrilik"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pernyataan yang PALING TEPAT mengenai kopolimer adalah ....",
+      "options": [
+        "Polimer yang hanya tersusun atas satu jenis monomer identik",
+        "Polimer yang selalu berasal dari sumber hayati di alam",
+        "Polimer yang memiliki massa molar rendah di bawah 100 g/mol",
+        "Polimer yang pasti tahan api dan tidak dapat terbakar",
+        "Polimer yang terbentuk dari dua atau lebih jenis monomer berbeda, seperti nilon-6,6"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara termudah membedakan apakah suatu polimer terbentuk lewat reaksi adisi atau reaksi kondensasi?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Setelah memahami kode resin 1–7 dan bahaya mikroplastik, kebiasaan penggunaan plastik apa yang perlu kamu ubah sehari-hari?"
+    }
+  ]
+}

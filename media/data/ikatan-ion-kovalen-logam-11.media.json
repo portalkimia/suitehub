@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "id": "ikatan-ion-kovalen-logam-11",
+  "meta": {
+    "judul": "Ikatan Ion, Ikatan Kovalen, dan Ikatan Logam",
+    "subjudul": "Menganalisis mekanisme serah-terima elektron, pemakaian bersama pasangan elektron, model lautan elektron logam, serta kaitannya dengan sifat fisis zat.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 1: Ikatan Kimia & Bentuk Molekul",
+    "estimasiMenit": 45,
+    "prasyarat": [
+      "Konfigurasi elektron dan penentuan elektron valensi",
+      "Letak unsur logam, metaloid, dan nonlogam pada tabel periodik",
+      "Tren energi ionisasi, afinitas elektron, dan keelektronegatifan"
+    ],
+    "kataKunci": [
+      "ikatan ion",
+      "ikatan kovalen",
+      "ikatan logam",
+      "elektron valensi",
+      "selisih keelektronegatifan",
+      "energi kisi",
+      "lautan elektron"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan kecenderungan atom mencapai kestabilan konfigurasi gas mulia melalui pelepasan, penangkapan, atau pemakaian bersama elektron.",
+      "Membedakan proses pembentukan ikatan ion, ikatan kovalen (tunggal, rangkap, dan koordinasi), serta ikatan logam.",
+      "Memprediksi jenis ikatan kimia menggunakan selisih keelektronegatifan (ΔEN) dan muatan ion pembentuk kisi kristal.",
+      "Menghubungkan jenis ikatan kimia dengan sifat fisis zat seperti titik leleh, kelarutan, sifat mekanik, dan daya hantar listrik."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَمِنْ كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ",
+    "arti": "Dan segala sesuatu Kami ciptakan berpasang-pasangan agar kamu mengingat (kebesaran Allah).",
+    "sumber": "QS. Az-Zariyat (51): 49",
+    "tadabbur": "Di tingkat submikroskopis, atom-atom hampir tidak pernah stabil sendirian kecuali gas mulia. Kation bermuatan positif berpasangan dengan anion bermuatan negatif membentuk kristal garam yang kokoh, sementara atom nonlogam saling melengkapi dengan berbagi pasangan elektron. Keteraturan berpasangan ini menjadi bukti keseimbangan ciptaan Allah yang memungkinkan terbentuknya seluruh materi di alam semesta."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Jenis Ikatan Kimia Primer",
+    "deskripsi": "Klik setiap simpul untuk memahami cara atom berikatan, lalu tekan Pelajari untuk melompat ke sub-materi terkait.",
+    "nodes": [
+      {
+        "id": "ik-stabil",
+        "label": "Kestabilan & Elektron Valensi",
+        "ringkasan": "Atom berikatan untuk menurunkan energi potensial dan mencapai konfigurasi stabil seperti gas mulia.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ik-ion",
+        "label": "Ikatan Ion & Kisi Kristal",
+        "ringkasan": "Terjadi transfer elektron dari logam (kation) ke nonlogam (anion) membentuk gaya elektrostatik 3D.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ik-kovalen",
+        "label": "Ikatan Kovalen & Skala ΔEN",
+        "ringkasan": "Pemakaian bersama pasangan elektron antar-nonlogam; meliputi tunggal, rangkap, dan koordinasi.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ik-logam",
+        "label": "Ikatan Logam (Lautan Elektron)",
+        "ringkasan": "Kisi kation logam dikelilingi elektron valensi terdelokalisasi yang bergerak bebas.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ik-sifat",
+        "label": "Perbandingan Sifat Fisis Zat",
+        "ringkasan": "Jenis ikatan menentukan titik leleh, kerapuhan vs kelenturan, dan konduktivitas listrik pada fase padat/leleh/larut.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Selisih Keelektronegatifan (Pauling)",
+      "rumus": "ΔEN = |EN(A) − EN(B)|",
+      "keterangan": "ΔEN < 0,4: kovalen nonpolar; 0,4 ≤ ΔEN ≤ 1,7: kovalen polar; ΔEN > 1,7 (logam + nonlogam): ionik."
+    },
+    {
+      "label": "Rumus Empiris Senyawa Ionik Biner",
+      "rumus": "M → Mⁿ⁺ + n e⁻  ||  X + m e⁻ → Xᵐ⁻  ||  m Mⁿ⁺ + n Xᵐ⁻ → MₘXₙ",
+      "keterangan": "Total muatan positif dan negatif disetarakan hingga netral (m·(+n) + n·(−m) = 0)."
+    },
+    {
+      "label": "Energi Kisi Kristal Ionik (Hukum Coulomb)",
+      "rumus": "E(kisi) ∝ [[|q₊ · q₋||r₊ + r₋]]",
+      "keterangan": "q₊, q₋ = muatan ion; r₊ + r₋ = jarak antarinti ion (m). Muatan besar dan jari-jari kecil menaikkan titik leleh."
+    },
+    {
+      "label": "Persen Karakter Ionik Ikatan",
+      "rumus": "% Ionik ≈ (1 − e^(−0,25 · ΔEN²)) × 100%",
+      "keterangan": "Ikatan dengan ΔEN = 1,7 memiliki sekitar 51% karakter ionik; tidak ada ikatan ionik 100% murni."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "EN(F)",
+      "nilai": "3,98",
+      "catatan": "Skala Pauling tertinggi"
+    },
+    {
+      "simbol": "EN(O)",
+      "nilai": "3,44",
+      "catatan": "Nonlogam elektronegatif kuat"
+    },
+    {
+      "simbol": "EN(Cl)",
+      "nilai": "3,16",
+      "catatan": "Halogen pembentuk garam"
+    },
+    {
+      "simbol": "EN(C)",
+      "nilai": "2,55",
+      "catatan": "Tulang punggung senyawa organik"
+    },
+    {
+      "simbol": "EN(H)",
+      "nilai": "2,20",
+      "catatan": "Nonlogam ringan"
+    },
+    {
+      "simbol": "EN(Na)",
+      "nilai": "0,93",
+      "catatan": "Logam alkali elektropositif"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Garam dapur (NaCl) keras namun hancur rapuh saat dipalu, kawat tembaga (Cu) melengkung tanpa patah dan menghantarkan listrik, sedangkan gas klorin (Cl₂) berwujud gas pada suhu ruang. Mengapa ketiga zat ini berperilaku sangat berbeda?",
+    "narasi": [
+      "Ketiga zat tersebut dibedakan oleh cara ==elektron valensi== berinteraksi antartom. Pada NaCl, atom natrium menyerahkan 1 elektron valensi kepada atom klorin sehingga terbentuk ==kisi kristal ionik 3 dimensi== dari ion Na⁺ dan Cl⁻ yang saling tarik-menarik kuat ke segala arah.",
+      "Sebaliknya, dua atom klorin dalam Cl₂ sama-sama kuat menarik elektron sehingga memilih ==berbagi sepasang elektron secara kovalen== membentuk molekul diskret. Adapun pada logam tembaga, elektron valensi terlepas ke dalam ==lautan elektron terdelokalisasi== yang mengikat kisi kation Cu⁺ secara lentur."
+    ],
+    "gambar": {
+      "src": "./assets/img/ikatan-ion-kovalen-logam-11/fenomena.webp",
+      "alt": "Perbandingan skematis tiga model ikatan kimia: kisi ionik berselang-seling di kiri, molekul diatomik kovalen di tengah, dan kisi kation logam dengan elektron terdelokalisasi di kanan.",
+      "caption": "Representasi submikroskopis tiga ikatan primer: kisi kristal ionik (kiri), molekul kovalen diskret (tengah), dan lautan elektron logam (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-ionik-kisi",
+          "x": 11,
+          "y": 36,
+          "label": "Kisi Kristal Ionik (Kation & Anion)",
+          "penjelasan": "Ion positif dan ion negatif tersusun berselang-seling secara rapat. Jika tergeser oleh pukulan, ion bermuatan sejenis saling berhadapan dan tolak-menolak sehingga kristal mudah pecah (rapuh)."
+        },
+        {
+          "id": "hs-ionik-muatan",
+          "x": 11,
+          "y": 63,
+          "label": "Gaya Elektrostatik Kuat",
+          "penjelasan": "Tarik-menarik Coulomb yang kuat ke segala arah menyebabkan senyawa ionik berwujud padat dengan titik leleh tinggi (NaCl meleleh pada 801 °C)."
+        },
+        {
+          "id": "hs-kovalen-dimer",
+          "x": 50,
+          "y": 38,
+          "label": "Molekul Kovalen Diskret",
+          "penjelasan": "Dua atom nonlogam memakai bersama pasangan elektron. Ikatan intramolekulnya kuat, tetapi gaya antarmolekulnya lemah sehingga mudah menguap atau berwujud gas."
+        },
+        {
+          "id": "hs-logam-lautan",
+          "x": 89,
+          "y": 32,
+          "label": "Lautan Elektron Terdelokalisasi",
+          "penjelasan": "Elektron valensi bergerak bebas di sela kation logam. Saat ditempa, lapisan kation bergeser tanpa memutus ikatan, menjadikan logam dapat ditempa dan konduktif."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Kestabilan Atom & Peran Elektron Valensi",
+      "layout": "split",
+      "paragraf": [
+        "Gas mulia (Golongan VIIIA seperti He, Ne, Ar) sangat sukar bereaksi karena memiliki susunan elektron terluar yang penuh: ==konfigurasi duplet (2 elektron) pada He== dan ==konfigurasi oktet (8 elektron) pada gas mulia lainnya==. Atom-atom unsur lain cenderung meniru kestabilan ini melalui ikatan kimia agar energi potensial sistem menjadi minimum.",
+        "Unsur logam memiliki energi ionisasi rendah sehingga ==cenderung melepaskan elektron valensi membentuk kation (+)==. Sebaliknya, unsur nonlogam memiliki afinitas elektron dan keelektronegatifan tinggi sehingga ==cenderung menangkap atau berbagi elektron== untuk melengkapi kulit valensinya."
+      ],
+      "poinKunci": [
+        "Kaidah oktet: atom cenderung memiliki 8 elektron valensi (kecuali H, Li, Be yang cenderung duplet = 2).",
+        "Golongan IA–IIIA (logam) mudah melepas 1–3 elektron membentuk kation +1, +2, +3.",
+        "Golongan VA–VIIA (nonlogam) cenderung menangkap atau berbagi 3, 2, atau 1 elektron."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Cara Cepat Memprediksi Ion Stabil dari Konfigurasi Elektron",
+          "langkah": [
+            "Tuliskan konfigurasi elektron atom netral dan identifikasi jumlah elektron valensinya (EV).",
+            "Jika EV = 1, 2, atau 3 (logam), atom melepas seluruh EV sehingga muatan ion = +EV (contoh: ₁₂Mg: 2, 8, 2 → Mg²⁺).",
+            "Jika EV = 5, 6, atau 7 (nonlogam), atom menangkap (8 − EV) elektron sehingga muatan ion = −(8 − EV) (contoh: ₈O: 2, 6 → O²⁻).",
+            "Jika kedua atom sama-sama nonlogam dengan EV = 4–7 (atau H dengan EV = 1), keduanya membentuk ikatan kovalen dengan berbagi elektron."
+          ],
+          "kesimpulan": "Pengecualian logam transisi: ion stabil tidak selalu bervalensi 8 seperti gas mulia (misal Fe²⁺, Fe³⁺, Cu²⁺)."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": {
+          "mode": "bond-type"
+        },
+        "caption": "Klik pasangan atom Cl₂, HCl, H₂O, dan NaCl untuk membandingkan selisih keelektronegatifan (ΔEN) dan pergeseran menuju ikatan ionik."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Ikatan Ion: Transfer Elektron & Energi Kisi Kristal",
+      "layout": "wide",
+      "paragraf": [
+        "==Ikatan ion terbentuk melalui serah-terima elektron== dari atom yang mudah melepas elektron (logam) ke atom yang mudah menangkap elektron (nonlogam), biasanya saat ==ΔEN > 1,7==. Setelah transfer terjadi, kation dan anion tidak membentuk pasangan molekul tunggal, melainkan tersusun menjadi ==kisi kristal ionik raksasa==.",
+        "Kekuatan tarik-menarik dalam kisi kristal diukur melalui energi kisi, yaitu energi yang dilepaskan saat ion-ion gas bergabung membentuk 1 mol padatan kristal. Menurut Hukum Coulomb, ==semakin besar muatan ion dan semakin kecil jarak antarinti (r₊ + r₋), semakin besar energi kisi dan semakin tinggi titik leleh senyawa ionik==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Kesebandingan Energi Kisi Kristal Ionik",
+          "syarat": "Berlaku untuk membandingkan kekuatan kisi antarsenyawa ionik kristal padat dengan tipe kisi sebanding",
+          "rumus": "E(kisi) ∝ [[|q₊ · q₋||r₊ + r₋]]",
+          "kapanDipakai": "Mengurutkan titik leleh dan kekerasan relatif berbagai garam/oksida ionik",
+          "keterangan": [
+            {
+              "simbol": "E(kisi)",
+              "arti": "besar energi kisi kristal",
+              "satuan": "kJ/mol"
+            },
+            {
+              "simbol": "q₊, q₋",
+              "arti": "muatan kation dan muatan anion",
+              "satuan": "satuan muatan"
+            },
+            {
+              "simbol": "r₊ + r₋",
+              "arti": "jumlah jari-jari kation dan anion",
+              "satuan": "pm atau Å"
+            }
+          ],
+          "catatan": "Pengaruh perkalian muatan (|q₊·q₋|) jauh lebih dominan daripada perubahan jari-jari ion. Contoh: MgO (|(+2)(−2)| = 4, titik leleh 2.852 °C) jauh lebih tinggi daripada NaF (|(+1)(−1)| = 1, titik leleh 993 °C)."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Pengaruh Muatan dan Ukuran Ion terhadap Titik Leleh Kristal Ionik",
+          "kolom": [
+            "Senyawa",
+            "Ion Penyusun",
+            "|q₊ · q₋|",
+            "Titik Leleh (°C)",
+            "Alasan Dominan"
+          ],
+          "baris": [
+            [
+              "NaCl",
+              "Na⁺, Cl⁻",
+              "1 × 1 = 1",
+              "801",
+              "Muatan ±1, anion Cl⁻ relatif besar"
+            ],
+            [
+              "NaF",
+              "Na⁺, F⁻",
+              "1 × 1 = 1",
+              "993",
+              "Muatan ±1, namun F⁻ lebih kecil dari Cl⁻"
+            ],
+            [
+              "CaO",
+              "Ca²⁺, O²⁻",
+              "2 × 2 = 4",
+              "2.572",
+              "Muatan ±2 menggandakan gaya Coulomb 4× lipat"
+            ],
+            [
+              "MgO",
+              "Mg²⁺, O²⁻",
+              "2 × 2 = 4",
+              "2.852",
+              "Muatan ±2 dan kation Mg²⁺ lebih kecil dari Ca²⁺"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Ikatan Kovalen: Pemakaian Bersama & Skala ΔEN",
+      "layout": "split",
+      "paragraf": [
+        "Ketika dua atom nonlogam saling berdekatan, keduanya sama-sama menahan elektron valensinya kuat-kuat sehingga transfer penuh tidak menguntungkan secara energi. Sebagai gantinya, kedua atom ==menggunakan bersama satu atau lebih pasangan elektron== untuk membentuk ==ikatan kovalen==.",
+        "Berdasarkan jumlah pasangan elektron yang dipakai bersama, terbentuk ==ikatan kovalen tunggal== (1 pasang, contoh H–Cl), ==rangkap dua== (2 pasang, contoh O=O), dan ==rangkap tiga== (3 pasang, contoh N≡N). Jika pasangan elektron ikatan berasal dari salah satu atom saja sedangkan atom lainnya hanya menyediakan orbital kosong, ikatan tersebut disebut ==ikatan kovalen koordinasi== (contoh pada ion NH₄⁺ dan H₃O⁺)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Selisih Keelektronegatifan & Klasifikasi Ikatan",
+          "syarat": "Berlaku untuk ikatan dua atom unsur representatif menggunakan skala keelektronegatifan Pauling",
+          "rumus": "ΔEN = |EN(A) − EN(B)|",
+          "kapanDipakai": "Memperkirakan derajat kepolaran ikatan antara dua atom yang berikatan",
+          "keterangan": [
+            {
+              "simbol": "ΔEN = 0",
+              "arti": "kovalen nonpolar murni (distribusi elektron simetris)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "0 < ΔEN < 0,4",
+              "arti": "kovalen nonpolar praktis (contoh C–H: ΔEN = 0,35)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "0,4 ≤ ΔEN ≤ 1,7",
+              "arti": "kovalen polar (terbentuk kutub δ+ dan δ−)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "ΔEN > 1,7",
+              "arti": "dominan ionik (bila melibatkan logam + nonlogam)",
+              "satuan": "tanpa satuan"
+            }
+          ],
+          "catatan": "Aturan ΔEN bersifat kontinu: HF memiliki ΔEN = 1,78 namun tetap merupakan molekul kovalen sangat polar karena tersusun dari dua unsur nonlogam."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": {
+          "mode": "bond-type"
+        },
+        "caption": "Bandingkan posisi Cl₂ (ΔEN = 0), HCl (ΔEN = 0,96), H₂O (ΔEN = 1,24), dan NaCl (ΔEN = 2,23) pada skala keelektronegatifan."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Ikatan Logam & Model Lautan Elektron Terdelokalisasi",
+      "layout": "wide",
+      "paragraf": [
+        "Atom logam memiliki sedikit elektron valensi dan energi ionisasi rendah, tetapi tidak ada atom nonlogam yang bertindak sebagai penerima elektron permanen. Akibatnya, elektron valensi dari seluruh atom logam ==terdelokalisasi bersama membentuk awan atau lautan elektron bermuatan negatif== yang mengelilingi kisi tetap ion positif (kation logam).",
+        "Gaya tarik elektrostatik antara kisi kation logam dan lautan elektron bebas inilah yang membentuk ==ikatan logam==. Karena elektron tidak terikat pada satu atom tertentu (tidak terarah), kisi kation dapat bergeser saat diberi tekanan tanpa memutus ikatan, menjelaskan mengapa logam bersifat ==dapat ditempa (malleable) dan ditarik menjadi kawat (ductile)==."
+      ],
+      "blok": [
+        {
+          "tipe": "applicationCards",
+          "judul": "Keterkaitan Model Lautan Elektron dengan Sifat & Aplikasi Logam",
+          "item": [
+            {
+              "tag": "Konduktivitas",
+              "konteks": "Kabel Tembaga (Cu) & Aluminium (Al)",
+              "penjelasan": "Ketika diberi beda potensial listrik, elektron dalam lautan elektron langsung mengalir serempak menuju kutub positif, menghasilkan daya hantar listrik tinggi baik pada fase padat maupun cair."
+            },
+            {
+              "tag": "Mekanik",
+              "konteks": "Penempaan Besi & Lembaran Foil Aluminium",
+              "penjelasan": "Saat palu menggeser bidang kisi atom logam, lautan elektron menyesuaikan posisi seketika untuk tetap merekatkan kation, sehingga logam berubah bentuk tanpa hancur."
+            },
+            {
+              "tag": "Rekayasa Aloi",
+              "konteks": "Baja Tahan Karat & Perunggu",
+              "penjelasan": "Penyisipan atom asing (seperti karbon dalam baja) mengganggu pergeseran lapisan kisi kation logam sehingga paduan menjadi jauh lebih keras dan kaku dibanding logam murninya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Perbandingan Sifat Fisis & Pelurusan Miskonsepsi Ikatan",
+      "layout": "wide",
+      "paragraf": [
+        "Perbedaan struktur mikroskopis antara kisi ionik, molekul kovalen diskret, jaringan kovalen raksasa (seperti intan dan kuarsa SiO₂), serta kisi logam menghasilkan perbedaan sifat makroskopis yang sangat mencolok. ==Kemampuan menghantarkan listrik selalu mensyaratkan adanya pembawa muatan yang bergerak bebas== (ion bebas atau elektron bebas).",
+        "Oleh karena itu, senyawa ionik hanya menghantarkan listrik saat ==berwujud lelehan (cair) atau larutan berair==, bukan saat padat. Sebaliknya, sebagian besar senyawa kovalen molekuler tidak menghantarkan listrik pada wujud padat maupun lelehan karena tidak memiliki ion atau elektron bebas."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Sifat Fisis Senyawa Ionik, Kovalen Molekuler, dan Logam",
+          "kolom": [
+            "Aspek Sifat",
+            "Senyawa Ionik (misal NaCl)",
+            "Kovalen Molekuler (misal I₂, HCl)",
+            "Logam (misal Cu, Fe)"
+          ],
+          "baris": [
+            [
+              "Unit Penyusun",
+              "Kation & anion dalam kisi 3D",
+              "Molekul netral diskret",
+              "Kation logam + lautan elektron"
+            ],
+            [
+              "Wujud (25 °C)",
+              "Padatan kristalin keras",
+              "Gas, cair, atau padatan lunak",
+              "Padatan (kecuali Hg cair)"
+            ],
+            [
+              "Titik Leleh & Didih",
+              "Tinggi (> 400 °C)",
+              "Rendah hingga sedang",
+              "Umumnya tinggi"
+            ],
+            [
+              "Sifat Mekanik",
+              "Rapuh / mudah pecah bila dipukul",
+              "Lunak atau rapuh (padatan)",
+              "Dapat ditempa dan ulet"
+            ],
+            [
+              "Hantar Listrik Padat",
+              "Isolator (ion terkunci di kisi)",
+              "Isolator (tidak ada muatan bebas)",
+              "Konduktor baik (elektron bebas)"
+            ],
+            [
+              "Hantar Listrik Lelehan",
+              "Konduktor (ion bebas bergerak)",
+              "Isolator (molekul tetap netral)",
+              "Konduktor baik"
+            ]
+          ],
+          "catatan": "Catatan penting: asam kovalen polar seperti HCl(g) memang isolator saat murni/cair, tetapi saat dilarutkan dalam air terionisasi menjadi H₃O⁺(aq) dan Cl⁻(aq) sehingga larutannya bersifat konduktor (elektrolit)."
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Tentang Ikatan Kimia",
+          "item": [
+            {
+              "salah": "Kristal garam NaCl padat menghantarkan listrik karena tersusun atas ion Na⁺ dan Cl⁻.",
+              "benar": "NaCl padat bersifat isolator; ia baru menghantarkan listrik saat dilelehkan atau dilarutkan dalam air.",
+              "alasan": "Pada wujud padat, ion-ion terkunci rapat di posisi kisi sehingga tidak bisa bergerak menuju elektrode."
+            },
+            {
+              "salah": "Saat air mendidih, ikatan kovalen O–H di dalam molekul H₂O putus menjadi atom H dan O.",
+              "benar": "Pendidihan hanya memutus gaya tarik antarmolekul H₂O, bukan ikatan kovalen O–H.",
+              "alasan": "Ikatan kovalen O–H jauh lebih kuat (~463 kJ/mol) daripada ikatan hidrogen antarmolekul (~20 kJ/mol)."
+            },
+            {
+              "salah": "Ikatan kovalen koordinasi memiliki kekuatan atau panjang ikatan yang berbeda dengan ikatan kovalen biasa setelah terbentuk.",
+              "benar": "Setelah ikatan terbentuk, ikatan kovalen koordinasi identik sifatnya dengan ikatan kovalen biasa.",
+              "alasan": "Sebagai contoh, keempat ikatan N–H dalam ion NH₄⁺ sama panjang dan sama kuatnya karena simetri muatan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Jenis Ikatan Berdasarkan Selisih Keelektronegatifan (ΔEN)",
+      "soal": "Diketahui nilai keelektronegatifan Pauling: H = 2,20; C = 2,55; Cl = 3,16; dan Na = 0,93. Hitung ΔEN dan tentukan jenis ikatan pada pasangan: (a) C–H, (b) H–Cl, dan (c) Na–Cl.",
+      "diketahui": [
+        "EN(H) = 2,20; EN(C) = 2,55; EN(Cl) = 3,16; EN(Na) = 0,93",
+        "Rumus: ΔEN = |EN(A) − EN(B)|"
+      ],
+      "strategi": "Hitung selisih mutlak keelektronegatifan tiap pasangan atom, lalu cocokkan dengan rentang skala Pauling serta jenis unsur pembentuknya (logam vs nonlogam).",
+      "langkahPenyelesaian": [
+        "(a) C–H: ΔEN = |2,55 − 2,20| = 0,35 (< 0,4; sesama nonlogam) → kovalen nonpolar.",
+        "(b) H–Cl: ΔEN = |3,16 − 2,20| = 0,96 (0,4 ≤ ΔEN ≤ 1,7; sesama nonlogam) → kovalen polar.",
+        "(c) Na–Cl: ΔEN = |3,16 − 0,93| = 2,23 (> 1,7; logam Na + nonlogam Cl) → ikatan ionik."
+      ],
+      "jawabanAkhir": "(a) C–H = kovalen nonpolar (0,35) | (b) H–Cl = kovalen polar (0,96) | (c) Na–Cl = ionik (2,23)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Merumuskan Rumus Senyawa Ionik dari Konfigurasi Elektron",
+      "soal": "Unsur X memiliki nomor atom 13 dan unsur Y memiliki nomor atom 8. Tentukan rumus kimia senyawa ionik yang terbentuk antara X dan Y serta persentase elektron yang ditransfer per satuan rumus!",
+      "diketahui": [
+        "Z(X) = 13 → konfigurasi Bohr: 2, 8, 3 (EV = 3, logam)",
+        "Z(Y) = 8 → konfigurasi Bohr: 2, 6 (EV = 6, nonlogam)"
+      ],
+      "strategi": "Tentukan muatan ion stabil X dan Y sesuai kaidah oktet, lalu setarakan jumlah elektron dilepas dan diterima agar senyawa netral.",
+      "langkahPenyelesaian": [
+        "Atom X melepas 3 elektron: X → X³⁺ + 3 e⁻ (muatan +3).",
+        "Atom Y menangkap 2 elektron: Y + 2 e⁻ → Y²⁻ (muatan −2).",
+        "KPK dari 3 dan 2 adalah 6 elektron: kalikan reaksi X dengan 2 dan reaksi Y dengan 3.",
+        "2 X³⁺ + 3 Y²⁻ → X₂Y₃ (dengan 6 elektron ditransfer per 1 satuan rumus X₂Y₃)."
+      ],
+      "jawabanAkhir": "Rumus senyawa ionik adalah X₂Y₃ (seperti Al₂O₃) dengan total 6 elektron ditransfer per satuan rumus."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Identifikasi Jenis Ikatan dari Data Daya Hantar Listrik & Titik Leleh",
+      "soal": "Tiga zat tak dikenal P, Q, dan R diuji sifatnya: Zat P meleleh pada 801 °C dan menghantarkan listrik hanya saat leleh atau larut; Zat Q meleleh pada 1.085 °C dan menghantarkan listrik sangat baik saat padat maupun cair; Zat R berwujud gas pada 25 °C, tidak menghantarkan listrik saat cair, namun larutannya dalam air menghantarkan listrik. Tentukan jenis ikatan masing-masing zat!",
+      "diketahui": [
+        "Zat P: titik leleh tinggi (801 °C), konduktor hanya fase lelehan & larutan.",
+        "Zat Q: titik leleh tinggi (1.085 °C), konduktor fase padat & cair.",
+        "Zat R: gas pada suhu kamar, isolator saat cair murni, konduktor saat larut dalam air."
+      ],
+      "strategi": "Gunakan tabel diagnostik pembawa muatan bebas pada fase padat, cair, dan larutan berair.",
+      "langkahPenyelesaian": [
+        "Zat P bersifat isolator saat padat tetapi konduktor saat leleh/larut karena ion terkunci di kisi padat dan baru bebas bergerak saat meleleh/terlarut → ikatan ionik.",
+        "Zat Q menghantarkan listrik pada fase padat maupun cair berkat lautan elektron bebas → ikatan logam.",
+        "Zat R berwujud gas (titik didih rendah) dan isolator saat cair murni (molekul netral), tetapi terionisasi ketika bereaksi dengan air (seperti HCl) → ikatan kovalen polar."
+      ],
+      "jawabanAkhir": "P = ikatan ionik; Q = ikatan logam; R = ikatan kovalen polar."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Membandingkan Titik Leleh Bahan Tahan Panas Tungku Industri (NaF vs MgO)",
+      "soal": "Dinding dalam tungku peleburan baja dilapisi keramik magnesium oksida (MgO, titik leleh 2.852 °C), bukan natrium fluorida (NaF, titik leleh 993 °C), meskipun kedua senyawa sama-sama berstruktur kisi kristal kubus sejenis dan memiliki jarak antarion hampir sama. Jelaskan alasannya secara kuantitatif berdasarkan energi kisi!",
+      "diketahui": [
+        "NaF tersusun dari Na⁺ (q₊ = +1) dan F⁻ (q₋ = −1)",
+        "MgO tersusun dari Mg²⁺ (q₊ = +2) dan O²⁻ (q₋ = −2)",
+        "Jarak antarion (r₊ + r₋) pada NaF (≈ 231 pm) dan MgO (≈ 210 pm) relatif berdekatan"
+      ],
+      "strategi": "Bandingkan faktor pembilang |q₊ · q₋| dan penyebut (r₊ + r₋) dalam kesebandingan Hukum Coulomb E(kisi) ∝ |q₊ · q₋| / (r₊ + r₋).",
+      "langkahPenyelesaian": [
+        "Untuk NaF: |q₊ · q₋| = |(+1)(−1)| = 1.",
+        "Untuk MgO: |q₊ · q₋| = |(+2)(−2)| = 4, dan jarak antarion MgO sedikit lebih kecil (210 pm < 231 pm).",
+        "Akibatnya, gaya tarik elektrostatik dan energi kisi MgO lebih dari 4 kali lipat lebih kuat daripada NaF sehingga butuh energi kalor jauh lebih tinggi untuk melelehkannya."
+      ],
+      "jawabanAkhir": "Energi kisi MgO > 4 kali lipat NaF karena hasil kali muatan ionnya 4× lebih besar (|(+2)(−2)| = 4 vs 1) dan jarak antarionnya sedikit lebih rapat."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Skala ΔEN & Jenis Ikatan",
+      "tipe": "hitungan",
+      "soal": "Diketahui nilai keelektronegatifan: K = 0,82; Br = 2,96; N = 3,04; O = 3,44. Hitung selisih keelektronegatifan (ΔEN) dan tentukan jenis ikatan pada pasangan K–Br, N–O, serta O–O!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Rumus Senyawa Ionik",
+      "tipe": "hitungan",
+      "soal": "Unsur ₂₀Ca bereaksi dengan unsur ₇N membentuk senyawa ionik kalsium nitrida. Tentukan konfigurasi elektron kedua atom, muatan masing-masing ion stabilnya, rumus kimia senyawa yang terbentuk, serta jumlah elektron yang ditransfer per satuan rumus!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Energi Kisi & Titik Leleh",
+      "tipe": "konsep",
+      "soal": "Urutkan titik leleh senyawa ionik KCl, NaCl, dan CaO dari yang paling rendah ke paling tinggi, lalu jelaskan alasan urutan tersebut menggunakan konsep muatan ion dan jari-jari ion pada Hukum Coulomb!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Ikatan Logam vs Ionik",
+      "tipe": "konsep",
+      "soal": "Jelaskan pada tingkat partikel mengapa kepingan logam perak dapat ditempa menjadi lembaran tipis, sedangkan kristal garam MgCl₂ justru hancur berkeping-keping saat dipukul dengan palu!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Analisis Sifat Listrik",
+      "tipe": "konsep",
+      "soal": "Mengapa gas hidrogen klorida (HCl) murni dalam keadaan cair tidak dapat menyalakan lampu alat uji elektrolit, tetapi ketika dialirkan ke dalam air lampu menyala terang? Bandingkan dengan perilaku lelehan NaCl!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Atom unsur ₁₂Mg dan ₁₇Cl masing-masing cenderung mencapai kestabilan oktet dengan cara ....",
+      "options": [
+        "Mg melepas 2 elektron membentuk Mg²⁺ dan Cl menangkap 1 elektron membentuk Cl⁻",
+        "Mg menangkap 2 elektron membentuk Mg²⁻ dan Cl melepas 1 elektron membentuk Cl⁺",
+        "Mg melepas 1 elektron membentuk Mg⁺ dan Cl menangkap 2 elektron membentuk Cl²⁻",
+        "Keduanya saling berbagi 2 pasang elektron membentuk ikatan kovalen rangkap",
+        "Mg melepas 6 elektron dan Cl menangkap 7 elektron"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika atom ₁₉K (EV = 1) bereaksi dengan atom ₁₆S (EV = 6), rumus kimia dan jenis ikatan senyawa yang terbentuk adalah ....",
+      "options": [
+        "KS, ikatan kovalen",
+        "K₂S, ikatan kovalen",
+        "K₂S, ikatan ionik",
+        "KS₂, ikatan ionik",
+        "K₂S₃, ikatan logam"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Molekul berikut yang seluruh ikatannya terbentuk melalui pemakaian bersama pasangan elektron antara dua atom nonlogam dengan jumlah ikatan rangkap tiga adalah ....",
+      "options": [
+        "Cl₂",
+        "O₂",
+        "H₂O",
+        "NH₃",
+        "N₂"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Diketahui keelektronegatifan: H = 2,20; C = 2,55; N = 3,04; O = 3,44; F = 3,98. Ikatan kovalen di bawah ini yang memiliki kepolaran paling besar adalah ....",
+      "options": [
+        "C–H",
+        "H–F",
+        "N–H",
+        "O–H",
+        "C–N"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada ion amonium (NH₄⁺) yang terbentuk dari reaksi NH₃ + H⁺ → NH₄⁺, terdapat satu ikatan kovalen koordinasi. Pernyataan yang benar tentang ikatan kovalen koordinasi tersebut adalah ....",
+      "options": [
+        "Pasangan elektron ikatan berasal dari atom H⁺ seluruhnya",
+        "Ikatan terjadi melalui transfer elektron penuh dari N ke H⁺",
+        "Ikatan lebih panjang dan lebih lemah daripada tiga ikatan N–H lainnya",
+        "Sepasang elektron ikatan disumbangkan oleh atom N dari NH₃ kepada ion H⁺ yang memiliki orbital kosong",
+        "Ion NH₄⁺ tidak memiliki muatan total setelah berikatan"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Logam memiliki sifat dapat ditempa (malleable) dan penghantar listrik yang baik pada suhu ruang karena ....",
+      "options": [
+        "Atom logam tersusun atas molekul diatomik yang bergetar bebas",
+        "Ion-ion positif dan negatif dalam logam terkunci kaku sehingga tidak bergeser",
+        "Kisi kation logam dikelilingi lautan elektron valensi yang terdelokalisasi dan bergerak bebas",
+        "Logam selalu memiliki 8 elektron valensi yang membentuk ikatan kovalen raksasa",
+        "Tidak terdapat gaya tarik elektrostatik di dalam kisi logam"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Senyawa ionik padat seperti KBr tidak dapat menghantarkan arus listrik, tetapi lelehannya dapat menghantarkan listrik. Penyebab utamanya adalah ....",
+      "options": [
+        "Pada fase padat ion K⁺ dan Br⁻ terkunci di kisi kristal, sedangkan pada fase lelehan ion-ion dapat bergerak bebas",
+        "Pada fase lelehan ikatan ionik berubah menjadi ikatan logam berawan elektron",
+        "KBr padat hanya tersusun atas molekul netral tanpa muatan",
+        "Pemanasan menyebabkan elektron valensi KBr terlepas dari inti atom membentuk plasma",
+        "Air yang masuk ke dalam kristal padatan menghalangi aliran elektron"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Di antara pasangan senyawa ionik berikut, manakah yang diperkirakan memiliki energi kisi paling besar dan titik leleh paling tinggi?",
+      "options": [
+        "KCl (K⁺, Cl⁻)",
+        "NaCl (Na⁺, Cl⁻)",
+        "LiCl (Li⁺, Cl⁻)",
+        "CaO (Ca²⁺, O²⁻)",
+        "MgO (Mg²⁺, O²⁻)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Suatu zat X berwujud padat pada 25 °C, bertitik leleh 114 °C, tidak menghantarkan listrik baik dalam keadaan padat maupun cair, dan larut dalam pelarut nonpolar karbon tetraklorida (CCl₄). Jenis ikatan dalam zat X kemungkinan besar adalah ....",
+      "options": [
+        "Ikatan ionik",
+        "Ikatan kovalen molekuler nonpolar",
+        "Ikatan logam",
+        "Jaringan kovalen raksasa",
+        "Ikatan ionik terhidrasi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pernyataan yang tepat mengenai perbedaan kekuatan ikatan kovalen dan gaya antarmolekul pada air (H₂O) adalah ....",
+      "options": [
+        "Saat es mencair, seluruh ikatan kovalen O–H di dalam molekul air terputus",
+        "Gaya antarmolekul air jauh lebih kuat daripada ikatan kovalen intramolekulnya",
+        "Ikatan kovalen O–H menentukan sifat kimia molekul, sedangkan gaya antarmolekul menentukan titik didih air",
+        "Menguapkan 1 mol air membutuhkan energi untuk memutus ikatan kovalen O–H hingga terbentuk gas H₂ dan O₂",
+        "Air murni bersifat isolator sempurna karena tidak memiliki ikatan kovalen"
+      ],
+      "answer": 2
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara termudah bagimu untuk membedakan ikatan ion, kovalen, dan logam baik dari komposisi unsurnya maupun dari data uji sifat fisisnya?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Miskonsepsi mana tentang daya hantar listrik padatan ionik atau pemutusan ikatan saat mendidih yang kini sudah kamu pahami perbedaannya?"
+    }
+  ]
+}

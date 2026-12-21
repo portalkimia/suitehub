@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "id": "enzim-kinetika-sederhana-12",
+  "meta": {
+    "judul": "Enzim dan Kinetika Michaelis–Menten Sederhana",
+    "subjudul": "Memahami biokatalis (apoenzim, kofaktor, model induced fit), kurva kejenuhan substrat Michaelis–Menten (Km dan Vmax), serta perbedaan inhibisi kompetitif dan nonkompetitif.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Benzena, Polimer & Biomolekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Laju reaksi, teori tumbukan, dan energi aktivasi (Ea)",
+      "Struktur tiga dimensi protein dan konsep denaturasi",
+      "Kesetimbangan kimia (katalis tidak mengubah nilai K)"
+    ],
+    "kataKunci": [
+      "enzim",
+      "katalis biologis",
+      "sisi aktif",
+      "Michaelis-Menten",
+      "Km",
+      "Vmax",
+      "inhibitor kompetitif",
+      "inhibitor nonkompetitif"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan mekanisme kerja enzim sebagai biokatalis yang menurunkan energi aktivasi tanpa mengubah kesetimbangan reaksi.",
+      "Menghitung laju awal reaksi enzimatik menggunakan persamaan Michaelis–Menten v = Vmax·[S]/(Km + [S]) serta memaknai nilai Km dan Vmax.",
+      "Membedakan efek inhibitor kompetitif dan inhibitor nonkompetitif terhadap kurva kinetika, nilai Km tampak, dan nilai Vmax."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+    "arti": "Sesungguhnya Kami menciptakan segala sesuatu menurut ukuran.",
+    "sumber": "QS. Al-Qamar (54): 49",
+    "tadabbur": "Setiap reaksi metabolisme di dalam sel berjalan pada suhu tubuh 37 °C berkat ribuan enzim yang bekerja terukur: masing-masing memiliki afinitas (Km), kapasitas maksimum (Vmax), serta kendali umpan balik agar laju hidup tidak terlalu lambat maupun tak terkendali."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Enzim & Kinetika Michaelis–Menten",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ez-kat",
+        "label": "Biokatalis & Energi Aktivasi",
+        "ringkasan": "Enzim menurunkan Ea lewat kompleks ES tanpa mengubah ΔH atau kesetimbangan K.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ez-mm",
+        "label": "Persamaan Michaelis–Menten",
+        "ringkasan": "v = Vmax·[S] / (Km + [S]); saat [S] = Km maka v = ½ Vmax.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ez-inh",
+        "label": "Inhibitor Kompetitif vs Nonkompetitif",
+        "ringkasan": "Kompetitif menaikkan Km tampak (Vmax tetap); Nonkompetitif menurunkan Vmax (Km tetap).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ez-fak",
+        "label": "Pengaruh Suhu & pH",
+        "ringkasan": "Setiap enzim punya suhu & pH optimum; kondisi ekstrem memicu denaturasi.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ez-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Sumbu-x kurva Michaelis–Menten adalah [S], bukan waktu t!",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Persamaan Kinetika Michaelis–Menten",
+      "rumus": "v = [[Vmax · [S]|Km + [S]]]",
+      "keterangan": "Saat [S] = Km → v = ½ Vmax; saat [S] ≫ Km → v mendekati Vmax."
+    },
+    {
+      "label": "Inhibisi Kompetitif (Km Tampak)",
+      "rumus": "Km,app = Km · (1 + [[[I]|Ki]]) || Vmax tetap",
+      "keterangan": "Inhibitor bersaing di sisi aktif; pengaruhnya dapat diatasi oleh [S] sangat tinggi."
+    },
+    {
+      "label": "Inhibisi Nonkompetitif Murni (Vmax Tampak)",
+      "rumus": "Vmax,app = [[Vmax|1 + ([I] / Ki)]] || Km tetap",
+      "keterangan": "Inhibitor mengikat sisi alosterik; penambahan [S] tidak memulihkan Vmax."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Km", "nilai": "Konsentrasi [S] saat v = ½ Vmax", "catatan": "Satuan konsentrasi (mM/µM); Km kecil = afinitas tinggi" },
+    { "simbol": "Vmax", "nilai": "Laju jenuh = kcat · [E]total", "catatan": "Sebanding dengan jumlah enzim aktif" },
+    { "simbol": "Suhu Optimum Manusia", "nilai": "≈ 37 °C", "catatan": "pH optimum: pepsin ~2 · amilase ~7 · tripsin ~8" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Oksidasi gula di luar tubuh memerlukan pembakaran ratusan derajat Celsius, tetapi di dalam sel tubuh kita reaksi itu berlangsung mulus pada 37 °C. Bagaimana enzim memungkinkannya dan mengapa obat tertentu dapat mengerem kerja enzim?",
+    "narasi": [
+      "==Enzim== adalah biokatalis (umumnya protein globular, dan sebagian kecil ribozim RNA) yang menyediakan ==jalur mekanisme baru berenergi aktivasi (Ea) jauh lebih rendah== dengan membentuk kompleks sementara enzim–substrat (==ES==). Karena hanya mengubah jalur aktivasi, enzim ==tidak menggeser kesetimbangan maupun mengubah ΔH reaksi==.",
+      "Saat konsentrasi substrat dinaikkan terus-menerus, semua sisi aktif enzim akhirnya terisi penuh (==jenuh==) sehingga laju reaksi mencapai batas maksimum ==Vmax==. Di bidang farmasi, banyak obat bekerja sebagai ==inhibitor== yang mengendalikan laju enzim patogen atau metabolisme."
+    ],
+    "gambar": {
+      "src": "./assets/img/enzim-kinetika-sederhana-12/fenomena.webp",
+      "alt": "Skema kompleks enzim-substrat di sisi aktif dan sisi alosterik berdampingan dengan grafik hiperbola kejenuhan Michaelis-Menten.",
+      "caption": "Katalisis enzim melalui kompleks ES di sisi aktif dan kurva kejenuhan laju awal terhadap konsentrasi substrat [S].",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ez-hs-active",
+          "x": 12,
+          "y": 24,
+          "label": "Sisi Aktif Enzim (Induced Fit)",
+          "penjelasan": "Celah 3D tempat substrat terikat spesifik; konformasi sisi aktif menyesuaikan bentuk substrat saat membentuk kompleks ES."
+        },
+        {
+          "id": "ez-hs-allo",
+          "x": 14,
+          "y": 78,
+          "label": "Sisi Alosterik (Nonkompetitif)",
+          "penjelasan": "Lokasi pengikatan di luar sisi aktif; pengikatan inhibitor nonkompetitif mengubah konformasi enzim dan menurunkan Vmax."
+        },
+        {
+          "id": "ez-hs-vmax",
+          "x": 86,
+          "y": 22,
+          "label": "Dataran Kejenuhan (Vmax)",
+          "penjelasan": "Pada [S] sangat tinggi, seluruh molekul enzim sibuk mengolah substrat sehingga laju tidak lagi naik oleh penambahan [S]."
+        },
+        {
+          "id": "ez-hs-km",
+          "x": 88,
+          "y": 80,
+          "label": "Parameter Km ([S] saat ½ Vmax)",
+          "penjelasan": "Mengukur afinitas enzim terhadap substrat: semakin kecil nilai Km, semakin cepat enzim mencapai setengah laju maksimumnya."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Enzim sebagai Biokatalis: Struktur & Energi Aktivasi",
+      "layout": "split",
+      "paragraf": [
+        "Sebagian besar enzim memerlukan komponen nonprotein agar aktif. Bagian protein yang belum aktif disebut ==apoenzim==, sedangkan gabungan lengkapnya bersama ==kofaktor== (ion logam seperti Mg²⁺, Zn²⁺, Fe²⁺ atau ==koenzim== organik seperti NAD⁺, FAD, vitamin B) disebut ==holoenzim==.",
+        "Pengikatan substrat dijelaskan oleh model klasik ==Lock and Key== (kunci-gembok kaku, Emil Fischer) yang disempurnakan oleh model ==Induced Fit== (ketepatan terinduksi, Daniel Koshland): sisi aktif bersifat lentur dan menyesuaikan bentuknya saat substrat menempel untuk menstabilkan keadaan transisi dan menurunkan ==Ea==."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Prinsip Termodinamika Enzim",
+          "isi": "Enzim mempercepat tercapainya kesetimbangan (menaikkan k maju dan k balik dalam faktor sama), tetapi TIDAK pernah mengubah ΔG, ΔH, ataupun tetapan kesetimbangan K."
+        }
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": { "deltaH": -45, "ea": 85, "eaCatalyst": 35 },
+        "caption": "Centang katalis/enzim untuk melihat penurunan puncak energi aktivasi (Ea) tanpa menggeser tingkat energi awal dan akhir."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Kinetika Michaelis–Menten: Makna Vmax dan Km",
+      "layout": "split",
+      "paragraf": [
+        "Untuk enzim yang mengikuti model dasar ==E + S ⇌ ES → E + P==, laju awal reaksi (v) membentuk kurva hiperbola terhadap konsentrasi substrat [S]. Pada [S] rendah, laju naik hampir linear (orde 1 terhadap [S]); pada [S] sangat tinggi, enzim jenuh sehingga laju mendatar di ==Vmax== (orde 0 terhadap [S]).",
+        "==Km (tetapan Michaelis)== adalah konsentrasi substrat saat laju awal tepat mencapai ==setengah Vmax==. Nilai Km yang kecil berarti hanya dibutuhkan sedikit substrat untuk menjenuhkan separuh enzim — tanda ==afinitas enzim terhadap substrat tinggi==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Persamaan Michaelis–Menten",
+          "syarat": "Berlaku untuk laju awal (v₀) pada kondisi tunak (steady-state) sebelum produk menumpuk",
+          "rumus": "v = [[Vmax · [S]|Km + [S]]] || Jika [S] = Km → v = [[Vmax|2]]",
+          "kapanDipakai": "Menghitung laju reaksi awal atau menaksir afinitas substrat (Km)",
+          "keterangan": [
+            { "simbol": "v", "arti": "laju awal reaksi enzimatik", "satuan": "µmol/menit (atau M/s)" },
+            { "simbol": "Vmax", "arti": "laju maksimum saat enzim jenuh penuh", "satuan": "sama dengan satuan v" },
+            { "simbol": "[S]", "arti": "konsentrasi substrat awal", "satuan": "mM (atau M)" },
+            { "simbol": "Km", "arti": "tetapan Michaelis ([S] saat v = ½ Vmax)", "satuan": "sama dengan satuan [S]" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "kineticsRateSim",
+        "config": { "mode": "enzyme-mm" },
+        "caption": "Bandingkan kurva Michaelis–Menten Enzim Normal dengan Inhibitor Kompetitif dan Inhibitor Nonkompetitif."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Inhibisi Kompetitif vs Nonkompetitif",
+      "layout": "wide",
+      "paragraf": [
+        "Inhibitor reversibel memperlambat kerja enzim melalui dua mekanisme utama yang mengubah kurva Michaelis–Menten secara berbeda. Pada grafik di atas, kamu dapat melihat pergeseran kurva saat masing-masing inhibitor ditambahkan."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Koreksi Parameter oleh Inhibitor Reversibel",
+          "syarat": "Inhibitor terikat secara reversibel dengan tetapan disosiasi inhibitor Ki",
+          "rumus": "Kompetitif: Km,app = Km · (1 + [[[I]|Ki]]) ,  Vmax tetap || Nonkompetitif: Vmax,app = [[Vmax|1 + ([I] / Ki)]] ,  Km tetap",
+          "kapanDipakai": "Menghitung laju reaksi di bawah pengaruh inhibitor kompetitif atau nonkompetitif",
+          "keterangan": [
+            { "simbol": "[I]", "arti": "konsentrasi inhibitor", "satuan": "mM (sama dengan Ki)" },
+            { "simbol": "Ki", "arti": "tetapan disosiasi kompleks EI (Ki kecil = inhibitor kuat)", "satuan": "mM" }
+          ]
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Inhibitor Kompetitif dan Nonkompetitif",
+          "kolom": ["Aspek Pembanding", "Inhibitor Kompetitif", "Inhibitor Nonkompetitif (Murni)"],
+          "baris": [
+            ["Lokasi pengikatan", "==Sisi aktif== (mirip bentuk substrat)", "==Sisi alosterik== (di luar sisi aktif)"],
+            ["Pengaruh pada Km", "==Km tampak naik== (afinitas tampak turun)", "==Km tetap== (tidak berubah)"],
+            ["Pengaruh pada Vmax", "==Vmax tetap==", "==Vmax turun=="],
+            ["Bisakah diatasi [S] tinggi?", "==Ya==, substrat berlebih menggeser inhibitor", "==Tidak==, substrat tidak dapat mengusir inhibitor"],
+            ["Contoh nyata", "Malonat terhadap suksinat dehidrogenase; statin", "Ion sianida (CN⁻) pada sitokrom oksidase; logam berat"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Pengaruh Suhu, pH, & Konsentrasi Enzim",
+      "layout": "wide",
+      "paragraf": [
+        "Karena enzim umumnya adalah protein, aktivitasnya sangat peka terhadap lingkungan. Menaikkan suhu dari dingin menuju ==suhu optimum== meningkatkan energi kinetik tumbukan sehingga laju naik. Namun melampaui suhu optimum, ikatan hidrogen penstabil lipatan enzim putus sehingga terjadi ==denaturasi== dan laju anjlok mendekati nol.",
+        "Demikian pula, setiap enzim memiliki ==pH optimum== khas (misal pepsin lambung ~2, amilase ludah ~7, tripsin usus ~8) karena gugus ionik di sisi aktif memerlukan keadaan protonasi tertentu agar dapat mengikat substrat dan mengatalisis reaksi."
+      ],
+      "blok": [
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika konsentrasi enzim [E] digandakan dua kali pada saat substrat [S] berlebih, apa yang terjadi pada nilai Vmax dan Km?",
+          "petunjuk": "Ingat bahwa Vmax = kcat·[E]total, sedangkan Km adalah sifat afinitas intrinsik tiap molekul enzim terhadap substratnya."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Kinetika Enzim & Aplikasi Farmasi",
+      "layout": "wide",
+      "paragraf": [
+        "Membaca kurva kinetika enzim secara tepat mencegah kekeliruan umum dalam soal grafik biokimia maupun penelitian obat."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Kinetika Enzim",
+          "item": [
+            {
+              "salah": "Kurva Michaelis–Menten menunjukkan kenaikan jumlah produk terhadap waktu reaksi (t).",
+              "benar": "Sumbu mendatar kurva Michaelis–Menten adalah konsentrasi substrat awal [S], bukan waktu!",
+              "alasan": "Setiap titik pada kurva mewakili pengukuran laju awal (v₀) dari eksperimen terpisah dengan [S] awal yang berbeda-beda."
+            },
+            {
+              "salah": "Nilai Km besar menandakan enzim sangat kuat mengikat substratnya.",
+              "benar": "Justru Km KECIL yang menandakan afinitas enzim terhadap substrat tinggi.",
+              "alasan": "Km kecil berarti hanya diperlukan konsentrasi substrat yang rendah untuk mencapai laju ½ Vmax."
+            },
+            {
+              "salah": "Inhibitor kompetitif menurunkan Vmax secara permanen.",
+              "benar": "Inhibitor kompetitif ideal tidak mengubah Vmax; hanya Km tampak yang naik.",
+              "alasan": "Jika [S] ditingkatkan hingga jauh melampaui [I], peluang substrat menempati sisi aktif mendekati 100% sehingga Vmax tetap tercapai."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Enzim & Inhibisi",
+          "item": [
+            {
+              "tag": "Farmasi",
+              "konteks": "Terapi Keracunan Metanol dengan Etanol",
+              "penjelasan": "Etanol bertindak sebagai substrat/inhibitor kompetitif alkohol dehidrogenase agar metanol tidak cepat diubah menjadi formaldehida beracun."
+            },
+            {
+              "tag": "Industri",
+              "konteks": "Enzim Protease & Lipase Deterjen",
+              "penjelasan": "Enzim rekayasa tahan suhu hangat dan pH basa ditambahkan ke deterjen modern untuk memecah noda darah, telur, dan minyak."
+            },
+            {
+              "tag": "Diagnostik",
+              "konteks": "Strip Glukosa Darah",
+              "penjelasan": "Enzim glukosa oksidase mengoksidasi D-glukosa secara sangat spesifik menghasilkan sinyal listrik yang sebanding kadar gula darah."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Laju Awal dengan Persamaan Michaelis–Menten",
+      "soal": "Suatu enzim memiliki Vmax = 80 µmol/menit dan Km = 4,0 mM. Hitung laju awal reaksi (v) pada konsentrasi substrat [S] = 4,0 mM dan [S] = 12,0 mM!",
+      "diketahui": [
+        "Vmax = 80 µmol/menit",
+        "Km = 4,0 mM"
+      ],
+      "strategi": "Substitusi langsung nilai Vmax, Km, dan [S] ke persamaan v = Vmax·[S]/(Km + [S]).",
+      "langkahPenyelesaian": [
+        "Saat [S] = 4,0 mM: v = (80 × 4,0) / (4,0 + 4,0) = 320 / 8,0 = 40 µmol/menit (tepat ½ Vmax).",
+        "Saat [S] = 12,0 mM: v = (80 × 12,0) / (4,0 + 12,0) = 960 / 16,0 = 60 µmol/menit."
+      ],
+      "jawabanAkhir": "v = 40 µmol/menit (saat [S] = 4,0 mM) dan v = 60 µmol/menit (saat [S] = 12,0 mM)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Laju Reaksi Enzim di Bawah Pengaruh Inhibitor Kompetitif",
+      "soal": "Pada enzim dengan Vmax = 80 µmol/menit dan Km = 4,0 mM, ditambahkan inhibitor kompetitif [I] = 3,0 mM (Ki = 1,5 mM) saat [S] = 4,0 mM. Hitung Km tampak (Km,app) dan laju reaksi baru (v)!",
+      "diketahui": [
+        "Vmax = 80 µmol/menit, Km = 4,0 mM",
+        "[I] = 3,0 mM, Ki = 1,5 mM, [S] = 4,0 mM"
+      ],
+      "strategi": "Hitung Km,app = Km(1 + [I]/Ki) sambil menjaga Vmax tetap, lalu hitung v.",
+      "langkahPenyelesaian": [
+        "Km,app = 4,0 × (1 + 3,0 / 1,5) = 4,0 × (1 + 2) = 12,0 mM.",
+        "v = (80 × 4,0) / (12,0 + 4,0) = 320 / 16,0 = 20 µmol/menit."
+      ],
+      "jawabanAkhir": "Km,app = 12,0 mM dan laju reaksi v = 20 µmol/menit (turun separuh)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Membedakan Inhibitor Kompetitif dan Nonkompetitif",
+      "soal": "Bagaimana cara membedakan inhibitor kompetitif dan inhibitor nonkompetitif hanya dengan mengamati perubahan Vmax, Km, serta respons terhadap penambahan substrat berlebih?",
+      "diketahui": [
+        "Data kinetika laju awal v terhadap [S]"
+      ],
+      "strategi": "Bandingkan situs pengikatan (sisi aktif vs alosterik) dan pengaruhnya pada batas asimtot Vmax serta titik tengah Km.",
+      "langkahPenyelesaian": [
+        "Inhibitor kompetitif bersaing di sisi aktif sehingga Km tampak meningkat, tetapi Vmax tetap dapat dicapai jika [S] dibuat sangat tinggi.",
+        "Inhibitor nonkompetitif mengikat sisi alosterik sehingga menurunkan Vmax tanpa mengubah Km; penambahan [S] setinggi apa pun tidak bisa memulihkan Vmax semula."
+      ],
+      "jawabanAkhir": "Kompetitif: Km naik, Vmax tetap (pulih oleh [S] tinggi) | Nonkompetitif: Vmax turun, Km tetap (tak pulih oleh [S])."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Inaktivasi Enzim Pepsin Lambung di Usus Halus",
+      "soal": "Enzim pepsin bekerja optimum pada pH ≈ 2 di lambung. Ketika bubur makanan berpindah ke usus halus yang bersuasana basa lemah (pH ≈ 8), aktivitas pepsin berhenti total. Jelaskan mekanisme molekuler penyebabnya!",
+      "diketahui": [
+        "pH optimum pepsin ≈ 2, pH usus halus ≈ 8"
+      ],
+      "strategi": "Kaitkan perubahan pH ekstrem dengan keadaan ionisasi rantai samping asam amino dan stabilitas struktur tersier enzim.",
+      "langkahPenyelesaian": [
+        "Lonjakan pH dari 2 ke 8 mendeprotonasi gugus –COOH dan –NH₃⁺ pada rantai samping penstabil lipatan tersier serta residu katalitik sisi aktif.",
+        "Hilangnya interaksi ionik dan ikatan hidrogen menyebabkan pepsin mengalami denaturasi konformasi sehingga tidak lagi mampu mengikat substrat protein."
+      ],
+      "jawabanAkhir": "Perubahan pH ekstrem mengubah muatan gugus rantai samping dan mendenaturasi bentuk sisi aktif pepsin."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Kinetika Michaelis–Menten",
+      "tipe": "hitungan",
+      "soal": "Suatu enzim katalase memiliki Vmax = 120 µmol/menit dan Km = 6,0 mM. Hitung laju awal reaksi (v) pada konsentrasi substrat [S] = 2,0 mM dan [S] = 18,0 mM!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Inhibisi Kompetitif",
+      "tipe": "hitungan",
+      "soal": "Sebuah reaksi enzimatik memiliki Vmax = 100 µmol/menit dan Km = 2,5 mM. Jika ditambahkan inhibitor kompetitif [I] = 4,0 mM dengan Ki = 2,0 mM pada saat [S] = 2,5 mM, hitung Km tampak (Km,app) dan laju reaksi (v)!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Makna Km & Afinitas",
+      "tipe": "konsep",
+      "soal": "Enzim A memiliki Km = 0,2 mM sedangkan Enzim B memiliki Km = 5,0 mM terhadap substrat yang sama. Enzim manakah yang memiliki afinitas lebih tinggi terhadap substrat tersebut? Jelaskan alasannya."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Strategi Membedakan Inhibitor",
+      "tipe": "konsep",
+      "soal": "Bagaimana cara membuktikan secara eksperimen bahwa suatu racun yang menghambat enzim bekerja sebagai inhibitor nonkompetitif, bukan inhibitor kompetitif, menggunakan variasi [S]?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Enzim & Kesetimbangan",
+      "tipe": "konsep",
+      "soal": "Benarkah enzim dapat meningkatkan jumlah produk akhir pada suatu reaksi kesetimbangan? Jelaskan kaitan kerja enzim dengan energi aktivasi (Ea) dan tetapan kesetimbangan (K)!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Enzim mempercepat reaksi biokimia dengan cara ....",
+      "options": [
+        "Menaikkan entalpi reaksi (ΔH)",
+        "Menggeser kesetimbangan ke arah produk",
+        "Menaikkan suhu lokal larutan secara spontan",
+        "Menurunkan energi aktivasi (Ea) melalui kompleks ES",
+        "Menambah jumlah substrat yang tersedia"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada persamaan Michaelis–Menten v = Vmax·[S]/(Km + [S]), saat konsentrasi substrat [S] tepat sama dengan Km, besar laju awal v adalah ....",
+      "options": ["Nol", "½ Vmax", "Vmax", "2 Vmax", "Km · Vmax"],
+      "answer": 1
+    },
+    {
+      "q": "Nilai tetapan Michaelis (Km) yang semakin kecil menunjukkan bahwa enzim memiliki ....",
+      "options": [
+        "Laju Vmax selalu nol",
+        "Struktur protein yang sudah terdenaturasi",
+        "Kebutuhan suhu di atas 100 °C",
+        "Ketergantungan mutlak pada inhibitor",
+        "Afinitas ikatan terhadap substrat yang lebih tinggi"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Penambahan inhibitor kompetitif ideal memengaruhi parameter kinetika enzim dengan cara ....",
+      "options": [
+        "Menaikkan Km tampak, sedangkan Vmax tetap",
+        "Menurunkan Vmax, sedangkan Km tetap",
+        "Menurunkan Km dan Vmax secara bersamaan",
+        "Menaikkan Km dan Vmax secara bersamaan",
+        "Mengubah nilai tetapan kesetimbangan reaksi K"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Inhibitor yang berikatan di sisi alosterik sehingga menurunkan Vmax tanpa mengubah Km disebut inhibitor ....",
+      "options": ["Kompetitif", "Substrat", "Nonkompetitif", "Kofaktor", "Holoenzim"],
+      "answer": 2
+    },
+    {
+      "q": "Suatu enzim mempunyai Vmax = 60 µmol/menit dan Km = 3 mM. Pada konsentrasi substrat [S] = 6 mM tanpa inhibitor, laju awal reaksi v adalah ....",
+      "options": ["20 µmol/menit", "40 µmol/menit", "30 µmol/menit", "45 µmol/menit", "60 µmol/menit"],
+      "answer": 1
+    },
+    {
+      "q": "Bagian protein penyusun enzim yang belum memiliki aktivitas katalitik sebelum bergabung dengan kofaktor atau koenzimnya disebut ....",
+      "options": ["Holoenzim", "Gugus prostetik", "Ribozim", "Apoenzim", "Substrat"],
+      "answer": 3
+    },
+    {
+      "q": "Model kerja enzim yang menyatakan bahwa sisi aktif bersifat fleksibel dan menyesuaikan bentuk saat substrat terikat adalah model ....",
+      "options": [
+        "Kunci dan gembok (Lock and Key)",
+        "Arrhenius–Eyring",
+        "Ketepatan terinduksi (Induced Fit)",
+        "Asam–Basa Brønsted",
+        "Watson–Crick"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika enzim memiliki Km = 2 mM dan diberi inhibitor kompetitif [I] = 4 mM dengan nilai Ki = 2 mM, maka nilai Km tampaknya (Km,app) menjadi ....",
+      "options": ["2 mM", "3 mM", "4 mM", "5 mM", "6 mM"],
+      "answer": 4
+    },
+    {
+      "q": "Pemanasan enzim jauh di atas suhu optimumnya (misal > 70 °C) menyebabkan laju reaksi turun drastis karena ....",
+      "options": [
+        "Enzim mengalami denaturasi sehingga konformasi sisi aktifnya rusak",
+        "Substrat berubah menjadi logam berat",
+        "Energi aktivasi reaksi menurun hingga nol",
+        "Nilai Km berubah menjadi bilangan negatif",
+        "Molekul air mengikat sisi alosterik secara kovalen"
+      ],
+      "answer": 0
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa sumbu mendatar grafik Michaelis–Menten adalah konsentrasi substrat [S] dan bukan waktu (t)? Kesalahan tafsir apa yang terjadi jika keduanya tertukar?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana konsep inhibisi kompetitif dan nonkompetitif menjelaskan cara kerja obat-obatan atau racun di dalam tubuh?"
+    }
+  ]
+}

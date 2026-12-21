@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "id": "struktur-lewis-oktet-11",
+  "meta": {
+    "judul": "Struktur Lewis, Aturan Oktet, dan Pengecualian Oktet",
+    "subjudul": "Menyusun struktur titik elektron Lewis secara sistematis, menghitung muatan formal untuk memilih struktur paling stabil, serta menganalisis penyimpangan aturan oktet.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 1: Ikatan Kimia & Bentuk Molekul",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Penentuan elektron valensi unsur golongan utama (IA–VIIIA)",
+      "Konsep ikatan kovalen tunggal, rangkap, dan koordinasi",
+      "Tren keelektronegatifan unsur dalam sistem periodik"
+    ],
+    "kataKunci": [
+      "struktur Lewis",
+      "aturan oktet",
+      "muatan formal",
+      "resonansi",
+      "oktet tak lengkap",
+      "oktet diperluas",
+      "elektron ganjil"
+    ],
+    "tujuanPembelajaran": [
+      "Menyusun struktur Lewis molekul netral dan ion poliatomik secara sistematis dari total elektron valensi.",
+      "Menghitung muatan formal (formal charge) tiap atom untuk menentukan struktur Lewis dan kontributor resonansi yang paling stabil.",
+      "Mengidentifikasi tiga kategori pengecualian aturan oktet: oktet tak lengkap (BeCl₂, BF₃), elektron ganjil (NO, NO₂), dan oktet diperluas (PCl₅, SF₆).",
+      "Menjelaskan keterbatasan unsur periode kedua dibanding periode ketiga ke bawah dalam menampung lebih dari 8 elektron valensi."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُۥ تَقْدِيرًا",
+    "arti": "Dan Dia telah menciptakan segala sesuatu, lalu menetapkan ukuran-ukurannya dengan tepat.",
+    "sumber": "QS. Al-Furqan (25): 2",
+    "tadabbur": "Setiap molekul hanya stabil apabila jumlah elektron valensi terhitung presisi dan tersebar dengan muatan formal sekecil mungkin. Ketetapan ukuran yang akurat dalam penciptaan Allah tampak nyata hingga pada jumlah elektron ikatan dan pasangan elektron bebas di sekitar satu atom pusat."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Struktur Lewis & Kaidah Oktet",
+    "deskripsi": "Klik setiap simpul untuk menelusuri alur penyusunan struktur Lewis hingga analisis pengecualian oktet.",
+    "nodes": [
+      {
+        "id": "lw-dasar",
+        "label": "Lambang Lewis & Aturan Oktet",
+        "ringkasan": "Representasi elektron valensi sebagai titik dan prosedur 5 langkah menyusun kerangka ikatan oktet/duplet.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "lw-rangkap",
+        "label": "Ikatan Rangkap & Koordinasi",
+        "ringkasan": "Pembentukan ikatan rangkap dua/tiga bila elektron belum cukup untuk oktet serta ikatan koordinasi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "lw-mf",
+        "label": "Muatan Formal & Resonansi",
+        "ringkasan": "Rumus MF = EV − (NEB + ½·EB) untuk memilih struktur paling stabil dan mendeteksi delokalisasi resonansi.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "lw-exception",
+        "label": "Pengecualian Oktet",
+        "ringkasan": "Oktet tak lengkap (BeCl₂, BF₃), spesies elektron ganjil (NO), dan oktet diperluas (PCl₅, SF₆).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "lw-app",
+        "label": "Miskonsepsi & Asam-Basa Lewis",
+        "ringkasan": "Penerapan struktur Lewis dalam memprediksi sifat asam Lewis BF₃ dan meluruskan salah kaprah muatan formal.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Total Elektron Valensi Molekul / Ion",
+      "rumus": "EV(total) = Σ EV(atom) − q(ion)",
+      "keterangan": "Untuk kation (+q), kurangi q elektron; untuk anion (−q), tambahkan |q| elektron (tanda −(−q) = +|q|)."
+    },
+    {
+      "label": "Jumlah Ikatan dari Kebutuhan Oktet",
+      "rumus": "EI = Σ(kebutuhan stabil) − EV(total)  ||  Jumlah Ikatan = [[EI|2]]",
+      "keterangan": "Kebutuhan stabil H = 2, atom oktet = 8. Berlaku untuk molekul/ion yang mematuhi kaidah oktet."
+    },
+    {
+      "label": "Muatan Formal (Formal Charge)",
+      "rumus": "MF = EV − (NEB + [[EB|2]])  ||  MF = EV − (e(bebas) + jumlah ikatan)",
+      "keterangan": "EV = elektron valensi atom bebas; NEB = elektron bebas tak berikatan; EB = elektron ikatan."
+    },
+    {
+      "label": "Pemeriksaan Kekekalan Muatan Total",
+      "rumus": "Σ MF(semua atom) = muatan total spesi",
+      "keterangan": "Pada molekul netral Σ MF = 0; pada ion poliatomik Σ MF sama dengan muatan ionnya."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "EV(IA–IVA)",
+      "nilai": "1, 2, 3, 4",
+      "catatan": "H/Li=1; Be=2; B=3; C=4 elektron valensi"
+    },
+    {
+      "simbol": "EV(VA–VIIA)",
+      "nilai": "5, 6, 7",
+      "catatan": "N/P=5; O/S=6; F/Cl=7 elektron valensi"
+    },
+    {
+      "simbol": "Periode 2",
+      "nilai": "Maks. 8 e⁻",
+      "catatan": "C, N, O, F tidak pernah melampaui oktet"
+    },
+    {
+      "simbol": "Periode ≥ 3",
+      "nilai": "Bisa > 8 e⁻",
+      "catatan": "P, S, Cl, Xe dapat membentuk oktet diperluas"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa boron trifluorida (BF₃) stabil meski atom B hanya dikelilingi 6 elektron, sedangkan belerang heksafluorida (SF₆) mampu menampung hingga 12 elektron di sekitar atom S?",
+    "narasi": [
+      "Pada tahun 1916, Gilbert N. Lewis memperkenalkan diagram titik elektron untuk memvisualisasikan distribusi ==elektron valensi== sebagai pasangan elektron ikatan (PEI) dan pasangan elektron bebas (PEB). Aturan oktet bekerja sangat baik untuk unsur periode kedua seperti C, N, O, dan F.",
+      "Namun, eksperimen menunjukkan sejumlah molekul justru lebih stabil dengan ==kurang dari 8 elektron== (seperti BeCl₂ dan BF₃) atau ==lebih dari 8 elektron== pada atom pusat periode ketiga ke atas (seperti PCl₅ dan SF₆). Di sinilah perhitungan ==muatan formal== membantu menjelaskan struktur elektronik paling stabil."
+    ],
+    "gambar": {
+      "src": "./assets/img/struktur-lewis-oktet-11/fenomena.webp",
+      "alt": "Diagram struktur skematis atom pusat berwarna hijau toska berikatan kovalen dengan empat atom terminal jingga di atas, bawah, kiri, kanan disertai empat titik pasangan elektron bebas di sekitar pusat.",
+      "caption": "Ilustrasi skematis distribusi ikatan dan elektron bebas pada atom pusat: keseimbangan pasangan elektron ikatan (PEI) dan pasangan elektron bebas (PEB) menentukan kestabilan struktur Lewis.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-terminal-atas",
+          "x": 50,
+          "y": 17,
+          "label": "Atom Terminal (Oktet Penuh)",
+          "penjelasan": "Atom luar berelektronegativitas tinggi (seperti F, Cl, atau O) hampir selalu dilengkapi hingga mencapai 8 elektron valensi terlebih dahulu dalam penyusunan struktur Lewis."
+        },
+        {
+          "id": "hs-terminal-kiri",
+          "x": 30,
+          "y": 50,
+          "label": "Pasangan Elektron Ikatan (PEI)",
+          "penjelasan": "Setiap garis ikatan tunggal mewakili 2 elektron (1 pasang) yang dibagi antara atom pusat dan atom terminal."
+        },
+        {
+          "id": "hs-peb-pusat",
+          "x": 61,
+          "y": 35,
+          "label": "Elektron Non-ikatan (PEB)",
+          "penjelasan": "Elektron bebas yang tidak digunakan untuk berikatan ditempatkan pada atom pusat apabila atom terminal sudah memenuhi kaidah oktet."
+        },
+        {
+          "id": "hs-terminal-bawah",
+          "x": 50,
+          "y": 83,
+          "label": "Kapasitas Kulit Valensi Pusat",
+          "penjelasan": "Unsur periode ketiga ke bawah (seperti P, S, Cl, Xe) dapat menampung lebih dari 4 pasang elektron di sekitar atom pusat (oktet diperluas)."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Lambang Titik Lewis & Prosedur Baku Menyusun Struktur Lewis",
+      "layout": "split",
+      "paragraf": [
+        "==Lambang Lewis== menuliskan simbol unsur yang dikelilingi titik-titik sesuai jumlah elektron valensinya. Elektron digambarkan berpasangan setelah keempat sisi (atas, bawah, kiri, kanan) masing-masing terisi satu titik.",
+        "Untuk menggambar struktur Lewis suatu molekul atau ion poliatomik, kita tidak boleh menebak secara acak. ==Jumlah total elektron valensi yang tersedia harus tetap kekal==—tidak boleh bertambah ataupun berkurang pada diagram akhir."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "5 Langkah Sistematis Menggambar Struktur Lewis",
+          "langkah": [
+            "Hitung EV(total) = jumlah elektron valensi seluruh atom; tambahkan elektron untuk muatan negatif atau kurangi untuk muatan positif.",
+            "Tentukan atom pusat: pilih atom dengan keelektronegatifan paling rendah (hidrogen H selalu menjadi atom terminal karena maksimal 1 ikatan).",
+            "Hubungkan setiap atom terminal ke atom pusat dengan satu ikatan tunggal (setiap garis = 2 elektron).",
+            "Lengkapi sisa elektron untuk memenuhi oktet (8 e⁻) semua atom terminal terlebih dahulu (H cukup 2 e⁻); sisa elektron diletakkan sebagai PEB di atom pusat.",
+            "Jika atom pusat belum mencapai oktet, geser PEB dari atom terminal untuk membentuk ikatan rangkap dua atau rangkap tiga hingga oktet tercapai."
+          ],
+          "kesimpulan": "Selalu cek ulang: jumlah (2 × jumlah garis ikatan) + jumlah seluruh titik PEB harus tepat sama dengan EV(total)."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": {
+          "mode": "lewis-octet"
+        },
+        "caption": "Pilih molekul H₂O, BF₃, SF₆, dan CO₂ untuk memeriksa jumlah PEI, PEB, dan status aturan oktet pada atom pusat."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Ikatan Kovalen Rangkap & Ikatan Kovalen Koordinasi",
+      "layout": "wide",
+      "paragraf": [
+        "Apabila jumlah elektron valensi lebih sedikit daripada kebutuhan ikatan tunggal oktet, atom pusat dan atom tetangganya (terutama C, N, O, S) ==membagi 2 atau 3 pasang elektron membentuk ikatan rangkap dua atau rangkap tiga==. Contoh klasik adalah CO₂ (O=C=O, total 16 e⁻) dan N₂ (N≡N, total 10 e⁻).",
+        "Pada spesi tertentu seperti karbon monoksida (CO), ion amonium (NH₄⁺), ion hidronium (H₃O⁺), dan adisi BF₃–NH₃, sepasang elektron ikatan berasal sepenuhnya dari satu atom donor menuju atom akseptor—inilah ==ikatan kovalen koordinasi (datif)==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Contoh Molekul dan Ion dengan Ikatan Rangkap serta Koordinasi",
+          "kolom": [
+            "Spesi",
+            "EV Total",
+            "Konfigurasi Atom Pusat",
+            "Jenis Ikatan Khusus",
+            "Status Oktet"
+          ],
+          "baris": [
+            [
+              "CO₂",
+              "4 + 2(6) = 16",
+              "2 ikatan rangkap dua, 0 PEB",
+              "Dua ikatan C=O",
+              "C dan O oktet (8 e⁻)"
+            ],
+            [
+              "HCN",
+              "1 + 4 + 5 = 10",
+              "1 tunggal C–H + 1 rangkap tiga C≡N",
+              "Ikatan rangkap tiga C≡N",
+              "H duplet; C & N oktet"
+            ],
+            [
+              "NH₄⁺",
+              "5 + 4(1) − 1 = 8",
+              "4 ikatan tunggal N–H, 0 PEB",
+              "1 kovalen koordinasi N→H⁺",
+              "N oktet; semua H duplet"
+            ],
+            [
+              "CO",
+              "4 + 6 = 10",
+              "Ikatan rangkap tiga C≡O, 1 PEB di C & O",
+              "1 ikatan koordinasi O→C",
+              "C dan O sama-sama oktet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Muatan Formal (Formal Charge) & Struktur Resonansi",
+      "layout": "wide",
+      "paragraf": [
+        "Sering kali terdapat lebih dari satu cara menggambar struktur Lewis yang sama-sama memenuhi aturan oktet. Untuk menentukan struktur mana yang paling realistis, kimiawan menghitung ==muatan formal (MF)==, yaitu muatan hipotesis yang dimiliki suatu atom apabila semua elektron ikatan dibagi sama rata antardua atom yang berikatan.",
+        "Struktur paling stabil adalah struktur dengan ==nilai mutlak muatan formal tiap atom paling kecil (mendekati nol)==, dan bila ada muatan formal tak nol, ==muatan formal negatif (−) harus berada pada atom yang paling elektronegatif==. Jika dua atau lebih struktur ekivalen dapat digambar dengan posisi ikatan rangkap berbeda (seperti pada CO₃²⁻ dan O₃), molekul sebenarnya merupakan ==hibrida resonansi== rata-ratanya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Perhitungan Muatan Formal (Formal Charge)",
+          "syarat": "Dihitung per atom pada satu struktur Lewis kandidat; jumlah seluruh MF wajib sama dengan muatan total spesi",
+          "rumus": "MF = EV − (NEB + [[EB|2]])  ||  MF = EV − (e(bebas) + jumlah ikatan)",
+          "kapanDipakai": "Memilih struktur Lewis paling stabil di antara beberapa kemungkinan kerangka/ikatan rangkap",
+          "keterangan": [
+            {
+              "simbol": "MF",
+              "arti": "muatan formal atom bersangkutan",
+              "satuan": "bilangan bulat"
+            },
+            {
+              "simbol": "EV",
+              "arti": "elektron valensi atom netral bebas (nomor golongan A)",
+              "satuan": "elektron"
+            },
+            {
+              "simbol": "NEB",
+              "arti": "jumlah elektron non-ikatan (titik bebas) pada atom itu",
+              "satuan": "elektron"
+            },
+            {
+              "simbol": "EB",
+              "arti": "jumlah elektron ikatan yang mengelilingi atom itu",
+              "satuan": "elektron"
+            }
+          ],
+          "catatan": "Muatan formal BUKAN muatan listrik nyata seperti pada ion; ia hanya alat pembukuan elektron untuk menilai kestabilan struktur."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Struktur Resonansi Ion Karbonat (CO₃²⁻) & Ozon (O₃)",
+          "kolom": [
+            "Spesi",
+            "Jumlah Penyumbang Resonansi Ekivalen",
+            "Orde Ikatan Rata-Rata",
+            "Distribusi Muatan Formal"
+          ],
+          "baris": [
+            [
+              "O₃",
+              "2 struktur (O=O–O ⇌ O–O=O)",
+              "1,5 per ikatan O–O",
+              "O ujung(−1), O pusat(+1), O ujung(0)"
+            ],
+            [
+              "CO₃²⁻",
+              "3 struktur (1 C=O dan 2 C–O⁻)",
+              "[[4|3]] = 1,33 per ikatan C–O",
+              "C(0), satu O(0), dua O(−1) → rata-rata −⅔ per O"
+            ],
+            [
+              "NO₃⁻",
+              "3 struktur (1 N=O dan 2 N–O⁻)",
+              "[[4|3]] = 1,33 per ikatan N–O",
+              "N(+1), satu O(0), dua O(−1)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Tiga Pengecualian Aturan Oktet (BeCl₂, BF₃, PCl₅, SF₆)",
+      "layout": "split",
+      "paragraf": [
+        "Aturan oktet memiliki tiga penyimpangan penting. Pertama, ==oktet tak lengkap== pada senyawa kovalen unsur kecil Golongan IIA dan IIIA: ==BeCl₂ stabil dengan 4 elektron== di sekitar Be, sedangkan ==BF₃ stabil dengan 6 elektron== di sekitar B karena elektronegativitas F dan Cl terlalu besar untuk membentuk ikatan rangkap yang menimbulkan muatan formal positif pada F/Cl.",
+        "Kedua, ==molekul berelektron ganjil== seperti NO (11 EV) dan NO₂ (17 EV) yang mustahil berpasangan genap semua sehingga bersifat radikal bebas paramagnetik. Ketiga, ==oktet diperluas (hipervalen)== pada atom pusat periode ketiga ke bawah seperti ==PCl₅ (10 e⁻ pada P)== dan ==SF₆ (12 e⁻ pada S)== karena ukurannya cukup besar untuk menampung lebih dari 4 ligan serta dapat meminimalkan muatan formal."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Peta Lengkap Tiga Kategori Pengecualian Aturan Oktet",
+          "kolom": [
+            "Kategori",
+            "Contoh",
+            "Elektron di Atom Pusat",
+            "Alasan Kestabilan"
+          ],
+          "baris": [
+            [
+              "Oktet Tak Lengkap",
+              "BeCl₂",
+              "4 elektron (2 PEI, 0 PEB)",
+              "Be hanya punya 2 EV; memaksa rangkap membuat MF(Cl) = +1 dan MF(Be) = −2"
+            ],
+            [
+              "Oktet Tak Lengkap",
+              "BF₃",
+              "6 elektron (3 PEI, 0 PEB)",
+              "Semua MF = 0 pada ikatan tunggal; jika B=F dibuat, F bermuatan formal +1"
+            ],
+            [
+              "Elektron Ganjil",
+              "NO, NO₂",
+              "7 elektron pada N (di NO₂)",
+              "Total EV ganjil (11 atau 17) tidak dapat dibagi menjadi pasangan oktet penuh"
+            ],
+            [
+              "Oktet Diperluas",
+              "PCl₅",
+              "10 elektron (5 PEI, 0 PEB)",
+              "Fosforus (Periode 3) membentuk 5 ikatan dengan MF(P) = 0"
+            ],
+            [
+              "Oktet Diperluas",
+              "SF₆",
+              "12 elektron (6 PEI, 0 PEB)",
+              "Belerang (Periode 3) membentuk 6 ikatan dengan MF(S) = 0"
+            ]
+          ],
+          "catatan": "Unsur periode kedua (C, N, O, F) TIDAK PERNAH membentuk oktet diperluas (misalnya NCl₅ dan OF₆ tidak ada) karena atomnya terlalu kecil dan hanya memiliki 4 orbital valensi (2s dan 2p)."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": {
+          "mode": "lewis-octet"
+        },
+        "caption": "Bandingkan BF₃ (6 e⁻, oktet tak lengkap) dan SF₆ (12 e⁻, oktet diperluas) pada simulasi struktur Lewis."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Miskonsepsi Struktur Lewis & Penerapan Asam-Basa Lewis",
+      "layout": "wide",
+      "paragraf": [
+        "Pengecualian oktet tidak berarti atom-atom tersebut tak reaktif. Karena hanya memiliki 6 elektron di kulit valensinya, ==BF₃ bertindak sebagai akseptor pasangan elektron (asam Lewis)== yang mudah bereaksi dengan donor pasangan elektron seperti ==NH₃ (basa Lewis)== membentuk ikatan kovalen koordinasi F₃B←NH₃, di mana boron akhirnya mencapai 8 elektron!",
+        "Di sisi lain, untuk senyawa periode ketiga seperti sulfat (SO₄²⁻) dan fosfat (PO₄³⁻), ekspansi oktet (membentuk 2 atau 1 ikatan rangkap S=O / P=O) menghasilkan ==muatan formal mendekati nol== sekaligus panjang ikatan eksperimen yang lebih pendek daripada ikatan tunggal."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Struktur Lewis & Kaidah Oktet",
+          "item": [
+            {
+              "salah": "BeCl₂ dan BF₃ bersifat senyawa ionik karena Be dan B berada di sisi kiri tabel periodik.",
+              "benar": "BeCl₂ dan BF₃ adalah molekul kovalen dengan oktet tak lengkap (4 e⁻ dan 6 e⁻).",
+              "alasan": "Ion Be²⁺ dan B³⁺ terlalu kecil dan bermuatan rapat sehingga mempolarisasi awan elektron Cl⁻/F⁻ menjadi ikatan kovalen."
+            },
+            {
+              "salah": "Nitrogen dapat membentuk senyawa NCl₅ seperti fosforus membentuk PCl₅ karena sama-sama Golongan VA.",
+              "benar": "PCl₅ eksis (oktet diperluas), sedangkan NCl₅ tidak stabil dan tidak terbentuk.",
+              "alasan": "Nitrogen adalah unsur periode 2 yang hanya memiliki 4 orbital valensi (maksimum 8 elektron) dan jari-jari terlalu sempit untuk 5 atom Cl."
+            },
+            {
+              "salah": "Struktur resonansi berarti molekul berosilasi bolak-balik sangat cepat antara satu bentuk dan bentuk lain.",
+              "benar": "Molekul hanya memiliki satu struktur nyata tunggal berupa hibrida rata-rata dari semua kontributor resonansi.",
+              "alasan": "Elektron pi (π) terdelokalisasi sepanjang waktu; panjang semua ikatan C–O pada CO₃²⁻ terbukti identik secara eksperimen."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Konsep Oktet & Resonansi di Industri",
+          "item": [
+            {
+              "tag": "Katalisis",
+              "konteks": "Katalis Asam Lewis BF₃ dalam Sintesis Organik",
+              "penjelasan": "Kekosongan orbital pada atom B membuat BF₃ sangat efektif mengaktifkan gugus kaya elektron dalam industri polimerisasi dan farmasi."
+            },
+            {
+              "tag": "Dielektrik",
+              "konteks": "Gas SF₆ sebagai Isolator Tegangan Tinggi",
+              "penjelasan": "Struktur simetris oktet diperluas SF₆ (6 ikatan S–F jenuh) menjadikannya gas sangat stabil, tidak mudah terbakar, dan isolator gardu listrik PLN."
+            },
+            {
+              "tag": "Atmosfer",
+              "konteks": "Radikal NO dan NO₂ dalam Kabut Asap Fotokimia",
+              "penjelasan": "Elektron tak berpasangan akibat jumlah EV ganjil menjadikan gas NO dan NO₂ dari knalpot sangat reaktif memicu pembentukan ozon troposfer."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menyusun Struktur Lewis Ion Nitrat (NO₃⁻) Secara Sistematis",
+      "soal": "Hitung total elektron valensi, jumlah ikatan, dan gambarkan distribusi pasangan elektron ikatan (PEI) dan pasangan elektron bebas (PEB) pada ion nitrat (NO₃⁻) sesuai aturan oktet!",
+      "diketahui": [
+        "EV(N) = 5; EV(O) = 6; muatan ion = −1 (menambah 1 elektron)",
+        "Jumlah atom: 1 N (pusat, EN lebih rendah) dan 3 O (terminal)"
+      ],
+      "strategi": "Hitung EV(total) termasuk muatan anion, buat 3 ikatan tunggal, lengkapi oktet oksigen, lalu bentuk ikatan rangkap jika atom pusat N belum oktet.",
+      "langkahPenyelesaian": [
+        "EV(total) = 5 + 3(6) + 1 = 24 elektron (12 pasang elektron).",
+        "Buat 3 ikatan tunggal N–O (memakai 3 × 2 = 6 elektron; sisa 18 elektron).",
+        "Lengkapi oktet 3 atom O dengan masing-masing 3 PEB (3 × 6 = 18 elektron; sisa 0).",
+        "Atom pusat N baru memiliki 6 elektron, sehingga 1 PEB dari salah satu atom O digeser menjadi ikatan rangkap N=O.",
+        "Hasil akhir: N mengikat 1 O rangkap dua (2 PEB) dan 2 O tunggal (masing-masing 3 PEB); N tidak punya PEB (oktet terpenuhi dengan 3 struktur resonansi)."
+      ],
+      "jawabanAkhir": "EV total = 24 e⁻; atom N membentuk 1 ikatan rangkap N=O dan 2 ikatan tunggal N–O (0 PEB di N, total 8 PEB di ketiga O) dengan 3 kontributor resonansi."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Struktur Lewis Terbaik Ion Sianat (OCN⁻) via Muatan Formal",
+      "soal": "Ion sianat (OCN⁻) memiliki tiga kandidat struktur resonansi berurutan (atom pusat C):\n(I) O≡C–N  (O punya 1 PEB, N punya 3 PEB)\n(II) O=C=N  (O punya 2 PEB, N punya 2 PEB)\n(III) O–C≡N  (O punya 3 PEB, N punya 1 PEB)\nHitung muatan formal tiap atom pada ketiga struktur dan tentukan kontributor yang paling dominan!",
+      "diketahui": [
+        "EV(O) = 6; EV(C) = 4; EV(N) = 5",
+        "Rumus: MF = EV − (e(bebas) + jumlah ikatan)"
+      ],
+      "strategi": "Hitung MF masing-masing atom untuk struktur I, II, dan III, lalu pilih struktur dengan |MF| terkecil dan muatan formal negatif pada atom paling elektronegatif (EN(O) = 3,44 > EN(N) = 3,04).",
+      "langkahPenyelesaian": [
+        "Struktur (I) O≡C–N: MF(O) = 6−(2+3) = +1; MF(C) = 4−(0+4) = 0; MF(N) = 5−(6+1) = −2.",
+        "Struktur (II) O=C=N: MF(O) = 6−(4+2) = 0; MF(C) = 4−(0+4) = 0; MF(N) = 5−(4+2) = −1.",
+        "Struktur (III) O–C≡N: MF(O) = 6−(6+1) = −1; MF(C) = 4−(0+4) = 0; MF(N) = 5−(2+3) = 0.",
+        "Bandingkan: (I) paling tidak stabil karena punya +1 pada O (atom paling elektronegatif) dan −2 pada N. Antara (II) dan (III), keduanya punya satu MF = −1 dan dua MF = 0, tetapi (III) menempatkan −1 pada oksigen (EN lebih besar dari N)."
+      ],
+      "jawabanAkhir": "Struktur (III) [O–C≡N]⁻ paling dominan karena MF(O) = −1, MF(C) = 0, MF(N) = 0 (muatan negatif berada pada O yang paling elektronegatif)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Mengklasifikasikan Molekul Penyimpangan Oktet (BF₃, BeCl₂, PCl₅, SF₆, NO)",
+      "soal": "Kelompokkan molekul berikut berdasarkan kesesuaian atau jenis penyimpangan aturan oktet pada atom pusatnya: CH₄, BeCl₂, BF₃, NO, PCl₅, dan SF₆!",
+      "diketahui": [
+        "CH₄: C (EV=4) + 4 H → 8 e⁻ di C",
+        "BeCl₂: Be (EV=2) + 2 Cl → 4 e⁻ di Be",
+        "BF₃: B (EV=3) + 3 F → 6 e⁻ di B",
+        "NO: N (EV=5) + O (EV=6) → 11 e⁻ total",
+        "PCl₅: P (EV=5) + 5 Cl → 10 e⁻ di P",
+        "SF₆: S (EV=6) + 6 F → 12 e⁻ di S"
+      ],
+      "strategi": "Hitung jumlah elektron yang mengelilingi atom pusat pada struktur Lewis dengan muatan formal nol.",
+      "langkahPenyelesaian": [
+        "Memenuhi oktet (8 e⁻): CH₄ (4 ikatan tunggal C–H = 8 elektron).",
+        "Oktet tak lengkap (< 8 e⁻): BeCl₂ (4 elektron) dan BF₃ (6 elektron).",
+        "Elektron ganjil: NO (total 11 elektron valensi, N dikelilingi 7 elektron).",
+        "Oktet diperluas (> 8 e⁻): PCl₅ (10 elektron) dan SF₆ (12 elektron)."
+      ],
+      "jawabanAkhir": "Oktet: CH₄ | Oktet tak lengkap: BeCl₂, BF₃ | Elektron ganjil: NO | Oktet diperluas: PCl₅, SF₆."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Perubahan Struktur Lewis dan Muatan Formal pada Reaksi BF₃ + NH₃",
+      "soal": "Saat gas BF₃ dicampur dengan gas NH₃ terbentuk padatan putih F₃B–NH₃. Bagaimana perubahan jumlah elektron di sekitar atom B serta muatan formal atom B dan N sebelum dan sesudah bereaksi?",
+      "diketahui": [
+        "Pada BF₃: B membentuk 3 ikatan tunggal dengan F (0 PEB)",
+        "Pada NH₃: N membentuk 3 ikatan tunggal dengan H dan memiliki 1 PEB",
+        "EV(B) = 3; EV(N) = 5"
+      ],
+      "strategi": "Hitung elektron di sekitar B dan muatan formal B serta N sebelum dan sesudah pembentukan ikatan koordinasi B←N.",
+      "langkahPenyelesaian": [
+        "Sebelum reaksi: B memiliki 6 e⁻ dengan MF(B) = 3−(0+3) = 0; N memiliki 8 e⁻ dengan MF(N) = 5−(2+3) = 0.",
+        "Saat bereaksi: PEB dari atom N disumbangkan ke atom B membentuk ikatan kovalen koordinasi B–N.",
+        "Sesudah reaksi: B kini memiliki 4 ikatan (8 e⁻, mencapai oktet!) dengan MF(B) = 3−(0+4) = −1; N tetap memiliki 8 e⁻ (4 ikatan, 0 PEB) dengan MF(N) = 5−(0+4) = +1."
+      ],
+      "jawabanAkhir": "Elektron di sekitar B naik dari 6 menjadi 8 (oktet); MF berubah dari B(0), N(0) menjadi B(−1), N(+1)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Penyusunan Struktur Lewis",
+      "tipe": "hitungan",
+      "soal": "Hitung total elektron valensi, jumlah ikatan, dan jumlah PEB pada atom pusat untuk molekul/ion berikut: (a) CO₂, (b) SO₂, dan (c) NH₄⁺."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Perhitungan Muatan Formal",
+      "tipe": "hitungan",
+      "soal": "Untuk molekul dinitrogen monoksida (N₂O) dengan kerangka N–N–O, bandingkan dua struktur kandidat: (A) N≡N–O (N kiri 1 PEB, O kanan 3 PEB) dan (B) N=N=O (N kiri 2 PEB, O kanan 2 PEB). Hitung muatan formal tiap atom dan tentukan struktur yang lebih dominan!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Pengecualian Oktet",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa atom boron pada BF₃ tidak membentuk satu ikatan rangkap B=F agar mencapai oktet penuh, melainkan tetap stabil dengan 6 elektron di sekitar B!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Periode 2 vs Periode 3",
+      "tipe": "konsep",
+      "soal": "Mengapa belerang dapat membentuk molekul SF₆ (oktet diperluas), sedangkan oksigen yang berada satu golongan di atasnya hanya mampu membentuk OF₂ dan tidak pernah membentuk OF₆?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Resonansi & Orde Ikatan",
+      "tipe": "hitungan",
+      "soal": "Ion nitrit (NO₂⁻) memiliki dua struktur resonansi ekivalen yang memenuhi oktet. Hitung total elektron valensi NO₂⁻, muatan formal rata-rata setiap atom O, serta orde ikatan rata-rata N–O!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Total elektron valensi yang harus didistribusikan pada struktur Lewis ion karbonat (CO₃²⁻) adalah .... (EV: C = 4, O = 6)",
+      "options": [
+        "20 elektron",
+        "24 elektron",
+        "22 elektron",
+        "18 elektron",
+        "26 elektron"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada struktur Lewis molekul NH₃, jumlah pasangan elektron ikatan (PEI) dan pasangan elektron bebas (PEB) pada atom pusat N berturut-turut adalah ....",
+      "options": [
+        "2 PEI dan 2 PEB",
+        "4 PEI dan 0 PEB",
+        "3 PEI dan 0 PEB",
+        "3 PEI dan 1 PEB",
+        "1 PEI dan 3 PEB"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Jika pada suatu struktur Lewis atom belerang (EV = 6) memiliki 2 ikatan rangkap dua (total 4 garis ikatan) dan tidak memiliki pasangan elektron bebas (0 PEB), muatan formal atom S adalah ....",
+      "options": [
+        "0",
+        "+2",
+        "−2",
+        "+1",
+        "−1"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Kelompok senyawa berikut yang seluruhnya merupakan pengecualian aturan oktet kategori oktet tak lengkap adalah ....",
+      "options": [
+        "PCl₅ dan SF₆",
+        "CO₂ dan H₂O",
+        "NO dan NO₂",
+        "NH₄⁺ dan CH₄",
+        "BeCl₂ dan BF₃"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Jumlah elektron valensi yang mengelilingi atom pusat pada molekul PCl₅ dan SF₆ berturut-turut adalah ....",
+      "options": [
+        "8 dan 10 elektron",
+        "10 dan 8 elektron",
+        "10 dan 12 elektron",
+        "12 dan 10 elektron",
+        "6 dan 12 elektron"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Molekul berikut yang termasuk pengecualian aturan oktet karena memiliki jumlah total elektron valensi ganjil adalah ....",
+      "options": [
+        "NO₂",
+        "N₂O",
+        "CO₂",
+        "SO₂",
+        "BF₃"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Kriteria utama untuk memilih struktur Lewis yang paling stabil di antara beberapa kandidat bermuatan formal tak nol adalah ....",
+      "options": [
+        "Atom pusat harus selalu memiliki muatan formal negatif paling besar",
+        "Seluruh ikatan dibuat tunggal walaupun atom terminal kekurangan oktet",
+        "Struktur dengan jumlah elektron valensi terbanyak tanpa memperhatikan muatan",
+        "Atom hidrogen diletakkan sebagai atom pusat agar simetris",
+        "Nilai mutlak muatan formal sekecil mungkin dan muatan negatif berada pada atom paling elektronegatif"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pernyataan yang benar mengenai ketiga ikatan N–O dalam ion nitrat (NO₃⁻) adalah ....",
+      "options": [
+        "Satu ikatan jauh lebih pendek daripada dua ikatan lainnya secara permanen",
+        "Ion nitrat tidak dapat digambarkan menggunakan struktur Lewis",
+        "Ketiga ikatan N–O identik panjang dan kekuatannya dengan orde ikatan rata-rata 1,33 akibat resonansi",
+        "Atom N memiliki 2 pasangan elektron bebas di dalam ion nitrat",
+        "Total muatan formal seluruh atom dalam NO₃⁻ adalah 0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Unsur oksigen tidak dapat membentuk molekul OF₆ seperti belerang membentuk SF₆ karena ....",
+      "options": [
+        "Oksigen bukan merupakan unsur golongan VIA",
+        "Oksigen berada pada periode 2 sehingga tidak mampu mengakomodasi lebih dari 8 elektron valensi",
+        "Fluor tidak cukup elektronegatif untuk berikatan dengan oksigen",
+        "Oksigen hanya dapat membentuk ikatan ionik dengan halogen",
+        "Molekul SF₆ sebenarnya merupakan senyawa ionik"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam reaksi pembentukan spesi F₃B←NH₃ dari BF₃ dan NH₃, pernyataan yang tepat adalah ....",
+      "options": [
+        "BF₃ bertindak sebagai basa Lewis karena menyumbangkan 2 elektron",
+        "Atom boron tetap hanya dikelilingi 6 elektron setelah reaksi selesai",
+        "Tidak ada perubahan muatan formal pada atom B maupun N",
+        "NH₃ menyumbangkan pasangan elektron bebasnya ke atom B sehingga boron mencapai oktet (8 e⁻)",
+        "Ikatan antara B dan N adalah ikatan ionik"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Langkah mana dalam penyusunan struktur Lewis dan perhitungan muatan formal yang paling membantu mencegah kesalahan saat menggambar ion poliatomik?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana kamu membedakan secara cepat kapan suatu atom boleh melampaui oktet (seperti PCl₅/SF₆) dan kapan ia berhenti di bawah oktet (seperti BeCl₂/BF₃)?"
+    }
+  ]
+}

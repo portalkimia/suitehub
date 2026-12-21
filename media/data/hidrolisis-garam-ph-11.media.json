@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "id": "hidrolisis-garam-ph-11",
+  "meta": {
+    "judul": "Hidrolisis Garam, Jenis-Jenis Garam, dan Perhitungan pH",
+    "subjudul": "Menganalisis reaksi kation dan anion garam dengan air, mengklasifikasikan empat jenis garam, dan menghitung pH larutan garam secara akurat untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Buffer, Hidrolisis & Kelarutan (Ksp)",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Teori asam-basa Brønsted-Lowry dan pasangan asam-basa konjugasi",
+      "Perbedaan asam-basa kuat dan lemah beserta tetapan Ka dan Kb",
+      "Autoprotolisis air (Kw = 1,0 × 10⁻¹⁴ pada 25 °C) dan perhitungan pH"
+    ],
+    "kataKunci": [
+      "hidrolisis garam",
+      "hidrolisis parsial",
+      "hidrolisis total",
+      "tetapan hidrolisis Kh",
+      "garam asam",
+      "garam basa",
+      "garam netral",
+      "valensi ion garam"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan mengapa sebagian larutan garam bersifat asam atau basa sementara garam lain bersifat netral berdasarkan reaksi ionnya dengan air.",
+      "Membedakan garam tidak terhidrolisis, terhidrolisis parsial (kation atau anion), dan terhidrolisis total.",
+      "Menghitung tetapan hidrolisis (Kh) dan pH larutan garam dari konsentrasi garam atau dari reaksi penetralan tepat habis asam dan basa."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَلَوْ أَنَّمَا فِي الْأَرْضِ مِنْ شَجَرَةٍ أَقْلَامٌ وَالْبَحْرُ يَمُدُّهُ مِنْ بَعْدِهِ سَبْعَةُ أَبْحُرٍ مَّا نَفِدَتْ كَلِمَاتُ اللَّهِ",
+    "arti": "Dan seandainya pohon-pohon di bumi menjadi pena dan laut (menjadi tinta), ditambahkan kepadanya tujuh laut (lagi) sesudah (kering)-nya, niscaya tidak akan habis-habisnya (dituliskan) kalimat Allah.",
+    "sumber": "QS. Luqman (31): 27",
+    "tadabbur": "Air laut tidak sekadar melarutkan garam netral NaCl, melainkan menyimpan beragam ion lemah seperti bikarbonat, borat, dan ion logam yang berinteraksi halus dengan molekul air. Mempelajari hidrolisis garam menyingkap bagaimana setiap ion bekerja sesuai ketetapan hukum kesetimbangan yang presisi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Hidrolisis Garam dan pH",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan konsep lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "hg-konsep",
+        "label": "Konsep & Syarat Hidrolisis",
+        "ringkasan": "Hanya ion konjugat yang berasal dari asam lemah atau basa lemah yang mampu bereaksi dengan air (terhidrolisis).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "hg-jenis",
+        "label": "4 Golongan Garam",
+        "ringkasan": "AK+BK (netral), AL+BK (basa, hidrolisis anion), AK+BL (asam, hidrolisis kation), dan AL+BL (hidrolisis total).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "hg-rumus",
+        "label": "Kh & Perhitungan pH",
+        "ringkasan": "Kh = Kw/Ka untuk anion lemah; Kh = Kw/Kb untuk kation lemah; perhatikan valensi ion garam dalam konsentrasi ion.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "hg-titrasi",
+        "label": "Penetralan Tepat Habis",
+        "ringkasan": "Saat mol H⁺ asam dan mol OH⁻ basa tepat habis bereaksi membentuk garam, pH larutan ditentukan oleh hidrolisis garamnya.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "hg-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Garam bukan selalu netral; tawas Al₂(SO₄)₃, pupuk ZA, dan soda kue bekerja memanfaatkan sifat hidrolisis.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Hidrolisis Anion Garam Basa (AL + BK)",
+      "rumus": "Kh = [[Kw|Ka]] || [OH⁻] = √([[Kw|Ka]] · [A⁻])",
+      "keterangan": "pOH = −log[OH⁻] dan pH = 14 − pOH; [A⁻] = valensi anion × M(garam)."
+    },
+    {
+      "label": "Hidrolisis Kation Garam Asam (AK + BL)",
+      "rumus": "Kh = [[Kw|Kb]] || [H⁺] = √([[Kw|Kb]] · [BH⁺])",
+      "keterangan": "pH = −log[H⁺]; [BH⁺] = valensi kation × M(garam)."
+    },
+    {
+      "label": "Hidrolisis Total Garam (AL + BL)",
+      "rumus": "Kh = [[Kw|Ka · Kb]] || [H⁺] = √([[Kw · Ka|Kb]])",
+      "keterangan": "pH tidak bergantung pada konsentrasi garam (dalam aproksimasi encer): Ka > Kb asam, Ka < Kb basa."
+    },
+    {
+      "label": "Konsentrasi Garam dari Reaksi Penetralan",
+      "rumus": "M(garam) = [[n(garam)|V(total)]]",
+      "keterangan": "Gunakan volume total V₁ + V₂ saat asam dan basa tepat habis bereaksi."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Kw (25 °C)",
+      "nilai": "1,0 × 10⁻¹⁴",
+      "catatan": "pKw = 14,0; pH + pOH = 14"
+    },
+    {
+      "simbol": "Ka CH₃COOH",
+      "nilai": "1,8 × 10⁻⁵ (sering dibulatkan 1,0 × 10⁻⁵)",
+      "catatan": "Asam asetat (asam lemah)"
+    },
+    {
+      "simbol": "Kb NH₃",
+      "nilai": "1,8 × 10⁻⁵ (sering dibulatkan 1,0 × 10⁻⁵)",
+      "catatan": "Amonia (basa lemah)"
+    },
+    {
+      "simbol": "Ka HCN",
+      "nilai": "4,9 × 10⁻¹⁰",
+      "catatan": "Asam sianida (asam sangat lemah)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Semua garam adalah hasil reaksi asam dan basa, namun mengapa larutan NH₄Cl memerahkan lakmus biru, CH₃COONa membirukan lakmus merah, dan NaCl tetap netral di pH 7?",
+    "narasi": [
+      "Banyak siswa menyangka setiap garam pasti ber-pH 7 karena terbentuk dari reaksi penetralan. Faktanya, ketika garam melarut sempurna di dalam air, ==ion-ion yang berasal dari asam lemah atau basa lemah merupakan konjugat kuat yang mampu bereaksi dengan molekul air==—peristiwa inilah yang disebut ==hidrolisis garam==.",
+      "Pada larutan NH₄Cl, kation NH₄⁺ mendonorkan proton ke air menghasilkan ion H₃O⁺ sehingga ==pH turun di bawah 7 (larutan merah pada indikator)==. Sebaliknya, pada CH₃COONa, anion CH₃COO⁻ menarik proton dari air dan melepas OH⁻ sehingga ==pH naik di atas 7 (larutan biru)==, sedangkan Na⁺ dan Cl⁻ terlalu lemah untuk bereaksi dengan air sehingga NaCl bertahan di pH 7."
+    ],
+    "gambar": {
+      "src": "./assets/img/hidrolisis-garam-ph-11/fenomena.webp",
+      "alt": "Tiga gelas kimia berisi larutan garam dengan indikator berbeda warna: merah muda di kiri (garam asam), hijau toska di tengah (garam netral), dan biru di kanan (garam basa) beserta bola penanda ion di atasnya.",
+      "caption": "Perbandingan sifat asam-basa tiga golongan larutan garam dalam indikator: garam asam (kiri, pH < 7), garam netral (tengah, pH = 7), dan garam basa (kanan, pH > 7).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-acid-salt",
+          "x": 14,
+          "y": 74,
+          "label": "Larutan Garam Asam (pH < 7, misal NH₄Cl)",
+          "penjelasan": "Kation basa lemah (NH₄⁺) terhidrolisis parsial: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ sehingga konsentrasi [H₃O⁺] > [OH⁻]."
+        },
+        {
+          "id": "hs-cation-sphere",
+          "x": 21,
+          "y": 28,
+          "label": "Ion Terhidrolisis (Kation/Anion Konjugat Lemah)",
+          "penjelasan": "Hanya ion yang berasal dari elektrolit lemah (asam lemah atau basa lemah) yang memiliki afinitas cukup kuat untuk memutus ikatan O–H air."
+        },
+        {
+          "id": "hs-neutral-salt",
+          "x": 50,
+          "y": 79,
+          "label": "Larutan Garam Netral (pH = 7, misal NaCl)",
+          "penjelasan": "Baik Na⁺ (dari NaOH kuat) maupun Cl⁻ (dari HCl kuat) tidak mengalami hidrolisis sehingga kesetimbangan air tidak bergeser."
+        },
+        {
+          "id": "hs-basic-salt",
+          "x": 86,
+          "y": 74,
+          "label": "Larutan Garam Basa (pH > 7, misal CH₃COONa)",
+          "penjelasan": "Anion asam lemah (CH₃COO⁻) terhidrolisis parsial menarik H⁺ dari air: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mekanisme Molekuler & Syarat Terjadinya Hidrolisis",
+      "layout": "split",
+      "paragraf": [
+        "Kata hidrolisis berasal dari bahasa Yunani ==hydro (air) dan lysis (penguraian)==. Dalam kimia larutan, hidrolisis garam adalah ==reaksi kesetimbangan antara kation atau anion garam dengan molekul air== yang menghasilkan ion H₃O⁺ (H⁺) atau ion OH⁻.",
+        "Mengapa Na⁺ dan Cl⁻ tidak terhidrolisis? Menurut teori Brønsted-Lowry, ==semakin kuat suatu asam atau basa, semakin lemah spesi konjugasinya==. HCl adalah asam sangat kuat sehingga basa konjugasinya Cl⁻ sangat lemah dan tidak mampu merebut proton dari H₂O. Sebaliknya, CH₃COOH adalah asam lemah sehingga CH₃COO⁻ merupakan basa konjugasi yang cukup kuat untuk bereaksi dengan air."
+      ],
+      "poinKunci": [
+        "Ion dari asam kuat (Cl⁻, Br⁻, I⁻, NO₃⁻, SO₄²⁻, ClO₄⁻) TIDAK terhidrolisis",
+        "Ion dari basa kuat (Na⁺, K⁺, Li⁺, Ca²⁺, Ba²⁺) TIDAK terhidrolisis",
+        "Ion dari asam lemah (CH₃COO⁻, CN⁻, F⁻, CO₃²⁻) dan basa lemah (NH₄⁺, Al³⁺, Fe³⁺) TERHIDROLISIS"
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Kunci Cepat Mengenali Asal Garam",
+          "isi": "Pecah rumus garam menjadi kation pembentuk basa dan anion pembentuk asam. Sebagai contoh, K₂CO₃ berasal dari KOH (basa kuat) + H₂CO₃ (asam lemah), sehingga hanya anion CO₃²⁻ yang terhidrolisis menghasilkan sifat basa."
+        }
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "hydrolysis" },
+        "caption": "Pilih keempat jenis garam (NaCl, CH₃COONa, NH₄Cl, CH₃COONH₄) untuk mengamati tipe hidrolisis, reaksi ion dengan air, dan perkiraan pH-nya."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Empat Golongan Garam & Reaksi Hidrolisisnya",
+      "layout": "wide",
+      "paragraf": [
+        "Berdasarkan kekuatan asam dan basa pembentuknya, seluruh garam anorganik maupun organik dikelompokkan menjadi ==empat golongan utama==. Mengetahui golongannya langsung menentukan apakah garam mengalami tidak terhidrolisis, hidrolisis parsial (sebagian), atau hidrolisis total."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Klasifikasi Lengkap Empat Golongan Garam",
+          "kolom": ["Asal Garam", "Jenis Hidrolisis", "Ion yang Bereaksi dengan Air", "Sifat & pH (25 °C)", "Contoh Garam"],
+          "baris": [
+            ["Asam Kuat + Basa Kuat (AK + BK)", "Tidak terhidrolisis", "Tidak ada (hanya terhidrasi)", "==Netral (pH = 7)==", "NaCl, KNO₃, Na₂SO₄, BaCl₂"],
+            ["Asam Lemah + Basa Kuat (AL + BK)", "Hidrolisis parsial anion", "Anion A⁻ + H₂O ⇌ HA + ==OH⁻==", "==Basa (pH > 7)==", "CH₃COONa, NaF, KCN, Na₂CO₃"],
+            ["Asam Kuat + Basa Lemah (AK + BL)", "Hidrolisis parsial kation", "Kation BH⁺ + H₂O ⇌ B + ==H₃O⁺==", "==Asam (pH < 7)==", "NH₄Cl, (NH₄)₂SO₄, AlCl₃, FeCl₃"],
+            ["Asam Lemah + Basa Lemah (AL + BL)", "Hidrolisis total", "Kation dan anion keduanya bereaksi", "==Bergantung Ka vs Kb==", "CH₃COONH₄, NH₄CN, NH₄F"]
+          ],
+          "catatan": "Untuk garam AL + BL: bila Ka > Kb larutan bersifat asam (pH < 7), bila Ka < Kb bersifat basa (pH > 7), dan bila Ka = Kb bersifat netral (pH = 7)."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Tetapan Hidrolisis (Kh) & Rumus Perhitungan pH Garam",
+      "layout": "wide",
+      "paragraf": [
+        "Tetapan hidrolisis ==Kh== menyatakan konstanta kesetimbangan reaksi antara ion lemah dan air. Nilai Kh diturunkan langsung dari tetapan ionisasi air ==Kw== dibagi tetapan asam lemah ==Ka== atau tetapan basa lemah ==Kb==.",
+        "Kesalahan paling sering dalam perhitungan adalah melupakan ==valensi ion garam==. Pada garam (NH₄)₂SO₄ 0,05 M, disosiasi menghasilkan dua ion amonium sehingga konsentrasi efektif [NH₄⁺] = 2 × 0,05 M = 0,10 M."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Hidrolisis Parsial Anion (Garam Basa: AL + BK)",
+          "syarat": "Berlaku untuk larutan garam cukup pekat sehingga [OH⁻] dari autoprotolisis air dapat diabaikan dan [A⁻] terhidrolisis sangat kecil",
+          "rumus": "Kh = [[Kw|Ka]] || [OH⁻] = √([[Kw|Ka]] · [A⁻])",
+          "kapanDipakai": "Menghitung [OH⁻], pOH, lalu pH = 14 − pOH pada garam dari asam lemah dan basa kuat",
+          "keterangan": [
+            { "simbol": "Kw", "arti": "tetapan hasil kali ion air (1,0 × 10⁻¹⁴ pada 25 °C)", "satuan": "M²" },
+            { "simbol": "Ka", "arti": "tetapan ionisasi asam lemah pembentuk anion", "satuan": "tanpa satuan" },
+            { "simbol": "[A⁻]", "arti": "konsentrasi molar anion terhidrolisis = valensi anion × M(garam)", "satuan": "mol/L (M)" },
+            { "simbol": "Kh", "arti": "tetapan hidrolisis anion (nilai Kb konjugat dari A⁻)", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Untuk garam seperti Ba(CH₃COO)₂ 0,05 M, terdapat 2 anion CH₃COO⁻ per satuan rumus sehingga [A⁻] = 2 × 0,05 M = 0,10 M."
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Hidrolisis Parsial Kation (Garam Asam: AK + BL)",
+          "syarat": "Berlaku untuk larutan garam dari asam kuat dan basa lemah pada suhu 25 °C dengan derajat hidrolisis kecil",
+          "rumus": "Kh = [[Kw|Kb]] || [H⁺] = √([[Kw|Kb]] · [BH⁺])",
+          "kapanDipakai": "Menghitung langsung [H⁺] dan pH = −log[H⁺] pada garam amonium atau garam kation logam lemah",
+          "keterangan": [
+            { "simbol": "Kb", "arti": "tetapan ionisasi basa lemah pembentuk kation", "satuan": "tanpa satuan" },
+            { "simbol": "[BH⁺]", "arti": "konsentrasi molar kation terhidrolisis = valensi kation × M(garam)", "satuan": "mol/L (M)" }
+          ],
+          "catatan": "Jangan tertukar: garam bersifat ASAM tetap memakai Kb (milik basa lemah asalnya) pada penyebut rumus [H⁺], sedangkan garam BASA memakai Ka pada penyebut rumus [OH⁻]."
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 3 · Hidrolisis Total (Garam AL + BL)",
+          "syarat": "Kation dan anion keduanya terhidrolisis; berlaku bila konsentrasi garam cukup tinggi agar aproksimasi [HA] ≈ [B] terpenuhi",
+          "rumus": "Kh = [[Kw|Ka · Kb]] || [H⁺] = √([[Kw · Ka|Kb]])",
+          "kapanDipakai": "Menentukan [H⁺] dan pH garam dari asam lemah dan basa lemah seperti CH₃COONH₄ atau NH₄CN",
+          "keterangan": [
+            { "simbol": "Ka", "arti": "tetapan ionisasi asam lemah pembentuk anion", "satuan": "tanpa satuan" },
+            { "simbol": "Kb", "arti": "tetapan ionisasi basa lemah pembentuk kation", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Perhatikan bahwa konsentrasi garam tidak muncul pada rumus [H⁺] garam AL + BL; pH bergantung semata pada rasio Ka terhadap Kb."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Hidrolisis pada Reaksi Penetralan Asam–Basa Tepat Habis",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam soal stoikiometri larutan maupun titrasi asam-basa, garam sering tidak diberikan secara langsung, melainkan ==terbentuk dari pencampuran larutan asam dan basa yang tepat habis bereaksi== (mol ekivalen H⁺ = mol ekivalen OH⁻).",
+        "Jika asam dan basa sama-sama tepat habis dan salah satunya lemah, maka ==pada titik ekivalen hanya terdapat garam dalam volume total (V₁ + V₂)==, sehingga pH campuran wajib dihitung dengan rumus hidrolisis garam."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Prosedur Baku Menyelesaikan Campuran Asam–Basa (Cek Buffer vs Hidrolisis)",
+          "langkah": [
+            "Hitung mol awal asam dan mol awal basa dalam satuan mmol (M × mL).",
+            "Susun tabel Mula-mula, Bereaksi, dan Sisa (M-B-S) berdasarkan persamaan reaksi setara.",
+            "Jika komponen lemah bersisa bersama garamnya → gunakan rumus LARUTAN PENYANGGA (Buffer).",
+            "Jika asam dan basa tepat habis bereaksi (hanya tersisa garam + air) → hitung M(garam) = n(garam) / V(total), lalu gunakan rumus HIDROLISIS GARAM."
+          ],
+          "kesimpulan": "Pencampuran tepat habis asam lemah + basa kuat selalu menghasilkan pH titik ekivalen > 7, sedangkan asam kuat + basa lemah menghasilkan pH titik ekivalen < 7."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Aplikasi Hidrolisis di Sekitar Kita",
+      "layout": "wide",
+      "paragraf": [
+        "Prinsip hidrolisis garam menjelaskan mengapa banyak garam industri dipakai secara luas untuk mengatur pH tanah pertanian, penjernihan air bersih, hingga bahan pengembang makanan."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan 4 Miskonsepsi Populer Hidrolisis Garam",
+          "item": [
+            {
+              "salah": "Semua garam yang terbentuk dari reaksi asam + basa pasti memiliki pH = 7.",
+              "benar": "Hanya garam dari asam kuat + basa kuat (atau AL + BL dengan Ka = Kb) yang ber-pH 7.",
+              "alasan": "Garam seperti CH₃COONa bersifat basa (pH > 7) dan NH₄Cl bersifat asam (pH < 7) karena ion lemahnya bereaksi dengan air."
+            },
+            {
+              "salah": "Garam bersifat asam karena terhidrolisis menghasilkan ion H⁺ sehingga rumusnya memakai Ka.",
+              "benar": "Garam asam (AK + BL) memakai tetapan Kb dari basa lemah asalnya: [H⁺] = √((Kw/Kb) · [BH⁺]).",
+              "alasan": "Tetapan hidrolisis kation BH⁺ adalah Ka konjugatnya = Kw / Kb."
+            },
+            {
+              "salah": "Konsentrasi ion terhidrolisis selalu sama dengan molaritas garamnya.",
+              "benar": "Konsentrasi ion terhidrolisis adalah valensi ion dikali molaritas garam.",
+              "alasan": "Satu mol Ca(CN)₂ melepas 2 mol CN⁻, dan 1 mol (NH₄)₂SO₄ melepas 2 mol NH₄⁺."
+            },
+            {
+              "salah": "Pada reaksi NaCl + H₂O, terjadi hidrolisis karena NaCl larut sempurna menjadi Na⁺ dan Cl⁻.",
+              "benar": "Pelarutan dan hidrasi ion NaCl BUKAN hidrolisis.",
+              "alasan": "Hidrolisis mensyaratkan pembentukan kembali spesi asam lemah atau basa lemah lewat pemutusan molekul H₂O."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Hidrolisis Garam",
+          "item": [
+            {
+              "tag": "Pengolahan Air",
+              "konteks": "Tawas Al₂(SO₄)₃",
+              "penjelasan": "Ion terhidrasi [Al(H₂O)₆]³⁺ mengalami hidrolisis asam melepaskan H₃O⁺ sekaligus membentuk endapan Al(OH)₃ yang menjerat lumpur."
+            },
+            {
+              "tag": "Pertanian",
+              "konteks": "Pupuk ZA (NH₄)₂SO₄",
+              "penjelasan": "Ion NH₄⁺ terhidrolisis melepaskan ion H⁺ sehingga menurunkan pH tanah yang terlalu basa agar unsur hara kembali tersedia bagi tanaman."
+            },
+            {
+              "tag": "Sanitasi",
+              "konteks": "Pemutih Natrium Hipoklorit (NaOCl)",
+              "penjelasan": "Anion OCl⁻ dari asam lemah HOCl terhidrolisis membentuk OH⁻ sehingga larutan pemutih rumah tangga bersifat basa kuat (pH ≈ 11)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Klasifikasi Sifat Asam-Basa Berbagai Garam",
+      "soal": "Tentukan jenis hidrolisis, persamaan reaksi hidrolisisnya (bila ada), serta sifat larutan (asam, basa, atau netral) dari larutan: (a) K₂SO₄, (b) NaCN, (c) NH₄NO₃, dan (d) CH₃COONH₄ (diketahui Ka CH₃COOH = Kb NH₃ = 1,8 × 10⁻⁵)!",
+      "diketahui": [
+        "Asam kuat umum: H₂SO₄, HNO₃; Basa kuat umum: KOH, NaOH",
+        "Asam lemah: HCN, CH₃COOH; Basa lemah: NH₃ (NH₄OH)"
+      ],
+      "strategi": "Identifikasi kekuatan asam dan basa asal kation dan anion tiap garam; hanya ion yang berasal dari asam/basa lemah yang terhidrolisis.",
+      "langkahPenyelesaian": [
+        "(a) K₂SO₄ berasal dari KOH (BK) + H₂SO₄ (AK) → tidak terhidrolisis → sifat netral (pH = 7).",
+        "(b) NaCN berasal dari NaOH (BK) + HCN (AL) → hidrolisis parsial anion: CN⁻ + H₂O ⇌ HCN + OH⁻ → sifat basa (pH > 7).",
+        "(c) NH₄NO₃ berasal dari NH₃ (BL) + HNO₃ (AK) → hidrolisis parsial kation: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ → sifat asam (pH < 7).",
+        "(d) CH₃COONH₄ berasal dari CH₃COOH (AL) + NH₃ (BL) → hidrolisis total; karena Ka = Kb, [H⁺] = √(Kw) = 10⁻⁷ M → sifat netral (pH = 7)."
+      ],
+      "jawabanAkhir": "(a) Netral (tidak terhidrolisis); (b) Basa (parsial anion); (c) Asam (parsial kation); (d) Netral (hidrolisis total, Ka = Kb)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung pH Larutan Garam Basa (CH₃COONa)",
+      "soal": "Hitunglah pH larutan CH₃COONa 0,1 M pada suhu 25 °C jika diketahui Ka CH₃COOH = 1,0 × 10⁻⁵ dan Kw = 1,0 × 10⁻¹⁴!",
+      "diketahui": [
+        "M(CH₃COONa) = 0,1 M; valensi anion CH₃COO⁻ = 1 → [CH₃COO⁻] = 0,1 M",
+        "Ka = 1,0 × 10⁻⁵; Kw = 1,0 × 10⁻¹⁴"
+      ],
+      "strategi": "CH₃COONa berasal dari AL + BK sehingga bersifat basa. Hitung [OH⁻] dari akar (Kw/Ka)·[A⁻], cari pOH, lalu konversi ke pH.",
+      "langkahPenyelesaian": [
+        "[OH⁻] = √((Kw / Ka) × [CH₃COO⁻]) = √((1,0 × 10⁻¹⁴ / 1,0 × 10⁻⁵) × 0,1)",
+        "[OH⁻] = √(1,0 × 10⁻⁹ × 10⁻¹) = √(1,0 × 10⁻¹⁰) = 1,0 × 10⁻⁵ M",
+        "pOH = −log(1,0 × 10⁻⁵) = 5,0",
+        "pH = 14,0 − pOH = 14,0 − 5,0 = 9,0"
+      ],
+      "jawabanAkhir": "pH larutan CH₃COONa 0,1 M adalah 9,0."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung pH Garam Bervalensi Dua ((NH₄)₂SO₄)",
+      "soal": "Tentukan pH larutan amonium sulfat (NH₄)₂SO₄ 0,05 M apabila diketahui Kb NH₃ = 1,0 × 10⁻⁵ dan Kw = 1,0 × 10⁻¹⁴!",
+      "diketahui": [
+        "(NH₄)₂SO₄(aq) → 2 NH₄⁺(aq) + SO₄²⁻(aq)",
+        "M(garam) = 0,05 M → [NH₄⁺] = 2 × 0,05 M = 0,10 M",
+        "Kb = 1,0 × 10⁻⁵"
+      ],
+      "strategi": "Perhatikan koefisien ion NH₄⁺ (valensi = 2). Karena berasal dari AK + BL, garam bersifat asam dan memakai rumus [H⁺] = √((Kw/Kb)·[NH₄⁺]).",
+      "langkahPenyelesaian": [
+        "[NH₄⁺] = 2 × 0,05 M = 0,10 M = 10⁻¹ M",
+        "[H⁺] = √((1,0 × 10⁻¹⁴ / 1,0 × 10⁻⁵) × 10⁻¹) = √(10⁻⁹ × 10⁻¹) = √(10⁻¹⁰) = 1,0 × 10⁻⁵ M",
+        "pH = −log(1,0 × 10⁻⁵) = 5,0"
+      ],
+      "jawabanAkhir": "pH larutan (NH₄)₂SO₄ 0,05 M adalah 5,0."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "pH Titik Ekivalen Penetralan Asam Asetat dengan NaOH",
+      "soal": "Sebanyak 100 mL larutan CH₃COOH 0,2 M (Ka = 1,0 × 10⁻⁵) dicampurkan tepat habis dengan 100 mL larutan NaOH 0,2 M. Berapakah pH larutan campuran tersebut?",
+      "diketahui": [
+        "n(CH₃COOH) = 100 mL × 0,2 M = 20 mmol",
+        "n(NaOH) = 100 mL × 0,2 M = 20 mmol",
+        "V(total) = 100 + 100 = 200 mL"
+      ],
+      "strategi": "Buat stoikiometri M-B-S untuk memastikan tidak ada reaktan bersisa, hitung molaritas garam dalam V(total), lalu terapkan rumus hidrolisis anion.",
+      "langkahPenyelesaian": [
+        "CH₃COOH + NaOH → CH₃COONa + H₂O; kedua reaktan tepat habis membentuk 20 mmol CH₃COONa.",
+        "[CH₃COONa] = 20 mmol / 200 mL = 0,10 M → [CH₃COO⁻] = 0,10 M.",
+        "[OH⁻] = √((10⁻¹⁴ / 10⁻⁵) × 0,10) = √(10⁻¹⁰) = 1,0 × 10⁻⁵ M.",
+        "pOH = 5,0 sehingga pH = 14,0 − 5,0 = 9,0."
+      ],
+      "jawabanAkhir": "pH campuran pada titik ekivalen adalah 9,0 (bersifat basa)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hidrolisis Parsial Anion",
+      "tipe": "hitungan",
+      "soal": "Hitunglah pH larutan kalium sianida (KCN) 0,04 M pada suhu 25 °C jika diketahui Ka HCN = 4,0 × 10⁻¹⁰ dan Kw = 1,0 × 10⁻¹⁴."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Hidrolisis dengan Valensi Ion",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 250 mL larutan garam Ba(CH₃COO)₂ 0,02 M diukur pada 25 °C (Ka CH₃COOH = 1,0 × 10⁻⁵, Kw = 1,0 × 10⁻¹⁴). Tentukan [OH⁻] dan pH larutan tersebut."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Stoikiometri Penetralan & Hidrolisis",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 50 mL larutan NH₃ 0,2 M (Kb = 1,0 × 10⁻⁵) dicampurkan dengan 50 mL larutan HCl 0,2 M pada suhu 25 °C. Hitunglah pH campuran yang terbentuk."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Hidrolisis Total (AL + BL)",
+      "tipe": "konsep",
+      "soal": "Mengapa larutan garam NH₄CN (Ka HCN = 4,9 × 10⁻¹⁰; Kb NH₃ = 1,8 × 10⁻⁵) bersifat basa meskipun mengandung ion NH₄⁺ yang dapat melepas proton? Jelaskan dengan membandingkan kedua reaksi hidrolisisnya."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Analisis Pengenceran Garam",
+      "tipe": "konsep",
+      "soal": "Jika larutan NH₄Cl 0,1 M diencerkan dengan akuades hingga volumenya menjadi 10 kali lipat (0,01 M), bagaimana perubahan nilai Kh dan nilai pH-nya? Jelaskan perbedaannya dengan garam CH₃COONH₄ jika sama-sama diencerkan!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Di antara garam-garam berikut, yang mengalami hidrolisis total (kation dan anion keduanya bereaksi dengan air) adalah ....",
+      "options": [
+        "NaCl",
+        "CH₃COONa",
+        "NH₄CN",
+        "NH₄Cl",
+        "K₂SO₄"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Larutan garam di bawah ini yang dapat membirukan kertas lakmus merah (bersifat basa) adalah ....",
+      "options": [
+        "K₂CO₃",
+        "NH₄Br",
+        "Ba(NO₃)₂",
+        "Al₂(SO₄)₃",
+        "NaCl"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Nilai pH larutan garam NaA 0,01 M (Ka HA = 1,0 × 10⁻⁶; Kw = 1,0 × 10⁻¹⁴) pada suhu 25 °C adalah ....",
+      "options": [
+        "5,0",
+        "6,0",
+        "8,0",
+        "9,0",
+        "10,0"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Persamaan reaksi hidrolisis yang paling tepat untuk menjelaskan sifat asam larutan NH₄Cl adalah ....",
+      "options": [
+        "Cl⁻(aq) + H₂O(l) ⇌ HCl(aq) + OH⁻(aq)",
+        "NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq)",
+        "NH₄⁺(aq) + OH⁻(aq) ⇌ NH₃(aq) + H₂O(l)",
+        "NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)",
+        "Cl⁻(aq) + H₃O⁺(aq) ⇌ HCl(aq) + H₂O(l)"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Larutan amonium sulfat (NH₄)₂SO₄ 0,05 M (Kb NH₃ = 1,0 × 10⁻⁵; Kw = 1,0 × 10⁻¹⁴) memiliki nilai pH sebesar ....",
+      "options": [
+        "2,0",
+        "3,0",
+        "4,0",
+        "4,7",
+        "5,0"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Sebanyak 50 mL larutan asam lemah HA 0,08 M (Ka = 1,0 × 10⁻⁶) dicampur dengan 50 mL larutan NaOH 0,08 M. Nilai pH campuran yang terbentuk adalah ....",
+      "options": [
+        "5 − log 2",
+        "9 + log 2",
+        "9 − log 2",
+        "8 + log 2",
+        "10 − log 2"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Suatu garam MX terbentuk dari asam lemah HX (Ka = 1,0 × 10⁻⁹) dan basa lemah MOH (Kb = 1,0 × 10⁻⁵). Pernyataan yang BENAR mengenai larutan garam MX adalah ....",
+      "options": [
+        "Tidak mengalami hidrolisis dan pH = 7",
+        "Mengalami hidrolisis parsial dan pH < 7",
+        "Mengalami hidrolisis total dan pH = 5",
+        "Mengalami hidrolisis total dan pH = 9",
+        "pH bergantung langsung pada molaritas garam MX"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Jika garam natrium benzoat (C₆H₅COONa) dilarutkan dalam air, ungkapan tetapan hidrolisis (Kh) anion benzoatnya adalah ....",
+      "options": [
+        "Kh = Kw / Ka(C₆H₅COOH)",
+        "Kh = Kw × Ka(C₆H₅COOH)",
+        "Kh = Ka(C₆H₅COOH) / Kw",
+        "Kh = √(Kw / Ka)",
+        "Kh = Kw / (Ka × Kb)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pernyataan yang TEPAT mengenai larutan kalium nitrat (KNO₃) 0,1 M pada suhu 25 °C adalah ....",
+      "options": [
+        "Ion K⁺ terhidrolisis menghasilkan ion H₃O⁺",
+        "Ion NO₃⁻ terhidrolisis menghasilkan ion OH⁻",
+        "Kedua ion K⁺ dan NO₃⁻ terhidrolisis total dengan laju sama",
+        "Larutannya bersifat basa lemah karena mengandung logam alkali K",
+        "Kedua ion tidak terhidrolisis sehingga [H⁺] = [OH⁻] = 10⁻⁷ M"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Penambahan pupuk ZA ((NH₄)₂SO₄) ke tanah pertanian dapat menurunkan pH tanah karena ....",
+      "options": [
+        "Ion SO₄²⁻ mengikat ion H⁺ dari air tanah secara sempurna",
+        "Ion NH₄⁺ merupakan basa kuat yang melepaskan ion OH⁻",
+        "Ion NH₄⁺ mengalami hidrolisis kation melepaskan ion H₃O⁺",
+        "Garam (NH₄)₂SO₄ tidak larut dan mengendap sebagai asam sulfat",
+        "Ion SO₄²⁻ menghidrolisis molekul air membentuk gas SO₂"
+      ],
+      "answer": 2
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Miskonsepsi apa mengenai sifat netral/asam/basa suatu garam yang berhasil kamu luruskan setelah mempelajari mekanisme hidrolisis?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Kapan suatu campuran asam dan basa diselesaikan menggunakan rumus penyangga (buffer) dan kapan harus memakai rumus hidrolisis garam?"
+    }
+  ]
+}

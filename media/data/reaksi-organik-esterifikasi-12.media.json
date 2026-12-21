@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "id": "reaksi-organik-esterifikasi-12",
+  "meta": {
+    "judul": "Reaksi Organik Utama dan Kesetimbangan Esterifikasi Fischer",
+    "subjudul": "Menguasai pola reaksi substitusi, adisi (Markovnikov), eliminasi (Zaitsev), serta mekanisme dan optimasi rendemen reaksi esterifikasi untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Tata nama hidrokarbon, haloalkana, alkohol, asam karboksilat, dan ester",
+      "Konsep kesetimbangan kimia Kc dan Asas Le Chatelier",
+      "Peran katalis terhadap energi aktivasi dan laju reaksi"
+    ],
+    "kataKunci": [
+      "substitusi",
+      "adisi Markovnikov",
+      "eliminasi Zaitsev",
+      "esterifikasi Fischer",
+      "saponifikasi",
+      "katalis H₂SO₄",
+      "kesetimbangan ester"
+    ],
+    "tujuanPembelajaran": [
+      "Mengklasifikasikan reaksi senyawa karbon ke dalam reaksi substitusi, adisi, eliminasi, dan esterifikasi berdasarkan perubahan ikatannya.",
+      "Memprediksi produk mayor reaksi adisi menggunakan kaidah Markovnikov dan reaksi eliminasi menggunakan kaidah Zaitsev.",
+      "Menjelaskan kesetimbangan reaksi esterifikasi Fischer, fungsi katalis asam, serta strategi Asas Le Chatelier untuk meningkatkan rendemen ester."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ",
+    "arti": "Sesungguhnya Allah tidak akan mengubah keadaan suatu kaum sebelum mereka mengubah keadaan yang ada pada diri mereka sendiri.",
+    "sumber": "QS. Ar-Ra'd (13): 11",
+    "tadabbur": "Transformasi kimia molekul organik tidak terjadi tanpa ikhtiar kondisi yang tepat: ikatan rangkap membutuhkan pereaksi adisi, eliminasi memerlukan basa dan kalor, dan esterifikasi baru menghasilkan aroma harum bila dipicu katalis serta pengendalian kesetimbangan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Reaksi Organik & Esterifikasi",
+    "deskripsi": "Klik simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ro-pola",
+        "label": "Substitusi, Adisi & Eliminasi",
+        "ringkasan": "Substitusi menukar atom (jenuh → jenuh); adisi memutus ikatan π (tak jenuh → jenuh); eliminasi membentuk ikatan π.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ro-markov",
+        "label": "Adisi & Kaidah Markovnikov",
+        "ringkasan": "Pada adisi HX ke alkena asimetris, H⁺ masuk ke C rangkap dengan lebih banyak atom H (karbokation paling stabil).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ro-zaitsev",
+        "label": "Eliminasi & Kaidah Zaitsev",
+        "ringkasan": "Eliminasi membentuk alkena mayor yang ikatan rangkapnya paling banyak mengikat substituen alkil.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ro-ester",
+        "label": "Esterifikasi Fischer & Kc",
+        "ringkasan": "Asam karboksilat + alkohol ⇌ ester + air (katalis H₂SO₄ pekat); kendalikan hasil lewat Le Chatelier.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ro-sapon",
+        "label": "Saponifikasi & Anti-Miskonsepsi",
+        "ringkasan": "Hidrolisis basa ester/lemak berlangsung searah membentuk garam karboksilat (sabun) dan alkohol.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Tetapan Kesetimbangan Esterifikasi",
+      "rumus": "Kc = [[ [Ester] · [H₂O] | [Asam] · [Alkohol] ]] = [[ x² | (a − x)(b − x) ]]",
+      "keterangan": "Untuk reaksi 1:1 tanpa produk awal, perubahan mol x dapat diperbesar dengan menambah pereaksi berlebih atau menarik H₂O."
+    },
+    {
+      "label": "Persen Rendemen Ester",
+      "rumus": "% Hasil = [[ Mol ester aktual | Mol ester teoretis ]] × 100%",
+      "keterangan": "Mol ester teoretis ditentukan oleh pereaksi pembatas antara asam karboksilat dan alkohol."
+    },
+    {
+      "label": "Saponifikasi Trigliserida",
+      "rumus": "1 mol Trigliserida + 3 mol NaOH → 1 mol Gliserol + 3 mol Sabun",
+      "keterangan": "Berlangsung searah dalam suasana basa karena ion karboksilat tidak mengalami serangan balik alkohol."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Kestabilan Karbokation",
+      "nilai": "3° > 2° > 1° > CH₃⁺",
+      "catatan": "Dasar kaidah Markovnikov pada adisi elektrofilik alkena"
+    },
+    {
+      "simbol": "Kestabilan Alkena",
+      "nilai": "Tetrasubstitusi > Tri > Di > Mono",
+      "catatan": "Dasar kaidah Zaitsev pada reaksi eliminasi"
+    },
+    {
+      "simbol": "Etil Etanoat",
+      "nilai": "Td = 77,1 °C · Aroma buah pir",
+      "catatan": "Hasil asam etanoat + etanol dengan katalis H₂SO₄"
+    },
+    {
+      "simbol": "Oktil Etanoat",
+      "nilai": "Aroma jeruk manis",
+      "catatan": "Hasil asam etanoat + oktanol"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana asam cuka yang berbau menyengat dan alkohol yang hambar dapat berubah di labu refluks menjadi cairan harum beraroma nanas atau pisang melalui reaksi esterifikasi?",
+    "narasi": [
+      "Reaksi organik menata ulang ikatan kovalen molekul karbon melalui pola yang dapat diprediksi. Pada ==esterifikasi Fischer==, ==asam karboksilat dan alkohol dipanaskan bersama katalis H₂SO₄ pekat== dalam sistem kesetimbangan membentuk ==ester beraroma buah dan air==.",
+      "Karena reaksi esterifikasi bersifat ==reversibel (dapat balik)==, mencampur pereaksi 1:1 saja tidak cukup menghasilkan 100% ester. Memahami pola ==adisi, substitusi, eliminasi, serta pergeseran kesetimbangan Le Chatelier== memungkinkan kimiawan memaksimalkan produk yang diinginkan."
+    ],
+    "gambar": {
+      "src": "./assets/img/reaksi-organik-esterifikasi-12/fenomena.webp",
+      "alt": "Rangkaian labu refluks esterifikasi berisi campuran asam etanoat, etanol, dan katalis asam sulfat di atas penangas hangat di samping botol esens aroma buah pir dan nanas.",
+      "caption": "Sintesis ester beraroma buah melalui pemanasan refluks asam karboksilat dan alkohol berkatalis H₂SO₄ pekat.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ro-hs-cond",
+          "x": 22,
+          "y": 14,
+          "label": "Kondensor Refluks",
+          "penjelasan": "Mendinginkan uap alkohol dan ester yang mudah menguap agar kembali menetes ke labu reaksi tanpa kehilangan massa."
+        },
+        {
+          "id": "ro-hs-cat",
+          "x": 14,
+          "y": 62,
+          "label": "Katalis H₂SO₄ Pekat",
+          "penjelasan": "Memprotonasi gugus karbonil agar mudah diserang alkohol sekaligus mengikat air hasil reaksi untuk mendorong kesetimbangan ke kanan."
+        },
+        {
+          "id": "ro-hs-heat",
+          "x": 38,
+          "y": 86,
+          "label": "Penangas Air Hangat",
+          "penjelasan": "Menyuplai energi agar molekul melampaui energi aktivasi reaksi esterifikasi yang lambat di suhu ruang."
+        },
+        {
+          "id": "ro-hs-ester",
+          "x": 86,
+          "y": 72,
+          "label": "Produk Ester Harum (Etil Etanoat)",
+          "penjelasan": "Ester bobot molekul rendah bersifat volatil dengan aroma buah khas seperti pir, pisang, apel, dan nanas."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mengenali Pola Reaksi: Substitusi, Adisi, dan Eliminasi",
+      "layout": "wide",
+      "paragraf": [
+        "Hampir seluruh reaksi hidrokarbon dan turunannya dapat dikenali dari perubahan jumlah ikatan π pada rangka karbon: ==Substitusi== menukar satu atom/gugus dengan atom/gugus lain tanpa mengubah derajat kejenuhan (ikatan tunggal tetap tunggal).",
+        "==Adisi== membuka ikatan rangkap (C=C, C≡C, atau C=O) dengan menambahkan dua gugus baru sehingga derajat kejenuhan meningkat. Sebaliknya, ==eliminasi== melepaskan dua gugus dari atom C bertetangga untuk membentuk ikatan rangkap baru (ikatan tunggal berubah menjadi C=C)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Peta Klasifikasi 3 Reaksi Dasar Organik",
+          "kolom": ["Jenis Reaksi", "Perubahan Ikatan C", "Pereaksi / Kondisi Khas", "Contoh Persamaan"],
+          "baris": [
+            ["Substitusi", "Tunggal → Tunggal (tukar gugus)", "X₂ + sinar UV (pada alkana) atau Nu⁻ pada haloalkana", "CH₄ + Cl₂ (UV) → CH₃Cl + HCl"],
+            ["Adisi", "Rangkap → Tunggal (ikat 2 gugus)", "H₂/Ni, X₂ (Br₂/CCl₄), HX, H₂O/H⁺", "CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br"],
+            ["Eliminasi", "Tunggal → Rangkap (lepas molekul kecil)", "KOH/etanol panas atau H₂SO₄ pekat 180 °C", "CH₃–CH₂Br + KOH(etanol) → CH₂=CH₂ + KBr + H₂O"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Reaksi Adisi & Kaidah Markovnikov (Alkena Asimetris)",
+      "layout": "split",
+      "paragraf": [
+        "Ketika alkena asimetris seperti propena (CH₃–CH=CH₂) bereaksi dengan asam halida (HBr, HCl) atau air (H₂O/H⁺), terdapat dua kemungkinan posisi masuknya H dan X. ==Kaidah Markovnikov== menyatakan bahwa atom ==H terikat pada karbon ikatan rangkap yang sudah memiliki atom H lebih banyak==, sedangkan gugus X/OH masuk ke karbon rangkap yang lebih sedikit mengikat H.",
+        "Alasan termodinamikanya: proton H⁺ menempel terlebih dahulu ke karbon ujung (=CH₂) sehingga menghasilkan ==karbokation sekunder (2°) yang jauh lebih stabil== daripada karbokation primer (1°)."
+      ],
+      "poinKunci": [
+        "Kaidah Markovnikov: 'Yang kaya H makin kaya H' pada adisi ionik HX atau H₂O",
+        "Kestabilan karbokation: tersier (3°) > sekunder (2°) > primer (1°)",
+        "Catatan khusus: adanya peroksida (ROOR) khusus pada adisi HBr membalik arah reaksi (anti-Markovnikov radikal)"
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Pilih tab Adisi Markovnikov dan Eliminasi Zaitsev untuk membandingkan produk mayor kedua reaksi."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Reaksi Eliminasi & Kaidah Zaitsev",
+      "layout": "wide",
+      "paragraf": [
+        "Pada reaksi eliminasi haloalkana (dehidrohalogenasi) atau alkohol (dehidrasi) dengan dua jalur posisi pelepasan hidrogen tetangga (H-β), dapat terbentuk lebih dari satu isomer alkena.",
+        "==Kaidah Zaitsev== menyatakan bahwa ==produk alkena mayor adalah alkena yang ikatan rangkap C=C-nya mengikat paling banyak gugus alkil (paling tersubstitusi)==. Semakin banyak gugus alkil di sekitar ikatan rangkap, semakin stabil alkena tersebut akibat efek hiperkonjugasi. Contoh: eliminasi HBr dari 2-bromobutana menghasilkan ==but-2-ena sebagai produk mayor== (~81%) dan but-1-ena sebagai produk minor (~19%)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Cara Cepat Menentukan Produk Mayor Eliminasi Zaitsev",
+          "langkah": [
+            "Identifikasi atom C pembawa gugus pergi (C-α, misalnya C yang mengikat –Br atau –OH).",
+            "Temukan semua atom C tetangga yang memiliki atom hidrogen (C-β).",
+            "Bentuk ikatan rangkap C=C ke arah C-β yang memiliki JUMLAH ATOM H PALING SEDIKIT (yang miskin makin miskin), sehingga alkena yang terbentuk paling tersubstitusi.",
+            "Periksa apakah alkena mayor tersebut mempunyai isomer cis dan trans (trans umumnya sedikit lebih dominan karena halangan sterik lebih kecil)."
+          ],
+          "kesimpulan": "2-bromobutana + KOH(etanol, panas) → but-2-ena (mayor) + but-1-ena (minor)"
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Esterifikasi Fischer: Mekanisme Asal Air & Optimasi Kesetimbangan",
+      "layout": "split",
+      "paragraf": [
+        "==Esterifikasi Fischer== adalah reaksi kondensasi reversibel antara asam karboksilat (R–COOH) dan alkohol (R′–OH) dengan katalis asam kuat (H₂SO₄ pekat) menghasilkan ester (R–COO–R′) dan air (H₂O). Melalui pelabelan isotop ¹⁸O terbukti bahwa ==gugus –OH berasal dari asam karboksilat dan atom –H berasal dari alkohol== untuk membentuk molekul H₂O.",
+        "Karena bersifat kesetimbangan, nilai ==Kc tetap konstan selama suhu tetap== — katalis H₂SO₄ tidak menaikkan Kc, melainkan mempercepat tercapainya kesetimbangan. Untuk menggeser hasil ester menjadi maksimal, gunakan salah satu pereaksi berlebih (misal alkohol berlebih) atau serap air yang terbentuk."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Neraca Kesetimbangan Esterifikasi Ideal",
+          "syarat": "Volume campuran tetap, mula-mula hanya ada a mol asam dan b mol alkohol (tanpa ester/air awal)",
+          "rumus": "Kc = [[ x² | (a − x)(b − x) ]] || % Konversi Asam = [[ x | a ]] × 100%",
+          "kapanDipakai": "Menghitung mol ester setimbang (x) dan dampak penambahan alkohol berlebih terhadap konversi asam",
+          "keterangan": [
+            { "simbol": "a", "arti": "mol awal asam karboksilat", "satuan": "mol" },
+            { "simbol": "b", "arti": "mol awal alkohol", "satuan": "mol" },
+            { "simbol": "x", "arti": "mol ester (dan H₂O) saat setimbang", "satuan": "mol" },
+            { "simbol": "Kc", "arti": "tetapan kesetimbangan pada suhu tertentu", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Karena stoikiometri 1 : 1 : 1 : 1, faktor volume V pada pembilang dan penyebut saling meniadakan."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Tinjau persamaan Esterifikasi dan Saponifikasi pada Peta Reaksi Utama Senyawa Karbon."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Hidrolisis Asam vs Saponifikasi & Anti-Miskonsepsi",
+      "layout": "wide",
+      "paragraf": [
+        "Kebalikan dari esterifikasi adalah ==hidrolisis ester==. Dalam suasana asam (H⁺/H₂O berlebih), hidrolisis berlangsung reversibel menghasilkan asam karboksilat dan alkohol. Sebaliknya, ==saponifikasi (hidrolisis basa menggunakan NaOH/KOH)== berlangsung ==searah (tidak dapat balik)== menghasilkan garam karboksilat (sabun) dan alkohol."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Reaksi Organik & Esterifikasi",
+          "item": [
+            {
+              "salah": "Pada esterifikasi R–COOH + R′–OH, gugus –OH yang lepas menjadi H₂O berasal dari alkohol.",
+              "benar": "Gugus –OH pada H₂O berasal dari ASAM KARBOKSILAT, sedangkan alkohol menyumbangkan –H (gugus –OR′ masuk ke ester).",
+              "alasan": "Dibuktikan melalui eksperimen alkohol bertanda isotop ¹⁸O: seluruh ¹⁸O tetap berada di dalam produk ester."
+            },
+            {
+              "salah": "Penambahan katalis H₂SO₄ memperbesar nilai tetapan kesetimbangan Kc esterifikasi.",
+              "benar": "Katalis hanya mempercepat tercapainya kesetimbangan dan TIDAK mengubah nilai Kc.",
+              "alasan": "H₂SO₄ menurunkan energi aktivasi reaksi maju dan balik secara seimbang. (H₂SO₄ pekat dalam jumlah besar hanya membantu menggeser reaksi jika ikut mengikat H₂O)."
+            },
+            {
+              "salah": "Saponifikasi langsung menghasilkan asam karboksilat bebas di dalam larutan NaOH.",
+              "benar": "Produk langsung saponifikasi adalah GARAM KARBOKSILAT (R–COONa) dan alkohol.",
+              "alasan": "Dalam suasana basa NaOH, asam karboksilat langsung ternetralisasi menjadi ion karboksilat yang stabil oleh resonansi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Produk Mayor Adisi Markovnikov",
+      "soal": "Tuliskan persamaan reaksi dan nama IUPAC produk mayor yang terbentuk saat 2-metilpropena direaksikan dengan gas HCl!",
+      "diketahui": [
+        "2-metilpropena: CH₂=C(CH₃)₂",
+        "Pereaksi adisi: HCl (H⁺ dan Cl⁻)"
+      ],
+      "strategi": "Terapkan kaidah Markovnikov: C rangkap yang lebih kaya H menerima H⁺, dan C rangkap yang lebih tersubstitusi membentuk karbokation tersier lalu mengikat Cl⁻.",
+      "langkahPenyelesaian": [
+        "Pada CH₂=C(CH₃)₂, C1 mengikat 2 atom H sedangkan C2 mengikat 0 atom H.",
+        "H⁺ masuk ke C1 membentuk karbokation tersier (CH₃)₃C⁺ yang sangat stabil.",
+        "Cl⁻ menyerang C2 menghasilkan (CH₃)₃C–Cl (2-kloro-2-metilpropana)."
+      ],
+      "jawabanAkhir": "2-kloro-2-metilpropana (produk mayor)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Produk Mayor Eliminasi Zaitsev",
+      "soal": "Senyawa 2-metilbutan-2-ol dipanaskan dengan katalis H₂SO₄ pekat mengalami dehidrasi. Tentukan produk alkena mayornya menurut kaidah Zaitsev!",
+      "diketahui": [
+        "2-metilbutan-2-ol: (CH₃)₂C(OH)–CH₂–CH₃",
+        "Tersedia H-β di C1/metil (3 H) dan di C3 (2 H)"
+      ],
+      "strategi": "Lepaskan –OH bersama H-β dari karbon tetangga yang memiliki lebih sedikit atom H untuk menghasilkan alkena paling tersubstitusi.",
+      "langkahPenyelesaian": [
+        "C-α adalah C2 yang mengikat –OH.",
+        "Melepas H dari gugus metil (C1) memberi 2-metilbut-1-ena (alkena disubstitusi).",
+        "Melepas H dari C3 (–CH₂–) memberi 2-metilbut-2-ena (alkena trisubstitusi, lebih stabil)."
+      ],
+      "jawabanAkhir": "2-metilbut-2-ena (produk mayor Zaitsev)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Perhitungan Kesetimbangan Esterifikasi",
+      "soal": "Sebanyak 1,0 mol asam etanoat dicampur dengan 1,0 mol etanol dalam wadah tertutup hingga setimbang pada suhu tertentu dengan Kc = 4. Hitung mol etil etanoat yang terbentuk dan persen konversi asam!",
+      "diketahui": [
+        "a = 1,0 mol asam; b = 1,0 mol etanol",
+        "Kc = 4; belum ada ester dan air pada awal reaksi"
+      ],
+      "strategi": "Susun tabel MRS (Mula-mula, Reaksi, Setimbang) lalu selesaikan persamaan Kc = x² / ((a − x)(b − x)).",
+      "langkahPenyelesaian": [
+        "Kc = x² / (1 − x)² = 4.",
+        "Akar kuadrat kedua ruas (karena 0 < x < 1): x / (1 − x) = 2.",
+        "x = 2 − 2x → 3x = 2 → x = 2/3 ≈ 0,67 mol.",
+        "Persen konversi asam = (0,67 / 1,0) × 100% = 66,7%."
+      ],
+      "jawabanAkhir": "Etil etanoat terbentuk = 2/3 mol (0,67 mol); konversi asam = 66,7%."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Strategi Meningkatkan Rendemen Metil Salisilat",
+      "soal": "Dalam praktikum sintesis minyak gandapura (metil salisilat) dari asam salisilat dan metanol, mengapa metanol selalu ditambahkan dalam jumlah berlebih dan campuran direfluks dengan H₂SO₄ pekat?",
+      "diketahui": [
+        "Reaksi: Asam salisilat + Metanol ⇌ Metil salisilat + H₂O",
+        "Metanol mudah menguap (Td = 64,7 °C)"
+      ],
+      "strategi": "Hubungkan jumlah pereaksi dengan Asas Le Chatelier, peran refluks, dan fungsi ganda H₂SO₄ pekat.",
+      "langkahPenyelesaian": [
+        "Metanol berlebih menggeser kesetimbangan ke kanan sehingga asam salisilat yang lebih mahal terkonversi lebih tuntas menjadi ester.",
+        "Kondensor refluks mencegah uap metanol lolos keluar sistem selama pemanasan.",
+        "H₂SO₄ pekat bertindak sebagai katalis asam sekaligus mengikat molekul air hasil reaksi."
+      ],
+      "jawabanAkhir": "Metanol berlebih menggeser kesetimbangan ke produk; refluks menahan uap; H₂SO₄ pekat mengkatalisis dan mengikat air."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Prediksi Adisi Markovnikov",
+      "tipe": "konsep",
+      "soal": "Tuliskan persamaan reaksi dan beri nama IUPAC produk mayor serta minor dari reaksi adisi but-1-ena dengan asam bromida (HBr) tanpa peroksida."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Prediksi Eliminasi Zaitsev",
+      "tipe": "konsep",
+      "soal": "Jika 2-kloropentana dipanaskan dalam larutan KOH alkoholik, tuliskan nama dua kemungkinan produk alkenanya dan tentukan mana yang menjadi produk mayor berdasarkan kaidah Zaitsev."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Stoikiometri Kesetimbangan Esterifikasi",
+      "tipe": "hitungan",
+      "soal": "Pada suhu yang sama (Kc = 4), ke dalam wadah dimasukkan 1,0 mol asam etanoat dan 2,0 mol etanol (etanol berlebih). Hitung jumlah mol etil etanoat saat setimbang dan bandingkan persen konversi asamnya terhadap campuran 1:1!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Persen Hasil Esterifikasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 12 g asam etanoat (Mr = 60) direaksikan dengan 9,2 g etanol (Mr = 46) menghasilkan 13,2 g etil etanoat (Mr = 88). Tentukan pereaksi pembatas dan hitung persen rendemen ester yang diperoleh."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Esterifikasi vs Saponifikasi",
+      "tipe": "konsep",
+      "soal": "Jelaskan dua perbedaan mendasar antara hidrolisis etil butanoat dalam suasana asam (H⁺/H₂O) dengan hidrolisisnya dalam larutan NaOH panas (saponifikasi)."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Reaksi antara gas etena (CH₂=CH₂) dan larutan bromin (Br₂) dalam CCl₄ yang menghilangkan warna cokelat kemerahan bromin tergolong reaksi ....",
+      "options": [
+        "Substitusi",
+        "Adisi",
+        "Eliminasi",
+        "Esterifikasi",
+        "Saponifikasi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Menurut kaidah Markovnikov, produk mayor yang dihasilkan dari reaksi adisi propena (CH₃–CH=CH₂) dengan gas HCl adalah ....",
+      "options": [
+        "2-kloropropana",
+        "1-kloropropana",
+        "1,2-dikloropropana",
+        "Propana",
+        "Propan-1-ol"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pada reaksi eliminasi (dehidrohalogenasi) 2-bromobutana dengan KOH dalam etanol panas, alkena yang paling stabil sebagai produk mayor menurut kaidah Zaitsev adalah ....",
+      "options": [
+        "But-1-ena",
+        "Butana",
+        "But-2-ena",
+        "2-metilpropena",
+        "Butuna"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Reaksi esterifikasi antara asam propanoat dan etanol dengan katalis H₂SO₄ pekat menghasilkan ester bernama ....",
+      "options": [
+        "Propil etanoat",
+        "Etil etanoat",
+        "Metil propanoat",
+        "Etil propanoat",
+        "Propil metanoat"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada percobaan esterifikasi asam etanoat (CH₃COOH) dengan etanol bertanda isotop oksigen-18 (CH₃CH₂–¹⁸OH), atom ¹⁸O akan ditemukan pada ....",
+      "options": [
+        "Molekul H₂O saja",
+        "Gugus karbonil (C=O) asam etanoat sisa",
+        "Gas H₂ yang dilepaskan",
+        "Molekul katalis H₂SO₄",
+        "Molekul ester etil etanoat"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Peran utama katalis asam sulfat (H₂SO₄) encer/jumlah katalitik dalam reaksi esterifikasi pada suhu tetap adalah ....",
+      "options": [
+        "Memperbesar nilai tetapan kesetimbangan Kc",
+        "Mempercepat tercapainya keadaan setimbang tanpa mengubah Kc",
+        "Mengubah stoikiometri dari 1:1 menjadi 2:1",
+        "Mengoksidasi etanol menjadi etanal terlebih dahulu",
+        "Menghentikan reaksi balik secara permanen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Tindakan berikut yang dapat menggeser kesetimbangan esterifikasi ke kanan untuk memperbanyak produk ester adalah ....",
+      "options": [
+        "Menambahkan air ke dalam campuran reaksi",
+        "Mengurangi konsentrasi alkohol awal",
+        "Mengeluarkan ester atau air yang terbentuk secara kontinu",
+        "Menggunakan basa NaOH untuk menetralkan asam",
+        "Menurunkan laju pengadukan reaktor"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pemanasan etil etanoat dengan larutan NaOH berlebih menghasilkan produk berupa ....",
+      "options": [
+        "Natrium etanoat dan etanol",
+        "Asam etanoat bebas dan etena",
+        "Natrium etoksida dan asam etanoat",
+        "Dietil eter dan natrium karbonat",
+        "Etanal dan natrium hidrida"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Reaksi pembentukan klorometana dari metana dan gas klorin dengan bantuan sinar ultraviolet (CH₄ + Cl₂ → CH₃Cl + HCl) tergolong jenis reaksi ....",
+      "options": [
+        "Adisi elektrofilik",
+        "Eliminasi Zaitsev",
+        "Esterifikasi",
+        "Substitusi radikal bebas",
+        "Polimerisasi adisi"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Urutan kestabilan karbokation dari yang paling stabil ke paling kurang stabil yang melandasi kaidah Markovnikov adalah ....",
+      "options": [
+        "CH₃⁺ > 1° > 2° > 3°",
+        "1° > 2° > 3° > CH₃⁺",
+        "2° > 3° > 1° > CH₃⁺",
+        "3° > 1° > 2° > CH₃⁺",
+        "3° > 2° > 1° > CH₃⁺"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara cepatmu membedakan reaksi adisi, substitusi, dan eliminasi hanya dengan melihat perubahan ikatan antara reaktan dan produk?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa penggunaan alkohol berlebih dan pengikatan air sangat efektif meningkatkan hasil esterifikasi, namun katalis saja tidak bisa menaikkan nilai Kc?"
+    }
+  ]
+}

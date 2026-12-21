@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "sifat-keperiodikan",
+  "meta": {
+    "judul": "Sifat Keperiodikan Unsur: Jari-jari Atom, Energi Ionisasi, Afinitas & Keelektronegatifan",
+    "subjudul": "Menjelaskan tren periodik berdasarkan muatan inti efektif (Zeff) dan efek perisai kulit, termasuk anomali IE (Be>B, N>O, Mg>Al, P>S) untuk Kelas X.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 50,
+    "prasyarat": ["Periode dan golongan", "Konfigurasi elektron dan gaya tarik elektrostatik"],
+    "kataKunci": ["jari-jari atom", "energi ionisasi", "afinitas elektron", "keelektronegatifan", "muatan inti efektif"],
+    "tujuanPembelajaran": [
+      "Menganalisis tren jari-jari atom, energi ionisasi, afinitas elektron, dan keelektronegatifan dalam satu periode dan satu golongan.",
+      "Menjelaskan penyebab tren menggunakan jumlah kulit dan muatan inti efektif (Zeff).",
+      "Menjelaskan anomali energi ionisasi pertama (Be > B, Mg > Al, N > O, P > S)."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ",
+    "arti": "Yang menciptakan tujuh langit berlapis-lapis. Kamu sekali-kali tidak melihat pada ciptaan Tuhan Yang Maha Pemurah sesuatu yang tidak seimbang. Maka lihatlah berulang-ulang, adakah kamu lihat sesuatu yang tidak seimbang?",
+    "sumber": "QS. Al-Mulk (67): 3",
+    "tadabbur": "Tren keperiodikan unsur dari jari-jari hingga keelektronegatifan memperlihatkan keselarasan hukum alam yang konsisten dan terprediksi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Sifat Keperiodikan Unsur",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "skp-r", "label": "Jari-jari Atom", "ringkasan": "Kiri→kanan: KECIL (Zeff naik); atas→bawah: BESAR (kulit bertambah).", "targetStepIndex": 0 },
+      { "id": "skp-ie", "label": "Energi Ionisasi (IE)", "ringkasan": "Energi melepas 1 e⁻ gas; tren berlawanan dengan jari-jari.", "targetStepIndex": 1 },
+      { "id": "skp-en", "label": "Afinitas & Keelektronegatifan", "ringkasan": "F paling elektronegatif (3,98); Cl punya afinitas elektron lebih negatif dari F.", "targetStepIndex": 2 },
+      { "id": "skp-anom", "label": "Anomali IE", "ringkasan": "Be > B, Mg > Al (subkulit s penuh); N > O, P > S (subkulit p setengah penuh).", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Arah Tren Umum (Kiri → Kanan / 1 Periode)", "rumus": "Jari-jari ↓ || IE ↑ · EA ↑ · Keelektronegatifan ↑", "keterangan": "Jumlah kulit tetap, tetapi muatan inti efektif (Zeff) meningkat." },
+    { "label": "Arah Tren Umum (Atas → Bawah / 1 Golongan)", "rumus": "Jari-jari ↑ || IE ↓ · EA ↓ · Keelektronegatifan ↓", "keterangan": "Penambahan kulit memperbesar jarak inti–elektron terluar." }
+  ],
+  "konstanta": [
+    { "simbol": "Skala Pauling F", "nilai": "3,98 (tertinggi)", "catatan": "Unsur paling elektronegatif" },
+    { "simbol": "Jari-jari Kation vs Netral", "nilai": "r(kation) < r(atom) < r(anion)", "catatan": "Melepas e⁻ mengecilkan ukuran; menangkap e⁻ membesarkan ukuran" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa natrium (Z = 11) berjari-jari jauh lebih besar daripada klorin (Z = 17), padahal klorin memiliki lebih banyak proton dan elektron?",
+    "narasi": [
+      "Na dan Cl berada pada ==periode yang sama (3 kulit)==. Penambahan proton dari +11 ke +17 memperkuat ==tarikan muatan inti efektif (Zeff)== terhadap kulit ketiga sehingga ==awan elektron justru tertarik makin rapat dan jari-jari mengecil==."
+    ],
+    "gambar": {
+      "src": "./assets/img/sifat-keperiodikan/fenomena.webp",
+      "alt": "Deretan bola atom mengecil bertahap dari kiri (teal besar) ke kanan (amber kecil) dengan panah arah tren periode.",
+      "caption": "Tren pengecilan jari-jari atom dari kiri ke kanan dalam satu periode akibat naiknya muatan inti efektif.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "skp-hs-l", "x": 16, "y": 28, "label": "Logam Alkali (Jari-jari Besar)", "penjelasan": "Zeff kecil, elektron terluar longgar → IE rendah, mudah membentuk kation." },
+        { "id": "skp-hs-m", "x": 46, "y": 35, "label": "Transisi Tengah Periode", "penjelasan": "Zeff naik bertahap menarik kulit elektron semakin rapat." },
+        { "id": "skp-hs-r", "x": 85, "y": 36, "label": "Halogen (Jari-jari Kecil)", "penjelasan": "Zeff besar → keelektronegatifan tinggi dan sukar melepas elektron." },
+        { "id": "skp-hs-arr", "x": 70, "y": 78, "label": "Arah Tren Periode", "penjelasan": "Kiri ke kanan: r turun, sedangkan IE dan keelektronegatifan cenderung naik." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Visualisasi Tren Keperiodikan Periode 3 (Na → Cl)",
+      "layout": "split",
+      "paragraf": [
+        "Gunakan grafik di samping untuk membandingkan ==penurunan jari-jari atom== dan ==kenaikan energi ionisasi serta keelektronegatifan== dari Na ke Cl."
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "trends" },
+        "caption": "Ganti sifat periodik (jari-jari, energi ionisasi, keelektronegatifan) dan perhatikan anomali Mg→Al serta P→S."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Perbandingan Lengkap Tren Periode vs Golongan",
+      "layout": "wide",
+      "paragraf": ["Semua sifat periodik bermuara pada dua prinsip fisika sederhana: ==jarak kulit dari inti== dan ==besar muatan inti efektif (Zeff)==."],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan 4 Sifat Keperiodikan",
+          "kolom": ["Sifat Periodik", "Satu Periode (→)", "Satu Golongan (↓)", "Alasan Utama"],
+          "baris": [
+            ["Jari-jari atom", "Mengecil", "Membesar", "→ Zeff naik; ↓ kulit bertambah"],
+            ["Energi ionisasi (IE)", "Cenderung naik", "Menurun", "Jari-jari kecil menahan e⁻ lebih kuat"],
+            ["Afinitas elektron", "Cenderung lebih besar", "Menurun", "Mudah menangkap e⁻ saat r kecil"],
+            ["Keelektronegatifan", "Naik (maks. F)", "Menurun", "Kemampuan menarik e⁻ ikatan"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anomali Energi Ionisasi Pertama & Jari-jari Ion",
+      "layout": "wide",
+      "paragraf": ["==Kestabilan subkulit penuh (ns²) dan setengah penuh (np³)== menyebabkan beberapa pasangan menyimpang dari tren lurus: ==IE(Be) > IE(B)==, ==IE(Mg) > IE(Al)==, ==IE(N) > IE(O)==, dan ==IE(P) > IE(S)==."],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Keperiodikan",
+          "item": [
+            { "salah": "Semakin besar nomor atom dalam satu periode, jari-jari atom pasti membesar.", "benar": "Justru mengecil.", "alasan": "Jumlah kulit tetap, sementara proton bertambah sehingga tarikan inti menguat." },
+            { "salah": "Gas mulia memiliki nilai keelektronegatifan paling tinggi di tabel periodik.", "benar": "Fluor (F, VIIA) memiliki keelektronegatifan tertinggi (3,98).", "alasan": "Gas mulia umumnya tidak membentuk ikatan kovalen." },
+            { "salah": "Kation Na⁺ lebih besar daripada atom netral Na.", "benar": "Na⁺ jauh lebih KECIL daripada Na.", "alasan": "Kehilangan 1 elektron mengosongkan kulit M terluar." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "teori", "judul": "Urutan Jari-jari Periode 3", "soal": "Urutkan dari terbesar ke terkecil jari-jari atom: Na, Al, S, Cl.", "diketahui": ["Semua di Periode 3"], "strategi": "Kiri ke kanan makin kecil.", "langkahPenyelesaian": ["Na > Al > S > Cl."], "jawabanAkhir": "Na > Al > S > Cl." },
+    { "id": "cs-2", "kategori": "teori", "judul": "Anomali IE Nitrogen vs Oksigen", "soal": "Mengapa energi ionisasi pertama N (1.402 kJ/mol) lebih besar dari O (1.314 kJ/mol)?", "diketahui": ["₇N: 2p³ (setengah penuh); ₈O: 2p⁴ (ada pasangan)"], "strategi": "Tinjau tolakan pasangan elektron di orbital 2p O.", "langkahPenyelesaian": ["Elektron ke-4 pada 2p⁴ O saling tolak sehingga lebih mudah dilepas dibanding 2p³ setengah penuh N."], "jawabanAkhir": "Karena kestabilan 2p³ setengah penuh pada N dan tolakan pasangan elektron pada 2p⁴ O." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Membandingkan Ukuran Seri Isoelektronik", "soal": "Urutkan ukuran ion isoelektronik (sama-sama 10 elektron) berikut dari terbesar ke terkecil: O²⁻, F⁻, Na⁺, Mg²⁺.", "diketahui": ["Jumlah elektron sama = 10", "Proton: O (8), F (9), Na (11), Mg (12)"], "strategi": "Untuk ion isoelektronik, semakin besar jumlah proton (Z) semakin kuat tarikan inti sehingga jari-jari makin kecil.", "langkahPenyelesaian": ["Urutan proton: 8 < 9 < 11 < 12 → tarikan inti makin kuat → ukuran mengecil dari O²⁻ ke Mg²⁺."], "jawabanAkhir": "O²⁻ > F⁻ > Na⁺ > Mg²⁺." },
+    { "id": "cs-4", "kategori": "teori", "judul": "Unsur Paling Elektronegatif", "soal": "Unsur manakah yang paling elektronegatif di tabel periodik?", "diketahui": ["Kanan atas tanpa gas mulia"], "strategi": "Skala Pauling tertinggi.", "langkahPenyelesaian": ["Fluor (F) = 3,98."], "jawabanAkhir": "Fluor (F)." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Analisis Tren Jari-jari", "tipe": "konsep", "soal": "Urutkan dari terkecil ke terbesar jari-jari atom: Li, Na, K, F, O. Jelaskan alasannya." },
+    { "id": "latihan-mandiri-2", "kategori": "Anomali Energi Ionisasi", "tipe": "konsep", "soal": "Jelaskan mengapa energi ionisasi pertama Mg (738 kJ/mol) lebih besar daripada Al (578 kJ/mol)." },
+    { "id": "latihan-mandiri-3", "kategori": "Selisih Keelektronegatifan", "tipe": "hitungan", "soal": "Diketahui skala Pauling: H=2,20; C=2,55; O=3,44; Na=0,93; Cl=3,16. Hitung selisih ΔEN pada H–Cl, C–H, dan Na–Cl." },
+    { "id": "latihan-mandiri-4", "kategori": "Ukuran Ion Isoelektronik", "tipe": "konsep", "soal": "Ion O²⁻, F⁻, Na⁺, dan Mg²⁺ sama-sama memiliki 10 elektron. Urutkan dari ukuran terbesar ke terkecil dan jelaskan alasannya." },
+    { "id": "latihan-mandiri-5", "kategori": "Afinitas Cl vs F", "tipe": "konsep", "soal": "Mengapa afinitas elektron klorin (Cl) sedikit lebih negatif daripada fluorin (F) meski jari-jari F lebih kecil?" }
+  ],
+  "evaluasi": [
+    { "q": "Dalam satu periode dari kiri ke kanan, jari-jari atom cenderung ....", "options": ["Membesar", "Mengecil", "Tetap", "Acak", "Nol"], "answer": 1 },
+    { "q": "Unsur dengan nilai keelektronegatifan tertinggi (skala Pauling 3,98) adalah ....", "options": ["Oksigen (O)", "Klorin (Cl)", "Fluorin (F)", "Nitrogen (N)", "Cesium (Cs)"], "answer": 2 },
+    { "q": "Energi ionisasi pertama nitrogen (₇N) lebih besar dari oksigen (₈O) karena ....", "options": ["O punya kulit lebih banyak", "N memiliki subkulit 2p³ setengah penuh yang relatif stabil", "N bermassa lebih besar", "O adalah logam", "N lebih besar jari-jarinya"], "answer": 1 },
+    { "q": "Di antara seri isoelektronik berikut (10 elektron), yang memiliki jari-jari PALING KECIL adalah ....", "options": ["O²⁻", "F⁻", "Ne", "Na⁺", "Mg²⁺"], "answer": 4 },
+    { "q": "Dalam satu golongan dari atas ke bawah, energi ionisasi cenderung ....", "options": ["Meningkat tajam", "Menurun", "Tetap konstan", "Selalu bernilai 0", "Tidak menentu"], "answer": 1 },
+    { "q": "Perbandingan ukuran antara atom netral Na dan kation Na⁺ yang benar adalah ....", "options": ["r(Na⁺) > r(Na)", "r(Na⁺) = r(Na)", "r(Na⁺) < r(Na)", "r(Na⁺) = 2 × r(Na)", "Tidak dapat ditentukan"], "answer": 2 },
+    { "q": "Faktor utama yang menyebabkan jari-jari atom mengecil dari Na ke Cl pada Periode 3 adalah ....", "options": ["Bertambahnya kulit atom", "Meningkatnya muatan inti efektif (Zeff)", "Berkurangnya massa atom", "Hilangnya neutron", "Menurunnya jumlah proton"], "answer": 1 },
+    { "q": "Energi minimum untuk melepaskan satu elektron terluar dari atom netral berwujud gas disebut ....", "options": ["Afinitas elektron", "Keelektronegatifan", "Energi ionisasi", "Entalpi pembentukan", "Energi kisi"], "answer": 2 },
+    { "q": "Pasangan berikut yang menunjukkan anomali energi ionisasi pertama adalah ....", "options": ["IE(Na) > IE(Cl)", "IE(Be) > IE(B)", "IE(Li) > IE(F)", "IE(K) > IE(Na)", "IE(Mg) > IE(Be)"], "answer": 1 },
+    { "q": "Unsur golongan alkali tanah (IIA) memiliki jari-jari lebih ... dibandingkan logam alkali (IA) pada periode yang sama.", "options": ["Besar", "Kecil", "Sama persis", "Dua kali lipat", "Tidak terukur"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana konsep muatan inti efektif (Zeff) membantumu menghafal seluruh tren periodik tanpa bingung arah panahnya?" },
+    { "id": "refleksi-2", "pertanyaan": "Anomali mana (Mg>Al, N>O, atau Cl>F pada afinitas) yang paling menarik bagi pemahaman struktur atom?" }
+  ]
+}

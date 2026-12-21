@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "sejarah-spu",
+  "meta": {
+    "judul": "Sejarah Perkembangan Sistem Periodik Unsur",
+    "subjudul": "Menelusuri evolusi klasifikasi unsur dari pengelompokan logam–nonlogam Lavoisier, Triade Dobereiner, Oktaf Newlands, Tabel Mendeleev & Meyer, hingga Hukum Periodik Modern Henry Moseley.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Pengertian unsur, nomor atom (Z), dan massa atom relatif (Ar)",
+      "Perbedaan sifat umum unsur logam dan nonlogam",
+      "Konfigurasi elektron dasar (kulit dan valensi)"
+    ],
+    "kataKunci": [
+      "Triade Dobereiner",
+      "Oktaf Newlands",
+      "Dmitri Mendeleev",
+      "Lothar Meyer",
+      "Henry Moseley",
+      "hukum periodik modern",
+      "eka-aluminium",
+      "nomor atom Z"
+    ],
+    "tujuanPembelajaran": [
+      "Membandingkan dasar pengelompokan, keunggulan, dan keterbatasan model Lavoisier, Triade Dobereiner, serta Hukum Oktaf Newlands.",
+      "Menjelaskan keberhasilan Dmitri Mendeleev dan Lothar Meyer dalam merumuskan sistem periodik berdasarkan massa atom relatif serta meramalkan sifat unsur yang belum ditemukan.",
+      "Menganalisis kelemahan sistem Mendeleev (anomali pasangan massa atom) dan membuktikan bagaimana eksperimen sinar-X Henry Moseley melahirkan Hukum Periodik Modern berbasis nomor atom (Z).",
+      "Menghitung massa atom perkiraan menggunakan hukum Triade Dobereiner dan menghubungkan pengulangan sifat periodik unsur dengan konfigurasi elektron valensi."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ ۝ أَلَّا تَطْغَوْا فِي الْمِيزَانِ ۝ وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ",
+    "arti": "Dan langit telah ditinggikan-Nya dan Dia ciptakan keseimbangan (neraca). Agar kamu jangan merusak keseimbangan itu, dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu.",
+    "sumber": "QS. Ar-Rahman (55): 7–9",
+    "tadabbur": "Perjalanan para ilmuwan selama lebih dari satu abad untuk menyusun Sistem Periodik Unsur merupakan upaya membaca Al-Mizan (keseimbangan dan keteraturan) ciptaan Allah di tingkat atom. Setiap kegagalan klasifikasi lama mendorong penyempurnaan ilmiah hingga ditemukan hukum periodik berbasis nomor atom yang adil dan presisi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Evolusi Sistem Periodik Unsur",
+    "deskripsi": "Klik setiap simpul kronologi sejarah untuk membaca gagasan utamanya, lalu tekan Pelajari untuk melompat ke sub-materi terkait.",
+    "nodes": [
+      {
+        "id": "spu-awal",
+        "label": "Lavoisier & Triade Dobereiner",
+        "ringkasan": "Klasifikasi logam–nonlogam (1789) hingga kelompok tiga unsur dengan Ar tengah mendekati rata-rata (1829).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "spu-oktaf",
+        "label": "Oktaf Newlands (1864)",
+        "ringkasan": "Pengulangan sifat setiap unsur ke-8 berdasarkan kenaikan Ar; hanya akurat hingga Kalsium.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "spu-mendeleev",
+        "label": "Mendeleev & Meyer (1869)",
+        "ringkasan": "Menyusun periode dan golongan berdasarkan Ar, berani mengosongkan kotak untuk meramal Ga, Sc, dan Ge.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "spu-moseley",
+        "label": "Hukum Moseley (1913)",
+        "ringkasan": "Spektrum sinar-X membuktikan sifat periodik adalah fungsi nomor atom Z, bukan massa atom Ar.",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Hukum Triade Dobereiner (1829)",
+      "rumus": "Ar(B) ≈ [[Ar(A) + Ar(C)|2]]",
+      "keterangan": "Pada triade A–B–C yang mirip sifatnya, massa atom unsur tengah mendekati rata-rata unsur pertama dan ketiga."
+    },
+    {
+      "label": "Hukum Oktaf Newlands (1864)",
+      "rumus": "Sifat unsur ke-(k + 7) ≈ sifat unsur ke-k",
+      "keterangan": "Berlaku baik hanya untuk unsur ringan (hingga Z = 20, Kalsium)."
+    },
+    {
+      "label": "Hukum Moseley (Spektrum Sinar-X, 1913)",
+      "rumus": "√ν = a · (Z − b)",
+      "keterangan": "Akar kuadrat frekuensi sinar-X karakteristik (ν) berbanding lurus terhadap nomor atom (Z)."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Triade Alkali", "nilai": "Li (7), Na (23), K (39)", "catatan": "(7 + 39) / 2 = 23,0" },
+    { "simbol": "Triade Halogen", "nilai": "Cl (35,5), Br (80), I (127)", "catatan": "(35,5 + 127) / 2 = 81,25" },
+    { "simbol": "Triade Alkali Tanah", "nilai": "Ca (40), Sr (88), Ba (137)", "catatan": "(40 + 137) / 2 = 88,5" },
+    { "simbol": "Eka-aluminium", "nilai": "Galium (₃₁Ga)", "catatan": "Ramalan Mendeleev (1871), ditemukan 1875" },
+    { "simbol": "Eka-silikon", "nilai": "Germanium (₃₂Ge)", "catatan": "Ramalan Mendeleev (1871), ditemukan 1886" },
+    { "simbol": "Eka-boron", "nilai": "Skandium (₂₁Sc)", "catatan": "Ramalan Mendeleev (1871), ditemukan 1879" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana para ahli kimia abad ke-19 mampu meramalkan sifat unsur baru yang bahkan belum pernah ditemukan di Bumi hanya dengan melihat pola kotak kosong pada tabel?",
+    "narasi": [
+      "Bayangkan menghadapi lebih dari 60 unsur kimia dengan sifat yang tampak acak: ada gas tak berwarna, logam lunak yang meledak di air, hingga padatan kuning berbau tajam. Upaya mencari ==pola pengulangan sifat== berawal dari pengelompokan sederhana tiga-tiga (==Triade==) dan delapan-delapan (==Oktaf==) sebelum menjelma menjadi tabel terstruktur.",
+      "Puncak terobosan itu terjadi ketika Dmitri Mendeleev berani meninggalkan ==kotak-kotak kosong== demi menjaga kemiripan golongan, dan disempurnakan oleh Henry Moseley yang menemukan bahwa ==nomor atom (jumlah proton Z)== adalah 'kode genetik' sejati penentu keteraturan periodik seluruh unsur."
+    ],
+    "gambar": {
+      "src": "./assets/img/sejarah-spu/fenomena.webp",
+      "alt": "Ilustrasi evolusi sistem periodik unsur dari blok 3x3 sederhana di sisi kiri menuju panah transformasi ke susunan tabel periodik terstruktur dengan kolom golongan dan periode di sisi kanan.",
+      "caption": "Transformasi klasifikasi unsur: dari pengelompokan kecil (Triade/Oktaf) menuju Sistem Periodik Modern yang tersusun atas golongan dan periode.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "spu-hs-grid",
+          "x": 14,
+          "y": 35,
+          "label": "Klasifikasi Awal (Triade & Oktaf)",
+          "penjelasan": "Upaya awal mengelompokkan unsur dalam paket kecil (3 unsur oleh Dobereiner atau kelipatan 8 oleh Newlands) berdasarkan kenaikan massa atom relatif."
+        },
+        {
+          "id": "spu-hs-arrow",
+          "x": 46,
+          "y": 46,
+          "label": "Pergeseran Paradigma (Ar → Z)",
+          "penjelasan": "Revolusi ilmiah dari Hukum Periodik Mendeleev (basis massa atom Ar) menuju Hukum Periodik Modern Moseley (basis nomor atom Z)."
+        },
+        {
+          "id": "spu-hs-leftcol",
+          "x": 57,
+          "y": 33,
+          "label": "Kolom Vertikal (Kemiripan Sifat Golongan)",
+          "penjelasan": "Mendeleev menegaskan unsur dalam satu kolom memiliki kemiripan sifat kimia dan valensi, meski harus menyisakan ruang kosong bagi unsur baru."
+        },
+        {
+          "id": "spu-hs-rightcol",
+          "x": 86,
+          "y": 33,
+          "label": "Keluarga Unsur Nonlogam & Gas Mulia",
+          "penjelasan": "Penambahan golongan gas mulia (VIIIA) oleh William Ramsay melengkapi tabel periodik tanpa merusak keteraturan golongan yang sudah ada."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Klasifikasi Awal: Lavoisier (1789) hingga Triade Dobereiner (1829)",
+      "layout": "wide",
+      "paragraf": [
+        "Pada 1789, Antoine Lavoisier menerbitkan daftar 33 'zat sederhana' dan mengelompokkannya menjadi empat kategori besar (gas, nonlogam, logam, dan tanah). Meski sederhana—dan masih memasukkan cahaya serta kalor—langkah ini memicu klasifikasi ilmiah berbasis sifat.",
+        "Empat dekade kemudian, Johann Wolfgang Dobereiner (1829) menemukan beberapa kelompok tiga unsur sejenis yang disebut ==Triade Dobereiner==: apabila diurutkan menurut kenaikan massa atom relatifnya, ==massa atom unsur kedua (tengah) mendekati rata-rata aritmetika unsur pertama dan ketiga==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Hukum Triade Dobereiner",
+          "syarat": "Berlaku pada tiga unsur A–B–C dalam satu kelompok triade dengan sifat kimia mirip (Ar A < Ar B < Ar C)",
+          "rumus": "Ar(B) ≈ [[Ar(A) + Ar(C)|2]]",
+          "kapanDipakai": "Memperkirakan massa atom unsur tengah pada suatu triade",
+          "keterangan": [
+            { "simbol": "Ar(A), Ar(C)", "arti": "massa atom relatif unsur paling ringan dan paling berat dalam triade", "satuan": "sma" },
+            { "simbol": "Ar(B)", "arti": "perkiraan massa atom relatif unsur tengah", "satuan": "sma" }
+          ],
+          "catatan": "Keterbatasan: tidak semua unsur yang mirip sifatnya dapat disusun menjadi kelompok triade (misalnya F, Cl, Br, I memiliki empat unsur sekeluarga)."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tiga Contoh Klasik Triade Dobereiner",
+          "kolom": ["Kelompok Triade", "Unsur (Ar)", "Rata-Rata (A + C) / 2", "Ar Unsur Tengah Sebenarnya"],
+          "baris": [
+            ["Logam Alkali", "Li (7), Na (23), K (39)", "(7 + 39) / 2 = 23,0", "23,0 (tepat)"],
+            ["Logam Alkali Tanah", "Ca (40), Sr (88), Ba (137)", "(40 + 137) / 2 = 88,5", "87,6 (~88)"],
+            ["Halogen", "Cl (35,5), Br (80), I (127)", "(35,5 + 127) / 2 = 81,25", "79,9 (~80)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Hukum Oktaf John Newlands (1864)",
+      "layout": "wide",
+      "paragraf": [
+        "John Newlands (1864) menyusun sekitar 60 unsur yang dikenal saat itu berdasarkan ==kenaikan massa atom relatif== ke dalam kolom berisi tujuh unsur. Ia mengamati bahwa ==unsur kedelapan memiliki sifat mirip dengan unsur pertama==, persis seperti pengulangan nada oktaf dalam tangga nada musik (do–re–mi–fa–sol–la–si–do').",
+        "Meskipun gagasan pengulangan berkala (periodisitas) Newlands sangat brilian, gagasannya sempat ditertawakan oleh koleganya karena ==pola oktaf hanya berlaku tepat hingga Kalsium (Ar = 40)==. Setelah kalsium, pengelompokan menjadi kacau akibat munculnya unsur transisi, dan Newlands terpaksa menjejerkan dua unsur ke dalam satu kotak."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Cuplikan Susunan Oktaf Newlands (Unsur 1 sampai 14)",
+          "kolom": ["Nada 1 (do)", "Nada 2 (re)", "Nada 3 (mi)", "Nada 4 (fa)", "Nada 5 (sol)", "Nada 6 (la)", "Nada 7 (si)"],
+          "baris": [
+            ["H (1)", "Li (2)", "Be (3)", "B (4)", "C (5)", "N (6)", "O (7)"],
+            ["F (8)", "Na (9)", "Mg (10)", "Al (11)", "Si (12)", "P (13)", "S (14)"],
+            ["Cl (15)", "K (16)", "Ca (17)", "...", "...", "...", "..."]
+          ],
+          "catatan": "Perhatikan: pada deret ringan, Li–Na–K serta Be–Mg–Ca memang satu kolom! Namun setelah Ca, unsur Skandium/Titanium (blok d) merusak pola kelipatan 7."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Sistem Periodik Mendeleev & Lothar Meyer (1869)",
+      "layout": "wide",
+      "paragraf": [
+        "Secara terpisah pada tahun 1869, ==Dmitri Mendeleev== (Rusia) dan ==Lothar Meyer== (Jerman) merumuskan Hukum Periodik pertama: sifat unsur merupakan fungsi periodik dari massa atom relatifnya. Meyer menekankan pada sifat fisis (kurva volume atom), sedangkan Mendeleev menitikberatkan pada sifat kimia dan valensi.",
+        "Kehebatan Mendeleev terletak pada dua keberanian ilmiahnya: pertama, ==mengosongkan tempat untuk unsur yang belum ditemukan== dan meramal sifatnya secara akurat; kedua, ==membalik urutan massa atom== pada pasangan tertentu (seperti Telurium Ar 127,6 sebelum Iodin Ar 126,9) agar unsur tetap berada di golongan sifat yang sesuai."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Bukti Ketepatan Ramalan Mendeleev vs Hasil Penemuan",
+          "kolom": ["Nama Ramalan Mendeleev (1871)", "Unsur Asli Ditemukan", "Ramalan Massa Atom", "Massa Atom Aktual & Sifat"],
+          "baris": [
+            ["Eka-boron", "Skandium (₂₁Sc, 1879)", "~44", "45,0 · oksida Sc₂O₃"],
+            ["Eka-aluminium", "Galium (₃₁Ga, 1875)", "~68", "69,7 · titik leleh sangat rendah (~30 °C, sesuai ramalan!)"],
+            ["Eka-silikon", "Germanium (₃₂Ge, 1886)", "~72", "72,6 · abu-abu metaloid, oksida GeO₂"]
+          ],
+          "catatan": "Kelemahan sistem Mendeleev: masih menyisakan anomali urutan massa atom (Ar–K, Co–Ni, Te–I) dan belum menjelaskan penempatan deret lantanida/aktinida serta isotop."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Revolusi Henry Moseley (1913) & Hukum Periodik Modern",
+      "layout": "split",
+      "paragraf": [
+        "Pada 1913, fisikawan muda Inggris ==Henry Moseley== menembaki berbagai target logam dengan elektron dan mengukur frekuensi spektrum sinar-X yang dipancarkan. Ia menemukan hubungan linear antara akar frekuensi sinar-X dengan suatu bilangan bulat khas tiap unsur, yaitu ==jumlah muatan positif inti atau nomor atom (Z)==.",
+        "Penemuan ini membuktikan bahwa ==sifat unsur adalah fungsi periodik dari nomor atom (Z), bukan massa atom relatif (Ar)==. Karena Z(Te) = 52 < Z(I) = 53, posisi Telurium memang seharusnya mendahului Iodin meskipun Ar(Te) > Ar(I)! Prinsip inilah yang menjadi fondasi Sistem Periodik Modern (Bentuk Panjang)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Hukum Moseley (Spektrum Sinar-X)",
+          "syarat": "Berlaku untuk sinar-X karakteristik garis Kα yang dipancarkan unsur target",
+          "rumus": "√ν = a · (Z − b)",
+          "kapanDipakai": "Membuktikan urutan sejati unsur ditentukan oleh nomor atom Z",
+          "keterangan": [
+            { "simbol": "ν", "arti": "frekuensi sinar-X karakteristik yang dipancarkan unsur", "satuan": "Hz (s⁻¹)" },
+            { "simbol": "Z", "arti": "nomor atom unsur (jumlah proton di inti)", "satuan": "bilangan bulat" },
+            { "simbol": "a, b", "arti": "tetapan empiris Moseley", "satuan": "tetap per seri garis" }
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Sejarah Sistem Periodik Unsur",
+          "item": [
+            {
+              "salah": "Mengira Mendeleev sudah menyusun unsur berdasarkan nomor atom (Z).",
+              "benar": "Mendeleev menyusun berdasarkan massa atom relatif (Ar); nomor atom baru digunakan oleh Henry Moseley (1913).",
+              "alasan": "Pada tahun 1869, proton dan inti atom belum ditemukan sehingga Mendeleev hanya memiliki data massa atom."
+            },
+            {
+              "salah": "Menganggap kelemahan sistem Mendeleev adalah meninggalkan kotak kosong.",
+              "benar": "Justru kotak kosong adalah KEUNGGULAN terbesar Mendeleev karena meramalkan Ga, Sc, dan Ge.",
+              "alasan": "Kelemahan sebenarnya adalah adanya anomali pasangan Ar (Ar=40, K=39; Co=58,9, Ni=58,7; Te=127,6, I=126,9) dan penempatan isotop."
+            },
+            {
+              "salah": "Mengira Newlands menamakan teorinya Oktaf karena hanya ada 8 unsur di alam.",
+              "benar": "Dinamakan Oktaf karena kemiripan sifat berulang setiap selang 8 unsur (terinspirasi tangga nada musik).",
+              "alasan": "Saat 1864 gas mulia belum ditemukan, sehingga unsur ke-8 (F) langsung sejajar di bawah H, dan Na di bawah Li."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": {
+          "mode": "trends"
+        },
+        "caption": "Amati keteraturan sifat unsur Periode 3 (Na hingga Cl) ketika diurutkan menurut kenaikan nomor atom Z sesuai Hukum Periodik Modern Moseley."
+      }
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Massa Atom Menggunakan Hukum Triade Dobereiner",
+      "soal": "Unsur kalsium (Ca, Ar = 40), stronsium (Sr), dan barium (Ba, Ar = 137) membentuk satu Triade Dobereiner. Hitunglah perkiraan massa atom relatif stronsium menurut hukum Dobereiner!",
+      "diketahui": [
+        "Ar(Ca) = 40; Ar(Ba) = 137",
+        "Sr berada di tengah antara Ca dan Ba dalam triade"
+      ],
+      "strategi": "Gunakan rumus rata-rata aritmetika Triade Dobereiner: Ar(Sr) ≈ [Ar(Ca) + Ar(Ba)] / 2.",
+      "langkahPenyelesaian": [
+        "Ar(Sr) ≈ (40 + 137) / 2",
+        "Ar(Sr) ≈ 177 / 2 = 88,5"
+      ],
+      "jawabanAkhir": "Perkiraan Ar(Sr) ≈ 88,5 (nilai aktual di alam = 87,6)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Mengapa Telurium (Ar = 127,6) Mendahului Iodin (Ar = 126,9) di SPU?",
+      "soal": "Pada Tabel Periodik Modern, Telurium (Te) yang bermassa atom 127,6 ditempatkan di sebelah kiri Iodin (I) yang bermassa atom 126,9. Jelaskan alasan ilmiahnya berdasarkan penemuan Mendeleev dan Moseley!",
+      "diketahui": [
+        "Te: Z = 52, Ar = 127,6 (sifat mirip O, S, Se di Golongan VIA)",
+        "I: Z = 53, Ar = 126,9 (sifat mirip F, Cl, Br di Golongan VIIA)"
+      ],
+      "strategi": "Bandingkan penjelasan empiris Mendeleev dengan pembuktian fisis sinar-X oleh Moseley.",
+      "langkahPenyelesaian": [
+        "Mendeleev membalik urutan massa atom agar Iodin tetap segolongan dengan halogen (F, Cl, Br) dan Telurium segolongan dengan kalkogen (O, S, Se).",
+        "Henry Moseley (1913) kemudian membuktikan lewat spektrum sinar-X bahwa dasar periodisitas adalah nomor atom (Z), dan karena Z(Te) = 52 < Z(I) = 53, urutan Te sebelum I adalah tepat mutlak."
+      ],
+      "jawabanAkhir": "Urutan SPU mengikuti kenaikan nomor atom Z (52 sebelum 53), bukan massa atom Ar."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Membandingkan Keunggulan & Keterbatasan Newlands vs Mendeleev",
+      "soal": "Jelaskan dua perbedaan mendasar antara penyusunan unsur oleh John Newlands (1864) dan Dmitri Mendeleev (1869) yang membuat tabel Mendeleev jauh lebih sukses!",
+      "diketahui": [
+        "Keduanya menyusun unsur berdasarkan kenaikan massa atom relatif (Ar)",
+        "Pada abad ke-19 masih banyak unsur yang belum ditemukan"
+      ],
+      "strategi": "Fokus pada perlakuan terhadap ruang kosong untuk unsur baru dan keberadaan unsur blok d.",
+      "langkahPenyelesaian": [
+        "Newlands memaksakan periode tetap 7 unsur tanpa menyisakan ruang kosong, sehingga setelah Kalsium banyak unsur mirip tergeser kolomnya.",
+        "Mendeleev berani menyediakan kotak kosong bagi unsur yang belum ditemukan (eka-aluminium, eka-silikon, eka-boron) dan memisahkan golongan utama serta transisi sehingga kemiripan sifat terjaga."
+      ],
+      "jawabanAkhir": "Mendeleev menyisakan kotak kosong untuk meramalkan unsur baru dan memprioritaskan kemiripan sifat kimia dalam satu kolom."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Meramal Sifat Eka-Silikon (Germanium) Berdasarkan Tetangganya",
+      "soal": "Pada 1871 Mendeleev meramalkan adanya unsur 'eka-silikon' di bawah Silikon (Ar = 28,1) dan di atas Timah (Sn, Ar = 118,7), serta di antara Galium (Ar = 69,7) dan Arsen (Ar = 74,9). Bagaimana cara memperkirakan massa atom dan rumus oksida unsur tersebut sebelum ditemukan?",
+      "diketahui": [
+        "Tetangga kiri = Galium (Ar = 69,7); tetangga kanan = Arsen (Ar = 74,9)",
+        "Satu golongan dengan Karbon (CO₂) dan Silikon (SiO₂) di Golongan IVA"
+      ],
+      "strategi": "Ambil rata-rata massa atom tetangga horizontal/vertikal serta samakan rumus oksida dengan golongannya.",
+      "langkahPenyelesaian": [
+        "Perkiraan Ar dari rata-rata horizontal: (69,7 + 74,9) / 2 = 72,3 (nilai aktual Germanium = 72,6).",
+        "Karena berada di golongan yang sama dengan C dan Si (valensi 4), rumus oksidanya diramalkan XO₂ (GeO₂) dan kloridanya XCl₄ (GeCl₄)."
+      ],
+      "jawabanAkhir": "Massa atom diperkirakan ~72,3 dengan rumus oksida XO₂ (GeO₂) — terbukti akurat setelah Germanium ditemukan pada 1886."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hukum Triade Dobereiner",
+      "tipe": "hitungan",
+      "soal": "Unsur Klorin (Ar = 35,5), Bromin (Br), dan Iodin (Ar = 127) merupakan satu Triade Dobereiner. Hitung perkiraan massa atom relatif Bromin berdasarkan hukum Triade!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Ramalan Massa Atom Mendeleev",
+      "tipe": "hitungan",
+      "soal": "Di dalam tabel periodik, unsur Skandium (Sc) terletak di antara Kalsium (Ar = 40,1) dan Titanium (Ar = 47,9) pada periode keempat. Hitung perkiraan massa atom relatif Skandium menggunakan nilai rata-rata dua tetangga terdekatnya!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Selisih Nomor Atom Periode",
+      "tipe": "hitungan",
+      "soal": "Diketahui nomor atom gas mulia pada Periode 1, 2, 3, dan 4 berturut-turut adalah He (2), Ne (10), Ar (18), dan Kr (36). Hitung pertambahan jumlah unsur (ΔZ) pada tiap transisi periode dari 1→2, 2→3, dan 3→4!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Evaluasi Hukum Oktaf Newlands",
+      "tipe": "konsep",
+      "soal": "Mengapa Hukum Oktaf Newlands dianggap berhasil untuk unsur-unsur ringan (seperti Li, Na, K) namun gagal memprediksi kemiripan sifat setelah unsur Kalsium (Ca)?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Kontribusi Henry Moseley",
+      "tipe": "konsep",
+      "soal": "Bagaimana eksperimen spektrum sinar-X Henry Moseley (1913) menyempurnakan sistem periodik Mendeleev dan menuntaskan masalah pasangan anomali seperti Ar–K dan Te–I?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Ilmuwan yang pertama kali mengelompokkan unsur berdasarkan tiga unsur yang mirip sifatnya di mana massa atom unsur tengah mendekati rata-rata dua unsur lainnya adalah ....",
+      "options": [
+        "Antoine Lavoisier",
+        "Johann Wolfgang Dobereiner",
+        "John Newlands",
+        "Dmitri Mendeleev",
+        "Henry Moseley"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika unsur X, Y, dan Z membentuk suatu Triade Dobereiner dengan Ar(X) = 23 dan Ar(Z) = 85, maka perkiraan Ar(Y) adalah ....",
+      "options": [
+        "54",
+        "31",
+        "46",
+        "62",
+        "108"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Kelemahan utama Hukum Oktaf yang dikemukakan oleh John Newlands pada tahun 1864 adalah ....",
+      "options": [
+        "menyusun unsur berdasarkan nomor atom",
+        "mengosongkan terlalu banyak kotak pada tabel",
+        "hanya berlaku tepat untuk unsur-unsur ringan hingga Kalsium",
+        "hanya mengelompokkan unsur menjadi logam dan nonlogam",
+        "tidak mengakui keberadaan atom"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Keunggulan luar biasa dari sistem periodik Dmitri Mendeleev (1869) dibanding para pendahulunya adalah ....",
+      "options": [
+        "menggunakan spektrum sinar-X untuk mengurutkan proton",
+        "membagi tabel menjadi blok s, p, d, dan f",
+        "memasukkan gas mulia sejak terbitan pertama tahun 1869",
+        "berani mengosongkan kotak dan meramalkan sifat unsur yang belum ditemukan",
+        "menyusun seluruh unsur tanpa ada pengecualian urutan massa atom"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Unsur yang diramalkan oleh Mendeleev sebagai 'eka-aluminium' dan ternyata sifat fisika maupun kimianya cocok tepat saat ditemukan adalah ....",
+      "options": [
+        "Skandium (Sc)",
+        "Germanium (Ge)",
+        "Indium (In)",
+        "Barium (Ba)",
+        "Galium (Ga)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pasangan tokoh yang secara bersamaan namun terpisah mempublikasikan hukum periodik berdasarkan kenaikan massa atom pada tahun 1869 adalah ....",
+      "options": [
+        "Lavoisier dan Dobereiner",
+        "Mendeleev dan Lothar Meyer",
+        "Newlands dan Moseley",
+        "Bohr dan Rutherford",
+        "Ramsay dan Dalton"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Menurut Hukum Periodik Modern yang dirumuskan Henry Moseley (1913), sifat fisis dan kimia unsur merupakan fungsi periodik dari ....",
+      "options": [
+        "massa atom relatif (Ar)",
+        "jumlah neutron dalam inti",
+        "nomor atom (jumlah proton Z)",
+        "kerapatan massa jenis unsur",
+        "bilangan massa (A)"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Metode eksperimen yang digunakan Henry Moseley untuk menentukan urutan sejati unsur-unsur dalam sistem periodik adalah ....",
+      "options": [
+        "spektroskopi frekuensi sinar-X karakteristik",
+        "uji nyala garam logam di api bunsen",
+        "elektrolisis lelehan garam halida",
+        "penimbangan massa gas pada sistem tertutup",
+        "titrasi asam-basa oksida unsur"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pada sistem periodik Mendeleev, pasangan unsur ₁₈Ar (Ar = 39,9) dan ₁₉K (Ar = 39,1) tampak terbalik urutannya menurut massa atom. Dalam tabel modern hal ini wajar karena ....",
+      "options": [
+        "Kalium memiliki lebih banyak isotop ringan",
+        "Argon berwujud gas sedangkan Kalium padat",
+        "Massa atom Argon selalu lebih kecil daripada Kalium",
+        "Nomor atom Argon (18) lebih kecil daripada nomor atom Kalium (19)",
+        "Elektron valensi Argon berjumlah 18"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Urutan kronologis perkembangan pengelompokan unsur yang benar dari paling awal hingga modern adalah ....",
+      "options": [
+        "Triade Dobereiner → Oktaf Newlands → Moseley → Mendeleev",
+        "Lavoisier → Oktaf Newlands → Triade Dobereiner → Mendeleev → Moseley",
+        "Oktaf Newlands → Triade Dobereiner → Mendeleev → Moseley",
+        "Mendeleev → Triade Dobereiner → Oktaf Newlands → Moseley",
+        "Lavoisier → Triade Dobereiner → Oktaf Newlands → Mendeleev → Moseley"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa keberanian Mendeleev membalik urutan Ar–K dan menyisakan kotak kosong dianggap sebagai teladan cara kerja metode ilmiah yang jujur terhadap bukti eksperimen?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Setelah memahami perjalanan dari Dobereiner hingga Moseley, hal apa yang membuat penemuan nomor atom (Z) menjadi kunci terpenting penyusunan Tabel Periodik Modern?"
+    }
+  ]
+}

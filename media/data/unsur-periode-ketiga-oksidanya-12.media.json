@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "id": "unsur-periode-ketiga-oksidanya-12",
+  "meta": {
+    "judul": "Unsur Periode Ketiga dan Sifat Oksidanya (Na sampai Ar)",
+    "subjudul": "Menganalisis perubahan sifat fisis, anomali energi ionisasi, struktur kristal, sifat amfoter aluminium, serta gradien asam-basa oksida unsur Periode 3 untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Kimia Unsur & Koordinasi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Konfigurasi elektron subkulit s dan p",
+      "Jenis ikatan kimia (ionik, kovalen molekuler, kovalen raksasa, dan ikatan logam)",
+      "Konsep asam, basa, dan amfoter"
+    ],
+    "kataKunci": [
+      "periode ketiga",
+      "anomali energi ionisasi",
+      "kovalen raksasa",
+      "oksida periode 3",
+      "amfoter",
+      "Hall-Heroult",
+      "proses Kontak"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan keteraturan dan anomali sifat keperiodikan unsur Periode 3 dari natrium hingga argon.",
+      "Menghubungkan jenis ikatan dan struktur kristal unsur Periode 3 (logam, kovalen raksasa Si, molekul P₄ dan S₈) dengan titik lelehnya.",
+      "Menjelaskan perubahan sifat asam-basa oksida dan hidroksida Periode 3, termasuk sifat amfoter Al₂O₃ dan Al(OH)₃."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ",
+    "arti": "Yang telah menciptakan tujuh langit berlapis-lapis. Kamu sekali-kali tidak melihat pada ciptaan Tuhan Yang Maha Pemurah sesuatu yang tidak seimbang. Maka lihatlah berulang-ulang, adakah kamu melihat sesuatu yang tidak seimbang?",
+    "sumber": "QS. Al-Mulk (67): 3",
+    "tadabbur": "Perubahan berangsur dari logam natrium yang reaktif di ujung kiri hingga gas mulia argon di ujung kanan melintasi delapan unsur Periode 3 menunjukkan kesetimbangan hukum alam yang tanpa cacat. Bahkan anomali kecil pada grafik energi ionisasi pun tunduk pada kestabilan konfigurasi elektron yang rapi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Unsur Periode Ketiga",
+    "deskripsi": "Klik setiap simpul untuk meninjau inti materi Periode 3, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "p3-trends",
+        "label": "Tren & Anomali EI₁",
+        "ringkasan": "Jari-jari mengecil dari Na → Cl; EI₁ cenderung naik dengan dua anomali penting: Mg > Al dan P > S.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "p3-structure",
+        "label": "Ikatan & Titik Leleh",
+        "ringkasan": "Ikatan logam (Na–Al), jaringan kovalen raksasa Si (tertinggi 1.414 °C), dan molekul nonlogam (S₈ > P₄ > Cl₂ > Ar).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "p3-oxides",
+        "label": "Sifat Asam–Basa Oksida",
+        "ringkasan": "Gradasi teratur dari oksida basa ionik (Na₂O, MgO) → amfoter (Al₂O₃) → oksida asam kovalen (SiO₂ hingga Cl₂O₇).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "p3-amfoter",
+        "label": "Amfoter Al₂O₃ & Al(OH)₃",
+        "ringkasan": "Aluminium oksida dan hidroksida mampu bereaksi baik dengan asam kuat maupun basa kuat membentuk kompleks aluminat.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "p3-industry",
+        "label": "Proses Industri & Miskonsepsi",
+        "ringkasan": "Hall–Héroult (Al), Proses Kontak (H₂SO₄), Frasch (S), serta pelurusan miskonsepsi titik leleh dan EI₁.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Oksida Basa dengan Air",
+      "rumus": "Na₂O(s) + H₂O(l) → 2 NaOH(aq) || MgO(s) + H₂O(l) ⇌ Mg(OH)₂(s)",
+      "keterangan": "Na₂O menghasilkan basa kuat (pH ~13); MgO sedikit larut menghasilkan basa lemah (pH ~9)."
+    },
+    {
+      "label": "Sifat Amfoter Al₂O₃ (Asam vs Basa)",
+      "rumus": "Al₂O₃ + 6 HCl → 2 AlCl₃ + 3 H₂O || Al₂O₃ + 2 NaOH + 3 H₂O → 2 Na[Al(OH)₄]",
+      "keterangan": "Al₂O₃ tidak larut dalam air, tetapi larut dalam asam kuat maupun basa kuat."
+    },
+    {
+      "label": "Reaksi Oksida Asam Nonlogam",
+      "rumus": "P₄O₁₀ + 6 H₂O → 4 H₃PO₄ || SO₃ + H₂O → H₂SO₄ || Cl₂O₇ + H₂O → 2 HClO₄",
+      "keterangan": "Kekuatan asam meningkat tajam dari H₂SiO₃ (sangat lemah) → H₃PO₄ → H₂SO₄ → HClO₄ (terkuat)."
+    },
+    {
+      "label": "Elektrolisis Alumina (Hall–Héroult)",
+      "rumus": "2 Al₂O₃(l) + 3 C(s) → 4 Al(l) + 3 CO₂(g)",
+      "keterangan": "Al₂O₃ dilarutkan dalam lelehan kriolit (Na₃AlF₆) untuk menurunkan suhu operasi dari ~2.050 °C ke ~950 °C."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Periode 3", "nilai": "Na, Mg, Al, Si, P, S, Cl, Ar", "catatan": "Nomor atom Z = 11 sampai Z = 18" },
+    { "simbol": "EI₁ Anomali 1", "nilai": "Mg (738) > Al (578) kJ/mol", "catatan": "Subkulit 3s² penuh lebih stabil dari 3p¹" },
+    { "simbol": "EI₁ Anomali 2", "nilai": "P (1.012) > S (1.000) kJ/mol", "catatan": "Subkulit 3p³ setengah penuh lebih stabil dari 3p⁴" },
+    { "simbol": "Titik Leleh Puncak", "nilai": "Si = 1.414 °C", "catatan": "Kristal kovalen raksasa (jaringan 3D)" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa dalam satu baris yang sama dari natrium hingga klorin, oksida unsur berubah drastis dari basa pembuat sabun (Na₂O) menjadi batu amfoter (Al₂O₃) hingga pembentuk hujan asam (SO₃)?",
+    "narasi": [
+      "Unsur Periode 3 (₁₁Na hingga ₁₈Ar) mengisi ==kulit elektron utama yang sama (n = 3)==. Namun, bertambahnya jumlah proton di inti membuat ==muatan inti efektif (Z_eff) meningkat terus== dari kiri ke kanan, sehingga tarikan inti terhadap elektron valensi makin kuat.",
+      "Peningkatan tarikan inti tersebut menggeser ikatan dalam oksida dari ==ionik murni pada natrium== menuju ==kovalen polar pada belerang dan klorin==—mengubah sifat larutannya secara bertahap dari basa kuat hingga asam oksi terkuat."
+    ],
+    "gambar": {
+      "src": "./assets/img/unsur-periode-ketiga-oksidanya-12/fenomena.webp",
+      "alt": "Tujuh balok vertikal menurun bertahap dari kiri (hijau-toska gelap) ke kanan (merah marun) di bawah garis lengkung putus-putus.",
+      "caption": "Visualisasi gradien sifat Periodik 3 dari Na hingga Cl: penurunan jari-jari atom diikuti pergeseran sifat oksida dari basa kuat (kiri, hijau) menuju amfoter (tengah, abu-abu) hingga asam kuat (kanan, merah).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "p3-hs-left",
+          "x": 8,
+          "y": 58,
+          "label": "Ujung Kiri · Logam Alkali & Basa Kuat (Na, Na₂O)",
+          "penjelasan": "Natrium memiliki jari-jari atom terbesar di Periode 3 (186 pm) dan keelektronegatifan terkecil (0,93), membentuk oksida ionik Na₂O yang bersifat basa kuat (pH ~13)."
+        },
+        {
+          "id": "p3-hs-mid",
+          "x": 44,
+          "y": 21,
+          "label": "Zona Tengah · Amfoter & Jaringan Kovalen (Al₂O₃, SiO₂)",
+          "penjelasan": "Al₂O₃ bersifat amfoter (bereaksi dengan asam maupun basa), sedangkan Si memiliki struktur jaringan kovalen raksasa dengan titik leleh tertinggi di Periode 3."
+        },
+        {
+          "id": "p3-hs-right-mid",
+          "x": 66,
+          "y": 25,
+          "label": "Nonlogam Pembentuk Asam Oksi (P₄O₁₀, SO₃)",
+          "penjelasan": "Oksida kovalen P₄O₁₀ dan SO₃ bereaksi dengan air masing-masing menghasilkan asam fosfat (H₃PO₄) dan asam sulfat (H₂SO₄)."
+        },
+        {
+          "id": "p3-hs-right",
+          "x": 91,
+          "y": 66,
+          "label": "Ujung Kanan · Oksida Asam Terkuat (Cl₂O₇)",
+          "penjelasan": "Klorin berjari-jari paling kecil di deret reaktif Periode 3 (99 pm) dan sangat elektronegatif (3,16); oksidanya Cl₂O₇ membentuk asam perklorat (HClO₄), asam sangat kuat."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Tren Keperiodikan Periode 3 & Dua Anomali Energi Ionisasi",
+      "layout": "split",
+      "paragraf": [
+        "Sepanjang Periode 3 (Na → Ar), seluruh elektron valensi berada pada kulit ke-3, sementara jumlah proton bertambah satu demi satu. Akibatnya, ==jari-jari atom menyusut teratur dari Na (186 pm) ke Cl (99 pm)== dan ==keelektronegatifan naik tajam dari Na (0,93) ke Cl (3,16)==.",
+        "Energi ionisasi pertama (EI₁) secara umum meningkat dari kiri ke kanan, namun muncul ==dua penurunan kecil (anomali) pada grafik== yaitu dari **Mg ke Al** dan dari **P ke S** akibat konfigurasi subkulit elektron."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Mengurai Penyebab Dua Anomali EI₁ di Periode 3",
+          "langkah": [
+            "Anomali 1 (EI₁ Mg = 738 kJ/mol > Al = 578 kJ/mol): Elektron terluar Mg berada di subkulit 3s² yang terisi penuh dan lebih dekat ke inti, sedangkan elektron terakhir Al berada di subkulit 3p¹ yang berenergi lebih tinggi serta terlindungi oleh elektron 3s² sehingga lebih mudah lepas.",
+            "Anomali 2 (EI₁ P = 1.012 kJ/mol > S = 1.000 kJ/mol): Subkulit valensi P adalah 3p³ (setengah penuh, tiga elektron menempati orbital berbeda dengan spin sejajar), sedangkan S adalah 3p⁴ yang memaksa satu orbital diisi sepasang elektron sehingga gaya tolak antar-elektron memudahkan pelepasan elektron keempat."
+          ],
+          "kesimpulan": "Urutan EI₁ Periode 3: Na < Al < Mg < Si < S < P < Cl < Ar."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "trends" },
+        "caption": "Klik tab Energi Ionisasi 1 untuk melihat secara langsung penurunan kecil di Mg → Al dan P → S di antara tren kenaikan umum."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Struktur Kristal, Ikatan Kimia, dan Grafik Titik Leleh",
+      "layout": "wide",
+      "paragraf": [
+        "Berbeda dengan jari-jari atom yang turun mulus, ==titik leleh dan titik didih unsur Periode 3 berubah naik-turun secara drastis== karena perbedaan jenis ikatan dan struktur kristalnya dari logam, metaloid raksasa, hingga molekul kovalen sederhana."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Hubungan Struktur, Jenis Ikatan, dan Titik Leleh Unsur Periode 3",
+          "kolom": ["Unsur", "Sifat / Wujud (25 °C)", "Struktur & Ikatan", "Titik Leleh (°C)", "Penjelasan Singkat"],
+          "baris": [
+            ["Na", "Logam lunak", "Ikatan logam (1 e⁻ valensi)", "98", "Kation Na⁺ bermuatan +1 dan jari-jari besar → ikatan logam lemah."],
+            ["Mg", "Logam keras ringan", "Ikatan logam (2 e⁻ valensi)", "650", "Muatan inti +2 dan 2 e⁻ terdelokalisasi menguatkan ikatan logam."],
+            ["Al", "Logam keras ringan", "Ikatan logam (3 e⁻ valensi)", "660", "3 e⁻ valensi dan kation Al³⁺ kecil membuat ikatan logam sangat kuat."],
+            ["Si", "Metaloid (semikonduktor)", "Kovalen raksasa (jaringan 3D)", "1.414", "Setiap atom Si terikat kovalen kuat ke 4 atom Si lain (seperti intan) → TERTINGGI."],
+            ["P (P₄)", "Nonlogam padat", "Molekul kovalen P₄ (Mr = 124)", "44", "Gaya dispersi London antarmolekul P₄ lemah."],
+            ["S (S₈)", "Nonlogam padat kuning", "Molekul cincin mahkota S₈ (Mr = 256)", "115", "Molekul S₈ lebih besar dan berat dari P₄ → gaya London lebih kuat sehingga Tl S > P!"],
+            ["Cl (Cl₂)", "Nonlogam gas", "Molekul diatomik Cl₂ (Mr = 71)", "−102", "Molekul kecil dengan gaya London lemah."],
+            ["Ar", "Gas mulia monoatomik", "Atom tunggal Ar (Ar = 40)", "−189", "Gaya London paling lemah → titik leleh terendah."]
+          ],
+          "catatan": "Perhatikan pola nonlogam molekuler: S₈ (115 °C) > P₄ (44 °C) > Cl₂ (−102 °C) > Ar (−189 °C) mengikuti urutan besarnya massa molekul dan kekuatan gaya London."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Perubahan Sifat Asam–Basa Oksida Periode Ketiga",
+      "layout": "split",
+      "paragraf": [
+        "Ketika unsur Periode 3 berikatan dengan oksigen pada biloks tertingginya, terbentuk deret oksida ==Na₂O, MgO, Al₂O₃, SiO₂, P₄O₁₀, SO₃, dan Cl₂O₇==. Seiring bertambahnya keelektronegatifan dari Na ke Cl, perbedaan keelektronegatifan dengan oksigen (3,44) mengecil.",
+        "Akibatnya, sifat ikatan bergeser dari ==ionik menjadi kovalen==, dan sifat oksida berangsur berubah dari ==basa kuat → basa lemah → amfoter → asam lemah → asam sangat kuat==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Ringkasan Reaksi Oksida Periode 3 dengan Air",
+          "syarat": "Oksida ionik (Na₂O) menghasilkan OH⁻; oksida kovalen molekuler (P₄O₁₀, SO₃, Cl₂O₇) menghasilkan asam oksi",
+          "rumus": "Na₂O + H₂O → 2 NaOH (Basa) || P₄O₁₀ + 6 H₂O → 4 H₃PO₄ (Asam) || SO₃ + H₂O → H₂SO₄ (Asam Kuat)",
+          "kapanDipakai": "Memprediksi sifat larutan dan persamaan reaksi oksida",
+          "keterangan": [
+            { "simbol": "Al₂O₃", "arti": "oksida amfoter (tidak larut air; bereaksi dengan asam maupun basa)", "satuan": "padatan" },
+            { "simbol": "SiO₂", "arti": "oksida asam sangat lemah (jaringan kovalen; bereaksi dengan NaOH pekat panas)", "satuan": "padatan" }
+          ],
+          "catatan": "Al₂O₃ dan SiO₂ sama-sama tidak larut dalam air murni karena energi kisi/ikatan raksasanya amat tinggi, sehingga kertas lakmus tidak berubah jika hanya dicelupkan ke suspensi Al₂O₃ atau SiO₂ dalam air."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "period3-oxides" },
+        "caption": "Klik setiap rumus oksida mulai dari Na₂O hingga Cl₂O₇ untuk memeriksa jenis ikatan, sifat asam-basa, perkiraan pH, dan reaksinya."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Sifat Amfoter Aluminium & Daya Reduksi Logam Periode 3",
+      "layout": "wide",
+      "paragraf": [
+        "Aluminium berada tepat di perbatasan logam dan nonlogam sehingga oksidanya (**Al₂O₃**) serta hidroksidanya (**Al(OH)₃**) bersifat ==amfoter—mampu bertindak sebagai basa ketika bertemu asam kuat dan bertindak sebagai asam ketika bertemu basa kuat==.",
+        "Sementara itu, daya reduksi logam Periode 3 ==menurun dari Na ke Al== (E° Na⁺/Na = −2,71 V; Mg²⁺/Mg = −2,37 V; Al³⁺/Al = −1,66 V). Logam Al di udara terbuka tampak tahan korosi bukan karena tidak reaktif, melainkan karena segera tertutup ==lapisan tipis pasif Al₂O₃== yang kedap dan melekat erat."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Persamaan Reaksi Amfoter Al₂O₃ dan Al(OH)₃",
+          "syarat": "Bereaksi dengan asam kuat (HCl) maupun basa kuat (NaOH)",
+          "rumus": "Al₂O₃(s) + 6 HCl(aq) → 2 AlCl₃(aq) + 3 H₂O(l) || Al₂O₃(s) + 2 NaOH(aq) + 3 H₂O(l) → 2 Na[Al(OH)₄](aq)",
+          "kapanDipakai": "Menyetarakan reaksi pelarutan endapan/oksida Al dalam asam atau basa",
+          "keterangan": [
+            { "simbol": "AlCl₃", "arti": "garam aluminium klorida (Al bersifat basa terhadap HCl)", "satuan": "larutan" },
+            { "simbol": "[Al(OH)₄]⁻", "arti": "ion tetrahidroksoaluminat(III) (Al bersifat asam terhadap NaOH)", "satuan": "ion kompleks" }
+          ],
+          "catatan": "Untuk hidroksidanya: Al(OH)₃(s) + 3 H⁺ → Al³⁺ + 3 H₂O dan Al(OH)₃(s) + OH⁻ → [Al(OH)₄]⁻."
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika larutan garam AlCl₃ ditetesi larutan NaOH sedikit demi sedikit hingga berlebih, perubahan apa yang tampak?",
+          "petunjuk": "Awalnya terbentuk endapan putih Al(OH)₃; ketika NaOH berlebih, endapan larut kembali membentuk ion kompleks [Al(OH)₄]⁻ yang bening."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Pengolahan Industri, Aplikasi & Anti-Miskonsepsi Periode 3",
+      "layout": "wide",
+      "paragraf": [
+        "Unsur Periode 3 merupakan tulang punggung industri modern, mulai dari logam aluminium berdensitas rendah, chip semikonduktor silikon, hingga asam sulfat sebagai indikator produktivitas industri kimia suatu negara."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Unsur Periode Ketiga",
+          "item": [
+            {
+              "salah": "Energi ionisasi pertama di Periode 3 selalu naik mulus tanpa ada pengecualian dari Na sampai Ar.",
+              "benar": "Terdapat dua penurunan kecil: EI₁ Mg > Al dan EI₁ P > S.",
+              "alasan": "Kestabilan subkulit penuh 3s² pada Mg dan setengah penuh 3p³ pada P membuat elektronnya sedikit lebih sukar dilepas dibanding Al (3p¹) dan S (3p⁴)."
+            },
+            {
+              "salah": "Di antara nonlogam molekul P, S, dan Cl, fosforus (P) bertitik leleh lebih tinggi daripada belerang (S).",
+              "benar": "Titik leleh belerang (S₈ = 115 °C) jauh lebih tinggi daripada fosforus putih (P₄ = 44 °C).",
+              "alasan": "Belerang berbentuk molekul poliatomik S₈ yang lebih besar dan bermassa molekul lebih tinggi dibanding P₄, sehingga gaya Londonnya lebih kuat."
+            },
+            {
+              "salah": "Oksida SiO₂ bersifat netral karena tidak bereaksi dengan air.",
+              "benar": "SiO₂ adalah oksida asam sangat lemah.",
+              "alasan": "SiO₂ tidak larut dalam air karena struktur kovalen raksasa, namun dapat bereaksi dengan basa kuat pekat panas (NaOH) membentuk natrium silikat (Na₂SiO₃)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Proses Pengolahan & Aplikasi Unsur Periode 3",
+          "item": [
+            {
+              "tag": "Metalurgi",
+              "konteks": "Proses Hall–Héroult (Aluminium)",
+              "penjelasan": "Bauksit dimurnikan menjadi Al₂O₃, lalu dielektrolisis dalam lelehan kriolit (Na₃AlF₆) pada ~950 °C menggunakan elektrode karbon untuk menghasilkan logam Al murni."
+            },
+            {
+              "tag": "Industri Kimia",
+              "konteks": "Proses Frasch (S) & Proses Kontak (H₂SO₄)",
+              "penjelasan": "Belerang ditambang dengan uap air panas dan udara tekan (Frasch), lalu dioksidasi menjadi SO₃ berkatalis V₂O₅ pada Proses Kontak untuk menghasilkan H₂SO₄."
+            },
+            {
+              "tag": "Elektronika",
+              "konteks": "Silikon Ultramurni (Semikonduktor)",
+              "penjelasan": "SiO₂ direduksi kokas lalu dimurnikan menjadi wafer silikon 99,9999999% sebagai bahan dasar prosesor komputer dan sel surya fotovoltaik."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Analisis Anomali Energi Ionisasi Pertama Periode 3",
+      "soal": "Mengapa energi ionisasi pertama fosforus (₁₅P = 1.012 kJ/mol) lebih besar daripada belerang (₁₆S = 1.000 kJ/mol), padahal nomor atom belerang lebih besar?",
+      "diketahui": [
+        "₁₅P: [Ne] 3s² 3p³",
+        "₁₆S: [Ne] 3s² 3p⁴"
+      ],
+      "strategi": "Bandingkan kestabilan pengisian elektron pada orbital 3p antara P dan S.",
+      "langkahPenyelesaian": [
+        "Pada atom ₁₅P, subkulit 3p berisi 3 elektron tunggal dengan spin sejajar (konfigurasi setengah penuh yang relatif stabil).",
+        "Pada atom ₁₆S, elektron keempat masuk ke salah satu orbital 3p yang sudah terisi sehingga terjadi tolakan antar-elektron berpasangan.",
+        "Tolakan ekstra tersebut membuat satu elektron 3p pada S lebih mudah dilepaskan dibanding P."
+      ],
+      "jawabanAkhir": "Subkulit 3p³ setengah penuh pada P lebih stabil daripada 3p⁴ pada S yang mengalami tolakan pasangan elektron dalam satu orbital."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Perbandingan Titik Leleh Unsur Silikon, Fosforus, dan Belerang",
+      "soal": "Urutkan titik leleh unsur ₁₄Si, ₁₅P, ₁₆S, dan ₁₇Cl dari yang paling tinggi ke paling rendah, lalu jelaskan alasan strukturnya!",
+      "diketahui": [
+        "Si membentuk kristal kovalen raksasa",
+        "P membentuk molekul P₄, S membentuk S₈, dan Cl membentuk Cl₂"
+      ],
+      "strategi": "Bedakan ikatan kovalen jaringan 3D dengan gaya dispersi London antarmolekul sederhana (sebanding dengan Mr molekul).",
+      "langkahPenyelesaian": [
+        "Si memiliki titik leleh tertinggi (1.414 °C) karena harus memutus ikatan kovalen antaratoms secara menyeluruh dalam jaringan 3D.",
+        "Untuk nonlogam molekuler: Mr S₈ (8 × 32 = 256) > Mr P₄ (4 × 31 = 124) > Mr Cl₂ (2 × 35,5 = 71).",
+        "Gaya dispersi London berbanding lurus dengan Mr/ukuran molekul sehingga titik leleh S₈ (115 °C) > P₄ (44 °C) > Cl₂ (−102 °C)."
+      ],
+      "jawabanAkhir": "Urutan titik leleh dari tertinggi: Si > S (S₈) > P (P₄) > Cl (Cl₂)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Reaksi Amfoter Aluminium Oksida (Al₂O₃)",
+      "soal": "Sebanyak 10,2 gram serbuk Al₂O₃ (Ar Al = 27, O = 16) direaksikan tepat habis dengan larutan HCl 2 M menurut reaksi amfoter sebagai basa. Hitung volume larutan HCl 2 M yang dibutuhkan!",
+      "diketahui": [
+        "m Al₂O₃ = 10,2 g",
+        "Mr Al₂O₃ = (2 × 27) + (3 × 16) = 102 g/mol",
+        "M HCl = 2 M"
+      ],
+      "strategi": "Setarakan reaksi Al₂O₃ + 6 HCl → 2 AlCl₃ + 3 H₂O, hitung mol Al₂O₃, lalu cari mol dan volume HCl.",
+      "langkahPenyelesaian": [
+        "n Al₂O₃ = 10,2 / 102 = 0,1 mol.",
+        "Dari persamaan setara: n HCl = 6 × n Al₂O₃ = 6 × 0,1 = 0,6 mol.",
+        "V HCl = n / M = 0,6 mol / 2 mol/L = 0,3 L = 300 mL."
+      ],
+      "jawabanAkhir": "Volume larutan HCl 2 M yang diperlukan adalah 300 mL (0,3 L)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Identifikasi Tiga Oksida Misterius Periode 3",
+      "soal": "Tiga botol oksida Periode 3 berlabel X, Y, dan Z diuji: Oksida X larut dalam air menghasilkan pH 13; Oksida Y tidak larut dalam air tetapi larut baik dalam HCl maupun NaOH; Oksida Z bereaksi dengan air menghasilkan pH 1 dan lelehannya tidak menghantarkan listrik. Tentukan identitas X, Y, dan Z!",
+      "diketahui": [
+        "X: larut dalam air, pH ~13",
+        "Y: tak larut air, larut di asam kuat & basa kuat",
+        "Z: larut dalam air, pH ~1, lelehan isolator"
+      ],
+      "strategi": "Cocokkan sifat asam-basa serta sifat daya hantar listrik lelehan (ionik vs kovalen) dengan deret oksida Periode 3.",
+      "langkahPenyelesaian": [
+        "X membentuk basa kuat pH 13 → oksida basa ionik Na₂O.",
+        "Y tidak larut air namun larut di asam dan basa → oksida amfoter Al₂O₃.",
+        "Z membentuk asam kuat pH 1 dan berikatan kovalen (lelehan tidak menghantar listrik) → oksida asam SO₃ (membentuk H₂SO₄) atau Cl₂O₇."
+      ],
+      "jawabanAkhir": "X = Na₂O; Y = Al₂O₃; Z = SO₃ (atau Cl₂O₇)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Stoikiometri Amfoter",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 5,1 gram Al₂O₃ (Mr = 102 g/mol) dilarutkan sempurna dalam larutan NaOH 1 M menurut reaksi: Al₂O₃(s) + 2 NaOH(aq) + 3 H₂O(l) → 2 Na[Al(OH)₄](aq). Hitung volume minimum larutan NaOH 1 M yang dibutuhkan!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Stoikiometri Proses Hall–Héroult",
+      "tipe": "hitungan",
+      "soal": "Pada proses Hall–Héroult, 204 kg Al₂O₃ murni (Mr = 102) dielektrolisis sempurna menurut persamaan 2 Al₂O₃(l) + 3 C(s) → 4 Al(l) + 3 CO₂(g). Hitung massa logam aluminium (Ar Al = 27) maksimum yang dihasilkan!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Anomali Energi Ionisasi",
+      "tipe": "konsep",
+      "soal": "Jelaskan secara konfigurasi subkulit mengapa energi ionisasi pertama magnesium (₁₂Mg) lebih besar daripada aluminium (₁₃Al)!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Struktur & Titik Leleh",
+      "tipe": "konsep",
+      "soal": "Mengapa titik leleh silikon (Si = 1.414 °C) jauh lebih tinggi daripada aluminium (Al = 660 °C) maupun belerang (S = 115 °C)?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Sifat Oksida Periode 3",
+      "tipe": "konsep",
+      "soal": "Urutkan sifat keasaman larutan berair dari oksida Na₂O, Al₂O₃, P₄O₁₀, dan Cl₂O₇ dari paling basa ke paling asam, serta tuliskan alasan berdasarkan perubahan jenis ikatannya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Sifat keperiodikan unsur Periode 3 yang MENINGKAT secara umum dari natrium (Na) menuju klorin (Cl) adalah...",
+      "options": [
+        "Jari-jari atom",
+        "Sifat logam",
+        "Keelektronegatifan",
+        "Daya reduksi",
+        "Sifat kebasaan oksida"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pasangan unsur Periode 3 berikut yang energi ionisasi pertamanya MENYIMPANG (lebih tinggi daripada unsur di sebelah kanannya) adalah...",
+      "options": [
+        "Na dan Al",
+        "Mg dan P",
+        "Si dan Cl",
+        "Al dan S",
+        "Na dan Ar"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Unsur Periode 3 yang memiliki titik leleh paling tinggi karena membentuk struktur kristal kovalen raksasa adalah...",
+      "options": [
+        "Natrium (Na)",
+        "Aluminium (Al)",
+        "Belerang (S)",
+        "Silikon (Si)",
+        "Fosforus (P)"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Alasan utama titik leleh belerang (115 °C) lebih tinggi daripada fosforus putih (44 °C) adalah...",
+      "options": [
+        "Belerang membentuk molekul S₈ yang lebih besar sehingga gaya London lebih kuat dibanding P₄",
+        "Belerang berikatan logam sedangkan fosforus berikatan ionik",
+        "Belerang membentuk jaringan kovalen raksasa 3 dimensi",
+        "Nomor atom fosforus lebih besar daripada belerang",
+        "Fosforus berwujud gas pada suhu kamar"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Oksida unsur Periode 3 di bawah ini yang bersifat amfoter (mampu bereaksi dengan asam kuat maupun basa kuat) adalah...",
+      "options": [
+        "Na₂O",
+        "MgO",
+        "SiO₂",
+        "SO₃",
+        "Al₂O₃"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Jika 0,2 mol P₄O₁₀ direaksikan sempurna dengan air berlebih menurut persamaan P₄O₁₀ + 6 H₂O → 4 H₃PO₄, maka jumlah mol asam fosfat (H₃PO₄) yang terbentuk adalah...",
+      "options": [
+        "0,2 mol",
+        "0,4 mol",
+        "0,8 mol",
+        "1,2 mol",
+        "2,4 mol"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Fungsi utama penambahan kriolit (Na₃AlF₆) pada proses Hall–Héroult dalam pembuatan aluminium adalah...",
+      "options": [
+        "Mengoksidasi Al³⁺ menjadi Al₂O₃",
+        "Menurunkan titik leleh campuran Al₂O₃ agar lebih hemat energi",
+        "Mengubah sifat Al₂O₃ menjadi basa kuat",
+        "Mencegah terbentuknya gas CO₂ di anode",
+        "Mengendapkan pengotor belerang"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Urutan sifat basa–asam oksida Periode 3 dari yang paling BASA hingga paling ASAM adalah...",
+      "options": [
+        "Na₂O – MgO – Al₂O₃ – SO₃ – Cl₂O₇",
+        "Cl₂O₇ – SO₃ – Al₂O₃ – MgO – Na₂O",
+        "Al₂O₃ – Na₂O – MgO – P₄O₁₀ – SO₃",
+        "Na₂O – Al₂O₃ – MgO – Cl₂O₇ – SO₃",
+        "MgO – Na₂O – SiO₂ – Al₂O₃ – Cl₂O₇"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Logam aluminium tetap awet meskipun terpapar udara dan hujan karena di permukaannya segera terbentuk lapisan pelindung tipis berupa...",
+      "options": [
+        "Al(OH)₃",
+        "AlCl₃",
+        "Na[Al(OH)₄]",
+        "Al₂O₃",
+        "Al₂(SO₄)₃"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Proses industri yang digunakan untuk menambang belerang dari bawah tanah menggunakan uap air panas dan udara bertekanan serta katalis pembuatan H₂SO₄ secara berturut-turut adalah...",
+      "options": [
+        "Proses Hall–Héroult dan katalis Fe",
+        "Proses Downs dan katalis Ni",
+        "Proses Haber–Bosch dan katalis Pt",
+        "Proses Oswald dan katalis MnO₂",
+        "Proses Frasch dan katalis V₂O₅"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa titik leleh unsur Periode 3 memuncak di Silikon (Si) lalu anjlok drastis pada Fosforus (P) hingga Argon (Ar)?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana hubungan antara perubahan keelektronegatifan dari Na ke Cl dengan perubahan sifat asam-basa oksidanya?"
+    }
+  ]
+}

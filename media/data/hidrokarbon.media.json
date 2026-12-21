@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "id": "hidrokarbon",
+  "meta": {
+    "judul": "Hidrokarbon: Kekhasan Atom Karbon, Alkana, Alkena, Alkuna, dan Isomeri",
+    "subjudul": "Memahami tetravalensi dan hibridisasi atom karbon, deret homolog alkana–alkena–alkuna, tata nama IUPAC, keisomeran struktur dan geometri cis–trans, serta reaksi khas hidrokarbon untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 3: Hidrokarbon & Minyak Bumi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Konfigurasi elektron dan elektron valensi atom karbon (₆C)",
+      "Ikatan kovalen tunggal, rangkap dua, dan rangkap tiga",
+      "Geometri molekul VSEPR dan kepolaran ikatan"
+    ],
+    "kataKunci": [
+      "hidrokarbon",
+      "alkana",
+      "alkena",
+      "alkuna",
+      "hibridisasi",
+      "tata nama IUPAC",
+      "isomer cis-trans",
+      "adisi Markovnikov"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan kekhasan atom karbon (tetravalensi, katenasi, dan kemampuan membentuk ikatan rangkap) beserta klasifikasi atom C primer, sekunder, tersier, dan kuarterner.",
+      "Membedakan rumus umum, struktur, tata nama IUPAC, dan sifat fisis deret homolog alkana, alkena, dan alkuna.",
+      "Menganalisis isomer struktur (rangka dan posisi) serta isomer geometri cis–trans pada alkena.",
+      "Memprediksi produk utama reaksi pembakaran, substitusi alkana, serta adisi Markovnikov pada alkena dan alkuna."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "الَّذِي جَعَلَ لَكُم مِّنَ الشَّجَرِ الْأَخْضَرِ نَارًا فَإِذَا أَنتُم مِّنْهُ تُوقِدُونَ",
+    "arti": "Yaitu (Allah) yang menjadikan api untukmu dari kayu yang hijau, maka seketika itu kamu nyalakan (api) dari kayu itu.",
+    "sumber": "QS. Yasin (36): 80",
+    "tadabbur": "Biomassa tumbuhan hijau tersusun atas senyawa berbasis karbon yang melalui proses geologis jutaan tahun berubah menjadi bahan bakar fosil hidrokarbon. Keteraturan ikatan kovalen C–C dan C–H menyimpan energi kimia besar yang dapat dilepaskan secara terukur melalui reaksi pembakaran untuk kemaslahatan manusia."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Senyawa Hidrokarbon",
+    "deskripsi": "Pilih setiap simpul untuk meninjau ringkasannya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "hc-karbon",
+        "label": "Kekhasan Karbon & Klasifikasi C",
+        "ringkasan": "Atom ₆C bertetravalensi (4 ikatan), mampu berkatenasi, dan diklasifikasikan menjadi C primer (1°), sekunder (2°), tersier (3°), serta kuarterner (4°).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "hc-homolog",
+        "label": "Alkana, Alkena & Alkuna",
+        "ringkasan": "Deret homolog berurutan selisih –CH₂– dengan rumus umum alkana CₙH₂ₙ₊₂, alkena CₙH₂ₙ, dan alkuna CₙH₂ₙ₋₂.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "hc-iupac-isomer",
+        "label": "Tata Nama IUPAC & Isomeri",
+        "ringkasan": "Penentuan rantai induk terpanjang, penomoran terdekat cabang/ikatan rangkap, serta analisis isomer rangka, posisi, dan cis–trans.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "hc-reaksi",
+        "label": "Reaksi Khas Hidrokarbon",
+        "ringkasan": "Alkana mengalami substitusi dan pembakaran; alkena/alkuna mengalami reaksi adisi (aturan Markovnikov) karena adanya ikatan π.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "hc-app",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Meluruskan kekeliruan umum tentang ikatan jenuh/tak jenuh serta penerapan LPG, etena pematangan buah, dan gas asetilena (las karbit).",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Rumus Umum Deret Homolog Asiklik",
+      "rumus": "Alkana: CₙH₂ₙ₊₂ (n ≥ 1) || Alkena: CₙH₂ₙ (n ≥ 2) || Alkuna: CₙH₂ₙ₋₂ (n ≥ 2)",
+      "keterangan": "Berlaku untuk hidrokarbon rantai terbuka dengan maksimal satu ikatan rangkap dua atau tiga."
+    },
+    {
+      "label": "Derajat Ketakjenuhan (IHD / DBE)",
+      "rumus": "IHD = [[2C + 2 − H|2]]",
+      "keterangan": "Untuk hidrokarbon CₓHᵧ: IHD = 0 (alkana asiklik), IHD = 1 (1 ikatan rangkap dua atau 1 cincin), IHD = 2 (1 ikatan rangkap tiga atau 2 ikatan rangkap dua)."
+    },
+    {
+      "label": "Reaksi Pembakaran Sempurna Alkana",
+      "rumus": "CₙH₂ₙ₊₂ + [[3n + 1|2]] O₂ → n CO₂ + (n + 1) H₂O",
+      "keterangan": "Pada pembakaran sempurna seluruh karbon menjadi CO₂ dan seluruh hidrogen menjadi H₂O."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Valensi C",
+      "nilai": "4 ikatan kovalen",
+      "catatan": "Konfigurasi dasar ₆C: 1s² 2s² 2p² (4 elektron valensi)"
+    },
+    {
+      "simbol": "Sudut sp³ / sp² / sp",
+      "nilai": "109,5° / 120° / 180°",
+      "catatan": "Berturut-turut untuk ikatan C–C tunggal, C=C rangkap dua, dan C≡C rangkap tiga"
+    },
+    {
+      "simbol": "Selisih Homolog",
+      "nilai": "–CH₂– (ΔMr = 14 g/mol)",
+      "catatan": "Setiap kenaikan 1 atom C pada satu deret homolog menambah 14 g/mol"
+    },
+    {
+      "simbol": "Suhu Nyala Etuna",
+      "nilai": "±3.000–3.300 °C",
+      "catatan": "Pembakaran asetilena (C₂H₂) dengan oksigen murni pada las karbit"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa etana (gas pengisi LPG minor), etena (hormon pematangan buah), dan etuna (gas las karbit bersuhu 3.300 °C) sama-sama hanya tersusun dari dua atom karbon, tetapi memiliki bentuk molekul dan kereaktifan yang sangat berbeda?",
+    "narasi": [
+      "Rahasia perbedaan drastis ketiga gas tersebut terletak pada ==jenis ikatan kovalen antaratom karbon== dan ==hibridisasi orbital karbonnya==. Pada etana (C₂H₆), kedua karbon berikatan tunggal (ikatan σ, sp³) sehingga bersifat jenuh dan relatif stabil. Pada etena (C₂H₄), terdapat ==ikatan rangkap dua C=C (1 σ + 1 π, sp²)== dengan geometri datar 120°, sedangkan etuna (C₂H₂) memiliki ==ikatan rangkap tiga C≡C (1 σ + 2 π, sp)== yang berbentuk linear 180°.",
+      "Semakin banyak ikatan π pada ikatan rangkap, ==kerapatan elektron di antara inti karbon semakin tinggi== sehingga mudah diserang pereaksi elektrofilik melalui reaksi adisi. Selain itu, energi ikatan dan perbandingan rasio C terhadap H pada C₂H₂ menghasilkan panas pembakaran yang sangat tinggi ketika dibakar dengan oksigen murni untuk memotong baja."
+    ],
+    "gambar": {
+      "src": "./assets/img/hidrokarbon/fenomena.webp",
+      "alt": "Perbandingan tiga model molekul hidrokarbon berkarbon dua: etana dengan ikatan tunggal di kiri, etena dengan ikatan rangkap dua di tengah, dan etuna dengan ikatan rangkap tiga berbentuk linear di kanan.",
+      "caption": "Perbandingan struktur dan ikatan hidrokarbon C₂: alkana jenuh (ikatan tunggal, kiri), alkena tak jenuh (rangkap dua, tengah), dan alkuna tak jenuh (rangkap tiga linear, kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hc-hs-alkana",
+          "x": 18,
+          "y": 32,
+          "label": "Ikatan Tunggal Alkana (C–C)",
+          "penjelasan": "Terdiri atas satu ikatan sigma (σ) dengan hibridisasi sp³. Ikatan σ kuat dan bebas berotasi sehingga alkana bersifat jenuh dan mengalami reaksi substitusi, bukan adisi."
+        },
+        {
+          "id": "hc-hs-alkena",
+          "x": 50,
+          "y": 32,
+          "label": "Ikatan Rangkap Dua Alkena (C=C)",
+          "penjelasan": "Tersusun atas 1 ikatan σ dan 1 ikatan π (hibridisasi sp², sudut ~120°). Ikatan π menghalangi rotasi bebas sehingga memungkinkan isomer geometri cis–trans dan mudah mengalami reaksi adisi."
+        },
+        {
+          "id": "hc-hs-alkuna",
+          "x": 82,
+          "y": 35,
+          "label": "Ikatan Rangkap Tiga Alkuna (C≡C)",
+          "penjelasan": "Tersusun atas 1 ikatan σ dan 2 ikatan π (hibridisasi sp, sudut 180°). Etuna (asetilena) melepaskan kalor tinggi saat dibakar bersama oksigen murni untuk pengelasan logam."
+        },
+        {
+          "id": "hc-hs-geom",
+          "x": 34,
+          "y": 68,
+          "label": "Geometri & Atom Hidrogen",
+          "penjelasan": "Jumlah atom H berkurang dua setiap penambahan satu ikatan π: etana (C₂H₆), etena (C₂H₄), dan etuna (C₂H₂). Selisih ikatan ini mengubah bentuk 3D dari tetrahedral menjadi planar hingga linear."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Kekhasan Atom Karbon, Hibridisasi, dan Klasifikasi Atom C",
+      "layout": "split",
+      "paragraf": [
+        "Atom karbon (₆C) memiliki empat elektron valensi sehingga mampu ==membentuk tepat empat ikatan kovalen yang kuat (tetravalensi)== dengan atom karbon lain maupun unsur nonlogam seperti H, O, N, dan halogen. Kemampuan karbon saling berikatan membentuk rantai lurus, bercabang, hingga cincin tertutup disebut ==katenasi==.",
+        "Berdasarkan jumlah atom karbon lain yang terikat langsung pada suatu atom C dalam rantai jenuh, dikenal empat posisi karbon: ==C primer (1°)== mengikat 1 C lain, ==C sekunder (2°)== mengikat 2 C lain, ==C tersier (3°)== mengikat 3 C lain, dan ==C kuarterner (4°)== mengikat 4 C lain."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Hibridisasi dan Jenis Atom Karbon",
+          "kolom": ["Jenis Hibridisasi", "Ikatan pada C", "Bentuk & Sudut", "Komposisi σ dan π"],
+          "baris": [
+            ["sp³ (Alkana)", "4 ikatan tunggal", "Tetrahedral (~109,5°)", "4 σ, 0 π"],
+            ["sp² (Alkena)", "1 rangkap dua + 2 tunggal", "Trigonal planar (~120°)", "3 σ, 1 π di sekitar C"],
+            ["sp (Alkuna)", "1 rangkap tiga + 1 tunggal", "Linear (180°)", "2 σ, 2 π di sekitar C"]
+          ],
+          "catatan": "Klasifikasi C primer, sekunder, tersier, dan kuarterner dihitung dari banyaknya atom karbon tetangga yang terikat langsung, bukan dari jumlah atom hidrogennya (meski pada alkana tanpa heteroatom jumlah H mengikuti 4 − derajat C)."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": { "mode": "hybridization" },
+        "caption": "Pilih hibridisasi sp³, sp², dan sp untuk melihat perubahan geometri, sudut ikatan, serta jumlah ikatan sigma (σ) dan pi (π)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Deret Homolog Alkana, Alkena, dan Alkuna serta Sifat Fisisnya",
+      "layout": "split",
+      "paragraf": [
+        "==Deret homolog== adalah golongan senyawa karbon dengan rumus umum yang sama, sifat kimia mirip, dan setiap anggota berurutan berselisih ==satu gugus metilena (–CH₂–) atau Mr = 14==. Alkana (CₙH₂ₙ₊₂) merupakan hidrokarbon jenuh, sedangkan alkena (CₙH₂ₙ) dan alkuna (CₙH₂ₙ₋₂) merupakan hidrokarbon tak jenuh.",
+        "Karena elektronegativitas C (2,55) dan H (2,20) berdekatan dan bentuknya simetris, ==hidrokarbon bersifat nonpolar dan tidak larut dalam air==. Titik didihnya ditentukan oleh gaya dispersi London: makin panjang rantai karbon (Mr besar), titik didih makin tinggi; sebaliknya pada Mr yang sama, ==makin banyak cabang maka titik didih makin rendah== karena luas permukaan kontak antarmolekul mengecil."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus Umum & Derajat Ketakjenuhan (IHD)",
+          "syarat": "Berlaku untuk hidrokarbon asiklik murni (CₓHᵧ) dengan satu gugus fungsi ikatan rangkap; H = 2C + 2 − 2(IHD)",
+          "rumus": "Alkana: CₙH₂ₙ₊₂  ||  Alkena: CₙH₂ₙ  ||  Alkuna: CₙH₂ₙ₋₂  ||  IHD = [[2C + 2 − H|2]]",
+          "kapanDipakai": "Menentukan golongan hidrokarbon atau jumlah ikatan π + cincin dari rumus molekul",
+          "keterangan": [
+            { "simbol": "n", "arti": "jumlah atom karbon dalam molekul", "satuan": "bilangan bulat" },
+            { "simbol": "IHD", "arti": "Index of Hydrogen Deficiency (derajat ketakjenuhan)", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Rumus CₙH₂ₙ juga dimiliki oleh sikloalkana (misalnya sikloheksana C₆H₁₂ berisomer dengan heksena), dan CₙH₂ₙ₋₂ juga dimiliki oleh alkadiena serta sikloalkena."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "hydrocarbon-isomer" },
+        "caption": "Geser jumlah atom karbon (n) dan pilih deret alkana, alkena, atau alkuna untuk mengamati rumus molekul, nama dasar, dan jenis ikatan."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Aturan Tata Nama IUPAC dan Keisomeran (Struktur & Cis–Trans)",
+      "layout": "split",
+      "paragraf": [
+        "Penamaan baku IUPAC dimulai dengan memilih ==rantai karbon terpanjang sebagai rantai induk== (untuk alkena dan alkuna, rantai induk wajib memuat ikatan rangkap dua atau tiga). Penomoran dimulai dari ujung yang memberikan ==nomor terkecil pada ikatan rangkap== (untuk alkena/alkuna) atau pada ==cabang alkil terdekat== (untuk alkana), lalu cabang disusun sesuai urutan abjad bahasa Indonesia/Inggris (etil sebelum metil; awalan di-/tri- diabaikan dalam pengurutan abjad).",
+        "==Isomer== adalah senyawa dengan rumus molekul sama tetapi rumus struktur atau konfigurasi ruang berbeda. Isomer struktur meliputi isomer rangka dan isomer posisi. Pada alkena dapat muncul ==isomer geometri cis–trans== dengan syarat mutlak: kedua atom C ikatan rangkap (C=C) masing-masing mengikat ==dua atom atau gugus yang berbeda==."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Prosedur Sistematis Penamaan Alkena & Pemeriksaan Isomer Cis–Trans",
+          "langkah": [
+            "Tentukan rantai karbon terpanjang yang mengandung ikatan rangkap C=C dan beri akhiran -ena.",
+            "Beri nomor dari ujung yang paling dekat dengan ikatan rangkap C=C (prioritas lebih tinggi daripada cabang alkil).",
+            "Tuliskan posisi cabang, nama cabang (urutan abjad), posisi ikatan rangkap, lalu nama rantai induk (misalnya 3-metil-1-butena).",
+            "Untuk cek isomer cis–trans: periksa C₁ pada C=C apakah mengikat dua gugus berbeda (A ≠ B) dan C₂ mengikat dua gugus berbeda (D ≠ E). Jika salah satu C mengikat dua gugus identik (misal dua atom H pada CH₂=), maka TIDAK memiliki isomer cis–trans."
+          ],
+          "kesimpulan": "Contoh: 2-butena (CH₃–CH=CH–CH₃) memiliki isomer cis-2-butena dan trans-2-butena, sedangkan 1-butena (CH₂=CH–CH₂–CH₃) tidak memiliki isomer cis–trans."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "tetrahedral" },
+        "caption": "Bandingkan geometri tetrahedral (109,5° seperti C sp³ alkana), trigonal planar (120° seperti C sp² alkena), dan linear (180° seperti C sp alkuna)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Reaksi-Reaksi Utama: Pembakaran, Substitusi, Adisi, dan Eliminasi",
+      "layout": "split",
+      "paragraf": [
+        "Alkana jenuh tidak memiliki ikatan π yang mudah putus sehingga reaksi khasnya pada suhu tinggi atau sinar UV adalah ==substitusi radikal bebas== (penggantian atom H oleh halogen seperti Cl₂) serta ==pembakaran==. Pembakaran sempurna menghasilkan CO₂ dan H₂O, sedangkan pembakaran tidak sempurna menghasilkan gas beracun CO dan jelaga karbon (C).",
+        "Sebaliknya, alkena dan alkuna sangat reaktif terhadap ==reaksi adisi== (pemutusan ikatan π menjadi ikatan σ oleh pereaksi H₂, X₂, atau HX). Pada adisi asam halida (HX) ke alkena asimetris berlaku ==Aturan Markovnikov==: atom H⁺ dari HX masuk ke atom karbon ikatan rangkap yang mengikat ==lebih banyak atom H==, sedangkan halida X⁻ masuk ke karbon yang lebih sedikit atom H (membentuk karbokation yang lebih stabil)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Persamaan Pembakaran & Aturan Markovnikov",
+          "syarat": "Pembakaran berlangsung dengan suplai O₂ berlebih (sempurna); adisi HX ke alkena asimetris tanpa peroksida",
+          "rumus": "CₙH₂ₙ₊₂ + [[3n + 1|2]] O₂ → n CO₂ + (n + 1) H₂O || R–CH=CH₂ + HBr → R–CH(Br)–CH₃ (produk mayor)",
+          "kapanDipakai": "Menyetarakan pembakaran sempurna alkana dan menentukan produk mayor adisi HX",
+          "keterangan": [
+            { "simbol": "[[3n + 1|2]]", "arti": "koefisien stoikiometri O₂ per 1 mol alkana", "satuan": "mol O₂/mol alkana" },
+            { "simbol": "Produk mayor", "arti": "alkil halida dengan Br terikat pada C yang lebih tersubstitusi", "satuan": "senyawa organik" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Klik Adisi Markovnikov dan Eliminasi Zaitsev untuk meninjau persamaan reaksi dan aturan penentuan produk utamanya."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Penerapan Hidrokarbon dalam Kehidupan",
+      "layout": "wide",
+      "paragraf": [
+        "Pemahaman konsep struktur hidrokarbon membantu menghindari kekeliruan saat menentukan jenis reaksi maupun memprediksi sifat fisisnya di industri petrokimia dan rumah tangga."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Umum Hidrokarbon",
+          "item": [
+            {
+              "salah": "Semua alkena pasti memiliki isomer geometri cis–trans karena memiliki ikatan rangkap C=C.",
+              "benar": "Hanya alkena yang masing-masing atom C rangkapnya mengikat dua gugus berbeda yang memiliki isomer cis–trans.",
+              "alasan": "Pada propena atau 1-butena (CH₂=CH–R), karbon ujung mengikat dua atom H identik sehingga pertukaran posisi menghasilkan molekul yang sama persis."
+            },
+            {
+              "salah": "Alkana dapat mengalami reaksi adisi dengan air bromin (Br₂) di ruang gelap secara cepat.",
+              "benar": "Alkana tidak melunturkan air bromin di ruang gelap; hanya alkena dan alkuna yang cepat mengalami adisi dengan Br₂.",
+              "alasan": "Alkana tidak memiliki ikatan π; reaksi alkana dengan Br₂ hanyalah substitusi lambat yang memerlukan energi sinar UV."
+            },
+            {
+              "salah": "Semakin bercabang rantai alkana, titik didihnya semakin tinggi karena molekulnya makin lebar.",
+              "benar": "Pada jumlah atom C sama, alkana bercabang memiliki titik didih lebih rendah daripada rantai lurus.",
+              "alasan": "Bentuk molekul bercabang mendekati bulat sehingga luas bidang kontak gaya dispersi London antarmolekul lebih kecil."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Nyata Hidrokarbon",
+          "item": [
+            {
+              "tag": "Energi Rumah Tangga",
+              "konteks": "Gas Elpiji / LPG (Propana & Butana)",
+              "penjelasan": "Campuran C₃H₈ dan C₄H₁₀ dicairkan di bawah tekanan; ditambahkan etantiol (merkaptan) berbau khas untuk mendeteksi kebocoran."
+            },
+            {
+              "tag": "Pertanian",
+              "konteks": "Gas Etena (C₂H₄) untuk Pematangan Buah",
+              "penjelasan": "Etena bertindak sebagai fitohormon alami yang memicu pemecahan pati menjadi gula dan pelunakan dinding sel buah."
+            },
+            {
+              "tag": "Industri Logam",
+              "konteks": "Las Karbit Asetilena (C₂H₂)",
+              "penjelasan": "Reaksi kalsium karbida (CaC₂) dengan air menghasilkan gas etuna yang saat dibakar dengan O₂ murni mencapai ±3.300 °C."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Menghitung Atom Karbon Primer, Sekunder, Tersier, dan Kuarterner",
+      "soal": "Pada senyawa 2,2,4-trimetilpentana dengan struktur (CH₃)₃C–CH₂–CH(CH₃)₂, tentukan jumlah masing-masing atom C primer, sekunder, tersier, dan kuarterner.",
+      "diketahui": [
+        "Rumus struktur: CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₃",
+        "Total atom karbon = 8 atom C (oktana)"
+      ],
+      "strategi": "Hitung banyaknya atom C tetangga yang terikat langsung pada tiap atom C dalam kerangka struktur.",
+      "langkahPenyelesaian": [
+        "Lima gugus metil ujung (–CH₃) masing-masing hanya mengikat 1 atom C lain → 5 atom C primer (1°).",
+        "Satu gugus –CH₂– di tengah mengikat C-2 dan C-4 → 1 atom C sekunder (2°).",
+        "Atom C-4 pada –CH(CH₃)₂ mengikat C-3 dan dua gugus metil → 1 atom C tersier (3°).",
+        "Atom C-2 pada –C(CH₃)₂– mengikat C-3 dan tiga gugus metil → 1 atom C kuarterner (4°)."
+      ],
+      "jawabanAkhir": "5 C primer, 1 C sekunder, 1 C tersier, dan 1 C kuarterner (total = 8 atom C)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Tata Nama IUPAC Alkena Bercabang & Uji Isomer Cis–Trans",
+      "soal": "Tentukan nama IUPAC untuk senyawa CH₃–CH=C(C₂H₅)–CH₂–CH₃ dan selidiki apakah senyawa ini memiliki isomer geometri cis–trans.",
+      "diketahui": [
+        "Terdapat ikatan rangkap C=C antara C-2 dan C-3",
+        "Pada C-3 terikat gugus etil (–C₂H₅) dan gugus –CH₂–CH₃"
+      ],
+      "strategi": "Cari rantai terpanjang yang memuat C=C, beri nomor terdekat ikatan rangkap, lalu periksa dua substituen pada masing-masing karbon C=C.",
+      "langkahPenyelesaian": [
+        "Rantai terpanjang yang mengandung C=C terdiri dari 5 atom C (pentena) dengan gugus etil pada C-3.",
+        "Penomoran dari kiri menempatkan C=C pada nomor 2 (2-pentena), lebih kecil daripada dari kanan (3-pentena).",
+        "Nama IUPAC: 3-etil-2-pentena.",
+        "C-2 mengikat H dan –CH₃ (berbeda), tetapi C-3 mengikat dua gugus –CH₂–CH₃ (etil) yang identik! Karena C-3 mengikat dua gugus sama, isomer cis–trans tidak terbentuk."
+      ],
+      "jawabanAkhir": "Nama IUPAC: 3-etil-2-pentena; TIDAK memiliki isomer geometri cis–trans."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Pembakaran Sempurna Campuran Alkana",
+      "soal": "Sebanyak 2 liter gas propana (C₃H₈) dibakar sempurna dengan gas oksigen menurut kondisi P, T tetap. Hitung volume gas O₂ yang dibutuhkan dan volume gas CO₂ yang dihasilkan.",
+      "diketahui": [
+        "V(C₃H₈) = 2 L",
+        "Reaksi: C₃H₈(g) + 5 O₂(g) → 3 CO₂(g) + 4 H₂O(g)"
+      ],
+      "strategi": "Setarakan reaksi pembakaran sempurna C₃H₈ terlebih dahulu, lalu gunakan hukum Gay-Lussac bahwa perbandingan volume gas setara dengan perbandingan koefisien pada P, T sama.",
+      "langkahPenyelesaian": [
+        "Persamaan setara: C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O (n = 3 → koefisien O₂ = (3×3+1)/2 = 5).",
+        "V(O₂) = (5 / 1) × 2 L = 10 L.",
+        "V(CO₂) = (3 / 1) × 2 L = 6 L."
+      ],
+      "jawabanAkhir": "Dibutuhkan 10 L gas O₂ dan dihasilkan 6 L gas CO₂."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Prediksi Produk Mayor Reaksi Adisi Markovnikov",
+      "soal": "Ramalkan produk utama (mayor) yang terbentuk ketika gas 2-metilpropena bereaksi dengan asam klorida (HCl).",
+      "diketahui": [
+        "Struktur 2-metilpropena: (CH₃)₂C=CH₂",
+        "Pereaksi adisi asimetris: H–Cl"
+      ],
+      "strategi": "Terapkan Aturan Markovnikov: proton H⁺ mengadisi karbon C=C yang lebih kaya atom H, sedangkan Cl⁻ masuk ke karbon C=C yang lebih miskin H.",
+      "langkahPenyelesaian": [
+        "Pada (CH₃)₂C=CH₂, atom C-1 (=CH₂) mengikat 2 atom H, sedangkan C-2 (=C(CH₃)₂) mengikat 0 atom H.",
+        "Atom H⁺ masuk ke C-1 (=CH₂ → –CH₃) dan ion Cl⁻ masuk ke C-2.",
+        "Produk mayor yang terbentuk adalah (CH₃)₂C(Cl)–CH₃, yaitu 2-kloro-2-metilpropana."
+      ],
+      "jawabanAkhir": "Produk mayor adalah 2-kloro-2-metilpropana."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Stoikiometri Pembakaran",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 4 liter campuran gas metana (CH₄) dan etana (C₂H₆) dibakar sempurna pada P dan T tetap menghasilkan 6 liter gas CO₂. Tentukan volume masing-masing gas CH₄ dan C₂H₆ dalam campuran awal tersebut."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Deret Homolog & IHD",
+      "tipe": "hitungan",
+      "soal": "Suatu hidrokarbon gas dengan massa 2,8 gram tepat habis bereaksi adisi dengan 0,05 mol gas Br₂ (Mr Br₂ = 160) membentuk senyawa dibromoalkana. Tentukan Mr hidrokarbon tersebut dan tuliskan rumus molekulnya bila tergolong alkena asiklik."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Tata Nama IUPAC & Klasifikasi C",
+      "tipe": "konsep",
+      "soal": "Gambarkan struktur dan tentukan jumlah atom C primer, sekunder, tersier, dan kuarterner dari senyawa 3-etil-2,4-dimetilheksana."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Isomer Struktur & Cis–Trans",
+      "tipe": "konsep",
+      "soal": "Tuliskan semua isomer alkena rantai terbuka untuk rumus molekul C₄H₈ beserta nama IUPAC-nya, lalu jelaskan manakah yang memiliki isomer geometri cis–trans."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Reaksi Adisi & Sifat Fisis",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa titik didih n-pentana (36 °C) lebih tinggi dibandingkan neopentana atau 2,2-dimetilpropana (9,5 °C) meskipun massa molekul relatif keduanya sama persis (Mr = 72)."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Sifat khas atom karbon (₆C) yang memungkinkannya membentuk jutaan senyawa organik dengan rantai lurus, bercabang, maupun siklik disebut ....",
+      "options": [
+        "Katenasi dan tetravalensi",
+        "Sublimasi dan ionisasi",
+        "Alotropi dan radioaktivitas",
+        "Elektropositivitas dan hidrasi",
+        "Konduktivitas dan magnetisme"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Diketahui deret rumus molekul: (1) C₃H₈, (2) C₄H₈, (3) C₅H₈, (4) C₆H₁₄, dan (5) C₄H₆. Pasangan senyawa yang termasuk deret homolog alkuna adalah ....",
+      "options": [
+        "(1) dan (2)",
+        "(2) dan (4)",
+        "(3) dan (5)",
+        "(1) dan (4)",
+        "(2) dan (5)"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pada struktur CH₃–CH(CH₃)–CH₂–C(CH₃)₂–CH₃, jumlah atom karbon primer, sekunder, tersier, dan kuarterner berturut-turut adalah ....",
+      "options": [
+        "4, 2, 1, 1",
+        "5, 1, 1, 1",
+        "5, 2, 1, 0",
+        "6, 1, 0, 1",
+        "3, 2, 2, 1"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nama IUPAC yang tepat untuk senyawa hidrokarbon CH₃–CH₂–C(CH₃)=CH–CH₃ adalah ....",
+      "options": [
+        "3-metil-3-pentena",
+        "2-etil-2-butena",
+        "3-metil-2-heksena",
+        "3-metil-2-pentena",
+        "2-metil-3-pentena"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Di antara senyawa alkena berikut, yang dapat membentuk isomer geometri cis–trans adalah ....",
+      "options": [
+        "1-butena",
+        "2-metilpropena",
+        "1-pentena",
+        "2-metil-2-butena",
+        "2-pentena"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Hibridisasi atom karbon yang berikatan rangkap tiga (–C≡C–) beserta sudut ikatannya adalah ....",
+      "options": [
+        "sp dan 180°",
+        "sp² dan 120°",
+        "sp³ dan 109,5°",
+        "sp³d dan 90°",
+        "sp² dan 104,5°"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Urutan titik didih dari yang PALING RENDAH ke PALING TINGGI untuk isomer alkana C₅H₁₂ (n-pentana, isopentana, dan neopentana) adalah ....",
+      "options": [
+        "n-pentana < isopentana < neopentana",
+        "neopentana < isopentana < n-pentana",
+        "isopentana < neopentana < n-pentana",
+        "neopentana < n-pentana < isopentana",
+        "n-pentana < neopentana < isopentana"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Untuk membakar sempurna 1 mol gas butana (C₄H₁₀) menjadi CO₂ dan H₂O diperlukan gas O₂ sebanyak ....",
+      "options": [
+        "4,5 mol",
+        "5,5 mol",
+        "6,5 mol",
+        "8,0 mol",
+        "13,0 mol"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Reaksi antara propena (CH₃–CH=CH₂) dan gas HBr menurut Aturan Markovnikov menghasilkan produk utama berupa ....",
+      "options": [
+        "1-bromopropana",
+        "1,2-dibromopropana",
+        "Propana",
+        "2-bromopropana",
+        "2-bromopropena"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Untuk membedakan gas etana dan gas etena di laboratorium secara sederhana dapat digunakan air bromin (Br₂ dalam CCl₄). Hasil yang teramati adalah ....",
+      "options": [
+        "Etana langsung melunturkan warna cokelat bromin, etena tidak bereaksi",
+        "Keduanya langsung membentuk endapan putih AgBr",
+        "Tidak ada perubahan warna pada keduanya tanpa pemanasan 500 °C",
+        "Etana menghasilkan gas H₂, sedangkan etena membentuk polimer hitam",
+        "Etena melunturkan warna cokelat kemerahan air bromin, sedangkan etana tidak pada kondisi gelap"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagian mana dari penamaan IUPAC atau pemeriksaan isomer geometri cis–trans yang masih perlu kamu latih lebih lanjut? Jelaskan alasannya."
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa perbedaan ikatan tunggal (σ) pada alkana dan ikatan rangkap (σ + π) pada alkena/alkuna menghasilkan kegunaan industri yang berbeda?"
+    }
+  ]
+}

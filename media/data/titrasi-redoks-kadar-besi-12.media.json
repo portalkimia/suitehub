@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "id": "titrasi-redoks-kadar-besi-12",
+  "meta": {
+    "judul": "Titrasi Redoks Permanganometri dan Penentuan Kadar Besi (Fe²⁺)",
+    "subjudul": "Menguasai stoikiometri 1:5 antara KMnO₄ dan Fe²⁺ dalam suasana asam sulfat, fungsi autoindikator MnO₄⁻, pembakuan larutan dengan oksalat, serta perhitungan kadar besi untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 7: Kimia Inti & Analisis Kuantitatif",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Penyetaraan reaksi redoks metode setengah reaksi dalam suasana asam",
+      "Konsep molaritas, pengenceran, dan stoikiometri larutan",
+      "Prinsip dasar titrasi volumetri (titik ekuivalen vs titik akhir)"
+    ],
+    "kataKunci": [
+      "titrasi redoks",
+      "permanganometri",
+      "KMnO4",
+      "kadar besi",
+      "autoindikator",
+      "stoikiometri 1:5"
+    ],
+    "tujuanPembelajaran": [
+      "Menyetarakan persamaan ion bersih reaksi MnO₄⁻ dengan Fe²⁺ dalam suasana asam (rasio stoikiometri 1 : 5).",
+      "Menjelaskan mekanisme autoindikator KMnO₄ dan alasan pemilihan H₂SO₄ encer dibandingkan HCl atau HNO₃ sebagai pengasam.",
+      "Menghitung molaritas titran, massa besi, serta kadar besi (%Fe) dalam sampel dari data volume titrasi permanganometri."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
+    "arti": "Dan Kami menciptakan besi yang padanya terdapat kekuatan yang hebat dan berbagai manfaat bagi manusia,",
+    "sumber": "QS. Al-Hadid (57): 25",
+    "tadabbur": "Besi adalah unsur kunci dalam peradaban manusia maupun pengangkutan oksigen di dalam hemoglobin darah. Melalui titrasi permanganometri yang presisi, kadar besi dalam mineral, suplemen, atau air dapat diukur secara akurat berkat keteraturan transfer lima elektron setiap satu ion permanganat."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Titrasi Redoks Permanganometri",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "tr-redoks",
+        "label": "Persamaan Ion Setara (1 : 5)",
+        "ringkasan": "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O; 1 mol MnO₄⁻ tepat mengoksidasi 5 mol Fe²⁺.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "tr-kondisi",
+        "label": "Autoindikator & Pengasam H₂SO₄",
+        "ringkasan": "KMnO₄ ungu bertindak sekaligus sebagai titran dan indikator; suasana wajib asam H₂SO₄ encer (bukan HCl atau HNO₃).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "tr-hitung",
+        "label": "Stoikiometri Kadar Fe & Pembakuan",
+        "ringkasan": "n(Fe²⁺) = 5 × M(KMnO₄) × V(KMnO₄); larutan KMnO₄ harus dibakukan dahulu karena tidak stabil sebagai standar primer.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "tr-miskonsepsi",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Mengoreksi anggapan rasio 1:1 dan kesalahan membaca buret gelap (meniskus atas).",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Reaksi Permanganometri Besi(II)",
+      "rumus": "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O",
+      "keterangan": "Mn(+7) tereduksi menjadi Mn(+2) menyerap 5 e⁻; Fe(+2) teroksidasi menjadi Fe(+3) melepas 1 e⁻."
+    },
+    {
+      "label": "Hubungan Mol Titran & Analit Fe²⁺",
+      "rumus": "n(Fe²⁺) = 5 · n(MnO₄⁻) = 5 · M(KMnO₄) · V(KMnO₄)",
+      "keterangan": "V dalam liter menghasilkan mol; V dalam mL menghasilkan mmol."
+    },
+    {
+      "label": "Massa dan Kadar Besi dalam Sampel",
+      "rumus": "m(Fe) = n(Fe²⁺) · Ar(Fe) || %Fe = [[m(Fe)|m_sampel]] × 100%",
+      "keterangan": "Ar Fe = 55,85 g/mol; perhatikan faktor pengenceran bila hanya sebagian alikuot yang dititrasi."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Ar Fe", "nilai": "55,85 g/mol", "catatan": "Valensi oksidasi Fe²⁺ → Fe³⁺ adalah 1 e⁻" },
+    { "simbol": "n(e⁻) MnO₄⁻", "nilai": "5 mol e⁻/mol", "catatan": "Dalam suasana asam kuat menjadi Mn²⁺ (tak berwarna)" },
+    { "simbol": "Rasio MnO₄⁻ : C₂O₄²⁻", "nilai": "2 : 5", "catatan": "Pembakuan dengan Na₂C₂O₄ / H₂C₂O₄ pada suhu 60–70 °C" },
+    { "simbol": "1 Faraday", "nilai": "96.500 C/mol e⁻", "catatan": "Kesetaraan jumlah elektron pada proses redoks kuantitatif" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa pada titrasi kadar besi menggunakan kalium permanganat (KMnO₄), kita tidak perlu meneteskan larutan indikator warna tambahan seperti fenolftalein atau amilum?",
+    "narasi": [
+      "Larutan ==KMnO₄ berwarna ungu sangat pekat==. Ketika diteteskan ke dalam labu Erlenmeyer berisi larutan sampel besi(II) yang diasamkan dengan H₂SO₄ encer, setiap ion MnO₄⁻ langsung tereduksi menjadi ion ==Mn²⁺ yang praktis tak berwarna== selama masih tersedia ion Fe²⁺.",
+      "Begitu seluruh Fe²⁺ habis bereaksi (titik ekuivalen terlampaui oleh hanya satu tetes kecil titran), kelebihan MnO₄⁻ tidak lagi tereduksi sehingga larutan berubah permanen menjadi ==merah muda pucat==. Sifat inilah yang menjadikan KMnO₄ berperan sebagai ==autoindikator==."
+    ],
+    "gambar": {
+      "src": "./assets/img/titrasi-redoks-kadar-besi-12/fenomena.webp",
+      "alt": "Susunan titrasi dengan buret berisi larutan ungu KMnO₄ yang menetes ke labu Erlenmeyer berisi larutan sampel Fe²⁺ kuning kecokelatan.",
+      "caption": "Perangkat titrasi permanganometri: titran KMnO₄ ungu dari buret menetes ke larutan Fe²⁺ dalam suasana asam sulfat hingga muncul warna merah muda pucat stabil.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "tr-hs-statif",
+          "x": 32,
+          "y": 24,
+          "label": "Statif & Klem Penyangga",
+          "penjelasan": "Menahan buret tegak lurus agar pembacaan skala volume titran presisi sejajar mata."
+        },
+        {
+          "id": "tr-hs-buret",
+          "x": 54,
+          "y": 19,
+          "label": "Buret Berisi Titran KMnO₄ Ungu",
+          "penjelasan": "Karena warna KMnO₄ sangat gelap sehingga meniskus bawah sulit terlihat, pembacaan buret dilakukan pada ==garis meniskus atas== secara konsisten."
+        },
+        {
+          "id": "tr-hs-tetes",
+          "x": 55,
+          "y": 58,
+          "label": "Tetesan Autoindikator Menuju Titik Akhir",
+          "penjelasan": "Tepat setelah seluruh Fe²⁺ habis, 1 tetes berlebih MnO₄⁻ memberi warna merah muda pucat yang bertahan ~30 detik."
+        },
+        {
+          "id": "tr-hs-erlenmeyer",
+          "x": 60,
+          "y": 79,
+          "label": "Analit Fe²⁺ dalam Suasana Asam H₂SO₄",
+          "penjelasan": "Suasana asam kuat menjaga Mn(+7) tereduksi sempurna ke Mn²⁺ bukan endapan cokelat MnO₂."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Setengah Reaksi dan Stoikiometri Elektron 1 : 5",
+      "layout": "split",
+      "paragraf": [
+        "Dasar seluruh perhitungan permanganometri besi adalah kesetimbangan pertukaran elektron. Dalam suasana asam kuat, satu ion permanganat ==menyerap 5 elektron==, sedangkan satu ion Fe²⁺ ==melepaskan 1 elektron==.",
+        "Akibatnya, 1 mol MnO₄⁻ selalu tepat setara secara stoikiometris dengan ==5 mol Fe²⁺==. Seperti pada elektrokimia Faraday, ketepatan jumlah mol elektron yang berpindah menjadi jembatan kuantitatif antara pereaksi dan produk."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Persamaan & Stoikiometri Permanganometri Besi",
+          "syarat": "Suasana asam kuat encer (H₂SO₄), tanpa pengganggu reduktor lain (seperti Cl⁻)",
+          "rumus": "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O || [[n(Fe²⁺)|n(MnO₄⁻)]] = [[5|1]]",
+          "kapanDipakai": "Menentukan konsentrasi larutan Fe²⁺ atau menghitung kadar besi dalam bijih/tablet Fe",
+          "keterangan": [
+            { "simbol": "n(MnO₄⁻)", "arti": "M(KMnO₄) × V(KMnO₄)", "satuan": "mol atau mmol" },
+            { "simbol": "n(Fe²⁺)", "arti": "5 × n(MnO₄⁻)", "satuan": "mol atau mmol" },
+            { "simbol": "m(Fe)", "arti": "n(Fe²⁺) × 55,85 g/mol", "satuan": "gram (g)" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "faraday-redox" },
+        "caption": "Bandingkan jumlah mol elektron (F) yang berpindah pada sistem redoks kuantitatif berbagai spesi."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Mengapa Harus Asam Sulfat (H₂SO₄), Bukan HCl atau HNO₃?",
+      "layout": "wide",
+      "paragraf": [
+        "Suasana asam sangat krusial pada permanganometri: jika larutan bersifat netral atau basa, MnO₄⁻ tidak menjadi Mn²⁺ yang larut tak berwarna, melainkan membentuk ==endapan cokelat MnO₂== yang mengacaukan pengamatan titik akhir.",
+        "Namun tidak semua asam kuat boleh digunakan. ==H₂SO₄ encer adalah pilihan terbaik== karena ion sulfat (SO₄²⁻) berada pada bilangan oksidasi tertingginya (+6) sehingga tidak dapat dioksidasi oleh MnO₄⁻."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Evaluasi Pemilihan Jenis Asam pada Titrasi KMnO₄",
+          "kolom": ["Asam Pengasam", "Status Penggunaan", "Alasan Kimiawi"],
+          "baris": [
+            ["H₂SO₄ encer", "Direkomendasikan", "Inert terhadap KMnO₄; menjaga MnO₄⁻ tereduksi tuntas menjadi Mn²⁺."],
+            ["HCl", "Dilarang (kecuali dengan pereaksi Zimmermann-Reinhardt)", "Ion Cl⁻ ikut teroksidasi oleh MnO₄⁻ menghasilkan gas Cl₂, sehingga ==volume KMnO₄ berlebih==."],
+            ["HNO₃", "Dilarang", "Ion NO₃⁻ adalah oksidator kuat yang langsung mengoksidasi Fe²⁺ menjadi Fe³⁺ sebelum dititrasi."],
+            ["Tanpa asam (netral)", "Gagal", "Terbentuk endapan cokelat keruh MnO₂ yang menutupi titik akhir merah muda."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Pembakuan KMnO₄ dengan Oksalat & Perhitungan Alikuot",
+      "layout": "wide",
+      "paragraf": [
+        "Kristal KMnO₄ komersial sering mengandung sedikit pengotor MnO₂, dan larutannya perlahan terurai oleh cahaya maupun jejak zat organik di air. Karena itu, KMnO₄ ==bukan larutan standar primer== dan wajib ==dibakukan terlebih dahulu== sebelum dipakai menentukan kadar sampel.",
+        "Standar primer yang umum dipakai adalah natrium oksalat (Na₂C₂O₄) atau asam oksalat (H₂C₂O₄) dalam suasana H₂SO₄ pada suhu 60–70 °C: ==2 MnO₄⁻ + 5 C₂O₄²⁻ + 16 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O== (rasio ==2 : 5==)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Pembakuan Oksalat & Faktor Pengenceran",
+          "syarat": "Suhu reaksi oksalat 60–70 °C (tidak mendidih agar H₂C₂O₄ tidak terurai)",
+          "rumus": "n(MnO₄⁻) = [[2|5]] · n(C₂O₄²⁻) || n_total = n_alikuot × [[V_labu|V_pipet]]",
+          "kapanDipakai": "Menentukan konsentrasi tepat KMnO₄ dan menghitung kadar Fe jika sampel diencerkan dalam labu ukur",
+          "keterangan": [
+            { "simbol": "V_labu", "arti": "volume total larutan sampel dalam labu ukur", "satuan": "mL" },
+            { "simbol": "V_pipet", "arti": "volume cuplikan (alikuot) yang dipipet untuk satu kali titrasi", "satuan": "mL" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi Titrasi Redoks & Penerapan",
+      "layout": "wide",
+      "paragraf": [
+        "Sebagian besar kesalahan hitungan siswa pada titrasi redoks muncul akibat langsung memakai rumus M₁·V₁ = M₂·V₂ tanpa memeriksa perbandingan elektron."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Titrasi Permanganometri",
+          "item": [
+            {
+              "salah": "Rumus M₁·V₁ = M₂·V₂ dapat langsung dipakai untuk MnO₄⁻ dan Fe²⁺.",
+              "benar": "Gunakan stoikiometri mol: n(Fe²⁺) = 5 × n(MnO₄⁻), atau pakai normalitas (5 · M₁ · V₁ = 1 · M₂ · V₂).",
+              "alasan": "Setiap 1 ion MnO₄⁻ menerima 5 elektron sedangkan setiap 1 ion Fe²⁺ hanya melepas 1 elektron."
+            },
+            {
+              "salah": "Pada buret berisi KMnO₄, pembacaan volume tetap wajib dilakukan pada garis meniskus bawah.",
+              "benar": "Buret KMnO₄ dibaca pada ==meniskus atas== karena warna ungu pekat menyulitkan pengamatan meniskus bawah.",
+              "alasan": "Selisih volume (V_akhir − V_awal) tetap akurat asalkan pembacaan awal dan akhir sama-sama memakai meniskus atas."
+            },
+            {
+              "salah": "Tetesan pertama warna merah muda yang langsung memudar sudah menandakan titik akhir.",
+              "benar": "Titik akhir tercapai saat warna merah muda pucat ==bertahan minimal 30 detik== setelah dikocok.",
+              "alasan": "Jika warna kembali pudar, artinya masih ada Fe²⁺ yang lambat bereaksi atau belum tercampur merata."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Permanganometri di Dunia Nyata",
+          "item": [
+            {
+              "tag": "Farmasi",
+              "konteks": "Kontrol Kadar Tablet Tambah Darah",
+              "penjelasan": "Memastikan dosis fero sulfat (FeSO₄) atau fero fumarat dalam suplemen anemia sesuai label."
+            },
+            {
+              "tag": "Pertambangan",
+              "konteks": "Analisis Bijih Besi (Hematit/Magnetit)",
+              "penjelasan": "Setelah Fe³⁺ direduksi dahulu menjadi Fe²⁺ (misal dengan SnCl₂), kadar besi total ditentukan dengan KMnO₄."
+            },
+            {
+              "tag": "Lingkungan",
+              "konteks": "Nilai Permanganat (Zat Organik Air)",
+              "penjelasan": "Mengukur tingkat pencemaran bahan organik mudah teroksidasi di air minum dan air limbah."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Molaritas Larutan Fe²⁺ dari Volume KMnO₄",
+      "soal": "Sebanyak 25,0 mL larutan FeSO₄ diasamkan dengan H₂SO₄ encer lalu dititrasi dengan larutan KMnO₄ 0,020 M. Titik akhir merah muda pucat tercapai setelah penambahan 20,0 mL KMnO₄. Tentukan molaritas larutan Fe²⁺.",
+      "diketahui": [
+        "V(Fe²⁺) = 25,0 mL",
+        "M(KMnO₄) = 0,020 M; V(KMnO₄) = 20,0 mL",
+        "Rasio reaksi MnO₄⁻ : Fe²⁺ = 1 : 5"
+      ],
+      "strategi": "Hitung mmol MnO₄⁻, kalikan 5 untuk memperoleh mmol Fe²⁺, lalu bagi dengan volume Fe²⁺.",
+      "langkahPenyelesaian": [
+        "n(MnO₄⁻) = 0,020 M × 20,0 mL = 0,40 mmol.",
+        "n(Fe²⁺) = 5 × 0,40 mmol = 2,00 mmol.",
+        "M(Fe²⁺) = 2,00 mmol / 25,0 mL = 0,080 M."
+      ],
+      "jawabanAkhir": "Molaritas larutan Fe²⁺ adalah 0,080 M."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Kadar Besi (%Fe) dalam Sampel Bijih Besi",
+      "soal": "Suatu sampel bijih besi bermassa 0,500 g dilarutkan dalam asam bebas klorida sehingga seluruh besi berada sebagai Fe²⁺, lalu dititrasi tepat habis oleh 25,0 mL larutan KMnO₄ 0,020 M (Ar Fe = 55,85). Hitunglah kadar besi (%Fe) dalam sampel bijih tersebut.",
+      "diketahui": [
+        "m_sampel = 0,500 g",
+        "M(KMnO₄) = 0,020 M; V(KMnO₄) = 25,0 mL = 0,0250 L",
+        "Ar Fe = 55,85 g/mol"
+      ],
+      "strategi": "Hitung mol MnO₄⁻ dalam liter, konversikan menjadi mol Fe²⁺ (× 5), kalikan Ar Fe untuk mendapat massa Fe, lalu hitung persentase terhadap 0,500 g.",
+      "langkahPenyelesaian": [
+        "n(MnO₄⁻) = 0,020 × 0,0250 L = 5,0 × 10⁻⁴ mol.",
+        "n(Fe²⁺) = 5 × 5,0 × 10⁻⁴ = 2,5 × 10⁻³ mol.",
+        "m(Fe) = 2,5 × 10⁻³ × 55,85 = 0,139625 g.",
+        "%Fe = (0,139625 / 0,500) × 100% = 27,925% ≈ 27,93%."
+      ],
+      "jawabanAkhir": "Kadar besi dalam sampel sebesar 27,93%."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Pembakuan Larutan KMnO₄ dengan Asam Oksalat",
+      "soal": "Untuk membakukan larutan KMnO₄, 25,0 mL larutan standar primer H₂C₂O₄ 0,050 M dalam suasana H₂SO₄ (65 °C) dititrasi dan membutuhkan 20,0 mL larutan KMnO₄. Tentukan molaritas larutan KMnO₄ tersebut.",
+      "diketahui": [
+        "2 MnO₄⁻ + 5 C₂O₄²⁻ + 16 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O",
+        "n(C₂O₄²⁻) = 0,050 M × 25,0 mL = 1,25 mmol"
+      ],
+      "strategi": "Gunakan perbandingan koefisien MnO₄⁻ : C₂O₄²⁻ = 2 : 5.",
+      "langkahPenyelesaian": [
+        "n(MnO₄⁻) = (2/5) × 1,25 mmol = 0,50 mmol.",
+        "M(KMnO₄) = 0,50 mmol / 20,0 mL = 0,025 M."
+      ],
+      "jawabanAkhir": "M(KMnO₄) = 0,025 M."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Galat Akibat Penggunaan Asam Klorida (HCl) dalam Titrasi",
+      "soal": "Seorang praktikan keliru mengasamkan sampel Fe²⁺ dengan HCl pekat sebelum menitrasi dengan KMnO₄. Bagaimana pengaruh kesalahan ini terhadap volume KMnO₄ terukur dan kadar Fe terhitung?",
+      "diketahui": [
+        "MnO₄⁻ mampu mengoksidasi Cl⁻ menjadi Cl₂ dalam suasana asam"
+      ],
+      "strategi": "Analisis apakah KMnO₄ dikonsumsi oleh spesi lain selain Fe²⁺.",
+      "langkahPenyelesaian": [
+        "Sebagian titran MnO₄⁻ bereaksi mengoksidasi ion Cl⁻ sehingga volume KMnO₄ yang terpakai menjadi lebih besar daripada seharusnya.",
+        "Karena n(Fe²⁺) dihitung seolah-olah sebanding dengan seluruh volume KMnO₄, kadar %Fe terhitung menjadi lebih tinggi (positif palsu)."
+      ],
+      "jawabanAkhir": "Volume KMnO₄ dan kadar %Fe terhitung menjadi terlalu tinggi."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Molaritas Fe²⁺",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 20,0 mL larutan FeSO₄ dalam suasana H₂SO₄ encer tepat dititrasi dengan 16,0 mL larutan KMnO₄ 0,025 M. Hitunglah molaritas larutan FeSO₄ tersebut."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Kadar Besi dengan Alikuot",
+      "tipe": "hitungan",
+      "soal": "Satu tablet suplemen besi bermassa 0,600 g dilarutkan dalam H₂SO₄ encer hingga volumenya tepat 100,0 mL di labu ukur. Sebanyak 25,0 mL alikuot larutan itu dititrasi dan memerlukan 15,0 mL KMnO₄ 0,020 M (Ar Fe = 55,85). Hitunglah massa Fe per tablet (dalam mg) dan persentase %Fe tablet."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Pembakuan Na₂C₂O₄",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 0,1340 g padatan standar primer Na₂C₂O₄ murni (Mr = 134,0) dilarutkan dalam H₂SO₄ encer hangat lalu dititrasi dengan larutan KMnO₄ hingga mencapai titik akhir pada volume 20,0 mL. Hitunglah molaritas larutan KMnO₄."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Autoindikator & Meniskus",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa titrasi permanganometri tidak memerlukan indikator eksternal serta mengapa pembacaan buret KMnO₄ dianjurkan menggunakan meniskus atas."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Pemilihan Asam Pengasam",
+      "tipe": "konsep",
+      "soal": "Bandingkan dampak kesalahan yang terjadi jika larutan sampel Fe²⁺ diasamkan menggunakan HNO₃ versus tidak diasamkan sama sekali saat dititrasi dengan KMnO₄."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Pada reaksi redoks permanganometri dalam suasana asam: MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O, perbandingan mol MnO₄⁻ terhadap Fe²⁺ yang tepat adalah ....",
+      "options": [
+        "1 : 1",
+        "1 : 5",
+        "5 : 1",
+        "2 : 5",
+        "5 : 2"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam suasana asam kuat, bilangan oksidasi atom Mn pada titrasi permanganometri berubah dari ....",
+      "options": [
+        "+7 menjadi +4",
+        "+6 menjadi +2",
+        "+7 menjadi +2",
+        "+5 menjadi +2",
+        "+4 menjadi +2"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Larutan KMnO₄ tidak memerlukan indikator tambahan saat titrasi karena berfungsi sebagai autoindikator; tanda titik akhir yang tepat adalah ....",
+      "options": [
+        "Terbentuknya endapan merah bata",
+        "Larutan berubah biru tua akibat iodin",
+        "Munculnya warna merah muda pucat yang bertahan ~30 detik",
+        "Larutan berubah hijau pekat secara tiba-tiba",
+        "Keluarnya gelembung gas O₂ dari labu Erlenmeyer"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Asam yang paling aman digunakan untuk mengasamkan titrasi Fe²⁺ dengan KMnO₄ adalah ....",
+      "options": [
+        "H₂SO₄ encer",
+        "HCl pekat",
+        "HNO₃ encer",
+        "HI encer",
+        "HBr pekat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sebanyak 25,0 mL larutan Fe²⁺ tepat dititrasi dengan 10,0 mL KMnO₄ 0,040 M. Jumlah mol Fe²⁺ yang bereaksi adalah ....",
+      "options": [
+        "0,40 mmol",
+        "0,80 mmol",
+        "1,00 mmol",
+        "2,00 mmol",
+        "4,00 mmol"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Molaritas larutan Fe²⁺ pada soal nomor 5 (volume larutan Fe²⁺ = 25,0 mL, n(Fe²⁺) = 2,00 mmol) adalah ....",
+      "options": [
+        "0,016 M",
+        "0,040 M",
+        "0,050 M",
+        "0,080 M",
+        "0,160 M"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Jika sampel padatan Fe²⁺ membutuhkan 0,0020 mol KMnO₄ untuk titrasi sempurna (Ar Fe = 55,85), massa besi dalam sampel tersebut adalah ....",
+      "options": [
+        "0,5585 g",
+        "0,1117 g",
+        "0,2793 g",
+        "1,1170 g",
+        "0,0559 g"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Larutan KMnO₄ wajib dibakukan sebelum digunakan sebagai titran karena ....",
+      "options": [
+        "KMnO₄ sukar larut dalam air dingin",
+        "KMnO₄ bukan standar primer akibat jejak MnO₂ dan penguraian oleh cahaya/zat organik",
+        "Massa molar KMnO₄ tidak dapat ditentukan",
+        "KMnO₄ hanya stabil di atas suhu 100 °C",
+        "KMnO₄ mudah menguap pada suhu kamar"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dalam pembakuan KMnO₄ memakai natrium oksalat (2 MnO₄⁻ + 5 C₂O₄²⁻ + 16 H⁺ → 2 Mn²⁺ + 10 CO₂ + 8 H₂O), pemanasan hingga 60–70 °C bertujuan untuk ....",
+      "options": [
+        "Menguapkan seluruh air pelarut",
+        "Menguraikan ion Mn²⁺ menjadi logam Mn",
+        "Mengendapkan MnO₂ agar reaksi berhenti",
+        "Menggantikan kebutuhan asam sulfat",
+        "Mempercepat laju reaksi yang semula lambat pada suhu kamar"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Apabila titrasi permanganometri dilakukan dalam larutan netral tanpa penambahan asam, maka kesalahan yang terjadi adalah ....",
+      "options": [
+        "Terbentuk endapan cokelat MnO₂ yang mengacaukan titik akhir",
+        "Besi tereduksi menjadi logam Fe(s)",
+        "Warna ungu berubah menjadi kuning neon",
+        "Rasio reaksi berubah menjadi 1 : 10",
+        "Tidak terjadi reaksi apa pun meskipun Fe²⁺ berlebih"
+      ],
+      "answer": 0
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa penyetaraan setengah reaksi wajib dicek sebelum menghitung titrasi redoks, alih-alih langsung memakai M₁·V₁ = M₂·V₂?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Langkah eksperimen mana pada permanganometri (pengasaman, pembakuan, pembacaan buret) yang paling memengaruhi keakuratan kadar besi?"
+    }
+  ]
+}

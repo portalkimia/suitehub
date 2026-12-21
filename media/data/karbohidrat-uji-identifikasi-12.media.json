@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "id": "karbohidrat-uji-identifikasi-12",
+  "meta": {
+    "judul": "Karbohidrat, Struktur Glikosidik, & Uji Identifikasi",
+    "subjudul": "Memahami klasifikasi monosakarida, disakarida, dan polisakarida, perbedaan gula pereduksi vs non-pereduksi (sukrosa!), serta uji Benedict/Fehling, Seliwanoff, dan Iodin.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Benzena, Polimer & Biomolekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Gugus fungsi aldehida, keton, dan alkohol (polihidroksi)",
+      "Reaksi kondensasi dan hidrolisis senyawa organik",
+      "Konsep oksidasi–reduksi senyawa karbon (Fehling dan Tollens)"
+    ],
+    "kataKunci": [
+      "karbohidrat",
+      "monosakarida",
+      "disakarida",
+      "polisakarida",
+      "gula pereduksi",
+      "sukrosa",
+      "uji Benedict",
+      "uji Iodin"
+    ],
+    "tujuanPembelajaran": [
+      "Mengklasifikasikan karbohidrat menjadi monosakarida, disakarida, dan polisakarida beserta jenis ikatan glikosidiknya.",
+      "Membedakan gula pereduksi dan gula non-pereduksi (khususnya sukrosa) berdasarkan keterbukaan cincin hemiasetal/hemiketal.",
+      "Menganalisis hasil uji kualitatif karbohidrat (Molisch, Fehling/Benedict, Seliwanoff, dan Iodin) serta stoikiometri hidrolisisnya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "فَلْيَنظُرِ الْإِنسَانُ إِلَىٰ طَعَامِهِ",
+    "arti": "Maka hendaklah manusia itu memperhatikan makanannya.",
+    "sumber": "QS. Abasa (80): 24",
+    "tadabbur": "Nasi, buah manis, hingga serat tumbuhan tersusun dari monomer glukosa yang sama, tetapi susunan ikatan glikosidiknya menentukan apakah tubuh manusia dapat mencernanya menjadi energi atau tidak. Menelaah struktur karbohidrat menumbuhkan rasa syukur atas keteraturan rezeki yang Allah siapkan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Karbohidrat & Uji Identifikasi",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasan lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "kh-mono",
+        "label": "Monosakarida",
+        "ringkasan": "Unit tunggal aldosa (glukosa, galaktosa) dan ketosa (fruktosa) dengan rumus C₆H₁₂O₆.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "kh-di",
+        "label": "Disakarida & Ikatan Glikosidik",
+        "ringkasan": "Maltosa & laktosa adalah gula pereduksi; sukrosa adalah gula non-pereduksi!",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "kh-poli",
+        "label": "Polisakarida (Pati vs Selulosa)",
+        "ringkasan": "Amilum/glikogen berikatan α-glikosidik (tercerna); selulosa berikatan β-1,4 (serat).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "kh-uji",
+        "label": "Uji Benedict, Seliwanoff & Iodin",
+        "ringkasan": "Benedict mendeteksi sifat pereduksi (Cu₂O merah bata); Iodin mendeteksi heliks amilosa (biru kehitaman).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "kh-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Sukrosa negatif Benedict sebelum hidrolisis; fruktosa positif karena tautomerisasi basa.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Kondensasi Monosakarida (n Unit)",
+      "rumus": "n C₆H₁₂O₆ → H–(C₆H₁₀O₅)ₙ–OH + (n − 1) H₂O || Mr(polimer) = n · 180 − (n − 1) · 18",
+      "keterangan": "Setiap pembentukan 1 ikatan glikosidik melepas 1 molekul H₂O (Mr = 18)."
+    },
+    {
+      "label": "Hidrolisis Disakarida (Inversi)",
+      "rumus": "C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆",
+      "keterangan": "1 mol sukrosa (Mr = 342) + 1 mol H₂O menghasilkan 1 mol glukosa + 1 mol fruktosa (masing-masing Mr = 180)."
+    },
+    {
+      "label": "Uji Gula Pereduksi (Fehling / Benedict)",
+      "rumus": "R–CHO + 2 Cu²⁺ + 5 OH⁻ → R–COO⁻ + Cu₂O(s)↓ + 3 H₂O",
+      "keterangan": "Endapan merah bata Cu₂O menandakan adanya gugus pereduksi bebas."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Mr Monosakarida",
+      "nilai": "180 g/mol",
+      "catatan": "Glukosa, fruktosa, galaktosa (C₆H₁₂O₆)"
+    },
+    {
+      "simbol": "Mr Disakarida",
+      "nilai": "342 g/mol",
+      "catatan": "Sukrosa, maltosa, laktosa (C₁₂H₂₂O₁₁)"
+    },
+    {
+      "simbol": "Unit Ulang Glukan",
+      "nilai": "162 g/mol",
+      "catatan": "Residu anhydroglukosa C₆H₁₀O₅ pada pati/selulosa"
+    },
+    {
+      "simbol": "Mr H₂O",
+      "nilai": "18 g/mol",
+      "catatan": "Dilepas saat kondensasi, diserap saat hidrolisis"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa tetesan madu langsung membentuk endapan merah bata saat dipanaskan dengan larutan Benedict, sedangkan larutan gula pasir (sukrosa) tetap biru jernih sebelum ditambahkan asam?",
+    "narasi": [
+      "Secara kasatmata madu dan gula pasir sama-sama terasa manis dan tersusun dari karbon, hidrogen, serta oksigen. Namun pada tingkat molekul, madu kaya akan ==monosakarida bebas (glukosa dan fruktosa)==, sedangkan gula pasir tersusun atas ==disakarida sukrosa==.",
+      "Pada sukrosa, ==kedua karbon anomerik dari glukosa dan fruktosa saling terkunci dalam ikatan glikosidik α-1,β-2==. Akibatnya cincin sukrosa tidak dapat membuka menjadi gugus aldehida/keton bebas untuk mereduksi ion Cu²⁺, berbeda dengan maltosa, laktosa, maupun madu."
+    ],
+    "gambar": {
+      "src": "./assets/img/karbohidrat-uji-identifikasi-12/fenomena.webp",
+      "alt": "Perbandingan tabung uji Benedict berisi madu yang menghasilkan endapan merah bata Cu2O dan larutan sukrosa yang tetap biru, berdampingan dengan uji iodin biru kehitaman pada pati.",
+      "caption": "Perbedaan respons uji kimia pada karbohidrat: gula pereduksi membentuk endapan merah bata Cu₂O dengan Benedict, sukrosa tetap biru, dan amilum membentuk kompleks biru kehitaman dengan iodin.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "kh-hs-benedict-pos",
+          "x": 12,
+          "y": 24,
+          "label": "Tabung Madu + Benedict (Endapan Cu₂O)",
+          "penjelasan": "Glukosa dan fruktosa bebas mereduksi Cu²⁺ biru menjadi endapan merah bata tembaga(I) oksida (Cu₂O)."
+        },
+        {
+          "id": "kh-hs-sukrosa",
+          "x": 14,
+          "y": 78,
+          "label": "Larutan Sukrosa (Gula Non-Pereduksi)",
+          "penjelasan": "Ikatan glikosidik α-1,β-2 mengunci kedua karbon anomerik sehingga tidak ada gugus pereduksi bebas; larutan tetap biru."
+        },
+        {
+          "id": "kh-hs-iodin",
+          "x": 86,
+          "y": 22,
+          "label": "Kompleks Amilum–Iodin",
+          "penjelasan": "Molekul I₂/I₃⁻ terperangkap di dalam rongga heliks rantai α-1,4 amilosa menghasilkan warna biru kehitaman khas."
+        },
+        {
+          "id": "kh-hs-selulosa",
+          "x": 88,
+          "y": 80,
+          "label": "Serat Selulosa (Ikatan β-1,4)",
+          "penjelasan": "Rantai lurus β-1,4 membentuk ikatan hidrogen antarrantai yang kaku sehingga tidak membentuk heliks pengikat iodin dan tidak tercerna enzim amilase."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Monosakarida: Aldosa, Ketosa, & Cincin Hemiasetal",
+      "layout": "split",
+      "paragraf": [
+        "==Karbohidrat== adalah senyawa polihidroksi aldehida atau polihidroksi keton beserta turunannya. Satuan terkecil yang tidak dapat dihidrolisis lagi disebut ==monosakarida==, dengan contoh utama heksosa (C₆H₁₂O₆): ==glukosa== dan ==galaktosa== (keduanya aldosa/gugus –CHO) serta ==fruktosa== (ketosa/gugus C=O).",
+        "Di dalam larutan berair, monosakarida rantai terbuka mengalami siklisasi intramolekul membentuk cincin piranosa (segi-6) atau furanosa (segi-5). Karbon karbonil awal berubah menjadi ==karbon anomerik== (gugus hemiasetal atau hemiketal) yang berada dalam kesetimbangan dengan bentuk rantai terbuka."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tiga Monosakarida Heksosa Utama (C₆H₁₂O₆, Mr = 180)",
+          "kolom": [
+            "Monosakarida",
+            "Tipe Gugus",
+            "Bentuk Cincin Utama",
+            "Sumber Umum"
+          ],
+          "baris": [
+            [
+              "Glukosa",
+              "Aldoheksosa",
+              "Piranosa (segi-6)",
+              "Gula darah, madu, hidrolisis pati"
+            ],
+            [
+              "Fruktosa",
+              "Ketoheksosa",
+              "Furanosa (segi-5)",
+              "Buah-buahan, madu, hidrolisis sukrosa"
+            ],
+            [
+              "Galaktosa",
+              "Aldoheksosa",
+              "Piranosa (segi-6)",
+              "Hasil hidrolisis laktosa (gula susu)"
+            ]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": {
+          "mode": "macromolecules"
+        },
+        "caption": "Pilih tab Karbohidrat untuk meninjau ringkasan uji Iodin dan Fehling/Benedict pada berbagai sampel karbohidrat."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Disakarida: Gula Pereduksi vs Non-Pereduksi (Sukrosa)",
+      "layout": "wide",
+      "paragraf": [
+        "Dua monosakarida bergabung melalui ==ikatan glikosidik== dengan melepaskan 1 molekul H₂O membentuk ==disakarida (C₁₂H₂₂O₁₁)==. Agar suatu disakarida bersifat sebagai ==gula pereduksi==, minimal harus tersisa ==satu karbon anomerik bebas== (hemiasetal) yang dapat membuka cincin menjadi gugus aldehida.",
+        "==Maltosa== (glukosa + glukosa, α-1,4) dan ==laktosa== (galaktosa + glukosa, β-1,4) masih memiliki satu karbon anomerik bebas sehingga positif uji Benedict/Fehling. Sebaliknya, ==sukrosa== (glukosa + fruktosa) terhubung tepat pada kedua karbon anomeriknya (==ikatan α-1,β-2==), sehingga tidak bisa membuka cincin dan bersifat ==gula non-pereduksi==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Stoikiometri Hidrolisis Disakarida (Inversi Sukrosa)",
+          "syarat": "Hidrolisis berkatalis asam (H⁺) atau enzim sukrase/invertase pada larutan berair",
+          "rumus": "C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glukosa) + C₆H₁₂O₆ (fruktosa) || n(monosakarida total) = 2 × n(disakarida)",
+          "kapanDipakai": "Menghitung massa glukosa/fruktosa dari hidrolisis disakarida",
+          "keterangan": [
+            {
+              "simbol": "C₁₂H₂₂O₁₁",
+              "arti": "disakarida (sukrosa, maltosa, laktosa)",
+              "satuan": "Mr = 342 g/mol"
+            },
+            {
+              "simbol": "C₆H₁₂O₆",
+              "arti": "monosakarida heksosa hasil hidrolisis",
+              "satuan": "Mr = 180 g/mol"
+            }
+          ],
+          "catatan": "Sukrosa utuh negatif uji Benedict, tetapi setelah hidrolisis menjadi campuran glukosa + fruktosa (gula invert), hasilnya berubah positif!"
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Tiga Disakarida Utama",
+          "kolom": [
+            "Disakarida",
+            "Monomer Penyusun",
+            "Ikatan Glikosidik",
+            "Status Gula Pereduksi"
+          ],
+          "baris": [
+            [
+              "Maltosa",
+              "Glukosa + Glukosa",
+              "α-1,4-glikosidik",
+              "==Ya (Positif Benedict)== "
+            ],
+            [
+              "Laktosa",
+              "Galaktosa + Glukosa",
+              "β-1,4-glikosidik",
+              "==Ya (Positif Benedict)=="
+            ],
+            [
+              "Sukrosa",
+              "Glukosa + Fruktosa",
+              "α-1,β-2-glikosidik",
+              "==Tidak (Negatif Benedict)=="
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Polisakarida: Amilum, Glikogen, dan Selulosa",
+      "layout": "wide",
+      "paragraf": [
+        "==Polisakarida== tersusun dari ratusan hingga ribuan monomer glukosa yang terikat melalui reaksi kondensasi. Perbedaan kecil pada orientasi ikatan glikosidik (α vs β) menghasilkan sifat fisis dan fungsi biologis yang sangat berbeda.",
+        "==Amilum (pati)== terdiri atas amilosa (rantai α-1,4 melingkar seperti heliks) dan amilopektin (bercabang α-1,6), berperan sebagai cadangan energi tumbuhan dan dapat dicerna enzim amilase manusia. ==Glikogen== adalah cadangan energi hewan yang jauh lebih rapat cabangnya. Sebaliknya, ==selulosa== memiliki ikatan ==β-1,4-glikosidik== yang lurus kaku membentuk serat dinding sel tumbuhan dan tidak dapat dicerna oleh enzim manusia."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Massa Molekul Relatif (Mr) Polimer Kondensasi Glukosa",
+          "syarat": "Kondensasi linear n molekul glukosa (Mr = 180) dengan pelepasan (n − 1) molekul H₂O",
+          "rumus": "Mr(oligosakarida/polisakarida) = n · 180 − (n − 1) · 18 || n = [[Mr(polimer) − 18|162]]",
+          "kapanDipakai": "Menentukan Mr hasil kondensasi n monosakarida atau derajat polimerisasi n",
+          "keterangan": [
+            {
+              "simbol": "n",
+              "arti": "jumlah unit monomer glukosa (derajat polimerisasi)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "162",
+              "arti": "massa unit ulang C₆H₁₀O₅ (180 − 18)",
+              "satuan": "g/mol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Uji Identifikasi Karbohidrat di Laboratorium",
+      "layout": "wide",
+      "paragraf": [
+        "Karena berbagai karbohidrat sama-sama berupa padatan putih atau larutan jernih, identifikasi dilakukan dengan kombinasi pereaksi spesifik yang menguji gugus fungsi maupun konformasi rantai."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Matriks Uji Kualitatif Karbohidrat",
+          "kolom": [
+            "Nama Uji",
+            "Target Deteksi",
+            "Hasil Positif",
+            "Contoh Negatif"
+          ],
+          "baris": [
+            [
+              "Uji Molisch",
+              "Semua karbohidrat",
+              "Cincin ungu pada batas dua lapisan",
+              "Protein murni, lipid"
+            ],
+            [
+              "Fehling / Benedict",
+              "Gula pereduksi",
+              "Endapan merah bata Cu₂O",
+              "==Sukrosa==, amilum, selulosa"
+            ],
+            [
+              "Uji Tollens",
+              "Gula pereduksi",
+              "Cermin perak (Ag) di dinding tabung",
+              "==Sukrosa==, amilum"
+            ],
+            [
+              "Uji Seliwanoff",
+              "Ketosa (atau sukrosa terhidrolisis)",
+              "Warna merah ceri cepat (< 2 menit)",
+              "Glukosa/aldosa (lambat)"
+            ],
+            [
+              "Uji Iodin (I₂)",
+              "Struktur heliks amilum/pati",
+              "Warna biru kehitaman (amilosa); merah-ungu (amilopektin/glikogen)",
+              "Glukosa, sukrosa, selulosa"
+            ]
+          ],
+          "catatan": "Uji Seliwanoff memakai HCl pekat sehingga ikatan glikosidik sukrosa ikut terhidrolisis menjadi fruktosa dan memberi warna merah ceri positif."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Karbohidrat & Aplikasi Nyata",
+      "layout": "wide",
+      "paragraf": [
+        "Pemahaman struktur karbohidrat membantu kita menjelaskan hasil uji laboratorium secara tepat dan memilih sumber pangan sehat."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Karbohidrat",
+          "item": [
+            {
+              "salah": "Fruktosa tidak dapat mereduksi Fehling/Benedict karena termasuk ketosa, bukan aldosa.",
+              "benar": "Fruktosa positif kuat pada uji Fehling dan Benedict.",
+              "alasan": "Dalam suasana basa reagen Fehling/Benedict, fruktosa mengalami tautomerisasi enediol menjadi glukosa dan manosa (aldosa) yang langsung mereduksi Cu²⁺."
+            },
+            {
+              "salah": "Semua disakarida bersifat gula pereduksi, atau hasil Benedict positif pasti membuktikan sampel adalah glukosa.",
+              "benar": "Sukrosa adalah gula non-pereduksi; Benedict positif berlaku untuk semua gula pereduksi (glukosa, fruktosa, galaktosa, maltosa, laktosa).",
+              "alasan": "Sukrosa tidak memiliki karbon anomerik bebas, sedangkan Benedict mendeteksi kemampuan mereduksi umum, bukan spesifik satu jenis gula."
+            },
+            {
+              "salah": "Pati dan selulosa sama-sama tersusun dari glukosa sehingga keduanya memberikan warna biru dengan iodin.",
+              "benar": "Hanya pati (amilosa) yang memberi warna biru kehitaman dengan I₂; selulosa tidak.",
+              "alasan": "Ikatan α-1,4 amilosa membentuk rongga heliks yang menjebak I₂/I₃⁻, sedangkan ikatan β-1,4 selulosa membentuk lembaran lurus rapat."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Karbohidrat di Sekitar Kita",
+          "item": [
+            {
+              "tag": "Kesehatan",
+              "konteks": "Tes Glukosa Urine & Darah",
+              "penjelasan": "Prinsip reduksi Cu²⁺ (metode Benedict) secara historis dipakai mendeteksi kelebihan gula pereduksi dalam urine sebelum hadirnya strip enzim glukosa oksidase."
+            },
+            {
+              "tag": "Pangan",
+              "konteks": "Gula Invert pada Industri Sirup",
+              "penjelasan": "Hidrolisis asam sukrosa menjadi campuran glukosa dan fruktosa mencegah pengkristalan sirup dan meningkatkan rasa manis."
+            },
+            {
+              "tag": "Nutrisi",
+              "konteks": "Serat Pangan (Selulosa)",
+              "penjelasan": "Karena ikatan β-1,4 tidak dipecah enzim pencernaan manusia, selulosa memperlancar gerak peristaltik usus dan menjaga kesehatan pencernaan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Massa Glukosa dari Hidrolisis Sukrosa",
+      "soal": "Sebanyak 17,1 g sukrosa (C₁₂H₂₂O₁₁, Mr = 342) dihidrolisis sempurna dengan air. Hitung massa glukosa (C₆H₁₂O₆, Mr = 180) yang terbentuk!",
+      "diketahui": [
+        "m(sukrosa) = 17,1 g, Mr(sukrosa) = 342 g/mol",
+        "Mr(glukosa) = 180 g/mol"
+      ],
+      "strategi": "Hitung mol sukrosa, lalu gunakan perbandingan koefisien 1 : 1 pada reaksi C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glukosa) + C₆H₁₂O₆ (fruktosa).",
+      "langkahPenyelesaian": [
+        "n(sukrosa) = 17,1 / 342 = 0,05 mol.",
+        "n(glukosa) = n(sukrosa) = 0,05 mol.",
+        "m(glukosa) = 0,05 × 180 = 9,0 g."
+      ],
+      "jawabanAkhir": "Massa glukosa yang terbentuk = 9,0 g."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Mr Rantai Oligosakarida Hasil Kondensasi",
+      "soal": "Sebanyak 10 molekul glukosa (Mr = 180) berkondensasi secara linear membentuk rantai oligosakarida dengan melepaskan air (Mr = 18). Tentukan Mr oligosakarida tersebut!",
+      "diketahui": [
+        "n = 10 unit glukosa",
+        "Mr(glukosa) = 180, Mr(H₂O) = 18"
+      ],
+      "strategi": "Gunakan rumus kondensasi linear: n unit melepaskan (n − 1) molekul H₂O.",
+      "langkahPenyelesaian": [
+        "Jumlah molekul H₂O dilepas = 10 − 1 = 9 molekul.",
+        "Mr(oligosakarida) = (10 × 180) − (9 × 18) = 1.800 − 162 = 1.638."
+      ],
+      "jawabanAkhir": "Mr oligosakarida = 1.638."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Perubahan Uji Benedict pada Sukrosa Sebelum vs Sesudah Hidrolisis",
+      "soal": "Mengapa larutan sukrosa murni negatif terhadap uji Benedict (tetap biru), tetapi setelah dipanaskan dengan HCl encer dan dinetralkan menghasilkan endapan merah bata?",
+      "diketahui": [
+        "Sukrosa: disakarida glukosa–fruktosa dengan ikatan α-1,β-2-glikosidik"
+      ],
+      "strategi": "Analisis ketersediaan karbon anomerik bebas sebelum dan sesudah pemutusan ikatan glikosidik.",
+      "langkahPenyelesaian": [
+        "Sebelum hidrolisis, kedua karbon anomerik (C1 glukosa dan C2 fruktosa) terikat satu sama lain sehingga cincin tidak bisa membuka menjadi gugus pereduksi.",
+        "Setelah hidrolisis asam, ikatan glikosidik putus menghasilkan glukosa dan fruktosa bebas yang keduanya bersifat gula pereduksi sehingga mereduksi Cu²⁺ menjadi Cu₂O merah bata."
+      ],
+      "jawabanAkhir": "Sukrosa utuh tidak memiliki karbon anomerik bebas (non-pereduksi), sedangkan hasil hidrolisisnya (glukosa + fruktosa) adalah gula pereduksi."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Identifikasi Tiga Sampel Karbohidrat Tak Berlabel",
+      "soal": "Tiga gelas kimia berisi larutan glukosa, larutan sukrosa, dan suspensi amilum. Bagaimana membedakan ketiganya menggunakan larutan Iodin (I₂) dan pereaksi Benedict?",
+      "diketahui": [
+        "Uji yang tersedia: Iodin (I₂) dan Benedict (dengan pemanasan)"
+      ],
+      "strategi": "Kombinasikan dua uji yang menyasar sifat berbeda: heliks pati (Iodin) dan sifat pereduksi (Benedict).",
+      "langkahPenyelesaian": [
+        "Sampel dengan Iodin (+) biru kehitaman dan Benedict (−) adalah amilum.",
+        "Sampel dengan Iodin (−) dan Benedict (+) merah bata adalah glukosa.",
+        "Sampel dengan Iodin (−) dan Benedict (−) adalah sukrosa."
+      ],
+      "jawabanAkhir": "Amilum: Iodin (+), Benedict (−) | Glukosa: Iodin (−), Benedict (+) | Sukrosa: keduanya (−)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hidrolisis Disakarida",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 68,4 g maltosa (C₁₂H₂₂O₁₁, Mr = 342) dihidrolisis sempurna dengan air menjadi glukosa (C₆H₁₂O₆, Mr = 180). Hitung massa total glukosa yang dihasilkan!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Kondensasi Polisakarida",
+      "tipe": "hitungan",
+      "soal": "Hitung massa molekul relatif (Mr) suatu rantai polisakarida linear yang tersusun atas 500 unit glukosa (Mr = 180) melalui reaksi kondensasi pelepasan air (Mr = 18)."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Gula Pereduksi vs Non-Pereduksi",
+      "tipe": "konsep",
+      "soal": "Jelaskan secara struktur mengapa maltosa dan laktosa termasuk gula pereduksi, sedangkan sukrosa termasuk gula non-pereduksi."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Struktur & Uji Iodin",
+      "tipe": "konsep",
+      "soal": "Amilum dan selulosa sama-sama tersusun dari monomer glukosa. Mengapa hanya amilum yang memberikan warna biru kehitaman saat ditetesi larutan iodin (I₂)?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Reaktivitas Ketosa",
+      "tipe": "konsep",
+      "soal": "Fruktosa memiliki gugus fungsi keton, namun tetap menghasilkan endapan merah bata Cu₂O saat dipanaskan dengan pereaksi Fehling/Benedict. Jelaskan mekanisme kimia penyebabnya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Monosakarida yang tergolong ketoheksosa karena memiliki gugus fungsi keton adalah ....",
+      "options": [
+        "Glukosa",
+        "Galaktosa",
+        "Fruktosa",
+        "Ribosa",
+        "Maltosa"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Disakarida yang tergolong gula NON-pereduksi karena kedua karbon anomeriknya terkunci dalam ikatan glikosidik adalah ....",
+      "options": [
+        "Sukrosa",
+        "Maltosa",
+        "Laktosa",
+        "Selobiosa",
+        "Glukosa"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Hidrolisis sempurna 1 mol laktosa (gula susu) menghasilkan ....",
+      "options": [
+        "Dua mol glukosa",
+        "Glukosa dan fruktosa",
+        "Dua mol galaktosa",
+        "Glukosa dan galaktosa",
+        "Fruktosa dan ribosa"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pereaksi yang menghasilkan warna biru kehitaman khas untuk mendeteksi keberadaan pati (amilum) adalah ....",
+      "options": [
+        "Pereaksi Biuret",
+        "Larutan Iodin (I₂/KI)",
+        "Pereaksi Fehling",
+        "Asam nitrat pekat",
+        "Larutan NaOH encer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Endapan merah bata yang terbentuk ketika gula pereduksi dipanaskan bersama pereaksi Benedict atau Fehling adalah senyawa ....",
+      "options": [
+        "CuO",
+        "Cu(OH)₂",
+        "CuSO₄",
+        "Cu logam",
+        "Cu₂O"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Perbedaan struktural paling mendasar antara rantai amilosa (pati) dan selulosa adalah ....",
+      "options": [
+        "Jenis atom unsur penyusunnya",
+        "Jumlah atom karbon tiap monomernya",
+        "Konfigurasi ikatan glikosidik (α-1,4 pada amilosa vs β-1,4 pada selulosa)",
+        "Keberadaan gugus amina pada selulosa",
+        "Adanya ikatan peptida pada amilosa"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 34,2 g sukrosa (Mr = 342) dihidrolisis sempurna menghasilkan glukosa dan fruktosa (Mr = 180). Massa fruktosa yang terbentuk adalah ....",
+      "options": [
+        "9,0 g",
+        "18,0 g",
+        "27,0 g",
+        "34,2 g",
+        "36,0 g"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Uji karbohidrat yang membedakan ketosa (seperti fruktosa) dari aldosa melalui pembentukan warna merah ceri yang cepat adalah ....",
+      "options": [
+        "Uji Biuret",
+        "Uji Millon",
+        "Uji Iodin",
+        "Uji Molisch",
+        "Uji Seliwanoff"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Lima molekul glukosa (Mr = 180) berkondensasi linear membentuk pentasakarida dengan melepaskan air (Mr = 18). Nilai Mr pentasakarida tersebut adalah ....",
+      "options": [
+        "828",
+        "810",
+        "846",
+        "900",
+        "720"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Polisakarida bercabang rapat yang berfungsi sebagai cadangan energi pada hati dan otot hewan adalah ....",
+      "options": [
+        "Selulosa",
+        "Kitin",
+        "Sukrosa",
+        "Glikogen",
+        "Galaktosa"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa mengetahui letak ikatan glikosidik (misalnya α-1,β-2 pada sukrosa atau β-1,4 pada selulosa) jauh lebih informatif daripada sekadar menghafal rumus molekul C₆H₁₂O₆?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Jika kamu diminta merancang alur uji cepat untuk membedakan gula tebu, madu, dan tepung tapioka di dapur/lab, uji mana yang akan kamu dahulukan dan mengapa?"
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "id": "hibridisasi-orbital-sigma-pi-11",
+  "meta": {
+    "judul": "Hibridisasi Orbital Atom, Ikatan Sigma (σ), dan Ikatan Pi (π)",
+    "subjudul": "Memahami pencampuran orbital s dan p menjadi orbital hibrida sp³, sp², dan sp, serta perbedaan pembentukan ikatan sigma (σ) dan pi (π) pada senyawa karbon Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 1: Ikatan Kimia & Bentuk Molekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Konfigurasi elektron subkulit s dan p (kulit valensi)",
+      "Struktur Lewis dan ikatan kovalen tunggal serta rangkap",
+      "Teori domain elektron (VSEPR) dasar"
+    ],
+    "kataKunci": [
+      "hibridisasi",
+      "orbital sp3",
+      "orbital sp2",
+      "orbital sp",
+      "ikatan sigma",
+      "ikatan pi",
+      "bilangan sterik"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan konsep hibridisasi orbital atom s dan p untuk membentuk empat ikatan ekivalen pada karbon.",
+      "Menentukan jenis hibridisasi (sp³, sp², atau sp) suatu atom pusat dari bilangan sterik (domain elektron) dan jenis ikatannya.",
+      "Membedakan mekanisme tumpang tindih serta jumlah ikatan sigma (σ) dan ikatan pi (π) pada ikatan tunggal, rangkap dua, dan rangkap tiga."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "لَقَدْ خَلَقْنَا الْإِنْسَانَ فِي أَحْسَنِ تَقْوِيمٍ",
+    "arti": "Sungguh, Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya.",
+    "sumber": "QS. At-Tin (95): 4",
+    "tadabbur": "Ketepatan struktur dan geometri menjadi dasar fungsi di seluruh alam semesta. Pada tingkat molekuler, atom karbon menata ulang orbital-orbitalnya melalui hibridisasi sehingga mampu membentuk sudut ikatan yang stabil bagi molekul-molekul penyusun kehidupan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Hibridisasi Orbital, Ikatan Sigma & Pi",
+    "deskripsi": "Klik setiap simpul untuk melihat ringkasannya, lalu tekan Pelajari untuk melompat ke sub-materi terkait.",
+    "nodes": [
+      {
+        "id": "hyb-dasar",
+        "label": "Konsep Hibridisasi Orbital",
+        "ringkasan": "Pencampuran orbital atom (s dan p) membentuk orbital hibrida baru yang energi dan bentuknya setara.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "hyb-tipe",
+        "label": "Hibridisasi sp³, sp², dan sp",
+        "ringkasan": "Ditentukan oleh jumlah domain elektron (bilangan sterik 4, 3, atau 2) pada atom pusat.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "hyb-sigmapi",
+        "label": "Ikatan Sigma (σ) vs Pi (π)",
+        "ringkasan": "Ikatan σ berasal dari tumpang tindih searah sumbu inti; ikatan π dari tumpang tindih menyamping orbital p.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "hyb-geometri",
+        "label": "Domain Elektron & Geometri",
+        "ringkasan": "Ikatan rangkap dihitung satu domain sehingga menentukan sudut tetrahedral (109,5°), trigonal planar (120°), atau linear (180°).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "hyb-miskonsepsi",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Rotasi bebas ikatan tunggal vs kekakuan ikatan rangkap serta perbedaan struktur intan dan grafit.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Bilangan Sterik (Domain Elektron)",
+      "rumus": "SN = PEI + PEB",
+      "keterangan": "PEI dihitung per atom terikat (ikatan tunggal, rangkap dua, dan rangkap tiga masing-masing bernilai 1 domain)."
+    },
+    {
+      "label": "Pemetaan Hibridisasi & Sudut",
+      "rumus": "SN = 4 → sp³ (109,5°) || SN = 3 → sp² (120°) || SN = 2 → sp (180°)",
+      "keterangan": "Berlaku untuk atom karbon dan unsur periode ke-2 tanpa pasangan elektron bebas (PEB = 0)."
+    },
+    {
+      "label": "Komposisi Ikatan Sigma & Pi",
+      "rumus": "Tunggal = 1 σ || Rangkap Dua = 1 σ + 1 π || Rangkap Tiga = 1 σ + 2 π",
+      "keterangan": "Setiap ikatan kovalen di antara dua atom selalu memiliki tepat 1 ikatan sigma; sisanya adalah ikatan pi."
+    },
+    {
+      "label": "Persentase Karakter s pada Orbital spˣ",
+      "rumus": "%s = [[1|1 + x]] × 100%",
+      "keterangan": "sp memiliki karakter s 50%, sp² sebesar 33,3%, dan sp³ sebesar 25%."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Karbon dasar (Z = 6)",
+      "nilai": "1s² 2s² 2p²",
+      "catatan": "Hanya 2 elektron tak berpasangan sebelum eksitasi dan hibridisasi"
+    },
+    {
+      "simbol": "Hibrida sp³",
+      "nilai": "4 orbital · 109,5°",
+      "catatan": "Geometri tetrahedral (contoh: CH₄, C₂H₆)"
+    },
+    {
+      "simbol": "Hibrida sp²",
+      "nilai": "3 orbital + 1 p · 120°",
+      "catatan": "Geometri trigonal planar (contoh: C₂H₄, C₆H₆)"
+    },
+    {
+      "simbol": "Hibrida sp",
+      "nilai": "2 orbital + 2 p · 180°",
+      "catatan": "Geometri linear (contoh: C₂H₂, CO₂)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Atom karbon dalam keadaan dasar hanya memiliki dua elektron tak berpasangan di subkulit 2p. Mengapa metana (CH₄) memiliki empat ikatan C–H yang identik, sementara etena (C₂H₄) berbentuk datar dan kaku?",
+    "narasi": [
+      "Berdasarkan konfigurasi elektron dasar karbon (1s² 2s² 2p²), secara teoritis karbon semestinya hanya mampu membentuk dua ikatan yang berbeda energi. Namun kenyataan eksperimen menunjukkan ==metana (CH₄) memiliki empat ikatan C–H yang sama panjang, sama kuat, dan bersudut tepat 109,5°==.",
+      "Penjelasannya adalah ==hibridisasi orbital==, yaitu pencampuran orbital 2s dan 2p menjadi orbital hibrida baru. Pada senyawa berikatan rangkap seperti etena, orbital hibrida sp² membentuk kerangka datar ==ikatan sigma (σ)==, sedangkan orbital p yang tersisa saling bertumpang tindih menyamping membentuk ==ikatan pi (π)== yang menghalangi rotasi bebas."
+    ],
+    "gambar": {
+      "src": "./assets/img/hibridisasi-orbital-sigma-pi-11/fenomena.webp",
+      "alt": "Ilustrasi dua atom karbon berwarna gelap yang dihubungkan oleh orbital hibrida hijau sepanjang sumbu mendatar untuk ikatan sigma dan dua lobus orbital p jingga tegak lurus di atas dan bawah untuk ikatan pi.",
+      "caption": "Skema tumpang tindih orbital pada ikatan rangkap: orbital hibrida di sumbu antar-inti membentuk ikatan sigma (σ), sedangkan orbital p tegak lurus membentuk ikatan pi (π).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hyb-hs-pi-top",
+          "x": 50,
+          "y": 14,
+          "label": "Lobus Atas Orbital p Tak Terhibridisasi",
+          "penjelasan": "Orbital p tegak lurus terhadap bidang molekul dan bertumpang tindih secara menyamping di atas sumbu antar-inti untuk membentuk bagian atas ikatan pi (π)."
+        },
+        {
+          "id": "hyb-hs-sigma-left",
+          "x": 22,
+          "y": 50,
+          "label": "Orbital Hibrida pada Sumbu Ikatan (Atom Kiri)",
+          "penjelasan": "Orbital hasil campuran s dan p mengarah tepat sepanjang sumbu penghubung kedua inti atom untuk membentuk kerangka ikatan sigma (σ) yang kuat."
+        },
+        {
+          "id": "hyb-hs-sigma-right",
+          "x": 78,
+          "y": 50,
+          "label": "Orbital Hibrida pada Sumbu Ikatan (Atom Kanan)",
+          "penjelasan": "Kerapatan elektron ikatan sigma (σ) terpusat tepat di antara kedua inti atom sehingga jarak tarik inti-elektron sangat efektif."
+        },
+        {
+          "id": "hyb-hs-pi-bottom",
+          "x": 50,
+          "y": 86,
+          "label": "Lobus Bawah Orbital p (Ikatan Pi π)",
+          "penjelasan": "Bersama lobus atas, tumpang tindih menyamping di bawah sumbu antar-inti merupakan satu kesatuan ikatan pi (π) yang mengunci rotasi ikatan rangkap."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mengapa Terjadi Hibridisasi Orbital Atom?",
+      "layout": "wide",
+      "paragraf": [
+        "Orbital atom murni (2s yang berbentuk bola dan tiga orbital 2p yang saling tegak lurus 90°) tidak mampu menjelaskan geometri tetrahedral 109,5° pada CH₄. Oleh karena itu, ==Linus Pauling merumuskan konsep hibridisasi==: pencampuran matematis sejumlah orbital atom pada kulit valensi yang sama untuk menghasilkan ==orbital hibrida dengan jumlah yang sama, bentuk terarah, dan tingkat energi setara==.",
+        "Pada atom karbon (1s² 2s² 2p²), elektron dari orbital 2s dipromosikan ke orbital 2p yang kosong sehingga terdapat 4 elektron tak berpasangan. Setelah itu, orbital 2s dan 2p bergabung membentuk orbital hibrida yang meminimalkan tolakan antar-pasangan elektron."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Tahapan Pembentukan Orbital Hibrida pada Karbon",
+          "langkah": [
+            "Keadaan dasar (ground state): 2s² 2px¹ 2py¹ 2pz⁰ (baru tersedia 2 elektron tak berpasangan).",
+            "Promosi elektron: satu elektron 2s pindah ke 2pz menjadi 2s¹ 2px¹ 2py¹ 2pz¹ (4 elektron tunggal).",
+            "Hibridisasi: orbital 2s dan sejumlah orbital 2p bercampur sesuai kebutuhan ikatan menjadi sp³ (4 orbital), sp² (3 orbital + 1 orbital p bebas), atau sp (2 orbital + 2 orbital p bebas)."
+          ],
+          "kesimpulan": "Jumlah orbital hibrida yang terbentuk selalu sama dengan jumlah total orbital atom yang dicampurkan."
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika sebuah atom mencampurkan 1 orbital s dan 2 orbital p, berapa jumlah orbital hibrida yang terbentuk dan berapa orbital p yang masih bebas?",
+          "petunjuk": "Total ada 1 orbital s dan 3 orbital p pada kulit valensi ke-2. Pencampuran 1 s + 2 p menghasilkan 3 orbital hibrida sp² dan menyisakan 1 orbital p tak terhibridisasi."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Hibridisasi sp³, sp², dan sp pada Senyawa Karbon",
+      "layout": "split",
+      "paragraf": [
+        "Jenis hibridisasi atom pusat dapat ditentukan langsung dari ==bilangan sterik (SN = jumlah ikatan sigma + jumlah pasangan elektron bebas)==. Ikatan rangkap dua maupun rangkap tiga tetap dihitung sebagai ==satu domain elektron== karena menempati satu arah ruang yang sama.",
+        "Semakin banyak orbital p yang tersisa (tidak ikut terhibridisasi), semakin besar ==karakter s== pada orbital hibrida. Karakter s yang lebih tinggi menarik elektron lebih dekat ke inti sehingga ikatan menjadi lebih pendek dan lebih kuat."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Penentuan Hibridisasi & Karakter s",
+          "syarat": "Berlaku untuk atom pusat periode ke-2 (C, N, O, B) tanpa melibatkan orbital d",
+          "rumus": "SN = jumlah atom terikat + jumlah PEB || %s = [[1|1 + x]] × 100%",
+          "kapanDipakai": "Menentukan tipe hibridisasi (spˣ) dari struktur Lewis dan menghitung persen karakter s",
+          "keterangan": [
+            { "simbol": "SN", "arti": "bilangan sterik / jumlah domain elektron (4→sp³, 3→sp², 2→sp)", "satuan": "domain" },
+            { "simbol": "PEB", "arti": "pasangan elektron bebas pada atom pusat", "satuan": "pasang" },
+            { "simbol": "x", "arti": "jumlah orbital p yang tercampur dalam spˣ (1, 2, atau 3)", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Pada CH₄ (SN=4) → sp³; pada C₂H₄ tiap C mengikat 3 atom tanpa PEB (SN=3) → sp²; pada C₂H₂ tiap C mengikat 2 atom tanpa PEB (SN=2) → sp."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Hibridisasi sp³, sp², dan sp pada Karbon",
+          "kolom": ["Tipe", "SN", "Orbital Campuran", "Sisa p Bebas", "Geometri & Sudut", "Contoh"],
+          "baris": [
+            ["sp³", "4", "1s + 3p", "0", "Tetrahedral · 109,5°", "CH₄, C₂H₆"],
+            ["sp²", "3", "1s + 2p", "1", "Trigonal Planar · 120°", "C₂H₄, C₆H₆"],
+            ["sp", "2", "1s + 1p", "2", "Linear · 180°", "C₂H₂, CO₂"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": { "mode": "hybridization" },
+        "caption": "Pilih sp³ (CH₄), sp² (C₂H₄), atau sp (C₂H₂) untuk membandingkan geometri, sudut ikatan, dan jumlah ikatan sigma/pi."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Mekanisme Ikatan Sigma (σ) vs Ikatan Pi (π)",
+      "layout": "wide",
+      "paragraf": [
+        "==Ikatan sigma (σ)== terbentuk akibat ==tumpang tindih orbital secara langsung (kepala-ke-kepala / head-on)== di sepanjang sumbu imajiner yang menghubungkan kedua inti atom. Karena kerapatan elektronnya tepat berada di antara dua inti positif dan simetris silindris, ikatan σ sangat kuat dan memungkinkan atom berotasi bebas mengelilingi sumbu ikatan.",
+        "Sebaliknya, ==ikatan pi (π)== terbentuk dari ==tumpang tindih orbital p yang sejajar secara menyamping (sisi-ke-sisi / side-by-side)== di atas dan di bawah sumbu antar-inti. Karena daerah tumpang tindihnya lebih renggang dan berada di luar garis lurus antar-inti, ==energi ikatan π lebih lemah daripada ikatan σ==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Aturan · Menghitung Jumlah Ikatan σ dan π dalam Molekul",
+          "syarat": "Gambarkan struktur Lewis atau struktur ikatan lengkap termasuk semua ikatan C–H",
+          "rumus": "Ikatan Tunggal = 1 σ + 0 π || Rangkap Dua = 1 σ + 1 π || Rangkap Tiga = 1 σ + 2 π",
+          "kapanDipakai": "Menghitung total ikatan sigma dan pi pada molekul organik maupun anorganik",
+          "keterangan": [
+            { "simbol": "σ", "arti": "ikatan primer pada setiap pasangan atom berikatan", "satuan": "ikatan" },
+            { "simbol": "π", "arti": "ikatan tambahan pada ikatan rangkap dua (1) atau rangkap tiga (2)", "satuan": "ikatan" }
+          ],
+          "catatan": "Jangan lupa menghitung ikatan tunggal ke atom hidrogen (C–H), karena setiap ikatan tunggal C–H juga merupakan 1 ikatan sigma!"
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbedaan Karakteristik Ikatan Sigma (σ) dan Ikatan Pi (π)",
+          "kolom": ["Aspek Pembanding", "Ikatan Sigma (σ)", "Ikatan Pi (π)"],
+          "baris": [
+            ["Arah tumpang tindih", "Kepala-ke-kepala (searah sumbu antar-inti)", "Sisi-ke-sisi (sejajar, di atas & bawah sumbu)"],
+            ["Orbital penyusun", "s–s, s–p, p–p searah, atau orbital hibrida", "Orbital p (atau d) yang tidak terhibridisasi"],
+            ["Kekuatan relatif", "==Lebih kuat== (kerapatan elektron di antara inti)", "Lebih lemah (tumpang tindih lebih kecil)"],
+            ["Kemampuan rotasi ikatan", "Bebas berotasi (simetri silindris)", "==Terkunci== (rotasi memutus tumpang tindih p)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Pengaruh Pasangan Elektron Bebas & Bentuk Molekul",
+      "layout": "split",
+      "paragraf": [
+        "Hibridisasi tidak hanya berlaku pada atom karbon. Pada molekul amonia (NH₃) dan air (H₂O), atom pusat N dan O sama-sama memiliki ==bilangan sterik SN = 4 sehingga berhibridisasi sp³==.",
+        "Namun, karena N memiliki 1 PEB dan O memiliki 2 PEB, tolakan PEB–PEI yang lebih kuat menekan sudut ikatan dari ==109,5° (CH₄) menjadi 107° (NH₃) dan 104,5° (H₂O)==. Dengan kata lain, hibridisasi menjelaskan kerangka orbital (tetrahedral elektron), sementara jumlah PEB menentukan bentuk akhir molekul."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Cara Cepat Menentukan Hibridisasi Atom N dan O",
+          "isi": "Hitung seluruh ikatan sigma dan PEB di sekitar atom N atau O. Pada air (H–O–H), atom O membentuk 2 ikatan sigma dan menyimpan 2 PEB, sehingga SN = 2 + 2 = 4 → hibridisasi ==sp³== dengan bentuk bengkok (V)."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "tetrahedral" },
+        "caption": "Bandingkan geometri molekul linear (sp), trigonal planar (sp²), tetrahedral (sp³), dan bengkok (sp³ dengan 2 PEB)."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Aplikasi Material Karbon",
+      "layout": "wide",
+      "paragraf": [
+        "Pemahaman hibridisasi membantu kita menjelaskan mengapa dua alotrop unsur yang sama persis—intan dan grafit—memiliki sifat fisis yang bertolak belakang secara ekstrem."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum tentang Hibridisasi, Sigma, dan Pi",
+          "item": [
+            {
+              "salah": "Ikatan rangkap dua C=C terdiri dari dua ikatan yang kekuatan dan jenisnya sama persis (2 σ atau 2 π).",
+              "benar": "==Ikatan rangkap dua terdiri atas 1 ikatan sigma (σ) dan 1 ikatan pi (π)== yang kekuatannya berbeda.",
+              "alasan": "Di antara dua atom hanya dapat terbentuk maksimal 1 ikatan σ di sumbu antar-inti; ikatan kedua wajib berupa π di luar sumbu sehingga lebih mudah bereaksi (adisi)."
+            },
+            {
+              "salah": "Ikatan pi (π) lebih kuat dari ikatan sigma (σ) karena ikatan rangkap lebih kuat daripada ikatan tunggal.",
+              "benar": "==Ikatan σ jauh lebih kuat daripada satu ikatan π==; ikatan rangkap kuat karena merupakan gabungan (σ + π).",
+              "alasan": "Sebagai contoh, energi ikatan tunggal C–C adalah 348 kJ/mol, sedangkan C=C adalah 614 kJ/mol (tambahan ikatan π hanya menyumbang ~266 kJ/mol)."
+            },
+            {
+              "salah": "Atom C pada CO₂ berhibridisasi sp³ karena membentuk 4 garis ikatan (O=C=O).",
+              "benar": "==Atom C pada CO₂ berhibridisasi sp== karena hanya memiliki 2 domain elektron (2 atom O terikat, 0 PEB).",
+              "alasan": "Hibridisasi ditentukan oleh jumlah ikatan sigma + PEB, bukan jumlah total garis ikatan (dua garis lainnya adalah ikatan π)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Hibridisasi pada Material & Biologi",
+          "item": [
+            {
+              "tag": "Material Keras",
+              "konteks": "Intan (Hibridisasi sp³)",
+              "penjelasan": "Setiap atom C terikat tetrahedral pada 4 atom C lain lewat ikatan σ yang kaku di seluruh jaringan 3D, menjadikan intan sangat keras dan isolator listrik."
+            },
+            {
+              "tag": "Konduktor",
+              "konteks": "Grafit & Grafena (Hibridisasi sp²)",
+              "penjelasan": "Setiap atom C membentuk lembaran heksagonal datar 120° dengan 1 elektron p bebas yang terdelokalisasi dalam sistem π sehingga grafit dapat menghantarkan listrik."
+            },
+            {
+              "tag": "Biokimia",
+              "konteks": "Isomer Cis–Trans pada Lemak & Retina Mata",
+              "penjelasan": "Ikatan rangkap C=C tidak dapat berotasi bebas karena ikatan π. Perubahan konfigurasi cis ke trans pada ikatan rangkap retinal menjadi pemicu sinyal penglihatan di mata."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Jumlah Ikatan Sigma (σ) dan Pi (π) pada Etena dan Etuna",
+      "soal": "Tentukan jumlah total ikatan sigma (σ) dan ikatan pi (π) masing-masing dalam satu molekul etena (C₂H₄) dan etuna (C₂H₂).",
+      "diketahui": [
+        "Rumus struktur etena: H₂C=CH₂ (4 ikatan C–H dan 1 ikatan C=C)",
+        "Rumus struktur etuna: HC≡CH (2 ikatan C–H dan 1 ikatan C≡C)"
+      ],
+      "strategi": "Hitung setiap ikatan tunggal sebagai 1 σ, setiap ikatan rangkap dua sebagai (1 σ + 1 π), dan setiap ikatan rangkap tiga sebagai (1 σ + 2 π).",
+      "langkahPenyelesaian": [
+        "Pada etena (C₂H₄): terdapat 4 ikatan tunggal C–H (= 4 σ) dan 1 ikatan rangkap dua C=C (= 1 σ + 1 π).",
+        "Total untuk etena = (4 + 1) σ dan 1 π = 5 ikatan σ dan 1 ikatan π.",
+        "Pada etuna (C₂H₂): terdapat 2 ikatan tunggal C–H (= 2 σ) dan 1 ikatan rangkap tiga C≡C (= 1 σ + 2 π).",
+        "Total untuk etuna = (2 + 1) σ dan 2 π = 3 ikatan σ dan 2 ikatan π."
+      ],
+      "jawabanAkhir": "Etena: 5 ikatan σ dan 1 ikatan π | Etuna: 3 ikatan σ dan 2 ikatan π."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Menentukan Hibridisasi Atom Karbon pada Beberapa Molekul",
+      "soal": "Tentukan jenis hibridisasi atom karbon pada: (a) metana (CH₄), (b) formaldehida (H₂C=O), dan (c) karbon dioksida (O=C=O).",
+      "diketahui": [
+        "Atom pusat C tidak memiliki PEB pada ketiga molekul (4 elektron valensi habis berikatan)"
+      ],
+      "strategi": "Hitung bilangan sterik SN = jumlah atom yang terikat langsung pada C + jumlah PEB pada C.",
+      "langkahPenyelesaian": [
+        "(a) CH₄: C mengikat 4 atom H dan 0 PEB → SN = 4 → hibridisasi sp³ (tetrahedral, 109,5°).",
+        "(b) H₂C=O: C mengikat 2 atom H + 1 atom O (total 3 atom) dan 0 PEB → SN = 3 → hibridisasi sp² (trigonal planar, 120°).",
+        "(c) CO₂: C mengikat 2 atom O dan 0 PEB → SN = 2 → hibridisasi sp (linear, 180°)."
+      ],
+      "jawabanAkhir": "(a) sp³ | (b) sp² | (c) sp."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Analisis Ikatan Sigma, Pi, dan Hibridisasi pada Asetonitril",
+      "soal": "Molekul asetonitril memiliki struktur CH₃–C≡N. Hitung total ikatan σ dan π pada molekul tersebut serta tentukan hibridisasi kedua atom karbonnya.",
+      "diketahui": [
+        "Struktur lengkap: 3 ikatan C–H pada C kiri, 1 ikatan tunggal C–C, dan 1 ikatan rangkap tiga C≡N"
+      ],
+      "strategi": "Uraikan semua ikatan di antara atom untuk menghitung σ dan π, lalu hitung SN masing-masing atom C dari kiri ke kanan.",
+      "langkahPenyelesaian": [
+        "Jumlah ikatan σ: 3 (C–H) + 1 (C–C) + 1 (dari C≡N) = 5 ikatan σ.",
+        "Jumlah ikatan π: 2 (dari ikatan rangkap tiga C≡N).",
+        "Atom C kiri (gugus –CH₃): mengikat 3 H + 1 C (SN = 4, 0 PEB) → sp³.",
+        "Atom C kanan (gugus –C≡N): mengikat 1 C + 1 N (SN = 2, 0 PEB) → sp."
+      ],
+      "jawabanAkhir": "Total 5 ikatan σ dan 2 ikatan π; C kiri = sp³, C kanan = sp."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengapa Ikatan Rangkap C=C Kaku Sedangkan Ikatan Tunggal C–C Bebas Berotasi?",
+      "soal": "Jelaskan secara orbital mengapa molekul 1,2-dikloroetana (ClH₂C–CH₂Cl) bebas berputar di sekitar sumbu C–C, sedangkan 1,2-dikloroetena (ClHC=CHCl) kaku dan menghasilkan isomer cis–trans!",
+      "diketahui": [
+        "C–C pada 1,2-dikloroetana adalah ikatan sigma (σ) murni",
+        "C=C pada 1,2-dikloroetena tersusun atas 1 σ + 1 π"
+      ],
+      "strategi": "Bandingkan simetri tumpang tindih orbital pada ikatan σ dan ikatan π ketika salah satu ujung molekul diputar 90°.",
+      "langkahPenyelesaian": [
+        "Ikatan tunggal C–C hanya berupa ikatan σ yang simetris silindris di sepanjang sumbu antar-inti, sehingga putaran 360° tidak mengurangi tumpang tindih orbital.",
+        "Sebaliknya, ikatan π pada C=C memerlukan dua orbital p tetap sejajar agar bertumpang tindih menyamping.",
+        "Memutar gugus pada C=C sebesar 90° akan menghilangkan sejajarnya orbital p dan memutus ikatan π (memerlukan energi ~266 kJ/mol yang terlalu besar pada suhu ruang)."
+      ],
+      "jawabanAkhir": "Ikatan σ simetris silindris sehingga bebas berotasi, sedangkan ikatan π mengunci posisi orbital p sejajar sehingga menghalangi rotasi dan memunculkan isomer cis–trans."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hitung Ikatan Sigma & Pi",
+      "tipe": "hitungan",
+      "soal": "Hitunglah jumlah total ikatan sigma (σ) dan ikatan pi (π) dalam satu molekul propena (CH₃–CH=CH₂)!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Ikatan pada Cincin Aromatik",
+      "tipe": "hitungan",
+      "soal": "Sebuah molekul benzena (C₆H₆) digambarkan sebagai cincin segi enam yang memiliki 6 ikatan C–H, 3 ikatan tunggal C–C, dan 3 ikatan rangkap dua C=C secara berselang-seling. Hitung jumlah total ikatan σ dan ikatan π dalam satu molekul benzena!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Pemetaan Hibridisasi Berantai",
+      "tipe": "konsep",
+      "soal": "Tentukan jenis hibridisasi dan sudut ikatan ideal untuk masing-masing atom karbon (C1 hingga C4 dari kiri ke kanan) pada senyawa CH₂=CH–C≡CH!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Kekuatan Relatif σ vs π",
+      "tipe": "konsep",
+      "soal": "Jelaskan alasan secara bentuk dan posisi tumpang tindih orbital mengapa satu ikatan sigma (σ) lebih kuat daripada satu ikatan pi (π), serta mengapa alkena lebih reaktif mengalami adisi dibandingkan alkana!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Alotrop Karbon (Intan vs Grafit)",
+      "tipe": "konsep",
+      "soal": "Bandingkan jenis hibridisasi atom karbon pada intan dan grafit, lalu jelaskan bagaimana perbedaan hibridisasi tersebut memengaruhi kekerasan dan daya hantar listrik keduanya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Jenis hibridisasi atom karbon pada molekul metana (CH₄) yang memiliki geometri tetrahedral adalah ....",
+      "options": [
+        "sp³",
+        "sp²",
+        "sp",
+        "sp³d",
+        "sp³d²"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ikatan rangkap tiga C≡C pada molekul etuna (C₂H₂) tersusun atas ....",
+      "options": [
+        "3 ikatan sigma",
+        "1 ikatan sigma dan 2 ikatan pi",
+        "2 ikatan sigma dan 1 ikatan pi",
+        "3 ikatan pi",
+        "1 ikatan sigma dan 1 ikatan pi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jumlah total ikatan sigma (σ) dan ikatan pi (π) dalam satu molekul etena (C₂H₄) berturut-turut adalah ....",
+      "options": [
+        "4 σ dan 2 π",
+        "5 σ dan 2 π",
+        "5 σ dan 1 π",
+        "6 σ dan 1 π",
+        "4 σ dan 1 π"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sudut ikatan ideal pada atom karbon yang mengalami hibridisasi sp² dengan bentuk trigonal planar adalah ....",
+      "options": [
+        "90°",
+        "104,5°",
+        "109,5°",
+        "120°",
+        "180°"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Atom karbon pada molekul karbon dioksida (O=C=O) memiliki bilangan sterik 2 dan geometri linear, sehingga hibridisasinya adalah ....",
+      "options": [
+        "sp³d²",
+        "sp³d",
+        "sp³",
+        "sp²",
+        "sp"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Ikatan pi (π) terbentuk melalui mekanisme tumpang tindih orbital ....",
+      "options": [
+        "p–p secara menyamping (sisi-ke-sisi) di luar sumbu antar-inti",
+        "s–s secara langsung sepanjang sumbu antar-inti",
+        "sp³–sp³ secara kepala-ke-kepala",
+        "s–p secara searah sumbu ikatan",
+        "sp²–s secara simetris silindris"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Senyawa berikut yang seluruh atom karbonnya mengalami hibridisasi sp³ adalah ....",
+      "options": [
+        "Etena (C₂H₄)",
+        "Etana (C₂H₆)",
+        "Etuna (C₂H₂)",
+        "Benzena (C₆H₆)",
+        "Karbon dioksida (CO₂)"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Persentase karakter orbital s paling besar (50%) dan menghasilkan ikatan paling pendek dimiliki oleh orbital hibrida ....",
+      "options": [
+        "sp³",
+        "sp²",
+        "sp",
+        "sp³d",
+        "sp³d²"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pada molekul asetonitril (CH₃–C≡N), jumlah total ikatan sigma (σ) dan ikatan pi (π) adalah ....",
+      "options": [
+        "3 σ dan 2 π",
+        "4 σ dan 2 π",
+        "5 σ dan 1 π",
+        "5 σ dan 2 π",
+        "6 σ dan 2 π"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Alasan utama ikatan rangkap dua C=C tidak dapat berotasi bebas pada suhu ruang adalah ....",
+      "options": [
+        "ikatan sigma memiliki panjang ikatan nol",
+        "atom hidrogen saling tarik-menarik dengan gaya elektrostatik",
+        "orbital hibrida sp² tidak memiliki elektron valensi",
+        "massa atom karbon terlalu besar untuk berputar",
+        "rotasi akan memutus tumpang tindih menyamping orbital p yang membentuk ikatan pi"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara termudah bagimu untuk membedakan hibridisasi sp³, sp², dan sp pada molekul yang memiliki ikatan rangkap?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Kesalahan apa yang perlu kamu waspadai saat menghitung total ikatan sigma (σ) dalam sebuah struktur molekul organik?"
+    }
+  ]
+}

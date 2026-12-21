@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "id": "lipid-lemak-sabun-12",
+  "meta": {
+    "judul": "Lipid, Lemak, Minyak, Bilangan Iodin, & Sabun",
+    "subjudul": "Memahami struktur trigliserida jenuh vs tak jenuh cis, hidrogenasi margarin, bilangan iodin, stoikiometri saponifikasi (penyabunan), mekanisme misel sabun, dan pengaruh air sadah.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Benzena, Polimer & Biomolekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Gugus fungsi asam karboksilat dan ester (reaksi esterifikasi)",
+      "Reaksi adisi pada ikatan rangkap alkena (C=C + H₂ / I₂)",
+      "Stoikiometri mol dan massa molar senyawa organik"
+    ],
+    "kataKunci": [
+      "lipid",
+      "trigliserida",
+      "asam lemak jenuh",
+      "asam lemak tak jenuh",
+      "hidrogenasi",
+      "bilangan iodin",
+      "saponifikasi",
+      "sabun dan misel"
+    ],
+    "tujuanPembelajaran": [
+      "Membandingkan struktur dan wujud asam lemak jenuh serta tak jenuh (cis) pada lemak padat dan minyak cair.",
+      "Menghitung kebutuhan gas H₂ pada hidrogenasi, bilangan iodin (derajat ketidakjenuhan), serta kebutuhan NaOH/KOH pada reaksi saponifikasi trigliserida.",
+      "Menjelaskan struktur amfifilik sabun, pembentukan misel dalam emulsi minyak–air, dan perbedaan sabun vs deterjen di air sadah."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "يُوقَدُ مِن شَجَرَةٍ مُّبَارَكَةٍ زَيْتُونَةٍ لَّا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ",
+    "arti": "...yang dinyalakan dengan minyak dari pohon yang berkah, (yaitu) pohon zaitun yang tumbuh tidak di sebelah timur (sesuatu) dan tidak pula di sebelah barat(nya), yang minyaknya (saja) hampir-hampir menerangi, walaupun tidak disentuh api.",
+    "sumber": "QS. An-Nur (24): 35",
+    "tadabbur": "Minyak zaitun kaya akan asam oleat tak jenuh tunggal berkonfigurasi cis yang membuatnya jernih cair dan bernilai gizi tinggi. Keseimbangan antara rantai hidrokarbon nonpolar dan gugus ester menjadikan lipid bukan sekadar cadangan energi dan cahaya pelita, tetapi juga pembangun membran setiap sel hidup."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Lipid, Lemak, & Sabun",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasan lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "lp-trig",
+        "label": "Trigliserida: Lemak vs Minyak",
+        "ringkasan": "Triester gliserol + 3 asam lemak; ikatan C=C cis menekuk rantai sehingga minyak cair.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "lp-iod",
+        "label": "Hidrogenasi & Bilangan Iodin",
+        "ringkasan": "1 ikatan C=C butuh 1 H₂ atau 1 I₂; bilangan iodin = gram I₂ per 100 g lemak.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "lp-sap",
+        "label": "Saponifikasi (Penyabunan)",
+        "ringkasan": "1 mol trigliserida + 3 mol NaOH/KOH → 1 mol gliserol + 3 mol sabun (tak bergantung C=C!).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "lp-misel",
+        "label": "Mekanisme Misel & Air Sadah",
+        "ringkasan": "Kepala hidrofilik (–COO⁻) & ekor hidrofobik membentuk misel; Ca²⁺/Mg²⁺ mengendapkan sabun.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "lp-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Kebutuhan NaOH ditentukan 3 gugus ester, bukan jumlah ikatan rangkap C=C.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Reaksi Saponifikasi (Penyabunan)",
+      "rumus": "1 Trigliserida + 3 NaOH → 1 Gliserol + 3 R–COO⁻Na⁺",
+      "keterangan": "Rasio mol tetap 1 : 3 untuk NaOH maupun KOH; NaOH → sabun padat, KOH → sabun cair."
+    },
+    {
+      "label": "Bilangan Iodin (Derajat Ketidakjenuhan)",
+      "rumus": "Bilangan Iodin = [[m(I₂ yang bereaksi, g)|m(sampel lemak, g)]] × 100",
+      "keterangan": "Didefinisikan sebagai gram iodin (I₂, Mr = 253,8) yang diadisi oleh 100 g lemak/minyak."
+    },
+    {
+      "label": "Stoikiometri Hidrogenasi Ikatan Rangkap",
+      "rumus": "n(H₂) = n(trigliserida) × (jumlah C=C per molekul)",
+      "keterangan": "Tiap 1 ikatan rangkap C=C mengadisi tepat 1 molekul H₂."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Mr I₂", "nilai": "253,8 g/mol", "catatan": "Ar I = 126,9 g/mol (untuk adisi C=C)" },
+    { "simbol": "Mr NaOH & KOH", "nilai": "NaOH = 40 · KOH = 56,1 g/mol", "catatan": "1 mol trigliserida membutuhkan 3 mol basa" },
+    { "simbol": "Mr Gliserol", "nilai": "92 g/mol", "catatan": "Propan-1,2,3-triol, C₃H₈O₃" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa minyak goreng nabati tetap cair di suhu dapur sedangkan mentega atau lemak sapi memadat, dan bagaimana sabun mampu meluruhkan noda minyak yang tidak larut dalam air?",
+    "narasi": [
+      "Baik lemak padat maupun minyak cair sama-sama tergolong ==trigliserida== (triester dari gliserol dan tiga asam lemak). Perbedaannya terletak pada ==ikatan rangkap C=C berkonfigurasi cis==: rantai asam lemak jenuh lurus tersusun rapat (padat), sedangkan tekukan ikatan cis pada minyak merenggangkan antarrantai sehingga titik lelehnya rendah (cair).",
+      "Ketika trigliserida dipanaskan bersama basa kuat (NaOH atau KOH), ikatan ester terhidrolisis menghasilkan ==gliserol dan garam asam lemak (sabun)==. Struktur ganda sabun yang memiliki ==kepala hidrofilik== dan ==ekor hidrofobik== memungkinkan noda minyak terbungkus ke dalam bola ==misel== lalu terbilas air."
+    ],
+    "gambar": {
+      "src": "./assets/img/lipid-lemak-sabun-12/fenomena.webp",
+      "alt": "Perbandingan minyak cair dengan rantai tak jenuh cis, lemak padat jenuh, reaksi penyabunan menjadi gliserol dan sabun, serta skema misel pengikat tetes minyak dalam air.",
+      "caption": "Hubungan struktur rantai asam lemak terhadap wujud zat, reaksi penyabunan trigliserida, dan mekanisme pembersihan minyak oleh misel sabun.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "lp-hs-unsat",
+          "x": 12,
+          "y": 24,
+          "label": "Rantai Tak Jenuh Cis (Minyak Cair)",
+          "penjelasan": "Ikatan rangkap C=C cis membentuk sudut tekukan (~30°) sehingga molekul tidak dapat berkemas rapat; gaya van der Waals lebih lemah dan wujudnya cair."
+        },
+        {
+          "id": "lp-hs-sat",
+          "x": 14,
+          "y": 78,
+          "label": "Rantai Jenuh Lurus (Lemak Padat)",
+          "penjelasan": "Tanpa ikatan rangkap, rantai alkil lurus menumpuk rapat sehingga interaksi dispersi London kuat dan titik lelehnya tinggi."
+        },
+        {
+          "id": "lp-hs-sap",
+          "x": 86,
+          "y": 22,
+          "label": "Saponifikasi (3 Ikatan Ester + 3 NaOH)",
+          "penjelasan": "Basa NaOH memutus tiga ikatan ester pada trigliserida menjadi 1 mol gliserol dan 3 mol sabun natrium karboksilat."
+        },
+        {
+          "id": "lp-hs-misel",
+          "x": 88,
+          "y": 80,
+          "label": "Struktur Misel Amfifilik",
+          "penjelasan": "Ekor hidrofobik menghadap ke inti minyak di tengah, sedangkan kepala ion –COO⁻ bermuatan negatif menghadap ke air."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Klasifikasi Lipid & Struktur Trigliserida (Jenuh vs Tak Jenuh)",
+      "layout": "split",
+      "paragraf": [
+        "==Lipid== adalah kelompok biomolekul hidrofobik yang sukar larut dalam air tetapi mudah larut dalam pelarut nonpolar (seperti heksana atau kloroform). Selain ==trigliserida== (lemak/minyak penyimpan energi), lipid mencakup ==fosfolipid== (penyusun utama membran sel dwilapis), ==steroid== (kolesterol dan hormon berinti empat cincin), serta ==lilin/wax==.",
+        "Trigliserida terbentuk melalui reaksi esterifikasi antara 1 molekul ==gliserol== (alkohol trihidroksi) dengan 3 molekul ==asam lemak== (R–COOH berantai panjang). Lemak hewani umumnya kaya asam lemak jenuh (misal stearat C₁₇H₃₅COOH), sedangkan minyak nabati kaya asam lemak tak jenuh berkonfigurasi ==cis== (misal oleat, linoleat) yang menekuk rantai."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Lemak (Jenuh) vs Minyak (Tak Jenuh)",
+          "kolom": ["Karakteristik", "Lemak (Fat)", "Minyak (Oil)"],
+          "baris": [
+            ["Wujud pada suhu ruang (25 °C)", "==Padat==", "==Cair=="],
+            ["Asam lemak dominan", "Jenuh (tanpa C=C), misal palmitat & stearat", "Tak jenuh (≥ 1 C=C cis), misal oleat & linoleat"],
+            ["Geometri & pengemasan", "Rantai lurus, tumpukan molekul sangat rapat", "Rantai tertekuk di ikatan cis, tumpukan renggang"],
+            ["Bilangan iodin", "Rendah", "==Tinggi=="]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Klik tab Saponifikasi untuk meninjau persamaan reaksi penyabunan trigliserida, dan lihat juga ringkasan makromolekul."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Hidrogenasi & Bilangan Iodin (Uji Ketidakjenuhan)",
+      "layout": "wide",
+      "paragraf": [
+        "Setiap ikatan rangkap ==C=C== pada rantai asam lemak tak jenuh dapat mengalami reaksi ==adisi== dengan gas H₂ (hidrogenasi berkatalis Ni) maupun dengan halogen I₂. Dalam industri pangan, ==hidrogenasi== mengubah minyak nabati cair menjadi lemak setengah padat (margarin) karena ikatan C=C berubah menjadi C–C lurus berkerapatan tinggi.",
+        "Untuk mengukur seberapa banyak ikatan rangkap C=C dalam suatu lemak atau minyak secara kuantitatif, digunakan ==Bilangan Iodin (Iodine Number)== — yaitu banyaknya gram I₂ yang dapat bereaksi adisi dengan 100 gram sampel lemak/minyak."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Bilangan Iodin & Stoikiometri Adisi C=C",
+          "syarat": "Adisi sempurna 1 mol I₂ (Mr = 253,8) atau 1 mol H₂ per 1 mol ikatan rangkap C=C",
+          "rumus": "Bilangan Iodin = [[m(I₂ bereaksi, gram)|m(sampel lemak, gram)]] × 100 || n(H₂) atau n(I₂) = n(trigliserida) × Σ(C=C per molekul)",
+          "kapanDipakai": "Menghitung tingkat ketidakjenuhan atau kebutuhan gas hidrogen pengerasan minyak",
+          "keterangan": [
+            { "simbol": "m(I₂)", "arti": "massa iodin yang diadisi oleh sampel", "satuan": "gram (g)" },
+            { "simbol": "Σ(C=C)", "arti": "total ikatan rangkap karbon–karbon dalam 1 molekul trigliserida", "satuan": "ikatan" }
+          ],
+          "catatan": "Hidrogenasi parsial yang tidak sempurna dapat mengubah sebagian ikatan cis alami menjadi lemak trans yang berdampak buruk bagi kesehatan jantung."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Reaksi Saponifikasi (Penyabunan) & Bilangan Penyabunan",
+      "layout": "split",
+      "paragraf": [
+        "==Saponifikasi== adalah reaksi hidrolisis ikatan ester pada trigliserida menggunakan basa kuat (==NaOH== atau ==KOH==) menghasilkan ==gliserol== dan tiga molekul ==garam asam lemak (sabun)==. Penggunaan NaOH menghasilkan sabun batang keras, sedangkan KOH menghasilkan sabun lunak atau sabun cair.",
+        "Ukuran massa molekul rata-rata asam lemak penyusun suatu lemak ditunjukkan oleh ==Bilangan Penyabunan== (miligram KOH yang diperlukan untuk menyabunkan 1 gram lemak). Semakin pendek rantai asam lemaknya (Mr trigliserida lebih kecil), semakin besar jumlah mol ester per gram sehingga bilangan penyabunannya lebih tinggi."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Stoikiometri Saponifikasi Trigliserida",
+          "syarat": "Setiap 1 molekul trigliserida memiliki tepat 3 gugus ester",
+          "rumus": "1 mol Trigliserida + 3 mol NaOH → 1 mol Gliserol + 3 mol Sabun || n(NaOH) = 3 × n(trigliserida)",
+          "kapanDipakai": "Menghitung massa basa kuat, gliserol, atau sabun yang dihasilkan",
+          "keterangan": [
+            { "simbol": "NaOH", "arti": "natrium hidroksida (Mr = 40 g/mol) untuk sabun keras", "satuan": "mol / gram" },
+            { "simbol": "KOH", "arti": "kalium hidroksida (Mr = 56,1 g/mol) untuk sabun lunak", "satuan": "mol / gram" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "macromolecules" },
+        "caption": "Gunakan simulasi makromolekul untuk membandingkan reaksi polimerisasi dan hidrolisis ester/biokimia."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Mekanisme Misel Sabun & Pengaruh Air Sadah",
+      "layout": "wide",
+      "paragraf": [
+        "Molekul sabun bersifat ==amfifilik== (memiliki dua sifat kepolaran sekaligus): ujung garam karboksilat (–COO⁻ Na⁺) bersifat ==hidrofilik== (polar, suka air), sedangkan rantai hidrokarbon panjangnya bersifat ==hidrofobik/lipofilik== (nonpolar, suka minyak).",
+        "Di dalam air berlemak, molekul sabun berkumpul membentuk bola ==misel==: ekor hidrofobik menyusup mengikat butiran minyak di pusat, sedangkan kepala bermuatan negatif menghadap ke luar berinteraksi dengan air sehingga kotoran terdispersi (emulsi) dan hanyut saat dibilas.",
+        "Namun, sabun alami memiliki kelemahan di ==air sadah== (air mengandung ion Ca²⁺ dan Mg²⁺): ion karboksilat sabun bereaksi membentuk endapan putih tak larut ==Ca(RCOO)₂ atau Mg(RCOO)₂ (buih/scum)==. Sebaliknya, ==deterjen sintetik== (misal natrium alkilbenzena sulfonat, R–C₆H₄–SO₃⁻ Na⁺) tetap aktif di air sadah karena garam Ca²⁺/Mg²⁺ sulfonatnya tetap larut."
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Lipid & Aplikasi Sehari-hari",
+      "layout": "wide",
+      "paragraf": [
+        "Membedakan reaksi pada gugus ester dan reaksi pada ikatan rangkap C=C mencegah kebingungan hitungan stoikiometri lemak."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Lipid & Sabun",
+          "item": [
+            {
+              "salah": "Semakin banyak ikatan rangkap C=C dalam trigliserida, semakin banyak NaOH yang dibutuhkan untuk menyabunkannya.",
+              "benar": "Kebutuhan NaOH tetap 3 mol per 1 mol trigliserida, berapa pun jumlah C=C-nya.",
+              "alasan": "NaOH hanya memutus tiga ikatan ester pada kerangka gliserol, sedangkan jumlah ikatan C=C hanya memengaruhi kebutuhan H₂ atau I₂ pada reaksi adisi."
+            },
+            {
+              "salah": "Sabun melarutkan minyak karena minyak berubah menjadi senyawa ionik.",
+              "benar": "Sabun mendispersikan tetesan minyak sebagai emulsi melalui pembentukan misel.",
+              "alasan": "Tidak ada reaksi kimia antara ekor sabun dan minyak; ekor nonpolar mengurung tetesan minyak melalui gaya dispersi London."
+            },
+            {
+              "salah": "Semua lemak berbahaya dan tidak dibutuhkan oleh sel tubuh manusia.",
+              "benar": "Lipid sangat esensial sebagai pembangun membran sel (fosfolipid), pelarut vitamin A/D/E/K, dan cadangan energi efisien.",
+              "alasan": "Yang perlu dihindari adalah kelebihan lemak trans industri dan asupan lemak jenuh berlebih, bukan meniadakan seluruh lipid."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Kimia Lipid",
+          "item": [
+            {
+              "tag": "Energi Terbarukan",
+              "konteks": "Biodiesel dari Minyak Sawit (Transesterifikasi)",
+              "penjelasan": "Reaksi trigliserida minyak sawit dengan metanol berkatalis basa menghasilkan metil ester asam lemak (FAME / biodiesel) dan produk samping gliserol."
+            },
+            {
+              "tag": "Industri Sabun",
+              "konteks": "Pemilihan NaOH vs KOH",
+              "penjelasan": "Sabun mandi padat dibuat dengan NaOH (natrium stearat/palmitat), sedangkan sabun cair dan krim cukur memakai KOH agar bertekstur lunak dan mudah larut."
+            },
+            {
+              "tag": "Biologi Sel",
+              "konteks": "Dwapisan Fosfolipid Membran Sel",
+              "penjelasan": "Mirip sabun tetapi berekor dua, fosfolipid membentuk dwilapisan (bilayer) yang memisahkan bagian dalam sel dengan cairan luar sel."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Kebutuhan H₂ dan NaOH untuk Trigliserida Tak Jenuh",
+      "soal": "Sebanyak 0,4 mol suatu trigliserida mengandung total 4 ikatan rangkap C=C per molekul. Hitung kebutuhan mol gas H₂ untuk hidrogenasi sempurna, serta mol NaOH, gliserol, dan sabun pada reaksi saponifikasi sempurna!",
+      "diketahui": [
+        "n(trigliserida) = 0,4 mol",
+        "Total C=C per molekul = 4"
+      ],
+      "strategi": "Gunakan rasio C=C untuk H₂ (1 : 4) dan rasio ester untuk NaOH, gliserol, serta sabun (1 : 3 : 1 : 3).",
+      "langkahPenyelesaian": [
+        "n(H₂) = 0,4 × 4 = 1,6 mol H₂.",
+        "n(NaOH) = 0,4 × 3 = 1,2 mol NaOH.",
+        "n(gliserol) = 0,4 mol dan n(sabun) = 1,2 mol."
+      ],
+      "jawabanAkhir": "H₂ = 1,6 mol · NaOH = 1,2 mol · gliserol = 0,4 mol · sabun = 1,2 mol."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Bilangan Iodin Minyak Nabati",
+      "soal": "Sebanyak 50 g minyak nabati tepat mengadisi 38,07 g iodin (I₂, Mr = 253,8). Hitung bilangan iodin sampel minyak tersebut!",
+      "diketahui": [
+        "m(sampel) = 50 g",
+        "m(I₂) = 38,07 g"
+      ],
+      "strategi": "Konversikan massa I₂ yang diadisi ke basis per 100 g sampel lemak/minyak.",
+      "langkahPenyelesaian": [
+        "Bilangan Iodin = (38,07 / 50) × 100 = 76,14."
+      ],
+      "jawabanAkhir": "Bilangan iodin = 76,14 (76,14 g I₂ per 100 g minyak)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Perbedaan Wujud Asam Oleat (Cair) dan Asam Stearat (Padat)",
+      "soal": "Asam oleat (C₁₇H₃₃COOH) dan asam stearat (C₁₇H₃₅COOH) sama-sama memiliki 18 atom karbon, namun pada suhu 25 °C asam oleat berwujud cair sedangkan asam stearat berwujud padat. Mengapa demikian?",
+      "diketahui": [
+        "Asam oleat: 1 ikatan rangkap C=C cis; Asam stearat: jenuh (semua tunggal)"
+      ],
+      "strategi": "Hubungkan geometri ikatan rangkap cis dengan kerapatan pengemasan rantai dan gaya van der Waals.",
+      "langkahPenyelesaian": [
+        "Ikatan rangkap cis pada asam oleat menciptakan tekukan pada rantai hidrokarbon sehingga molekul sulit tersusun rapat.",
+        "Jarak antarrantai yang lebih renggang melemahkan gaya dispersi London dan menurunkan titik lelehnya di bawah suhu ruang."
+      ],
+      "jawabanAkhir": "Tekukan ikatan C=C cis merenggangkan pengemasan molekul asam oleat sehingga gaya tarik antarmolekul lebih lemah dan berwujud cair."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Kinerja Sabun vs Deterjen di Air Sadah",
+      "soal": "Mengapa sabun mandi biasa menghasilkan sedikit busa dan meninggalkan kerak putih di air sumur berkadar Ca²⁺ tinggi, sedangkan deterjen sintetik tetap berbusa dan membersihkan noda?",
+      "diketahui": [
+        "Air sadah mengandung ion Ca²⁺ dan Mg²⁺"
+      ],
+      "strategi": "Bandingkan kelarutan garam kalsium dari gugus karboksilat (sabun) versus gugus sulfonat (deterjen).",
+      "langkahPenyelesaian": [
+        "Anion karboksilat sabun (RCOO⁻) bereaksi dengan Ca²⁺ membentuk endapan tak larut Ca(RCOO)₂ (scum) sehingga sabun terbuang sebelum membentuk misel.",
+        "Anion sulfonat deterjen (R–C₆H₄–SO₃⁻) membentuk garam kalsium yang tetap larut di dalam air sehingga tetap efektif membersihkan."
+      ],
+      "jawabanAkhir": "Sabun mengendap bersama Ca²⁺ sebagai kerak tak larut, sedangkan garam Ca²⁺ dari deterjen sulfonat tetap larut."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Hidrogenasi & Saponifikasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 0,25 mol trigliserida memiliki total 6 ikatan rangkap C=C per molekul. Hitung kebutuhan mol gas H₂ untuk hidrogenasi sempurna serta massa NaOH (Mr = 40) yang diperlukan untuk menyabunkan trigliserida tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Bilangan Iodin",
+      "tipe": "hitungan",
+      "soal": "Dalam analisis ketidakjenuhan, 25 g minyak zaitun tepat bereaksi adisi dengan 20,3 g iodin (I₂). Hitung nilai bilangan iodin minyak zaitun tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Kebutuhan Basa vs Ikatan Rangkap",
+      "tipe": "konsep",
+      "soal": "Mengapa penambahan jumlah ikatan rangkap C=C pada asam lemak penyusun trigliserida menaikkan kebutuhan H₂ atau I₂, tetapi TIDAK mengubah kebutuhan mol NaOH per mol trigliserida?"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Struktur Amfifilik & Misel",
+      "tipe": "konsep",
+      "soal": "Gambarkan secara kata-kata orientasi kepala dan ekor molekul sabun saat membentuk misel di sekitar tetesan minyak dalam air, dan jelaskan sifat kepolaran masing-masing bagian!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Sabun vs Deterjen",
+      "tipe": "konsep",
+      "soal": "Jelaskan alasan kimia mengapa sabun batang natrium stearat kehilangan daya pembersihnya di air sadah, sedangkan deterjen alkilbenzena sulfonat tetap bekerja efektif!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Penyabunan sempurna 1 mol trigliserida menggunakan larutan NaOH memerlukan basa sebanyak ....",
+      "options": ["3 mol NaOH", "1 mol NaOH", "2 mol NaOH", "4 mol NaOH", "6 mol NaOH"],
+      "answer": 0
+    },
+    {
+      "q": "Selain garam asam lemak (sabun), hasil reaksi utama dari proses saponifikasi lemak adalah ....",
+      "options": ["Asam asetat", "Metanol", "Etanol", "Glukosa", "Gliserol"],
+      "answer": 4
+    },
+    {
+      "q": "Untuk menjenuhkan sempurna 0,5 mol trigliserida yang memiliki total 4 ikatan rangkap C=C per molekul, diperlukan gas H₂ sebanyak ....",
+      "options": ["0,5 mol", "1,0 mol", "2,0 mol", "3,0 mol", "4,0 mol"],
+      "answer": 2
+    },
+    {
+      "q": "Penyebab utama minyak nabati kaya asam lemak tak jenuh berwujud cair pada suhu ruang adalah ....",
+      "options": [
+        "Adanya tiga gugus fosfat bermuatan negatif",
+        "Tingginya jumlah ikatan peptida antar rantai",
+        "Terbentuknya ikatan hidrogen intramolekul",
+        "Tekukan rantai akibat ikatan rangkap cis yang menghalangi pengemasan rapat",
+        "Bilangan penyabunannya selalu bernilai nol"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Bagian kepala molekul sabun berupa gugus ion karboksilat (–COO⁻) bersifat ....",
+      "options": [
+        "Hidrofobik dan mengikat minyak",
+        "Hidrofilik dan berinteraksi baik dengan air",
+        "Amfoter seperti zwitterion",
+        "Nonpolar di seluruh bagian",
+        "Tidak bermuatan dalam air"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Bilangan iodin pada analisis lemak dan minyak digunakan untuk menyatakan ....",
+      "options": [
+        "Panjang rantai karbon rata-rata",
+        "Kadar air di dalam sabun",
+        "Banyaknya gugus ester per molekul",
+        "Tingkat keasaman bebas",
+        "Derajat ketidakjenuhan (banyaknya ikatan rangkap C=C)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Sebanyak 50 g sampel lemak tepat mengadisi 12,7 g iodin (I₂). Nilai bilangan iodin sampel lemak tersebut adalah ....",
+      "options": ["25,4", "12,7", "50,0", "63,5", "127,0"],
+      "answer": 0
+    },
+    {
+      "q": "Basa kuat yang dipilih pada pembuatan sabun cair atau sabun lunak karena garam asam lemaknya lebih mudah larut adalah ....",
+      "options": ["Ca(OH)₂", "Mg(OH)₂", "KOH", "NH₄OH", "Al(OH)₃"],
+      "answer": 2
+    },
+    {
+      "q": "Proses hidrogenasi minyak nabati dalam pembuatan margarin bertujuan untuk ....",
+      "options": [
+        "Memutus ikatan ester menjadi gliserol",
+        "Mengubah ikatan rangkap C=C menjadi C–C tunggal sehingga titik leleh naik",
+        "Menambahkan gugus sulfonat agar tahan air sadah",
+        "Mengoksidasi rantai alkil menjadi aldehida",
+        "Melarutkan lemak di dalam air murni"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sabun kurang efektif di dalam air sadah karena ion Ca²⁺ dan Mg²⁺ akan ....",
+      "options": [
+        "Mengubah sabun menjadi ester beraroma buah",
+        "Menaikkan suhu air secara spontan",
+        "Menghidrolisis seluruh ikatan rangkap C=C",
+        "Mengendapkan anion sabun sebagai kerak buih tak larut (scum)",
+        "Melepaskan gas hidrogen di permukaan air"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana konsep gaya antarmolekul menjelaskan perbedaan wujud mentega/lemak padat dengan minyak goreng cair sekaligus cara kerja sabun mengangkat noda minyak?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa dalam analisis laboratorium kita perlu mengukur bilangan iodin sekaligus bilangan penyabunan untuk mengenali karakter suatu minyak?"
+    }
+  ]
+}

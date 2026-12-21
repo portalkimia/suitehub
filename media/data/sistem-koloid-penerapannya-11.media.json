@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "sistem-koloid-penerapannya-11",
+  "meta": {
+    "judul": "Sistem Koloid, Sifat-Sifat Koloid, dan Penerapannya dalam Kehidupan Sehari-hari",
+    "subjudul": "Membedakan larutan, koloid (1–100 nm), dan suspensi; memahami 8 jenis koloid, efek Tyndall, gerak Brown, elektroforesis, koagulasi, dialisis, koloid liofil–liofob, dan metode pembuatannya untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 7: Sistem Koloid & Penerapannya",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Klasifikasi campuran homogen dan heterogen",
+      "Wujud zat (padat, cair, gas) dan polaritas molekul air",
+      "Konsep ion elektrolit dan gaya tarik elektrostatik"
+    ],
+    "kataKunci": [
+      "koloid 1-100 nm",
+      "efek Tyndall",
+      "gerak Brown",
+      "adsorpsi",
+      "elektroforesis",
+      "koagulasi",
+      "dialisis",
+      "liofil dan liofob"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan larutan sejati (< 1 nm), sistem koloid (1–100 nm), dan suspensi (> 100 nm) berdasarkan ukuran partikel, fasa, penyaringan, dan uji optik.",
+      "Mengklasifikasikan delapan jenis sistem koloid berdasarkan fase terdispersi dan medium pendispersinya.",
+      "Menjelaskan mekanisme sifat-sifat koloid (Tyndall, Brown, adsorpsi, elektroforesis, koagulasi, dialisis, pelindung) serta membedakan pembuatan koloid cara kondensasi dan dispersi."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "أَوْ كَظُلُمَاتٍ فِي بَحْرٍ لُّجِّيٍّ يَغْشَاهُ مَوْجٌ مِّن فَوْقِهِ مَوْجٌ مِّن فَوْقِهِ سَحَابٌ",
+    "arti": "Atau seperti gelap gulita di lautan yang dalam, yang diliputi oleh ombak, yang di atasnya ombak (pula), di atasnya (lagi) awan...",
+    "sumber": "QS. An-Nur (24): 40",
+    "tadabbur": "Awan dan kabut yang menggantung di atmosfer serta partikel halus yang menyebar di lautan merupakan sistem koloid alami berukuran nanometer. Hamburan cahaya matahari oleh partikel koloid udara dan uap air menciptakan warna langit biru, senja jingga, hingga berkas cahaya yang menembus awan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Sistem Koloid dan Penerapannya",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan konsep lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "kol-banding",
+        "label": "Larutan, Koloid & Suspensi",
+        "ringkasan": "Koloid berdiameter 1–100 nm; terlihat serbasama namun heterogen dua fasa dan hanya tertahan penyaring ultra.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "kol-jenis",
+        "label": "8 Jenis Sistem Koloid",
+        "ringkasan": "Kombinasi fase terdispersi dan medium pendispersi (sol, emulsi, buih, aerosol); campuran gas-gas bukan koloid.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "kol-sifat",
+        "label": "Sifat Khas Koloid",
+        "ringkasan": "Efek Tyndall, gerak Brown, adsorpsi muatan, elektroforesis, koagulasi elektrolit, dialisis, dan koloid pelindung.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "kol-liofil",
+        "label": "Liofil vs Liofob & Pembuatan",
+        "ringkasan": "Koloid liofil stabil dan reversibel; pembuatan lewat kondensasi (<1 nm → koloid) atau dispersi (>100 nm → koloid).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "kol-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Susu bukan larutan sejati; tawas menjernihkan air dan hemodialisis meniru pemurnian koloid darah.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Rentang Ukuran Partikel Sistem Dispersi",
+      "rumus": "Larutan (< 1 nm)  <  Koloid (1–100 nm)  <  Suspensi (> 100 nm)",
+      "keterangan": "1 nm = 10⁻⁹ m; ukuran inilah yang menentukan penghamburan cahaya (Tyndall) dan daya saring."
+    },
+    {
+      "label": "Dua Arah Pembuatan Koloid",
+      "rumus": "Kondensasi: Partikel Larutan (< 1 nm) → Koloid (1–100 nm) || Dispersi: Partikel Kasar (> 100 nm) → Koloid (1–100 nm)",
+      "keterangan": "Kondensasi memakai reaksi kimia (redoks, hidrolisis); dispersi memakai pemecahan fisis (mekanik, peptisasi, Bredig)."
+    },
+    {
+      "label": "Aturan Koagulasi Schulze–Hardy",
+      "rumus": "Daya Koagulasi: Al³⁺ > Mg²⁺ > Na⁺  (untuk sol bermuatan negatif)",
+      "keterangan": "Semakin besar muatan ion elektrolit yang berlawanan tanda dengan muatan koloid, semakin cepat koloid menggumpal."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Rentang Koloid",
+      "nilai": "1 nm – 100 nm (10⁻⁹ – 10⁻⁷ m)",
+      "catatan": "Antara ukuran ion/molekul kecil dan partikel kasar"
+    },
+    {
+      "simbol": "Susu & Santan",
+      "nilai": "Emulsi cair (cair dalam cair)",
+      "catatan": "Distabilkan emulgator (kasein pada susu)"
+    },
+    {
+      "simbol": "Kabut & Awan",
+      "nilai": "Aerosol cair (cair dalam gas)",
+      "catatan": "Asap dan debu adalah aerosol padat (padat dalam gas)"
+    },
+    {
+      "simbol": "Sol Fe(OH)₃",
+      "nilai": "Koloid hidrofob bermuatan positif (+)",
+      "catatan": "Mengadsorpsi ion Fe³⁺ atau H⁺ dari hidrolisis FeCl₃"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Susu tampak putih serbasama seperti campuran homogen dan tidak cepat mengendap seperti pasir dalam air. Mengapa seberkas senter terlihat jelas menembus air susu atau kabut, tetapi lenyap tak tampak di dalam air garam jernih?",
+    "narasi": [
+      "Secara kasatmata, air garam dan susu encer sama-sama tampak seragam, padahal ukuran partikel di dalamnya sangat berbeda. Partikel ion Na⁺ dan Cl⁻ dalam larutan sejati berukuran ==kurang dari 1 nm== sehingga gelombang cahaya menembus lurus tanpa terhambur.",
+      "Sebaliknya, butiran lemak dan protein dalam susu maupun tetes air kabut berukuran ==1–100 nm==—cukup besar untuk menghamburkan cahaya ke segala arah. Gejala penampakan jalur berkas cahaya dalam sistem koloid inilah yang ditemukan John Tyndall dan disebut ==Efek Tyndall==."
+    ],
+    "gambar": {
+      "src": "./assets/img/sistem-koloid-penerapannya-11/fenomena.webp",
+      "alt": "Skema uji Efek Tyndall: sumber cahaya di sisi kiri menembakkan sinar kuning melalui kuvet larutan sejati (sinar tipis hampir tak terlihat) lalu melewati kuvet koloid (berkas sinar melebar terang).",
+      "caption": "Perbedaan lintasan berkas cahaya pada larutan sejati (kiri, berkas tidak tampak) dan sistem koloid (kanan, terjadi Efek Tyndall karena partikel 1–100 nm menghamburkan cahaya).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-light-source",
+          "x": 14,
+          "y": 39,
+          "label": "Sumber Berkas Cahaya (Senter / Laser)",
+          "penjelasan": "Memancarkan sinar terarah dengan panjang gelombang cahaya tampak (400–700 nm) untuk menguji hamburan optik campuran."
+        },
+        {
+          "id": "hs-true-solution",
+          "x": 36,
+          "y": 70,
+          "label": "Larutan Sejati (< 1 nm, Efek Tyndall Negatif)",
+          "penjelasan": "Partikel terlarut berukuran ion/molekul kecil (< 1 nm) tidak mampu menghamburkan cahaya sehingga lintasan sinar di dalam cairan tampak gelap/bening."
+        },
+        {
+          "id": "hs-tyndall-colloid",
+          "x": 65,
+          "y": 28,
+          "label": "Sistem Koloid (1–100 nm, Efek Tyndall Positif)",
+          "penjelasan": "Partikel koloid menghamburkan cahaya ke segala arah sehingga jalur berkas cahaya tampak jelas dan terang dari arah samping."
+        },
+        {
+          "id": "hs-transmitted-beam",
+          "x": 88,
+          "y": 49,
+          "label": "Sinar Diteruskan (Transmisi)",
+          "penjelasan": "Sebagian cahaya tetap diteruskan keluar dari medium koloid setelah sebagian lainnya dihamburkan oleh partikel terdispersi."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Perbandingan Larutan Sejati, Koloid (1–100 nm), dan Suspensi",
+      "layout": "split",
+      "paragraf": [
+        "Sistem dispersi terjadi ketika suatu zat (==fase terdispersi==) tersebar merata di dalam zat lain (==medium pendispersi==). Berdasarkan diameter partikel fase terdispersinya, campuran dibagi menjadi larutan sejati, koloid, dan suspensi.",
+        "Meskipun koloid tampak homogen di mata telanjang, pengamatan lewat mikroskop ultra menunjukkan adanya dua fasa terpisah (==heterogen secara mikroskopis==). Koloid bersifat cukup stabil, lolos kertas saring biasa, dan hanya dapat ditahan oleh ==membran semipermeabel atau penyaring ultra==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Tiga Sistem Dispersi",
+          "kolom": ["Aspek Pembanding", "Larutan Sejati", "Sistem Koloid", "Suspensi Kasar"],
+          "baris": [
+            ["Diameter partikel", "==< 1 nm==", "==1 – 100 nm==", "==> 100 nm=="],
+            ["Jumlah fasa", "1 fasa (homogen)", "2 fasa (tampak homogen)", "2 fasa (heterogen nyata)"],
+            ["Kestabilan (gravitasi)", "Stabil (tidak memisah)", "Stabil (tidak mudah mengendap)", "Tidak stabil (cepat mengendap)"],
+            ["Penyaringan", "Lolos semua penyaring", "Lolos kertas saring, tertahan penyaring ultra", "Tertahan kertas saring biasa"],
+            ["Efek Tyndall", "Negatif (jernih)", "==Positif (menghamburkan cahaya)==", "Keruh / menghalangi cahaya"],
+            ["Contoh", "Air garam, sirup gula", "Susu, santan, kabut, agar-agar", "Air kopi, campuran pasir + air"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "colloid" },
+        "caption": "Klik tombol Larutan Sejati, Koloid, dan Suspensi untuk membandingkan ukuran partikel, metode pemisahan, dan hasil uji berkas cahaya Tyndall."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Delapan Jenis Sistem Koloid Berdasarkan Fasa Penyusunnya",
+      "layout": "wide",
+      "paragraf": [
+        "Wujud padat, cair, dan gas masing-masing dapat bertindak sebagai fase terdispersi maupun medium pendispersi—kecuali ==gas terdispersi dalam gas== karena campuran antargas selalu bercampur sempurna membentuk larutan sejati homogen. Oleh karena itu hanya ada ==8 jenis sistem koloid==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Klasifikasi Delapan Jenis Koloid",
+          "kolom": ["Fase Terdispersi", "Medium Pendispersi", "Nama Koloid", "Contoh Sehari-hari"],
+          "baris": [
+            ["Padat", "Padat", "==Sol padat==", "Kaca berwarna, paduan logam (aloi), intan hitam"],
+            ["Padat", "Cair", "==Sol==", "Tinta, cat, sol emas, sol Fe(OH)₃, kanji dalam air"],
+            ["Padat", "Gas", "==Aerosol padat==", "Asap kendaraan, debu di udara"],
+            ["Cair", "Padat", "==Emulsi padat (gel)==", "Keju, mentega, agar-agar, mutiara"],
+            ["Cair", "Cair", "==Emulsi==", "Susu, santan, mayones, minyak ikan"],
+            ["Cair", "Gas", "==Aerosol cair==", "Kabut, awan, hairspray, semprotan obat nyamuk"],
+            ["Gas", "Padat", "==Buih padat==", "Batu apung, styrofoam, kerupuk, spons"],
+            ["Gas", "Cair", "==Buih (busa)==", "Buih sabun, krim kocok, putih telur dikocok"]
+          ],
+          "catatan": "Gel adalah koloid setengah kaku (antara padat dan cair) ketika medium cair terperangkap dalam jaringan partikel padat, seperti gelatin dan agar-agar."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Enam Sifat Khas Koloid yang Menjaga Kestabilan dan Kegunaannya",
+      "layout": "wide",
+      "paragraf": [
+        "Partikel koloid tidak mengendap meski lebih berat daripada pelarut karena dilindungi dua mekanisme utama: ==gerak Brown== yang terus mengaduk partikel dan ==muatan listrik sejenis dari adsorpsi ion== yang membuat partikel saling tolak-menolak."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Enam Sifat Penting Sistem Koloid",
+          "kolom": ["Sifat Koloid", "Mekanisme Singkat", "Contoh Nyata / Pemanfaatan"],
+          "baris": [
+            ["==Efek Tyndall==", "Penghamburan cahaya oleh partikel 1–100 nm", "Sorot lampu mobil di kabut, langit biru, proyektor bioskop di ruang berasap"],
+            ["==Gerak Brown==", "Gerak zig-zag acak akibat tumbukan tak seimbang molekul medium", "Mencegah partikel susu atau tinta mengendap oleh gravitasi"],
+            ["==Adsorpsi==", "Penyerapan ion/molekul di permukaan luas partikel koloid", "Penjernihan gula tebu dengan arang aktif, deodoran, norit (obat sakit perut)"],
+            ["==Elektroforesis==", "Gerak partikel koloid bermuatan menuju elektrode dalam medan listrik", "Menentukan jenis muatan koloid; pengendap debu cerobong Cottrell"],
+            ["==Koagulasi==", "Penggumpalan koloid akibat muatan dinetralkan oleh elektrolit atau panas", "Delta muara sungai, penggumpalan lateks dengan asam semut, tawas di air keruh"],
+            ["==Dialisis==", "Pemisahan ion pengganggu melewati membran semipermeabel", "Cuci darah (hemodialisis) pasien gagal ginjal"]
+          ]
+        },
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Koloid Pelindung dan Emulgator",
+          "isi": "Agar koloid tidak menggumpal atau memisah, ditambahkan ==koloid pelindung== yang menyelubungi permukaan partikel: gelatin pada es krim mencegah pembentukan kristal es besar, kasein menstabilkan tetesan lemak susu, dan lesitin kuning telur menyatukan minyak serta air pada mayones."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Koloid Liofil vs Liofob dan Metode Pembuatan Koloid",
+      "layout": "wide",
+      "paragraf": [
+        "Berdasarkan daya tariknya terhadap medium pendispersi (terutama air = hidro), koloid cair dibedakan menjadi ==koloid liofil (hidrofil, suka air)== dan ==koloid liofob (hidrofob, takut air)==.",
+        "Sementara itu, pembuatan koloid dapat ditempuh dari dua arah: ==kondensasi== (memperbesar molekul larutan sejati menjadi 1–100 nm) atau ==dispersi== (memecah gumpalan kasar menjadi 1–100 nm)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbedaan Koloid Liofil (Hidrofil) vs Liofob (Hidrofob)",
+          "kolom": ["Pembanding", "Koloid Liofil / Hidrofil", "Koloid Liofob / Hidrofob"],
+          "baris": [
+            ["Interaksi dengan medium", "Kuat (mengadsorpsi selubung molekul air)", "Lemah / tidak suka medium air"],
+            ["Kekentalan (viskositas)", "Lebih kental daripada air murni", "Hampir sama dengan air murni"],
+            ["Kestabilan terhadap elektrolit", "Stabil, sukar digumpalkan elektrolit sedikit", "==Mudah terkoagulasi== oleh sedikit elektrolit"],
+            ["Sifat reversibilitas", "==Reversibel== (bila kering dapat didispersikan lagi)", "==Ireversibel== (bila mengendap sukar jadi koloid lagi)"],
+            ["Contoh", "Sabun, deterjen, gelatin, kanji, putih telur", "Sol Fe(OH)₃, sol belerang, sol emas, sol AgCl"]
+          ]
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Membedakan Metode Pembuatan Koloid: Kondensasi vs Dispersi",
+          "langkah": [
+            "Metode KONDENSASI (kecil → koloid): melalui reaksi kimia seperti hidrolisis (FeCl₃ + air mendidih → sol Fe(OH)₃), reaksi redoks (H₂S + SO₂ → sol belerang), dekomposisi rangkap (As₂O₃ + H₂S → sol As₂S₃), dan pertukaran pelarut.",
+            "Metode DISPERSI (kasar → koloid): melalui cara mekanik (menggerus serbuk belerang dalam penggiling koloid), peptisasi (menambah zat pemecah, misal endapan Al(OH)₃ + AlCl₃ atau agar-agar + air panas), homogenisasi (pemecahan globula lemak susu), dan busur Bredig (loncatan bunga api listrik dalam air untuk sol logam Au, Pt, Ag)."
+          ],
+          "kesimpulan": "Kunci cepat: bila melibatkan persamaan reaksi kimia pembentukan zat baru → Kondensasi; bila memecah padatan/tetesan kasar secara fisis atau zat pemecah → Dispersi."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Penerapan Koloid di Industri dan Lingkungan",
+      "layout": "wide",
+      "paragraf": [
+        "Pemahaman koloid membantu menjelaskan mekanisme penjernihan air PDAM, pengurangan polusi asap industri, hingga pengobatan medis."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Klasik Sistem Koloid",
+          "item": [
+            {
+              "salah": "Campuran gas nitrogen dan gas oksigen di udara termasuk koloid gas dalam gas.",
+              "benar": "Campuran sesama gas SELALU membentuk larutan sejati homogen, tidak ada koloid gas–gas.",
+              "alasan": "Molekul gas bergerak bebas dan bercampur di tingkat molekuler (< 1 nm); koloid berwujud gas hanya aerosol (cair/padat di dalam gas)."
+            },
+            {
+              "salah": "Koloid tidak memisah karena partikel koloid tidak dipengaruhi gaya gravitasi.",
+              "benar": "Partikel koloid tetap ditarik gravitasi, tetapi diimbangi oleh gerak Brown dan tolakan muatan listrik sejenis.",
+              "alasan": "Jika muatannya dinetralkan (koagulasi), partikel bergabung menjadi agregat > 100 nm dan langsung mengendap ke dasar."
+            },
+            {
+              "salah": "Semua proses penyaringan koloid seperti dialisis sama seperti menyaring pasir dengan kertas saring.",
+              "benar": "Kertas saring biasa meloloskan partikel koloid; dialisis justru meloloskan ion larutan dan MENAHAN partikel koloid.",
+              "alasan": "Pori membran semipermeabel sangat halus sehingga hanya melewatkan molekul air dan ion kecil (< 1 nm)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Teknologi Koloid",
+          "item": [
+            {
+              "tag": "Air Bersih",
+              "konteks": "Pengolahan Air Sungai dengan Tawas",
+              "penjelasan": "Tawas Al₂(SO₄)₃ melepas Al³⁺ yang menetralkan koloid lumpur bermuatan negatif dan membentuk flok Al(OH)₃ pengadsorpsi kotoran."
+            },
+            {
+              "tag": "Lingkungan",
+              "konteks": "Alat Pengendap Cottrell",
+              "penjelasan": "Cerobong asap pabrik diberi elektrode bertegangan tinggi untuk menarik partikel debu/asap bermuatan (elektroforesis) sebelum keluar ke udara."
+            },
+            {
+              "tag": "Medis",
+              "konteks": "Hemodialisis (Cuci Darah)",
+              "penjelasan": "Darah dialirkan melalui membran semipermeabel agar racun urea bermolekul kecil terdifusi keluar sementara protein koloid dan sel darah tetap bertahan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Klasifikasi Sistem Dispersi dan Jenis Koloid",
+      "soal": "Klasifikasikan campuran berikut ke dalam larutan sejati, suspensi, atau jenis koloid spesifiknya (sebutkan fase terdispersi dan medium pendispersinya): (a) air gula, (b) kabut pagi, (c) agar-agar, (d) batu apung, dan (e) air sungai keruh berpasir!",
+      "diketahui": [
+        "Ukuran partikel: larutan < 1 nm, koloid 1–100 nm, suspensi > 100 nm"
+      ],
+      "strategi": "Identifikasi kestabilan, kejernihan, dan pasangan wujud zat terdispersi serta medium pendispersinya.",
+      "langkahPenyelesaian": [
+        "(a) Air gula: larutan sejati (molekul sukrosa < 1 nm tersebar homogen dalam air).",
+        "(b) Kabut pagi: koloid jenis aerosol cair (tetesan air cair terdispersi dalam medium gas udara).",
+        "(c) Agar-agar: koloid jenis emulsi padat / gel (cairan terperangkap dalam jaringan serat padat).",
+        "(d) Batu apung: koloid jenis buih padat (rongga gas terdispersi di dalam medium batuan padat).",
+        "(e) Air sungai berpasir: suspensi kasar (butiran pasir > 100 nm mudah mengendap dan dapat disaring)."
+      ],
+      "jawabanAkhir": "(a) Larutan; (b) Aerosol cair; (c) Emulsi padat/gel; (d) Buih padat; (e) Suspensi."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Mengidentifikasi Sifat Koloid pada Berbagai Peristiwa",
+      "soal": "Sifat koloid apakah yang mendasari keempat fenomena berikut: (1) sorot lampu proyektor tampak jelas di dalam bioskop berdebu, (2) terbentuknya delta di muara pertemuan air sungai dan air laut, (3) pemisahan ion pengganggu dari darah pada mesin cuci darah, dan (4) penggunaan arang aktif (norit) untuk menyerap racun di lambung?",
+      "diketahui": [
+        "Enam sifat utama koloid: Tyndall, gerak Brown, adsorpsi, elektroforesis, koagulasi, dialisis"
+      ],
+      "strategi": "Cocokkan mekanisme fisis tiap fenomena (optik, penetralan muatan oleh elektrolit, membran semipermeabel, atau penyerapan permukaan).",
+      "langkahPenyelesaian": [
+        "(1) Hamburan berkas cahaya oleh partikel debu/asap di udara → Efek Tyndall.",
+        "(2) Koloid lumpur air sungai bermuatan negatif dinetralkan dan digumpalkan oleh elektrolit garam air laut (Na⁺, Mg²⁺) → Koagulasi.",
+        "(3) Penyaringan ion dan molekul racun kecil melewati membran semipermeabel sementara koloid protein darah ditahan → Dialisis.",
+        "(4) Penyerapan molekul racun dan gas pada permukaan berpori arang aktif → Adsorpsi."
+      ],
+      "jawabanAkhir": "(1) Efek Tyndall; (2) Koagulasi; (3) Dialisis; (4) Adsorpsi."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "penerapan",
+      "judul": "Efektivitas Ion Koagulan Menurut Aturan Schulze–Hardy",
+      "soal": "Sol belerang diketahui bermuatan negatif karena mengadsorpsi ion sulfida. Jika ke dalam tiga tabung berisi sol belerang ditambahkan masing-masing larutan NaCl 0,1 M, MgCl₂ 0,1 M, dan AlCl₃ 0,1 M dalam volume yang sama, manakah yang paling cepat menggumpalkan sol belerang?",
+      "diketahui": [
+        "Sol belerang bermuatan negatif (−)",
+        "Kation elektrolit: Na⁺ (+1), Mg²⁺ (+2), Al³⁺ (+3)"
+      ],
+      "strategi": "Untuk menggumpalkan koloid bermuatan negatif, kation dengan muatan positif terbesar memiliki daya koagulasi paling kuat (aturan Schulze–Hardy).",
+      "langkahPenyelesaian": [
+        "Muatan sol belerang negatif akan dinetralkan oleh kation dari elektrolit yang ditambahkan.",
+        "Urutan besar muatan kation: Al³⁺ (+3) > Mg²⁺ (+2) > Na⁺ (+1).",
+        "Al³⁺ dari AlCl₃ membutuhkan konsentrasi jauh lebih kecil untuk menetralkan muatan sol belerang."
+      ],
+      "jawabanAkhir": "Larutan AlCl₃ 0,1 M paling cepat menggumpalkan sol belerang karena ion Al³⁺ bermuatan +3 paling tinggi."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Membedakan Pembuatan Sol Fe(OH)₃ dan Sol Emas Bredig",
+      "soal": "Sol Fe(OH)₃ dibuat dengan meneteskan larutan FeCl₃ jenuh ke dalam air mendidih hingga berwarna cokelat kemerahan, sedangkan sol emas dibuat dengan mengalirkan loncatan bunga api listrik di antara dua kawat emas yang tercelup dalam air. Kelompokkan kedua metode pembuatan koloid tersebut!",
+      "diketahui": [
+        "Reaksi 1: FeCl₃(aq) + 3 H₂O(l) → Fe(OH)₃(koloid) + 3 HCl(aq)",
+        "Proses 2: Kawat emas padat diuapkan oleh busur listrik lalu terkondensasi kembali menjadi partikel nanometer emas di dalam air"
+      ],
+      "strategi": "Tentukan apakah bahan awal berupa ion/molekul larutan atau logam kasar padat serta klasifikasi baku kondensasi vs dispersi.",
+      "langkahPenyelesaian": [
+        "Pada pembuatan sol Fe(OH)₃, ion terlarut Fe³⁺ bereaksi secara kimia (hidrolisis) bergabung membentuk partikel koloid Fe(OH)₃ → cara KONDENSASI (reaksi hidrolisis).",
+        "Pada pembuatan sol emas dari kawat emas padat menggunakan loncatan listrik dalam air → cara DISPERSI (metode busur Bredig)."
+      ],
+      "jawabanAkhir": "Sol Fe(OH)₃ dibuat secara kondensasi (hidrolisis), sedangkan sol emas dibuat secara dispersi (busur Bredig)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Klasifikasi Sistem Dispersi",
+      "tipe": "konsep",
+      "soal": "Jelaskan tiga perbedaan utama antara larutan sejati, sistem koloid, dan suspensi ditinjau dari ukuran partikel, hasil uji Efek Tyndall, serta perlakuan penyaringan!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Jenis Koloid & Emulgator",
+      "tipe": "konsep",
+      "soal": "Termasuk jenis koloid apakah santan, asap pabrik, dan keju? Jelaskan pula mengapa campuran minyak dan air dapat membentuk emulsi stabil bila ditambahkan sabun atau lesitin!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Koagulasi & Muatan Koloid",
+      "tipe": "konsep",
+      "soal": "Sebuah sol Fe(OH)₃ diketahui bergerak menuju katode (elektrode negatif) saat diuji dengan alat elektroforesis. Tentukan muatan sol Fe(OH)₃ tersebut, lalu jelaskan mengapa larutan Na₃PO₄ lebih efektif mengkoagulasikannya dibandingkan larutan NaCl pada molaritas yang sama!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Koloid Liofil vs Liofob",
+      "tipe": "konsep",
+      "soal": "Mengapa koloid hidrofil (seperti gelatin atau larutan kanji) jauh lebih tahan terhadap penambahan elektrolit daripada koloid hidrofob (seperti sol As₂S₃)?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Metode Pembuatan Koloid",
+      "tipe": "konsep",
+      "soal": "Berikan masing-masing dua contoh pembuatan koloid melalui cara kondensasi dan cara dispersi beserta nama proses spesifiknya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Rentang diameter partikel fase terdispersi pada suatu sistem koloid adalah ....",
+      "options": [
+        "Kurang dari 0,1 nm",
+        "Kurang dari 1 nm",
+        "Antara 1 nm hingga 100 nm",
+        "Antara 100 nm hingga 1.000 nm",
+        "Lebih besar dari 10.000 nm"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sistem koloid yang dibentuk oleh fase terdispersi cair di dalam medium pendispersi gas (seperti kabut dan awan) disebut ....",
+      "options": [
+        "Sol",
+        "Emulsi",
+        "Buih",
+        "Aerosol padat",
+        "Aerosol cair"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Di antara campuran berikut, yang TIDAK DAPAT membentuk sistem koloid adalah campuran antara ....",
+      "options": [
+        "Gas dalam gas",
+        "Gas dalam cair",
+        "Padat dalam cair",
+        "Cair dalam padat",
+        "Padat dalam gas"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Berkas cahaya matahari yang tampak menembus celah rimbun pepohonan di pagi hari yang berkabut merupakan contoh peristiwa ....",
+      "options": [
+        "Gerak Brown",
+        "Elektroforesis",
+        "Koagulasi",
+        "Efek Tyndall",
+        "Dialisis"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Salah satu faktor utama yang menyebabkan partikel koloid stabil dan tidak mudah mengendap akibat gaya gravitasi adalah ....",
+      "options": [
+        "Massa jenis partikel koloid selalu nol",
+        "Adanya gerak Brown dan tolak-menolak muatan listrik sejenis",
+        "Partikel koloid berukuran lebih besar dari 1.000 nm",
+        "Koloid selalu larut sempurna sebagai satu fasa tunggal",
+        "Tidak ada tumbukan antara medium dan partikel terdispersi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Proses pencucian darah (hemodialisis) pada penderita gangguan fungsi ginjal menerapkan sifat koloid yang disebut ....",
+      "options": [
+        "Dialisis",
+        "Elektroforesis",
+        "Peptisasi",
+        "Kondensasi",
+        "Emulsifikasi"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Alat pengendap debu Cottrell pada cerobong asap pabrik bekerja memisahkan partikel polutan padat bermuatan di udara dengan prinsip ....",
+      "options": [
+        "Peptisasi mekanik",
+        "Efek Tyndall",
+        "Liofilisasi",
+        "Elektroforesis",
+        "Gerak Brown"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Sol Fe(OH)₃ bermuatan positif. Di antara larutan 0,1 M berikut, elektrolit yang PALING KUAT daya koagulasinya terhadap sol Fe(OH)₃ adalah ....",
+      "options": [
+        "NaCl",
+        "KNO₃",
+        "Na₃PO₄",
+        "MgSO₄",
+        "BaCl₂"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Berikut ini yang merupakan pasangan sifat khas koloid HIDROFIL (liofil) adalah ....",
+      "options": [
+        "Mudah digumpalkan oleh sedikit elektrolit dan bersifat ireversibel",
+        "Viskositasnya lebih kecil dari air dan selalu tak bermuatan",
+        "Hanya terbentuk melalui metode busur Bredig",
+        "Tidak menghamburkan cahaya dan lolos penyaring ultra",
+        "Suka pelarut, viskositas tinggi, dan bersifat reversibel"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pembuatan sol Fe(OH)₃ dengan cara meneteskan larutan FeCl₃ ke dalam air mendidih termasuk metode ....",
+      "options": [
+        "Dispersi secara busur Bredig",
+        "Kondensasi melalui reaksi hidrolisis",
+        "Dispersi secara peptisasi",
+        "Dispersi secara mekanik",
+        "Koagulasi dengan penambahan tawas"
+      ],
+      "answer": 1
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara cepat membedakan apakah suatu campuran sehari-hari termasuk larutan sejati, koloid, atau suspensi?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Sifat koloid mana yang menurutmu paling menarik penerapannya dalam kehidupan atau bidang kesehatan? Jelaskan alasannya."
+    }
+  ]
+}

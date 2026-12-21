@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "titrasi-asam-basa-indikator-11",
+  "meta": {
+    "judul": "Titrasi Asam–Basa, Kurva Titrasi, dan Pemilihan Indikator",
+    "subjudul": "Menghitung konsentrasi analit dengan rumus ekivalen, membaca pH titik ekivalen kurva titrasi, dan memilih indikator tepat untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Larutan Asam Basa & Titrasi",
+    "estimasiMenit": 55,
+    "prasyarat": ["Teori asam-basa dan perhitungan pH", "Konsep mol dan molaritas (M)"],
+    "kataKunci": ["titrasi", "titik ekivalen", "titik akhir", "indikator", "fenolftalein", "metil merah", "kurva titrasi"],
+    "tujuanPembelajaran": [
+      "Menentukan konsentrasi larutan asam atau basa menggunakan persamaan a·Ma·Va = b·Mb·Vb.",
+      "Membedakan titik ekivalen (stoikiometris) dari titik akhir titrasi (perubahan warna indikator).",
+      "Memilih indikator yang trayek perubahan pH-nya mencakup lonjakan pH titik ekivalen."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَيْلٌ لِّلْمُطَفِّفِينَ ۝ الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ ۝ وَإِذَا كَالُوهُمْ أَوْ وَّزَنُوهُمْ يُخْسِرُونَ",
+    "arti": "Celakalah bagi orang-orang yang curang (dalam menakar dan menimbang)! Yaitu orang-orang yang apabila menerima takaran dari orang lain mereka minta dipenuhi, dan apabila mereka menakar atau menimbang (untuk orang lain), mereka mengurangi.",
+    "sumber": "QS. Al-Mutaffifin (83): 1–3",
+    "tadabbur": "Titrasi melatih ketelitian dan kejujuran menakar setetes demi setetes: perbedaan satu tetes di dekat titik ekivalen mampu mengubah hasil analisis kadar secara drastis."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Titrasi Asam–Basa",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "tt-rumus", "label": "Rumus Ekivalen", "ringkasan": "a·Ma·Va = b·Mb·Vb saat mol H⁺ tepat sama dengan mol OH⁻.", "targetStepIndex": 0 },
+      { "id": "tt-te", "label": "Titik Ekivalen vs Akhir", "ringkasan": "Ekivalen = stoikiometris; akhir = indikator berubah warna.", "targetStepIndex": 1 },
+      { "id": "tt-kurva", "label": "3 Jenis Kurva Titrasi", "ringkasan": "AK+BK → pH=7; AL+BK → pH>7; AK+BL → pH<7.", "targetStepIndex": 2 },
+      { "id": "tt-ind", "label": "Pemilihan Indikator", "ringkasan": "AL+BK pakai fenolftalein (8,3–10); AK+BL pakai metil merah/jingga.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Persamaan Titik Ekivalen Titrasi", "rumus": "a · Mₐ · Vₐ = b · Mᵦ · Vᵦ", "keterangan": "a = valensi asam (H⁺), b = valensi basa (OH⁻); V dalam mL atau L (satuan sama)." },
+    { "label": "Nilai pH Titik Ekivalen", "rumus": "AK+BK: pH = 7 || AL+BK: pH > 7 || AK+BL: pH < 7", "keterangan": "Dipengaruhi oleh hidrolisis garam yang terbentuk pada titik ekivalen." }
+  ],
+  "konstanta": [
+    { "simbol": "Fenolftalein (PP)", "nilai": "8,3–10,0", "catatan": "Tak berwarna → merah muda/ungu" },
+    { "simbol": "Bromtimol Biru (BTB)", "nilai": "6,0–7,6", "catatan": "Kuning → biru" },
+    { "simbol": "Metil Merah (MM)", "nilai": "4,2–6,2", "catatan": "Merah → kuning" },
+    { "simbol": "Metil Jingga (MO)", "nilai": "3,1–4,4", "catatan": "Merah → kuning" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa dalam titrasi cuka dapur (asam asetat lemah) dengan NaOH (basa kuat), pH titik ekivalen berada di atas 7 sehingga indikator fenolftalein lebih tepat daripada metil jingga?",
+    "narasi": [
+      "Pada titik ekivalen titrasi ==CH₃COOH + NaOH → CH₃COONa + H₂O==, seluruh asam dan basa tepat habis, tetapi ==garam CH₃COONa mengalami hidrolisis anion== menghasilkan ion OH⁻ sehingga ==pH titik ekivalen > 7 (basa, ~8,8)==. Karena itu, indikator wajib dipilih yang trayek warnanya berada di wilayah basa seperti ==fenolftalein (8,3–10,0)==."
+    ],
+    "gambar": {
+      "src": "./assets/img/titrasi-asam-basa-indikator-11/fenomena.webp",
+      "alt": "Buret titrasi di atas labu Erlenmeyer merah muda di kiri dan grafik kurva titrasi berbentuk huruf S dengan titik ekivalen di kanan.",
+      "caption": "Rangkaian titrasi (kiri) dan lonjakan tajam pH di sekitar titik ekivalen pada kurva titrasi (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "tt-hs-bur", "x": 31, "y": 24, "label": "Buret (Titran)", "penjelasan": "Berisi larutan standar yang telah diketahui konsentrasinya secara pasti." },
+        { "id": "tt-hs-fl", "x": 31, "y": 72, "label": "Labu Analit + Indikator", "penjelasan": "Perubahan warna tipis permanen menandai titik akhir titrasi." },
+        { "id": "tt-hs-te", "x": 67, "y": 49, "label": "Titik Ekivalen (pH Lonjak)", "penjelasan": "mol H⁺ = mol OH⁻; pH = 7 hanya untuk asam kuat + basa kuat!" },
+        { "id": "tt-hs-cur", "x": 81, "y": 30, "label": "Daerah Kelebihan Titran", "penjelasan": "Setelah titik ekivalen, pH dikendalikan oleh sisa basa/asam penitrasi." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Rumus Stoikiometri Titrasi (a·Mₐ·Vₐ = b·Mᵦ·Vᵦ)",
+      "layout": "split",
+      "paragraf": [
+        "Pada ==titik ekivalen==, jumlah mol H⁺ dari asam tepat sama dengan jumlah mol OH⁻ dari basa. Perhatikan ==valensi asam (a)== seperti H₂SO₄ (a = 2) dan ==valensi basa (b)== seperti Ba(OH)₂ (b = 2)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Titik Ekivalen Titrasi",
+          "syarat": "Vₐ dan Vᵦ wajib memakai satuan volume yang sama (keduanya mL atau keduanya L)",
+          "rumus": "a · Mₐ · Vₐ = b · Mᵦ · Vᵦ",
+          "kapanDipakai": "Menentukan konsentrasi larutan yang belum diketahui dari volume titrasi",
+          "keterangan": [
+            { "simbol": "a, b", "arti": "jumlah H⁺ per asam / OH⁻ per basa", "satuan": "bilangan bulat" },
+            { "simbol": "Mₐ, Mᵦ", "arti": "molaritas asam dan basa", "satuan": "mol/L (M)" },
+            { "simbol": "Vₐ, Vᵦ", "arti": "volume asam dan basa", "satuan": "mL atau L" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "phTitrationPlot",
+        "config": { "defaultPh": 8.8, "defaultIndicator": "pp" },
+        "caption": "Uji perubahan warna indikator fenolftalein (PP) dan universal di sepanjang rentang pH 1–14."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Tiga Jenis Kurva Titrasi & Pemilihan Indikator",
+      "layout": "wide",
+      "paragraf": ["Pilih indikator yang ==trayek perubahan pH-nya jatuh pada bagian lonjakan vertikal kurva== di sekitar titik ekivalen."],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Panduan Indikator Berdasarkan Jenis Titrasi",
+          "kolom": ["Pasangan Titrasi", "pH Titik Ekivalen", "Indikator Paling Tepat"],
+          "baris": [
+            ["Asam Kuat + Basa Kuat (HCl + NaOH)", "= 7 (netral)", "Fenolftalein (PP), BTB, atau Metil Merah"],
+            ["Asam Lemah + Basa Kuat (CH₃COOH + NaOH)", "> 7 (basa, ~8,8)", "Fenolftalein (PP, 8,3–10,0)"],
+            ["Asam Kuat + Basa Lemah (HCl + NH₃)", "< 7 (asam, ~5,3)", "Metil Merah (4,2–6,2) atau Metil Jingga"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi Titrasi",
+      "layout": "wide",
+      "paragraf": ["Jangan menganggap titik ekivalen selalu pH 7!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Titrasi",
+          "item": [
+            { "salah": "Titik ekivalen semua titrasi asam–basa selalu berada pada pH = 7.", "benar": "Hanya asam kuat + basa kuat yang titik ekivalennya pH = 7.", "alasan": "Pada titrasi melibatkan asam/basa lemah, garam yang terbentuk mengalami hidrolisis." },
+            { "salah": "Lupa mengalikan valensi a = 2 untuk H₂SO₄ dalam perhitungan titrasi.", "benar": "Gunakan a·Mₐ·Vₐ = b·Mᵦ·Vᵦ.", "alasan": "1 mol H₂SO₄ melepaskan 2 mol H⁺ sehingga butuh 2 mol NaOH." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Titrasi H₂SO₄ dengan NaOH", "soal": "25 mL H₂SO₄ tepat dinetralkan oleh 50 mL NaOH 0,1 M. Hitung molaritas H₂SO₄.", "diketahui": ["a = 2 (H₂SO₄), b = 1 (NaOH)"], "strategi": "2·Mₐ·25 = 1·0,1·50.", "langkahPenyelesaian": ["50·Mₐ = 5 → Mₐ = 0,1 M."], "jawabanAkhir": "[H₂SO₄] = 0,1 M." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Rata-rata Volume Titrasi Triplo", "soal": "Tiga kali titrasi memberi V(NaOH): 19,8 mL; 20,0 mL; 20,2 mL. Hitung volume rata-rata.", "diketahui": ["Data konsisten"], "strategi": "Bagi jumlah tiga volume dengan 3.", "langkahPenyelesaian": ["(19,8 + 20,0 + 20,2) / 3 = 60,0 / 3 = 20,0 mL."], "jawabanAkhir": "V rata-rata = 20,0 mL." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Indikator untuk HCl + NH₃", "soal": "Indikator mana yang cocok untuk titrasi NH₃ (basa lemah) dengan HCl (asam kuat)?", "diketahui": ["Titik ekivalen pH < 7 (garam NH₄Cl asam)"], "strategi": "Pilih indikator trayek asam.", "langkahPenyelesaian": ["Metil merah (4,2–6,2) berubah warna tepat pada lonjakan asam."], "jawabanAkhir": "Metil merah (atau metil jingga)." },
+    { "id": "cs-4", "kategori": "penerapan", "judul": "Kadar Asam Asetat pada Cuka", "soal": "Mengapa pipet gondok dipakai untuk mengambil analit cuka, bukan gelas ukur biasa?", "diketahui": ["Analisis kuantitatif butuh ketelitian volume tinggi"], "strategi": "Bandingkan akurasi alat ukur.", "langkahPenyelesaian": ["Pipet gondok memiliki ketelitian jauh lebih tinggi dibanding gelas ukur."], "jawabanAkhir": "Untuk meminimalkan galat pengukuran volume analit." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Titrasi Asam Diprotik", "tipe": "hitungan", "soal": "Sebanyak 20 mL larutan H₂SO₄ tepat dinetralkan oleh 40 mL larutan KOH 0,2 M. Hitung molaritas H₂SO₄ tersebut." },
+    { "id": "latihan-mandiri-2", "kategori": "Titrasi Cuka Dapur", "tipe": "hitungan", "soal": "Sebanyak 10 mL cuka encer dititrasi dengan 25 mL NaOH 0,1 M (a=1, b=1). Hitung molaritas CH₃COOH dalam larutan cuka encer itu." },
+    { "id": "latihan-mandiri-3", "kategori": "Titrasi Basa Bervalensi Dua", "tipe": "hitungan", "soal": "Hitung volume Ba(OH)₂ 0,05 M yang diperlukan untuk menetralkan tepat 25 mL HCl 0,2 M." },
+    { "id": "latihan-mandiri-4", "kategori": "Titik Ekivalen vs Titik Akhir", "tipe": "konsep", "soal": "Jelaskan perbedaan antara titik ekivalen dan titik akhir titrasi." },
+    { "id": "latihan-mandiri-5", "kategori": "Pemilihan Indikator", "tipe": "konsep", "soal": "Mengapa fenolftalein (8,3–10,0) tidak cocok dipakai untuk titrasi HCl dengan larutan amonia (NH₃)?" }
+  ],
+  "evaluasi": [
+    { "q": "Saat mol H⁺ tepat sama dengan mol OH⁻ pada titrasi disebut ....", "options": ["Titik didih", "Titik beku", "Titik ekivalen", "Titik leleh", "Titik kritis"], "answer": 2 },
+    { "q": "Indikator yang paling tepat untuk titrasi CH₃COOH (lemah) dengan NaOH (kuat) adalah ....", "options": ["Metil jingga (3,1–4,4)", "Metil merah (4,2–6,2)", "Fenolftalein (8,3–10,0)", "Bromfenol biru (3,0–4,6)", "Tidak perlu indikator"], "answer": 2 },
+    { "q": "Jika 25 mL HCl dinetralkan tepat oleh 50 mL NaOH 0,1 M, maka molaritas HCl adalah ....", "options": ["0,05 M", "0,10 M", "0,20 M", "0,40 M", "0,50 M"], "answer": 2 },
+    { "q": "Nilai pH titik ekivalen pada titrasi HCl dengan NH₃(aq) adalah ....", "options": ["< 7 (asam)", "= 7 (netral)", "> 7 (basa)", "= 14", "= 0"], "answer": 0 },
+    { "q": "Pada titrasi H₂SO₄ dengan NaOH, nilai valensi asam (a) dan basa (b) berturut-turut adalah ....", "options": ["1 dan 1", "1 dan 2", "2 dan 1", "2 dan 2", "3 dan 1"], "answer": 2 },
+    { "q": "Warna indikator fenolftalein (PP) dalam larutan asam (pH 3) adalah ....", "options": ["Merah pekat", "Biru", "Tak berwarna", "Kuning", "Hijau"], "answer": 2 },
+    { "q": "Sebanyak 20 mL H₂SO₄ 0,1 M tepat dinetralkan oleh ... mL NaOH 0,2 M.", "options": ["10 mL", "20 mL", "30 mL", "40 mL", "50 mL"], "answer": 1 },
+    { "q": "Alat kaca berskala halus berkeran di bagian bawah untuk meneteskan titran adalah ....", "options": ["Gelas kimia", "Buret", "Corong pisah", "Cawan penguap", "Tabung reaksi"], "answer": 1 },
+    { "q": "Indikator metil merah (4,2–6,2) paling cocok digunakan pada titrasi ....", "options": ["CH₃COOH + NaOH", "HCl + NH₃", "H₂CO₃ + KOH", "HF + NaOH", "Asam sitrat + NaOH"], "answer": 1 },
+    { "q": "Jika saat titrasi analit berubah warna merah muda pekat karena kelebihan banyak tetes NaOH, artinya ....", "options": ["Titrasi sangat tepat", "Melewati titik akhir (galat positif)", "Belum mencapai titik ekivalen", "Indikator rusak", "pH masih 2"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Mengapa pengulangan titrasi (duplo/triplo) selalu dianjurkan dalam analisis laboratorium?" },
+    { "id": "refleksi-2", "pertanyaan": "Bagaimana hidrolisis garam menjelaskan posisi pH titik ekivalen pada ketiga jenis titrasi?" }
+  ]
+}

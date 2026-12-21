@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "haloalkana-substitusi-eliminasi-12",
+  "meta": {
+    "judul": "Haloalkana: Reaksi Substitusi Nukleofilik (SN1/SN2) dan Eliminasi (E1/E2)",
+    "subjudul": "Memahami tata nama, polaritas ikatan C–X, mekanisme SN1 vs SN2, kompetisi eliminasi E1/E2, serta dampak lingkungan senyawa organohalogen untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Tata nama alkana bercabang dan alkena",
+      "Konsep keelektronegativitas, ikatan kovalen polar, dan laju reaksi",
+      "Kaidah Zaitsev pada pembentukan alkena"
+    ],
+    "kataKunci": [
+      "haloalkana",
+      "nukleofil",
+      "gugus pergi",
+      "SN2 dan SN1",
+      "eliminasi E2 dan E1",
+      "inversi konfigurasi",
+      "CFC dan ozon"
+    ],
+    "tujuanPembelajaran": [
+      "Menamai senyawa haloalkana menurut IUPAC dan menjelaskan polaritas ikatan C–X serta urutan kekuatan gugus pergi halida.",
+      "Membedakan mekanisme substitusi nukleofilik SN2 (serentak, substrat primer) dan SN1 (melalui karbokation, substrat tersier).",
+      "Memprediksi hasil kompetisi substitusi vs eliminasi berdasarkan jenis haloalkana, pelarut, kebasaan pereaksi, dan suhu."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا وَادْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ",
+    "arti": "Dan janganlah kamu berbuat kerusakan di bumi setelah (diciptakan) dengan baik. Berdoalah kepada-Nya dengan rasa takut dan penuh harap. Sesungguhnya rahmat Allah sangat dekat kepada orang-orang yang berbuat kebaikan.",
+    "sumber": "QS. Al-A'raf (7): 56",
+    "tadabbur": "Senyawa haloalkana seperti CFC dulu sangat membantu sebagai pendingin, tetapi terbukti merusak lapisan ozon stratosfer yang melindungi bumi. Ilmu kimia membekali kita kebijaksanaan untuk merancang bahan alternatif ramah lingkungan tanpa merusak keseimbangan alam."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Haloalkana, Substitusi & Eliminasi",
+    "deskripsi": "Klik simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "hl-pol",
+        "label": "Struktur & Polaritas C–X",
+        "ringkasan": "Karbon bermuatan parsial positif (δ+) diserang nukleofil; kekuatan gugus pergi: I⁻ > Br⁻ > Cl⁻ >> F⁻.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "hl-sn",
+        "label": "Substitusi SN2 vs SN1",
+        "ringkasan": "SN2: 1 tahap, inversi, suka 1°; SN1: 2 tahap lewat karbokation, rasemisasi, suka 3°.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "hl-el",
+        "label": "Eliminasi E2 vs E1",
+        "ringkasan": "Basa kuat dalam alkohol + panas memicu eliminasi E2 membentuk alkena mayor Zaitsev.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "hl-komp",
+        "label": "Kompetisi SN vs E",
+        "ringkasan": "Kendali produk melalui pilihan substrat (1°/2°/3°), pelarut (air vs etanol), dan suhu.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "hl-env",
+        "label": "Dampak Lingkungan & CFC",
+        "ringkasan": "Radikal Cl• dari CFC mengurai ozon O₃; beralih ke refrigeran ramah ozon dan kimia hijau.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Hukum Laju SN2 & E2 (Bimolekuler)",
+      "rumus": "v = k · [R–X] · [Nu⁻ atau Basa] || Orde total = 2",
+      "keterangan": "Berlangsung satu tahap serentak; konsentrasi nukleofil/basa dan substrat sama-sama menentukan laju."
+    },
+    {
+      "label": "Hukum Laju SN1 & E1 (Unimolekuler)",
+      "rumus": "v = k · [R–X] || Orde total = 1",
+      "keterangan": "Tahap lambat adalah pelepasan gugus pergi X⁻ membentuk karbokation; laju tidak bergantung konsentrasi nukleofil."
+    },
+    {
+      "label": "Neraca Kompetisi Substitusi–Eliminasi",
+      "rumus": "Fraksi Eliminasi = [[ Mol alkena terbentuk | Mol haloalkana bereaksi ]] × 100%",
+      "keterangan": "Setiap 1 mol R–X yang terkonversi penuh menghasilkan total 1 mol (alkohol + alkena) dan 1 mol ion halida X⁻."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Gugus Pergi Terbaik",
+      "nilai": "I⁻ > Br⁻ > Cl⁻ >> F⁻",
+      "catatan": "Energi ikat C–I paling lemah (~240 kJ/mol) sehingga paling reaktif"
+    },
+    {
+      "simbol": "Reaktivitas SN2",
+      "nilai": "CH₃X > 1° > 2° >> 3° (hampir nol)",
+      "catatan": "Dikendalikan halangan sterik saat serangan belakang"
+    },
+    {
+      "simbol": "Reaktivitas SN1 / E1",
+      "nilai": "3° > 2° >> 1° > CH₃X",
+      "catatan": "Dikendalikan kestabilan karbokation antara"
+    },
+    {
+      "simbol": "Protokol Montreal",
+      "nilai": "Penghapusan CFC (Freon)",
+      "catatan": "1 radikal Cl• dapat merusak ribuan molekul ozon (O₃)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa bromoetana yang dipanaskan bersama KOH dalam air menghasilkan alkohol (etanol), sedangkan pereaksi KOH yang sama dalam etanol panas justru menghasilkan gas etena?",
+    "narasi": [
+      "Pada ==haloalkana (R–X)==, atom halogen menarik elektron ikatan sehingga atom karbon pembawanya menjadi ==pusat elektrofilik (δ+)==. Akibatnya, pereaksi kaya elektron seperti ion hidroksida (OH⁻) dapat bertindak dengan dua peran: sebagai ==nukleofil (substitusi)== atau sebagai ==basa penarik proton (eliminasi)==.",
+      "Pilihan pelarut, suhu, serta struktur haloalkana (primer, sekunder, atau tersier) menjadi saklar pengendali apakah molekul menempuh ==jalur SN1/SN2 atau eliminasi E1/E2==."
+    ],
+    "gambar": {
+      "src": "./assets/img/haloalkana-substitusi-eliminasi-12/fenomena.webp",
+      "alt": "Diagram dua jalur reaksi bromoetana dengan ion hidroksida: jalur kiri dalam pelarut air menghasilkan cairan etanol (substitusi), jalur kanan dalam etanol panas menghasilkan gelembung gas etena (eliminasi).",
+      "caption": "Persaingan reaksi bromoetana dengan OH⁻: pelarut berair mendukung substitusi menjadi etanol, sedangkan pelarut alkohol panas mendorong eliminasi menjadi gas etena.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hl-hs-sub",
+          "x": 14,
+          "y": 24,
+          "label": "Karbon Elektrofilik (Cδ+–Brδ−)",
+          "penjelasan": "Perbedaan keelektronegativitas membuat atom C bermuatan parsial positif sehingga siap diserang nukleofil atau kehilangan H-β."
+        },
+        {
+          "id": "hl-hs-sn",
+          "x": 16,
+          "y": 80,
+          "label": "Jalur Substitusi (KOH Berair)",
+          "penjelasan": "Ion OH⁻ menyerang atom C–Br menggantikan Br⁻, menghasilkan etanol cair dalam larutan."
+        },
+        {
+          "id": "hl-hs-el",
+          "x": 86,
+          "y": 80,
+          "label": "Jalur Eliminasi (KOH Alkoholik Panas)",
+          "penjelasan": "Pada suhu tinggi dan medium etanol, basa menarik atom H-β sembari melepas Br⁻ membentuk gas etena (C₂H₄)."
+        },
+        {
+          "id": "hl-hs-lg",
+          "x": 86,
+          "y": 22,
+          "label": "Ion Bromida (Gugus Pergi Baik)",
+          "penjelasan": "Ion Br⁻ stabil dan mudah lepas; setiap mol bromoetana yang bereaksi tetap melepas 1 mol Br⁻ pada kedua jalur."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Tata Nama, Klasifikasi, dan Polaritas Ikatan C–X",
+      "layout": "wide",
+      "paragraf": [
+        "==Haloalkana (alkil halida, R–X)== terbentuk ketika satu atau lebih atom H pada alkana digantikan oleh halogen (F, Cl, Br, I). Penamaan IUPAC memberi awalan fluoro-, kloro-, bromo-, atau iodo- dengan penomoran rantai induk dari ujung yang memberi lokan substituen terendah serta diurutkan secara alfabetis (misal 2-bromo-3-klorobutana).",
+        "Berdasarkan jumlah atom C yang terikat pada karbon pembawa halogen (C-α), haloalkana dikelompokkan menjadi ==primer (1°)==, ==sekunder (2°)==, dan ==tersier (3°)==. Karena energi ikat C–I paling lemah dan I⁻ paling stabil, laju pelepasan gugus pergi mengikuti urutan ==R–I > R–Br > R–Cl >> R–F==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Klasifikasi Haloalkana & Contoh",
+          "kolom": ["Golongan", "Ciri Struktur pada C-α", "Contoh Senyawa", "Kestabilan Karbokation"],
+          "baris": [
+            ["Primer (1°)", "C–X mengikat 1 atom C lain (–CH₂X)", "1-bromopropana (CH₃CH₂CH₂Br)", "Sangat tidak stabil (hindari SN1)"],
+            ["Sekunder (2°)", "C–X mengikat 2 atom C lain (–CHX–)", "2-klorobutana (CH₃CHClCH₂CH₃)", "Sedang (bisa SN2 atau SN1/E2)"],
+            ["Tersier (3°)", "C–X mengikat 3 atom C lain", "2-bromo-2-metilpropana ((CH₃)₃CBr)", "Sangat stabil (SN1 / E1 cepat)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Mekanisme Substitusi Nukleofilik: SN2 vs SN1",
+      "layout": "split",
+      "paragraf": [
+        "Pada ==SN2 (Substitusi Nukleofilik Bimolekuler)==, nukleofil kuat menyerang karbon C-α ==dari sisi belakang (180° terhadap gugus pergi X)== secara serentak dalam satu tahap tanpa karbokation. Akibatnya terjadi ==inversi konfigurasi== (mirip payung terbalik). Karena harus menembus sisi belakang, SN2 paling cepat pada ==metil dan haloalkana primer (1°)== dan hampir mustahil pada haloalkana tersier (3°) karena halangan sterik.",
+        "Sebaliknya, ==SN1 (Substitusi Nukleofilik Unimolekuler)== berjalan dua tahap: tahap lambat berupa putusnya C–X membentuk ==karbokation planar (sp²)==, diikuti tahap cepat masuknya nukleofil dari kedua sisi sehingga menghasilkan campuran ==rasemik==. SN1 didominasi oleh ==haloalkana tersier (3°)==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Kinetika Reaksi SN2 vs SN1",
+          "syarat": "Substrat haloalkana R–X bereaksi dengan nukleofil Nu⁻ dalam pelarut yang sesuai",
+          "rumus": "SN2: v = k₂ · [R–X] · [Nu⁻] || SN1: v = k₁ · [R–X]",
+          "kapanDipakai": "Memprediksi dampak pengubahan konsentrasi nukleofil terhadap laju reaksi substitusi",
+          "keterangan": [
+            { "simbol": "[R–X]", "arti": "konsentrasi molar haloalkana", "satuan": "mol/L" },
+            { "simbol": "[Nu⁻]", "arti": "konsentrasi molar nukleofil", "satuan": "mol/L" },
+            { "simbol": "k₂, k₁", "arti": "tetapan laju reaksi SN2 dan SN1", "satuan": "bergantung suhu" }
+          ],
+          "catatan": "Jika konsentrasi Nu⁻ dinaikkan 2×, laju SN2 ikut naik 2×, sedangkan laju SN1 tetap sama!"
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Gunakan Peta Reaksi untuk membandingkan reaksi eliminasi Zaitsev dengan pola substitusi/adisi senyawa karbon."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Mekanisme Eliminasi (E2 vs E1) & Pembentukan Alkena",
+      "layout": "wide",
+      "paragraf": [
+        "Ketika pereaksi bertindak sebagai ==basa== dan mengambil proton dari karbon tetangga (H-β), terjadi ==reaksi eliminasi== membentuk ikatan rangkap C=C. ==E2 (Eliminasi Bimolekuler)== berlangsung satu tahap serentak dengan laju v = k[R–X][Basa] dan menyukai basa kuat dalam pelarut alkohol panas.",
+        "==E1 (Eliminasi Unimolekuler)== melewati zat antara karbokation yang sama seperti SN1, terjadi terutama pada ==haloalkana tersier dengan basa lemah dan suhu tinggi==. Baik E2 maupun E1 dengan basa berukuran normal seperti OH⁻ atau C₂H₅O⁻ mematuhi ==kaidah Zaitsev== menghasilkan alkena yang paling tersubstitusi sebagai produk mayor."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Perbandingan SN2, SN1, E2, dan E1",
+          "kolom": ["Aspek", "SN2", "SN1", "E2", "E1"],
+          "baris": [
+            ["Jumlah Tahap", "1 tahap serentak", "2 tahap (karbokation)", "1 tahap serentak", "2 tahap (karbokation)"],
+            ["Orde Laju", "Orde 2: [R–X][Nu⁻]", "Orde 1: [R–X]", "Orde 2: [R–X][Basa]", "Orde 1: [R–X]"],
+            ["Substrat Ideal", "Metil, 1° > 2°", "3° > 2°", "3° > 2° > 1°", "3° > 2°"],
+            ["Stereokimia / Produk", "Inversi konfigurasi", "Rasemisasi", "Alkena Zaitsev (anti-periplanar)", "Alkena Zaitsev"],
+            ["Kondisi Kunci", "Nu⁻ kuat, pelarut polar aprotik / air dingin", "Nu⁻ lemah, pelarut polar protik", "Basa kuat + alkohol + panas", "Basa lemah + panas"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Mengendalikan Kompetisi Substitusi vs Eliminasi",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam sintesis nyata, substitusi dan eliminasi sering berlangsung bersaing. Kimiawan mengendalikan rasio produk dengan mengatur ==struktur substrat==, ==jenis pelarut==, ==kekuatan/ukuran basa==, dan ==suhu==.",
+        "Secara ringkas: (1) ==suhu tinggi selalu menguntungkan eliminasi== karena pembentukan dua/tiga molekul produk dari dua reaktan meningkatkan entropi; (2) ==pelarut air (KOH aq)== cenderung mendorong substitusi, sedangkan ==etanol panas (KOH alc)== mendorong eliminasi; (3) ==basa meruah (misal kalium tert-butoksida)== sukar menyerang karbon secara SN2 sehingga hampir seluruhnya melakukan eliminasi."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Neraca Kompetisi Substitusi vs Eliminasi",
+          "syarat": "Konversi sempurna haloalkana (R–X) melalui jalur paralel substitusi dan eliminasi",
+          "rumus": "% Eliminasi = [[ n(alkena) | n(R–X awal) ]] × 100% || n(alkohol) + n(alkena) = n(X⁻) = n(R–X awal)",
+          "kapanDipakai": "Menghitung rasio produk etanol/alkohol vs etena/alkena serta total ion halida X⁻ yang terlepas",
+          "keterangan": [
+            { "simbol": "n(alkena)", "arti": "jumlah mol produk alkena jalur eliminasi", "satuan": "mol" },
+            { "simbol": "n(alkohol)", "arti": "jumlah mol produk alkohol jalur substitusi", "satuan": "mol" },
+            { "simbol": "n(X⁻)", "arti": "jumlah mol ion halida yang terlepas", "satuan": "mol" }
+          ],
+          "catatan": "Total karbon dan halogen selalu lestari terlepas dari berapa pun persen jalur eliminasinya."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Pengecualian Praktis untuk Substrat Tersier (3°)",
+          "isi": "Haloalkana tersier seperti (CH₃)₃CBr TIDAK BISA mengalami SN2 karena ketiga gugus metil memblokir serangan dari belakang. Dengan KOH dalam etanol panas, reaksi langsung menuju eliminasi E2 menghasilkan 2-metilpropena hampir 100%; sedangkan dengan air atau etanol dingin (nukleofil lemah), reaksi melewati jalur karbokation SN1."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Aplikasi, Dampak Lingkungan (CFC), & Anti-Miskonsepsi",
+      "layout": "wide",
+      "paragraf": [
+        "Senyawa haloalkana digunakan luas sebagai pelarut, bahan baku plastik PVC (dari vinil klorida), anestesi, dan refrigeran. Namun senyawa ==klorofluorokarbon (CFC, seperti CF₂Cl₂)== sangat stabil di troposfer sehingga naik ke stratosfer dan dipecah sinar UV menghasilkan ==radikal bebas Cl•== yang secara katalitik merusak lapisan ozon (O₃).",
+        "Penggunaan bahan pengganti bebas klorin dan berumur pendek di atmosfer merupakan wujud tanggung jawab ilmiah menjaga kelestarian bumi."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Haloalkana",
+          "item": [
+            {
+              "salah": "Karena fluorin paling elektronegatif, fluoroalkana (R–F) bereaksi SN2 paling cepat.",
+              "benar": "Fluoroalkana (R–F) justru paling lambat dan hampir inert terhadap SN2; iodoalkana (R–I) paling cepat.",
+              "alasan": "Laju reaksi dikendalikan oleh kemudahan putusnya ikatan C–X: ikatan C–F sangat kuat dan F⁻ bukan gugus pergi yang baik."
+            },
+            {
+              "salah": "Jika laju substitusi suatu haloalkana tersier tidak berubah saat [OH⁻] diduakalikan, berarti tidak terjadi reaksi.",
+              "benar": "Reaksi tetap berjalan melalui mekanisme SN1 (orde 0 terhadap nukleofil).",
+              "alasan": "Tahap penentu laju SN1 hanyalah ionisasi R–X menjadi karbokation, sehingga [Nu⁻] tidak muncul dalam rumus laju."
+            },
+            {
+              "salah": "Substitusi dan eliminasi pada bromoetana menghasilkan jumlah mol Br⁻ yang berbeda.",
+              "benar": "Untuk konversi 100%, baik substitusi maupun eliminasi sama-sama melepaskan tepat 1 mol Br⁻ per mol bromoetana.",
+              "alasan": "Pada kedua jalur, atom Br selalu lepas sebagai ion bromida."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Menentukan Mekanisme SN1 vs SN2",
+      "soal": "Bandingkan mekanisme substitusi nukleofilik utama antara (a) 1-bromopropana dengan NaCN dalam DMSO, dan (b) 2-bromo-2-metilpropana dalam campuran air–etanol suhu ruang!",
+      "diketahui": [
+        "(a) Substrat 1°, nukleofil kuat CN⁻, pelarut aprotik DMSO",
+        "(b) Substrat 3°, nukleofil lemah H₂O/EtOH, pelarut protik"
+      ],
+      "strategi": "Tinjau golongan substrat (1° vs 3°), kekuatan nukleofil, dan jenis pelarut.",
+      "langkahPenyelesaian": [
+        "(a) 1-bromopropana memiliki halangan sterik sangat kecil dan CN⁻ adalah nukleofil kuat → berjalan 1 tahap via SN2 menghasilkan butananitril.",
+        "(b) 2-bromo-2-metilpropana membentuk karbokation tersier yang stabil dan terhalang sterik → berjalan 2 tahap via SN1."
+      ],
+      "jawabanAkhir": "(a) Mekanisme SN2 | (b) Mekanisme SN1."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Memprediksi Produk Reaksi Haloalkana dengan KOH",
+      "soal": "Tuliskan produk organik utama dari reaksi 2-kloropentana ketika dipanaskan bersama KOH dalam pelarut etanol!",
+      "diketahui": [
+        "2-kloropentana: CH₃–CH(Cl)–CH₂–CH₂–CH₃",
+        "Pereaksi: KOH dalam etanol + pemanasan (kondisi eliminasi E2)"
+      ],
+      "strategi": "Gunakan jalur E2 dan pilih alkena paling tersubstitusi sesuai kaidah Zaitsev.",
+      "langkahPenyelesaian": [
+        "C-α berada pada C2. Pelepasan H-β dari C1 menghasilkan pent-1-ena (monosubstitusi).",
+        "Pelepasan H-β dari C3 menghasilkan pent-2-ena (disubstitusi, lebih stabil)."
+      ],
+      "jawabanAkhir": "Pent-2-ena (produk mayor Zaitsev), disertai hasil samping KCl dan H₂O."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Neraca Massa Kompetisi Substitusi dan Eliminasi",
+      "soal": "Sebanyak 0,80 mol bromoetana bereaksi sempurna dengan larutan KOH sehingga 35% di antaranya menempuh jalur eliminasi dan sisanya substitusi. Hitung mol etanol, etena, dan ion Br⁻ yang dihasilkan!",
+      "diketahui": [
+        "Mol bromoetana awal = 0,80 mol (konversi 100%)",
+        "Fraksi eliminasi = 35% = 0,35; fraksi substitusi = 65% = 0,65"
+      ],
+      "strategi": "Kalikan mol awal dengan fraksi tiap jalur; ingat setiap mol bromoetana yang bereaksi tetap menghasilkan 1 mol Br⁻.",
+      "langkahPenyelesaian": [
+        "Mol etena (jalur eliminasi) = 0,35 × 0,80 = 0,28 mol.",
+        "Mol etanol (jalur substitusi) = 0,65 × 0,80 = 0,52 mol.",
+        "Mol Br⁻ total = 0,28 + 0,52 = 0,80 mol."
+      ],
+      "jawabanAkhir": "0,52 mol etanol, 0,28 mol etena, dan 0,80 mol Br⁻."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengapa CFC Merusak Lapisan Ozon di Stratosfer?",
+      "soal": "Freon-12 (CF₂Cl₂) bersifat tidak beracun dan sangat stabil di permukaan bumi, tetapi dilarang penggunaannya secara global. Jelaskan mekanisme kimianya di atmosfer!",
+      "diketahui": [
+        "CF₂Cl₂ mengandung ikatan C–Cl dan C–F",
+        "Stratosfer terpapar radiasi UV berenergi tinggi"
+      ],
+      "strategi": "Bandingkan kestabilan di troposfer dengan pemutusan homolitik ikatan C–Cl oleh sinar UV di stratosfer.",
+      "langkahPenyelesaian": [
+        "Karena sangat stabil, CF₂Cl₂ tidak hancur di atmosfer bawah dan berdifusi naik hingga stratosfer.",
+        "Sinar UV memecah ikatan C–Cl membentuk radikal bebas Cl• (C–F jauh lebih kuat sehingga tidak putus).",
+        "Radikal Cl• mengatalisis penguraian ozon: Cl• + O₃ → ClO• + O₂ dan ClO• + O• → Cl• + O₂."
+      ],
+      "jawabanAkhir": "Radikal bebas Cl• yang dilepas UV di stratosfer bertindak sebagai katalis perusak ribuan molekul ozon (O₃)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Tata Nama & Klasifikasi",
+      "tipe": "konsep",
+      "soal": "Gambarkan atau uraikan struktur molekul (a) 2-bromo-3-metilpentana dan (b) 1-kloro-2,2-dimetilpropana, lalu tentukan masing-masing apakah tergolong haloalkana primer, sekunder, atau tersier."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Prediksi Jalur SN1 vs SN2",
+      "tipe": "konsep",
+      "soal": "Suatu alkil bromida R–Br bereaksi dengan NaOH dan ditemukan bahwa menaikkan konsentrasi NaOH menjadi tiga kali lipat mempercepat laju reaksi menjadi tiga kali lipat pula. Identifikasi mekanisme yang terjadi (SN1 atau SN2) dan jelaskan ciri stereokimianya."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Eliminasi Zaitsev",
+      "tipe": "konsep",
+      "soal": "Tuliskan produk alkena mayor dan minor bila 2-bromo-2-metilbutana dipanaskan dalam larutan KOH alkoholik."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Neraca Kompetisi Substitusi–Eliminasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 21,8 g bromoetana (Mr = 109) bereaksi sempurna dengan KOH menghasilkan 0,12 mol etanol dan sisanya menjadi gas etena. Hitung persen fraksi eliminasi serta volume gas etena yang terbentuk pada keadaan STP (22,4 L/mol)!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Reaktivitas Gugus Pergi",
+      "tipe": "konsep",
+      "soal": "Urutkan kecepatan reaksi SN2 dari paling cepat ke paling lambat antara 1-klorobutana, 1-bromobutana, 1-fluorobutana, dan 1-iodobutana terhadap nukleofil yang sama, lalu jelaskan alasan urutannya."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Nama IUPAC yang benar untuk senyawa haloalkana dengan struktur CH₃–CH(Br)–CH(Cl)–CH₃ adalah ....",
+      "options": [
+        "3-bromo-2-klorobutana",
+        "2-bromo-3-klorobutana",
+        "2-kloro-3-bromobutana",
+        "1-bromo-2-klorobutana",
+        "2,3-bromoklorobutana"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Di antara haloalkana berikut, yang bereaksi PALING CEPAT melalui mekanisme SN2 adalah ....",
+      "options": [
+        "1-bromopropana",
+        "2-bromopropana",
+        "2-bromo-2-metilpropana",
+        "2-kloro-2-metilbutana",
+        "1-fluoropropana"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ciri khas mekanisme substitusi nukleofilik SN1 dibandingkan SN2 adalah ....",
+      "options": [
+        "Berlangsung dalam satu tahap serentak tanpa zat antara",
+        "Laju reaksi berbanding lurus dengan konsentrasi nukleofil",
+        "Melalui zat antara karbokation planar dan cenderung mengalami rasemisasi",
+        "Selalu menghasilkan inversi konfigurasi 100%",
+        "Terjadi paling cepat pada haloalkana metil dan primer"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Kondisi reaksi yang paling mendorong bromoetana mengalami eliminasi E2 membentuk etena adalah ....",
+      "options": [
+        "Direaksikan dengan air dingin tanpa katalis",
+        "Direaksikan dengan larutan encer NaCl pada 20 °C",
+        "Disimpan dalam botol gelap pada suhu 0 °C",
+        "Dipanaskan bersama basa kuat KOH dalam pelarut etanol",
+        "Direaksikan dengan gas H₂ dan katalis nikel"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Urutan kekuatan gugus pergi halida dari yang PALING BAIK hingga PALING BURUK dalam reaksi substitusi maupun eliminasi adalah ....",
+      "options": [
+        "F⁻ > Cl⁻ > Br⁻ > I⁻",
+        "Cl⁻ > Br⁻ > I⁻ > F⁻",
+        "Br⁻ > I⁻ > Cl⁻ > F⁻",
+        "F⁻ > I⁻ > Br⁻ > Cl⁻",
+        "I⁻ > Br⁻ > Cl⁻ >> F⁻"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Jika 2-bromo-3-metilbutana mengalami eliminasi Zaitsev dengan KOH alkoholik panas, produk alkena mayor yang terbentuk adalah ....",
+      "options": [
+        "3-metilbut-1-ena",
+        "2-metilbut-2-ena",
+        "2-metilbut-1-ena",
+        "Pent-2-ena",
+        "Pent-1-ena"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada suatu reaksi SN1 antara (CH₃)₃CCl dan air, jika konsentrasi air dinaikkan dua kali lipat sedangkan konsentrasi (CH₃)₃CCl tetap, maka laju reaksi akan menjadi ....",
+      "options": [
+        "Tetap sama (1 kali semula)",
+        "Dua kali lebih cepat",
+        "Empat kali lebih cepat",
+        "Setengah kali semula",
+        "Nol (reaksi berhenti)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Alasan haloalkana tersier seperti (CH₃)₃CBr tidak dapat menjalani mekanisme SN2 adalah ....",
+      "options": [
+        "Ikatan C–Br pada senyawa tersier jauh lebih kuat daripada primer",
+        "Karbokation tersier tidak pernah dapat terbentuk",
+        "Ion bromida terlalu kecil untuk lepas dari molekul",
+        "Ketiga gugus alkil menimbulkan halangan sterik yang menghalangi serangan dari sisi belakang",
+        "Haloalkana tersier tidak memiliki atom karbon elektrofilik"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Jika 1,0 mol bromoetana bereaksi sempurna dengan fraksi eliminasi 40% dan substitusi 60%, maka jumlah produk yang terbentuk adalah ....",
+      "options": [
+        "0,40 mol etanol dan 0,60 mol etena",
+        "0,40 mol etena dan 0,40 mol Br⁻",
+        "0,60 mol etanol, 0,40 mol etena, dan 1,0 mol Br⁻",
+        "1,0 mol etanol dan 0,40 mol etena",
+        "0,60 mol etena dan 0,60 mol Br⁻"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Spesies kimia dari penguraian CFC oleh sinar UV yang bertindak sebagai katalis perusak lapisan ozon di stratosfer adalah ....",
+      "options": [
+        "Ion fluorida (F⁻)",
+        "Gas karbon dioksida (CO₂)",
+        "Molekul air (H₂O)",
+        "Gas etena (C₂H₄)",
+        "Radikal bebas klorin (Cl•)"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Jika diberi sebuah reaksi haloalkana, langkah berpikir berurutan apa yang kamu pakai untuk memutuskan apakah jalurnya SN2, SN1, atau E2?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa pemahaman mengenai kestabilan ikatan C–X dan mekanisme radikal bebas membantu menjelaskan bahaya lingkungan dari senyawa CFC?"
+    }
+  ]
+}

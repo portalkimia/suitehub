@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "materi-sifat-perubahan-10",
+  "meta": {
+    "judul": "Klasifikasi Materi, Sifat, Perubahan, & Pemisahan Campuran",
+    "subjudul": "Memahami wujud zat di tingkat partikel, perbedaan unsur, senyawa, dan campuran, sifat fisika–kimia, perubahan fisika–kimia, serta teknik pemisahan campuran di laboratorium dan industri.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 1: Hakikat Ilmu Kimia & Metode Ilmiah",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Konsep massa dan volume benda",
+      "Perubahan wujud zat dasar (mencair, menguap, membeku)",
+      "Pengenalan awal unsur dan molekul sederhana"
+    ],
+    "kataKunci": [
+      "wujud zat",
+      "unsur dan senyawa",
+      "campuran homogen dan heterogen",
+      "sifat fisika dan kimia",
+      "perubahan fisika dan kimia",
+      "pemisahan campuran",
+      "kromatografi dan distilasi"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan susunan serta gerak partikel zat padat, cair, dan gas serta menghitung massa jenis zat.",
+      "Mengklasifikasikan materi menjadi zat tunggal (unsur, senyawa) dan campuran (larutan homogen, koloid, suspensi).",
+      "Membedakan sifat intensif–ekstensif, sifat fisika–kimia, serta perubahan fisika–kimia berdasarkan ciri-ciri yang teramati.",
+      "Memilih metode pemisahan campuran yang tepat (filtrasi, kristalisasi, distilasi, sublimasi, ekstraksi, dan kromatografi) sesuai perbedaan sifat fisis komponennya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَأَنْزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
+    "arti": "Dan Kami ciptakan besi yang padanya terdapat kekuatan yang hebat dan berbagai manfaat bagi manusia.",
+    "sumber": "QS. Al-Hadid (57): 25",
+    "tadabbur": "Besi di alam jarang ditemukan sebagai unsur murni—ia berada dalam bijih besi berupa senyawa oksida bercampur pengotor silika. Melalui pemahaman sifat fisika dan perubahan kimia (reduksi bijih besi), manusia memisahkan dan mengolah unsur besi menjadi logam kuat yang bermanfaat luas bagi peradaban."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Klasifikasi Materi & Pemisahannya",
+    "deskripsi": "Klik setiap simpul untuk membaca inti bahasan, lalu tekan Pelajari untuk melompat ke sub-materi.",
+    "nodes": [
+      {
+        "id": "msp-wujud",
+        "label": "Wujud Materi & Massa Jenis",
+        "ringkasan": "Perbandingan susunan partikel padat, cair, gas serta perhitungan massa jenis ρ = m / V.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "msp-klasifikasi",
+        "label": "Unsur, Senyawa & Campuran",
+        "ringkasan": "Membedakan zat murni (unsur & senyawa) dari campuran homogen (larutan) dan heterogen.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "msp-perubahan",
+        "label": "Sifat & Perubahan Zat",
+        "ringkasan": "Sifat fisika vs kimia, intensif vs ekstensif, dan 4 tanda utama reaksi kimia.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "msp-pemisahan",
+        "label": "Metode Pemisahan Campuran",
+        "ringkasan": "Filtrasi, kristalisasi, distilasi, sublimasi, ekstraksi, sentrifugasi, dan kromatografi (nilai Rf).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "msp-miskonsepsi",
+        "label": "Anti-Miskonsepsi & Industri",
+        "ringkasan": "Meluruskan kekeliruan pemisahan fisika vs reaksi kimia serta aplikasi di pengolahan air & minyak bumi.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Massa Jenis (Kerapatan Zat)",
+      "rumus": "ρ = [[m|V]]",
+      "keterangan": "ρ = massa jenis (g/cm³ atau kg/m³); m = massa zat; V = volume zat. Sifat intensif yang khas bagi tiap zat murni."
+    },
+    {
+      "label": "Faktor Retensi Kromatografi (Rf)",
+      "rumus": "Rf = [[jarak tempuh noda komponen|jarak tempuh garis eluen (pelarut)]]",
+      "keterangan": "Nilai 0 < Rf ≤ 1 digunakan untuk mengidentifikasi komponen dalam kromatografi kertas atau Lapis Tipis (KLT)."
+    },
+    {
+      "label": "Persen Perolehan Kembali (Recovery) Pemisahan",
+      "rumus": "% Perolehan = [[m(zat terisolasi)|m(zat awal dalam campuran)]] × 100%",
+      "keterangan": "Mengukur efektivitas pemisahan campuran secara fisika (misalnya kristalisasi garam atau filtrasi pasir)."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "ρ(air, 4 °C)",
+      "nilai": "1,00 g/cm³ (1.000 kg/m³)",
+      "catatan": "Acuan kerapatan zat cair standar"
+    },
+    {
+      "simbol": "Tb(etanol) vs Tb(air)",
+      "nilai": "78,4 °C vs 100,0 °C (1 atm)",
+      "catatan": "Dasar pemisahan distilasi campuran air-etanol"
+    },
+    {
+      "simbol": "Rentang Rf",
+      "nilai": "0 < Rf ≤ 1,00",
+      "catatan": "Tidak pernah lebih dari 1 karena noda tidak bisa mendahului pelarut"
+    },
+    {
+      "simbol": "Titik Sublimasi I₂ / Kamper",
+      "nilai": "Menyublim langsung (padat → gas)",
+      "catatan": "Dipakai untuk pemurnian iodin atau naftalena"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa sebongkah es batu mempertahankan bentuknya, air mengikuti bentuk gelas, dan uap air memenuhi seluruh ruangan—padahal ketiganya tersusun dari molekul H₂O yang sama?",
+    "narasi": [
+      "Semua benda di alam semesta yang memiliki massa dan menempati ruang disebut ==materi==. Perbedaan wujud padat, cair, dan gas tidak selalu berarti zatnya berbeda, melainkan ditentukan oleh ==jarak antarpartikel, keteraturan susunan, serta kuatnya gaya tarik antarmolekul==.",
+      "Selain wujudnya, materi juga dapat berada sebagai ==zat tunggal (unsur atau senyawa)== maupun ==campuran== yang komponennya dapat dipisahkan kembali menggunakan perbedaan sifat fisis seperti ukuran partikel, kelarutan, dan titik didih."
+    ],
+    "gambar": {
+      "src": "./assets/img/materi-sifat-perubahan-10/fenomena.webp",
+      "alt": "Tiga kotak model partikel berdampingan: kotak kiri berisi sembilan bola tersusun rapat dan teratur (padat), kotak tengah berisi bola berdekatan namun acak (cair), dan kotak kanan berisi sedikit bola berjauhan (gas).",
+      "caption": "Perbandingan susunan partikel pada tiga wujud materi: padat tersusun rapat-teratur, cair cukup rapat namun bebas bergeser, dan gas berjauhan bergerak sangat cepat.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "msp-hs-solid",
+          "x": 15,
+          "y": 41,
+          "label": "Zat Padat (Solid)",
+          "penjelasan": "Partikel tersusun sangat rapat dan teratur dengan gaya tarik antarmolekul kuat; partikel hanya bergetar di tempat sehingga bentuk dan volumenya tetap."
+        },
+        {
+          "id": "msp-hs-liquid",
+          "x": 50,
+          "y": 39,
+          "label": "Zat Cair (Liquid)",
+          "penjelasan": "Partikel masih berdekatan namun tidak teratur dan dapat saling meluncur; volume tetap, tetapi bentuknya selalu mengikuti wadah."
+        },
+        {
+          "id": "msp-hs-gas",
+          "x": 85,
+          "y": 41,
+          "label": "Zat Gas",
+          "penjelasan": "Jarak antarpartikel sangat jauh dengan gaya tarik sangat lemah; bergerak bebas ke segala arah sehingga mudah dimampatkan dan mengisi penuh ruang."
+        },
+        {
+          "id": "msp-hs-phase",
+          "x": 50,
+          "y": 74,
+          "label": "Transisi Wujud (Perubahan Fisika)",
+          "penjelasan": "Pemanasan atau pendinginan hanya mengubah jarak dan energi gerak partikel tanpa mengubah identitas molekul zatnya."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Tiga Wujud Materi, Sifat Intensif–Ekstensif, & Massa Jenis",
+      "layout": "wide",
+      "paragraf": [
+        "Wujud padat, cair, dan gas dibedakan oleh jarak dan kebebasan gerak partikelnya. Dalam mengidentifikasi suatu materi, kita juga membedakan ==sifat ekstensif== (bergantung pada jumlah zat, seperti massa dan volume) dan ==sifat intensif== (tidak bergantung pada jumlah zat, seperti titik didih, warna, daya hantar, dan massa jenis).",
+        "Karena bersifat intensif, ==massa jenis (ρ) tetap sama baik pada sepotong kecil emas maupun batangan emas besar==—asalkan suhunya sama."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Massa Jenis (Kerapatan Zat)",
+          "syarat": "Berlaku untuk zat homogen pada suhu dan tekanan tertentu; satuan m dan V harus konsisten",
+          "rumus": "ρ = [[m|V]]",
+          "kapanDipakai": "Mengidentifikasi kemurnian zat atau memprediksi mengapung/tenggelamnya benda dalam cairan",
+          "keterangan": [
+            { "simbol": "ρ", "arti": "massa jenis (kerapatan)", "satuan": "g/cm³ atau kg/m³" },
+            { "simbol": "m", "arti": "massa benda atau sampel zat", "satuan": "g atau kg" },
+            { "simbol": "V", "arti": "volume yang ditempati zat", "satuan": "cm³ (mL) atau m³" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Klasifikasi Materi: Unsur, Senyawa, & Campuran",
+      "layout": "split",
+      "paragraf": [
+        "Secara komposisi, materi terbagi menjadi ==zat tunggal (murni)== dan ==campuran==. ==Unsur== adalah zat tunggal paling sederhana yang tidak dapat diuraikan lagi melalui reaksi kimia biasa (misalnya Fe, O₂, Au). ==Senyawa== tersusun dari dua atau lebih unsur dengan ==perbandingan massa tetap== yang berikatan kimia (misalnya H₂O, NaCl) dan sifatnya berbeda total dari unsur penyusunnya.",
+        "Sebaliknya, ==campuran== terbentuk tanpa reaksi kimia dengan komposisi sembarang: ==campuran homogen (larutan)== memiliki partikel terlarut tersebar merata tanpa bidang batas (misalnya air garam), sedangkan ==campuran heterogen== masih tampak perbedaan fasenya (misalnya campuran air dan pasir)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Tegas Senyawa vs Campuran",
+          "kolom": ["Aspek Pembanding", "Senyawa (Zat Murni)", "Campuran (Homogen/Heterogen)"],
+          "baris": [
+            ["Cara pembentukan", "Melalui reaksi kimia (ikatan baru)", "Pencampuran secara fisika saja"],
+            ["Perbandingan penyusun", "Tetap dan tertentu (Hukum Proust)", "Bebas / dapat diubah-ubah"],
+            ["Sifat hasil", "Berbeda sama sekali dari unsur pembentuknya", "Masih mempertahankan sifat komponen asalnya"],
+            ["Cara pemisahan", "Hanya lewat reaksi kimia / elektrolisis", "Dapat dipisahkan secara fisika (filtrasi, distilasi, dll.)"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "particleScene",
+        "config": {
+          "labelSolvent": "Pelarut (Air H₂O)",
+          "labelSolute": "Partikel Terlarut (Gula/Garam)",
+          "maxSolute": 24,
+          "defaultSolute": 10
+        },
+        "caption": "Geser jumlah partikel zat terlarut untuk mengamati penyebaran seragam komponen dalam campuran homogen (larutan)."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Sifat Fisika vs Sifat Kimia serta Perubahan Fisika vs Perubahan Kimia",
+      "layout": "wide",
+      "paragraf": [
+        "==Sifat fisika== dapat diamati atau diukur tanpa mengubah komposisi kimia zat (titik leleh, titik didih, kerapatan, kelarutan, kekerasan), sedangkan ==sifat kimia== menggambarkan kecenderungan zat untuk bereaksi membentuk zat baru (mudah terbakar, mudah berkarat, bersifat asam/korosif).",
+        "==Perubahan fisika== hanya mengubah bentuk, ukuran, atau wujud tanpa menghasilkan zat baru (es mencair, kayu dipotong, gula larut). Sebaliknya, ==perubahan kimia (reaksi kimia)== selalu menghasilkan ==zat baru dengan sifat berbeda== yang sering ditandai oleh empat gejala: timbulnya gas, terbentuknya endapan, perubahan warna permanen, dan perubahan suhu/energi."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ciri Pembeda Perubahan Fisika dan Perubahan Kimia",
+          "kolom": ["Kriteria", "Perubahan Fisika", "Perubahan Kimia"],
+          "baris": [
+            ["Terbentuknya zat baru", "Tidak ada zat baru; rumus molekul tetap", "Selalu terbentuk zat baru dengan rumus berbeda"],
+            ["Sifat reversibilitas", "Umumnya mudah kembali ke wujud semula secara fisika", "Sulit/tidak dapat kembali tanpa reaksi kimia lain"],
+            ["Contoh sehari-hari", "Lilin meleleh, air mendidih, kapur barus menyublim, beras digiling", "Sumbu lilin terbakar, susu menjadi basi, besi berkarat, nasi membusuk"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Teknik Pemisahan Campuran Berdasarkan Sifat Fisis Komponen",
+      "layout": "wide",
+      "paragraf": [
+        "Karena komponen campuran tidak terikat secara kimia, kita dapat memisahkannya menggunakan ==perbedaan sifat fisis== seperti ukuran partikel, kelarutan, titik didih, kemampuan menyublim, massa jenis, atau kecepatan rambat pada fase diam.",
+        "Dalam analisis kimia dan forensik, ==kromatografi kertas== memisahkan campuran zat warna berdasarkan perbedaan kelarutannya dalam pelarut gerak (eluen) dan daya serapnya pada kertas (fase diam), yang diukur menggunakan ==nilai Rf==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Metode Pemisahan Campuran Utama",
+          "kolom": ["Metode Pemisahan", "Dasar Perbedaan Sifat Fisis", "Contoh Penerapan Nyata"],
+          "baris": [
+            ["Filtrasi (Penyaringan)", "Ukuran partikel zat padat tak larut vs cairan", "Memisahkan pasir atau endapan AgCl dari air"],
+            ["Sentrifugasi", "Perbedaan kerapatan partikel halus melalui gaya sentrifugal", "Memisahkan sel darah merah dari plasma darah"],
+            ["Kristalisasi / Evaporasi", "Perbedaan titik didih jauh antara pelarut mudah menguap dan zat padat terlarut", "Memperoleh garam dapur (NaCl) dari air laut"],
+            ["Distilasi (Penyulingan)", "Perbedaan titik didih dua atau lebih cairan yang saling bercampur", "Memisahkan alkohol–air serta fraksinasi minyak bumi"],
+            ["Sublimasi", "Kemampuan satu padatan berubah langsung padat → gas tanpa mencair", "Memisahkan kapur barus (naftalena) atau iodin dari pasir"],
+            ["Ekstraksi", "Perbedaan kelarutan zat dalam dua pelarut yang tidak saling campur", "Menyeduh teh atau memisahkan kafein dengan corong pisah"],
+            ["Kromatografi", "Perbedaan kecepatan rambat komponen antara fase diam dan fase gerak", "Memisahkan pigmen klorofil daun atau komponen warna tinta"]
+          ]
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Faktor Retensi Kromatografi (Rf)",
+          "syarat": "Diukur dari garis dasar penotolan awal hingga pusat noda dan batas akhir naiknya eluen",
+          "rumus": "Rf = [[d(noda)|d(eluen)]]",
+          "kapanDipakai": "Mengidentifikasi zat warna atau komponen terlarut pada kromatografi kertas/KLT",
+          "keterangan": [
+            { "simbol": "d(noda)", "arti": "jarak tempuh pusat noda dari garis awal", "satuan": "cm atau mm" },
+            { "simbol": "d(eluen)", "arti": "jarak tempuh batas terdepan pelarut dari garis awal", "satuan": "cm atau mm" }
+          ],
+          "catatan": "Semakin besar nilai Rf suatu komponen, semakin kuat komponen tersebut terbawa oleh pelarut (fase gerak) dan semakin lemah terikat pada kertas (fase diam)."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Miskonsepsi Perubahan Zat & Aplikasi Pemisahan di Industri",
+      "layout": "wide",
+      "paragraf": [
+        "Siswa kerap mengira setiap proses melarut atau menguap yang disertai hilangnya wujud padat merupakan reaksi kimia. Padahal ==melarutnya garam dapur atau menguapnya alkohol hanyalah perubahan fisika== karena jika pelarutnya diuapkan, kristal garam tetap kembali dengan sifat yang sama.",
+        "Sementara itu, pemilihan metode pemisahan harus memperhatikan kelarutan: ==garam yang sudah larut sempurna dalam air akan lolos melewati kertas saring== sehingga tidak bisa dipisahkan dengan filtrasi biasa, melainkan dengan kristalisasi atau distilasi."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Klasik Materi, Perubahan, & Pemisahan",
+          "item": [
+            {
+              "salah": "Garam yang larut dalam air mengalami perubahan kimia karena butirannya menghilang.",
+              "benar": "Pelarutan garam dalam air adalah perubahan fisika (membentuk campuran homogen).",
+              "alasan": "Tidak ada zat baru yang terbentuk; pemanasan hingga air menguap mengembalikan kristal garam NaCl yang asin."
+            },
+            {
+              "salah": "Campuran air dan garam dapat dipisahkan cukup dengan penyaringan (filtrasi).",
+              "benar": "Ion Na⁺ dan Cl⁻ terlarut berukuran jauh lebih kecil dari pori kertas saring sehingga lolos bersama air.",
+              "alasan": "Filtrasi hanya memisahkan padatan tak larut (seperti pasir); air garam dipisahkan dengan kristalisasi atau distilasi."
+            },
+            {
+              "salah": "Distilasi campuran etanol–air langsung menghasilkan etanol 100% murni sekali suling.",
+              "benar": "Terbentuk campuran azeotrop (~95,6% etanol) karena interaksi ikatan hidrogen etanol–air.",
+              "alasan": "Pada komposisi azeotrop, komposisi uap sama dengan cairannya sehingga diperlukan distilasi bertingkat khusus atau bahan pengering."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Pemisahan Campuran dalam Kehidupan & Industri",
+          "item": [
+            {
+              "tag": "Energi",
+              "konteks": "Distilasi Bertingkat Minyak Bumi",
+              "penjelasan": "Memisahkan minyak mentah menjadi fraksi LPG, bensin, kerosin, solar, dan aspal berdasarkan perbedaan rentang titik didih hidrokarbon."
+            },
+            {
+              "tag": "Medis",
+              "konteks": "Sentrifugasi Sampel Darah",
+              "penjelasan": "Putaran kecepatan tinggi memisahkan plasma darah cair dari sel-sel darah padat dalam hitungan menit untuk diagnosis laboratorium."
+            },
+            {
+              "tag": "Pangan",
+              "konteks": "Tambak Garam Madura (Kristalisasi)",
+              "penjelasan": "Menguapkan air laut dengan panas matahari secara bertahap hingga konsentrasi NaCl melewati titik jenuh dan mengkristal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Mengidentifikasi Logam dari Massa Jenis (Sifat Intensif)",
+      "soal": "Sebuah batangan logam tak dikenal bermassa 135 g dimasukkan ke dalam gelas ukur berisi 50,0 mL air sehingga permukaan air naik menjadi 100,0 mL. Hitung massa jenis logam tersebut dan tentukan identitasnya jika diketahui ρ(Al) = 2,70 g/cm³, ρ(Fe) = 7,87 g/cm³, dan ρ(Cu) = 8,96 g/cm³.",
+      "diketahui": [
+        "m = 135 g.",
+        "V(logam) = 100,0 mL − 50,0 mL = 50,0 mL = 50,0 cm³."
+      ],
+      "strategi": "Hitung volume benda dari selisih kenaikan air, lalu gunakan rumus ρ = m / V.",
+      "langkahPenyelesaian": [
+        "V = 100,0 − 50,0 = 50,0 cm³.",
+        "ρ = 135 g / 50,0 cm³ = 2,70 g/cm³.",
+        "Nilai ρ = 2,70 g/cm³ cocok dengan kerapatan aluminium (Al)."
+      ],
+      "jawabanAkhir": "ρ = 2,70 g/cm³; logam tersebut adalah aluminium (Al)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Nilai Rf pada Kromatografi Tinta",
+      "soal": "Pada kromatografi kertas tinta spidol hitam, garis eluen naik sejauh 10,0 cm dari garis awal. Noda biru menempuh jarak 7,5 cm dan noda kuning menempuh jarak 3,0 cm. Hitung nilai Rf masing-masing noda.",
+      "diketahui": [
+        "d(eluen) = 10,0 cm.",
+        "d(noda biru) = 7,5 cm; d(noda kuning) = 3,0 cm."
+      ],
+      "strategi": "Substitusi jarak tiap noda dan jarak eluen ke rumus Rf = d(noda) / d(eluen).",
+      "langkahPenyelesaian": [
+        "Rf(biru) = 7,5 cm / 10,0 cm = 0,75.",
+        "Rf(kuning) = 3,0 cm / 10,0 cm = 0,30."
+      ],
+      "jawabanAkhir": "Rf(biru) = 0,75; Rf(kuning) = 0,30 (komponen biru lebih mudah terbawa eluen)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Membedakan Perubahan Fisika vs Kimia pada Pembakaran Lilin",
+      "soal": "Saat lilin menyala, sebagian lilin padat mencair menetes ke bawah sementara sumbu lilin terbakar menghasilkan asap tipis dan jelaga hitam. Kelompokkan kedua peristiwa tersebut ke dalam perubahan fisika atau perubahan kimia beserta alasannya.",
+      "diketahui": [
+        "Peristiwa 1: batang lilin (parafin) meleleh menjadi cairan lalu membeku lagi.",
+        "Peristiwa 2: pembakaran sumbu & uap lilin menghasilkan CO₂, H₂O, dan jelaga karbon."
+      ],
+      "strategi": "Periksa apakah terbentuk zat baru atau hanya terjadi perubahan wujud sementara.",
+      "langkahPenyelesaian": [
+        "Lilin yang meleleh dan membeku kembali hanya berubah wujud (padat → cair → padat) tanpa zat baru → perubahan fisika.",
+        "Pembakaran sumbu dan uap lilin menghasilkan zat baru (gas CO₂, uap air, dan jelaga) disertai cahaya serta kalor → perubahan kimia."
+      ],
+      "jawabanAkhir": "Lilin meleleh = perubahan fisika; sumbu/uap lilin terbakar = perubahan kimia."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Merancang Urutan Pemisahan Campuran Tiga Komponen",
+      "soal": "Kamu memiliki campuran serbuk pasir, garam dapur (NaCl), dan kapur barus (naftalena). Rancang urutan metode pemisahan yang paling efisien untuk memperoleh ketiga zat kembali secara terpisah.",
+      "diketahui": [
+        "Pasir: tidak larut air, tidak menyublim.",
+        "Garam dapur: larut dalam air, tidak menyublim.",
+        "Kapur barus: tidak larut air, mudah menyublim."
+      ],
+      "strategi": "Manfaatkan sifat paling khas terlebih dahulu (sublimasi kapur barus), lalu kelarutan garam vs pasir (pelarutan + filtrasi), dan terakhir penguapan/kristalisasi air garam.",
+      "langkahPenyelesaian": [
+        "Langkah 1 (Sublimasi): Panaskan campuran perlahan dengan tutup corong terbalik dingin; kapur barus menyublim dan mengkristal kembali di dinding dingin.",
+        "Langkah 2 (Pelarutan & Filtrasi): Tambahkan air pada sisa campuran pasir-garam lalu aduk hingga garam larut; saring memakai kertas saring untuk menahan residu pasir.",
+        "Langkah 3 (Kristalisasi): Uapkan filtrat larutan garam hingga terbentuk kembali kristal garam NaCl kering."
+      ],
+      "jawabanAkhir": "Urutan: (1) Sublimasi → kapur barus, (2) Pelarutan & Filtrasi → pasir, (3) Kristalisasi → garam dapur."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Massa Jenis Zat",
+      "tipe": "hitungan",
+      "soal": "Sebuah kubus logam tembaga (Cu) memiliki massa 448 g dan volume 50,0 cm³. Hitung massa jenis logam tersebut dalam satuan g/cm³ dan kg/m³."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Kromatografi & Persen Perolehan",
+      "tipe": "hitungan",
+      "soal": "Pada kromatografi kertas, jarak tempuh pelarut adalah 12,0 cm dan noda merah menempuh jarak 9,0 cm. Hitung nilai Rf noda merah tersebut."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Unsur, Senyawa, & Campuran",
+      "tipe": "konsep",
+      "soal": "Jelaskan tiga perbedaan mendasar antara senyawa air murni (H₂O) dengan campuran gas hidrogen (H₂) dan oksigen (O₂) di dalam satu tabung."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Perubahan Fisika vs Kimia",
+      "tipe": "konsep",
+      "soal": "Mengapa peristiwa memotong kertas dan melarutkan gula ke dalam teh panas tergolong perubahan fisika, sedangkan peragian singkong menjadi tapai tergolong perubahan kimia?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Desain Pemisahan Campuran",
+      "tipe": "konsep",
+      "soal": "Bagaimana cara memisahkan campuran serbuk besi, pasir, dan garam dapur hingga ketiga zat terpisah murni kembali? Jelaskan urutan metodenya dan dasar sifat fisis tiap langkah."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Sifat partikel pada zat berwujud gas yang membedakannya dari padat dan cair adalah ....",
+      "options": [
+        "Jarak antarpartikel sangat renggang, gaya tarik sangat lemah, dan mengisi penuh ruang wadah",
+        "Partikel tersusun rapat teratur dan hanya bergetar di tempat",
+        "Volumenya selalu tetap meskipun dipindahkan ke wadah lebih besar",
+        "Tidak dapat dimampatkan meskipun diberi tekanan tinggi",
+        "Memiliki bentuk kubus tetap yang kaku"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Manakah di antara materi berikut yang tergolong senyawa murni?",
+      "options": [
+        "Udara bersih di pegunungan",
+        "Larutan sirup manis",
+        "Garam dapur murni (NaCl)",
+        "Logam emas murni (Au)",
+        "Campuran air dan pasir"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sifat materi berikut yang termasuk sifat intensif (tidak bergantung pada jumlah zat) adalah ....",
+      "options": [
+        "Massa sampel",
+        "Volume wadah",
+        "Panjang kawat",
+        "Massa jenis dan titik didih",
+        "Berat total benda"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Peristiwa berikut yang termasuk perubahan kimia adalah ....",
+      "options": [
+        "Es batu mencair di ruang terbuka",
+        "Kapur barus menyublim di lemari pakaian",
+        "Besi pagar berkarat setelah terkena hujan",
+        "Gula pasir dilarutkan dalam air hangat",
+        "Biji kopi digiling menjadi bubuk halus"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika 240 g gliserol memiliki volume 190 mL, atau jika 156 g suatu cairan memiliki volume 200 cm³, maka massa jenis cairan kedua tersebut adalah ....",
+      "options": [
+        "0,68 g/cm³",
+        "0,78 g/cm³",
+        "0,88 g/cm³",
+        "1,28 g/cm³",
+        "1,56 g/cm³"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Metode pemisahan yang paling tepat untuk memisahkan campuran air (titik didih 100 °C) dan aseton (titik didih 56 °C) adalah ....",
+      "options": [
+        "Filtrasi",
+        "Sentrifugasi",
+        "Sublimasi",
+        "Dekantasi",
+        "Distilasi"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Mengapa larutan garam dapur (NaCl) tidak dapat dipisahkan dari air menggunakan kertas saring biasa?",
+      "options": [
+        "Karena ukuran partikel ion terlarut jauh lebih kecil daripada pori kertas saring",
+        "Karena garam berubah menjadi logam natrium yang membakar kertas",
+        "Karena massa jenis garam lebih kecil daripada udara",
+        "Karena kertas saring hanya menahan cairan bening",
+        "Karena garam menguap seketika sebelum menyentuh kertas saring"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Dalam uji kromatografi kertas, batas pelarut (eluen) bergerak sejauh 8,0 cm dan noda zat warna naik sejauh 6,0 cm. Nilai Rf zat warna tersebut adalah ....",
+      "options": [
+        "0,25",
+        "0,50",
+        "0,60",
+        "0,75",
+        "1,33"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Teknik pemisahan yang memanfaatkan gaya putar cepat untuk memisahkan sel darah dari plasma darah adalah ....",
+      "options": [
+        "Sublimasi",
+        "Sentrifugasi",
+        "Kromatografi",
+        "Kristalisasi",
+        "Destilasi fraksionasi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sebanyak 10 g campuran pasir dan garam dilarutkan dalam air lalu disaring. Setelah dikeringkan, massa pasir tertahan pada kertas saring adalah 4,0 g dan garam yang berhasil dikristalkan kembali adalah 5,4 g. Persen perolehan kembali (recovery) garam dari massa awalnya (6,0 g) adalah ....",
+      "options": [
+        "54%",
+        "60%",
+        "80%",
+        "85%",
+        "90%"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara praktis bagimu untuk memastikan suatu peristiwa di rumah merupakan perubahan fisika atau perubahan kimia?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Menurutmu, sifat fisis apa yang paling penting diperiksa pertama kali sebelum memilih metode pemisahan suatu campuran?"
+    }
+  ]
+}

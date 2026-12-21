@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "minyak-bumi-distilasi-12",
+  "meta": {
+    "judul": "Minyak Bumi, Gas Alam, dan Distilasi Bertingkat (Fraksionasi)",
+    "subjudul": "Menelusuri asal-usul geologis minyak mentah, pemisahan fraksi berdasarkan titik didih di menara fraksinasi, tabel karakteristik fraksi, hingga perengkahan (cracking) dan industri petrokimia untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 3: Hidrokarbon & Minyak Bumi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Deret homolog alkana, sikloalkana, dan hidrokarbon aromatik",
+      "Gaya antarmolekul London dan hubungan Mr terhadap titik didih",
+      "Perbedaan perubahan fisika (penguapan/kondensasi) dan reaksi kimia"
+    ],
+    "kataKunci": [
+      "minyak bumi",
+      "distilasi bertingkat",
+      "fraksinasi",
+      "titik didih",
+      "nafta",
+      "cracking",
+      "reforming",
+      "petrokimia"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan proses pembentukan minyak bumi dan gas alam beserta komposisi hidrokarbon serta pengotor alaminya.",
+      "Menganalisis prinsip kerja menara distilasi bertingkat berdasarkan gradien suhu dan perbedaan titik didih tiap fraksi.",
+      "Menghubungkan panjang rantai karbon setiap fraksi minyak bumi (gas, bensin, nafta, kerosin, solar, pelumas, residu) dengan sifat fisis dan kegunaannya.",
+      "Membedakan proses konversi lanjutan di kilang minyak (cracking, reforming, dan desulfurisasi) serta bahan baku industri petrokimia."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالَّذِي أَخْرَجَ الْمَرْعَىٰ",
+    "arti": "dan Yang menumbuhkan rerumputan,",
+    "sumber": "QS. Al-A'la (87): 4",
+    "tadabbur": "Tumbuhan dan mikroorganisme purba yang terbenam dalam lapisan sedimen tanpa oksigen selama jutaan tahun diolah oleh panas dan tekanan bumi menjadi cadangan minyak mentah dan gas alam. Mempelajari cara memisahkannya secara bijak melalui perbedaan titik didih mengingatkan kita agar mengelola sumber daya tak terbarukan ini secara hemat dan bertanggung jawab."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Minyak Bumi & Pengolahan Kilang",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasannya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "mb-asal",
+        "label": "Asal-Usul & Komposisi Minyak Mentah",
+        "ringkasan": "Fosil plankton/ganggang laut di bawah tekanan tinggi membentuk campuran kompleks alkana, sikloalkana, aromatik, serta pengotor S, N, O.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "mb-menara",
+        "label": "Prinsip Distilasi Bertingkat",
+        "ringkasan": "Pemisahan secara fisika berdasarkan perbedaan titik didih: fraksi ringan naik ke puncak menara bersuhu rendah, fraksi berat mengembun di bawah.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "mb-fraksi",
+        "label": "Karakteristik Fraksi & Gaya London",
+        "ringkasan": "Makin panjang rantai C, makin kuat gaya London sehingga titik didih dan viskositas naik sedangkan volatilitas turun.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "mb-konversi",
+        "label": "Cracking, Reforming & Petrokimia",
+        "ringkasan": "Perengkahan memutus rantai panjang menjadi bensin/alkena (reaksi kimia); nafta diolah menjadi plastik, serat, dan pelarut.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "mb-app",
+        "label": "Anti-Miskonsepsi & Kilang Modern",
+        "ringkasan": "Meluruskan perbedaan distilasi (fisika) vs cracking (kimia) serta teknologi hidrodesulfurisasi dan industri petrokimia.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Reaksi Umum Perengkahan (Cracking)",
+      "rumus": "Cₘ₊ₙH₂₍ₘ₊ₙ₎₊₂ → CₘH₂ₘ₊₂ (alkana pendek) + CₙH₂ₙ (alkena)",
+      "keterangan": "Pemutusan rantai hidrokarbon panjang menjadi campuran alkana lebih pendek (bensin) dan alkena bahan baku plastik."
+    },
+    {
+      "label": "Persentase Rendemen Fraksi Kilang",
+      "rumus": "Rendemen (%) = [[m(fraksi hasil)|m(minyak mentah umpan)]] × 100%",
+      "keterangan": "Menilai porsi massa tiap fraksi sebelum dan sesudah proses perengkahan (cracking)."
+    },
+    {
+      "label": "Dehidrosiklisasi (Reforming) ke Aromatik",
+      "rumus": "C₆H₁₄ (n-heksana) → C₆H₆ (benzena) + 4 H₂",
+      "keterangan": "Meningkatkan bilangan oktan bensin sekaligus memproduksi senyawa aromatik petrokimia dan gas H₂ samping."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Suhu Tungku Kilang",
+      "nilai": "350–400 °C",
+      "catatan": "Suhu pemanasan awal minyak mentah sebelum masuk ke dasar menara fraksinasi"
+    },
+    {
+      "simbol": "Komposisi Gas Alam",
+      "nilai": "CH₄ (±70–90%)",
+      "catatan": "Sisanya etana (C₂H₆), propana (C₃H₈), butana (C₄H₁₀), serta sedikit CO₂/H₂S"
+    },
+    {
+      "simbol": "Fraksi Bensin (Gasoline)",
+      "nilai": "C₅–C₁₀ (td 30–180 °C)",
+      "catatan": "Fraksi bernilai ekonomis tinggi; hasil langsung distilasi sering tidak mencukupi sehingga perlu cracking"
+    },
+    {
+      "simbol": "Kadar Sulfur Kritis",
+      "nilai": "< 50 ppm (Euro 4)",
+      "catatan": "Pengotor belerang wajib diturunkan lewat hidrodesulfurisasi agar tidak memicu hujan asam SO₂"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Minyak mentah berupa cairan hitam pekat berbau tajam yang tidak dapat langsung diisikan ke tangki sepeda motor. Bagaimana satu menara kilang raksasa dapat memisahkan cairan hitam itu menjadi gas elpiji, bensin jernih, avtur pesawat, solar, hingga aspal jalan?",
+    "narasi": [
+      "Minyak bumi mentah bukan satu senyawa tunggal, melainkan ==campuran ratusan hidrokarbon== dari rantai satu karbon hingga lebih dari empat puluh karbon. Setiap ukuran molekul memiliki ==gaya dispersi London dan titik didih yang berbeda==. Dengan memanaskan minyak mentah hingga 350–400 °C lalu mengalirkannya ke dalam ==menara distilasi bertingkat== yang suhunya makin dingin ke arah puncak, komponen-komponen tersebut terpisah secara bertahap.",
+      "Uap hidrokarbon bergerak naik melewati pelat-pelat berlubang (bubble cap). Ketika mencapai ketinggian yang suhunya sama dengan atau sedikit di bawah titik didihnya, uap tersebut mengembun dan keluar sebagai ==fraksi minyak bumi==. Sebaliknya, komponen sangat berat dengan titik didih di atas 350 °C tidak menguap dan tertinggal di dasar menara sebagai residu."
+    ],
+    "gambar": {
+      "src": "./assets/img/minyak-bumi-distilasi-12/fenomena.webp",
+      "alt": "Diagram menara distilasi bertingkat minyak bumi dengan umpan panas di kiri bawah, kolom bergradien suhu di tengah, dan lima keluaran fraksi dari puncak ke dasar di sebelah kanan.",
+      "caption": "Skema menara distilasi fraksinasi: pemanasan umpan di kiri bawah menghasilkan pemisahan bertingkat dari fraksi ringan ber-Mr kecil di puncak hingga residu berat di dasar kolom.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "mb-hs-furnace",
+          "x": 20,
+          "y": 62,
+          "label": "Tungku Pemanas Umpan (350–400 °C)",
+          "penjelasan": "Minyak mentah dipanaskan sebelum memasuki dasar menara agar sebagian besar hidrokarbon berubah menjadi fasa uap yang siap naik menyusuri kolom."
+        },
+        {
+          "id": "mb-hs-top",
+          "x": 68,
+          "y": 26,
+          "label": "Fraksi Ringan (Gas & Bensin, C₁–C₁₀)",
+          "penjelasan": "Rantai karbon pendek memiliki titik didih paling rendah (<180 °C) sehingga mampu naik hingga puncak menara sebelum mengembun atau keluar sebagai gas LPG."
+        },
+        {
+          "id": "mb-hs-mid",
+          "x": 68,
+          "y": 50,
+          "label": "Fraksi Menengah (Kerosin & Solar, C₁₁–C₁₈)",
+          "penjelasan": "Mengembun di bagian tengah kolom pada kisaran 175–350 °C. Digunakan untuk bahan bakar jet (avtur), minyak tanah, serta mesin diesel."
+        },
+        {
+          "id": "mb-hs-bottom",
+          "x": 68,
+          "y": 74,
+          "label": "Fraksi Berat & Residu (Pelumas & Aspal, C₂₀+)",
+          "penjelasan": "Molekul rantai sangat panjang memiliki gaya London sangat kuat dan titik didih >350 °C sehingga tetap cair di dasar kolom sebagai minyak pelumas, parafin, dan aspal."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Asal-Usul Geologis & Komposisi Kimia Minyak Mentah",
+      "layout": "split",
+      "paragraf": [
+        "Minyak bumi dan gas alam terbentuk dari ==pelapukan anaerobik sisa-sisa organisme laut mikroskopis== (fitoplankton dan zooplankton) yang terendapkan bersama lumpur di dasar laut purba. Di bawah tekanan batuan dan panas bumi (suhu 50–150 °C pada kedalaman beberapa kilometer) selama jutaan tahun, materi organik tersebut berubah menjadi kerogen lalu minyak mentah.",
+        "Secara kimia, minyak mentah tersusun atas 85–90% hidrokarbon yang terdiri dari ==alkana rantai lurus maupun bercabang (parafin)==, ==sikloalkana (naftena)==, dan sejumlah kecil ==hidrokarbon aromatik==. Pengotor non-hidrokarbon berupa senyawa belerang (H₂S, tiol), nitrogen, dan oksigen ikut terbawa dan harus dibersihkan agar tidak memicu korosi maupun hujan asam."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Minyak Mentah (Crude Oil) Tidak Mengandung Alkena Bebas",
+          "isi": "Alkena hampir tidak ditemukan secara alami di dalam minyak mentah karena ikatan rangkapnya sangat reaktif dan telah bereaksi selama jutaan tahun di kerak bumi. ==Alkena seperti etena dan propena justru diproduksi secara sengaja di kilang== melalui proses perengkahan (cracking) fraksi nafta dan gas alam."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "hydrocarbon-isomer" },
+        "caption": "Telusuri perubahan ukuran molekul hidrokarbon dari C₁ hingga C₈ sebagai gambaran fraksi gas hingga komponen bensin."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Prinsip Kerja Menara Distilasi Fraksinasi & Tabel Fraksi",
+      "layout": "wide",
+      "paragraf": [
+        "==Distilasi bertingkat (fraksinasi)== memisahkan campuran minyak mentah berdasarkan ==perbedaan rentang titik didih== tiap komponen. Menara memiliki gradien suhu: sangat panas di dasar (±350–380 °C) dan makin sejuk menuju puncak (±20–40 °C).",
+        "Pada setiap tingkat (tray), uap yang naik menembus cairan yang telah mengembun sebelumnya melalui tutup gelembung (bubble cap). Komponen bertitik didih tinggi segera mengembun di tingkat bawah dan dialirkan keluar, sedangkan komponen bertitik didih rendah tetap berwujud uap dan terus naik hingga menemukan tingkat bersuhu lebih dingin."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tabel Master Fraksi Utama Distilasi Minyak Bumi",
+          "kolom": ["Fraksi", "Jumlah Atom C", "Kisaran Titik Didih", "Kegunaan Utama"],
+          "baris": [
+            ["Gas (LPG / LNG)", "C₁ – C₄", "< 20 °C", "Bahan bakar gas rumah tangga (propana/butana), umpan petrokimia"],
+            ["Petroleum Eter", "C₅ – C₆", "30 – 70 °C", "Pelarut nonpolar laboratorium dan industri"],
+            ["Bensin (Gasoline)", "C₅ – C₁₀", "30 – 180 °C", "Bahan bakar kendaraan bermotor mesin bensin"],
+            ["Nafta", "C₆ – C₁₂", "70 – 200 °C", "Bahan baku utama industri petrokimia (plastik, serat, karet sintetis)"],
+            ["Kerosin & Avtur", "C₁₁ – C₁₆", "175 – 275 °C", "Bahan bakar pesawat jet (avtur) dan kompor minyak tanah"],
+            ["Solar / Diesel", "C₁₄ – C₁₈", "250 – 350 °C", "Bahan bakar mesin diesel (truk, kapal, pembangkit)"],
+            ["Pelumas & Lilin Parafin", "C₁₉ – C₃₅", "> 350 °C (vakum)", "Oli mesin, gemuk pelumas, vaselin, dan lilin"],
+            ["Residu (Aspal / Bitumen)", "> C₃₅", "> 500 °C", "Pengeras permukaan jalan raya dan pelapis atap antiair"]
+          ],
+          "catatan": "Urutan fraksi dari puncak ke dasar menara: Gas → Bensin → Nafta → Kerosin → Solar → Pelumas → Residu. Semakin ke bawah, rantai C makin panjang, warna makin gelap, dan kekentalan (viskositas) makin tinggi."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Hubungan Panjang Rantai Karbon, Gaya London, dan Sifat Fisis Fraksi",
+      "layout": "split",
+      "paragraf": [
+        "Mengapa fraksi puncak berupa gas yang sangat mudah menyala, sedangkan fraksi dasar berupa aspal yang kental dan padat? Seluruh fraksi minyak bumi tersusun atas molekul nonpolar sehingga gaya tarik antarmolekul yang bekerja adalah ==gaya dispersi London==.",
+        "Semakin panjang rantai karbon, massa molekul relatif (Mr) dan luas permukaan awan elektron meningkat sehingga ==gaya London makin kuat==. Akibatnya, energi kalor yang dibutuhkan untuk memisahkan molekul menjadi gas semakin besar—==titik didih dan viskositas naik, sementara kemudahan menguap (volatilitas) menurun==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rendemen Fraksi & Tren Sifat Fisis Kolom Distilasi",
+          "syarat": "Pemisahan distilasi bertingkat murni tidak mengubah massa total umpan (Hukum Kekekalan Massa)",
+          "rumus": "Rendemen (%) = [[m(fraksi)|m(umpan minyak mentah)]] × 100% || Panjang Rantai C ↑  ⇒  Mr ↑, Gaya London ↑, Titik Didih ↑, Viskositas ↑, Volatilitas ↓",
+          "kapanDipakai": "Menghitung perolehan hasil distilasi dan memprediksi urutan pengembunan fraksi",
+          "keterangan": [
+            { "simbol": "m(fraksi)", "arti": "massa fraksi tertentu yang terkumpul", "satuan": "kg atau ton" },
+            { "simbol": "m(umpan)", "arti": "massa total minyak mentah yang masuk kolom", "satuan": "kg atau ton" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": { "mode": "imf-boiling" },
+        "caption": "Bandingkan pengaruh kekuatan gaya antarmolekul terhadap titik didih: makin kuat interaksi antarmolekul, makin tinggi titik didih zat."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Proses Konversi Lanjutan: Cracking, Reforming, Desulfurisasi & Petrokimia",
+      "layout": "split",
+      "paragraf": [
+        "Permintaan pasar terhadap bensin jauh lebih besar daripada porsi bensin alami hasil distilasi langsung (hanya sekitar 20%). Untuk mengatasinya, kilang melakukan ==cracking (perengkahan)==, yaitu pemecahan molekul hidrokarbon rantai panjang (seperti solar atau residu) menjadi rantai pendek seukuran bensin dan alkena ringan dengan pemanasan tinggi atau katalis zeolit.",
+        "Selain itu, dilakukan ==reforming (isomerisasi/aromatisasi)== untuk mengubah alkana rantai lurus beroktan rendah menjadi rantai bercabang atau siklik/aromatik beroktan tinggi, serta ==hidrodesulfurisasi== dengan gas H₂ untuk membuang pengotor sulfur menjadi H₂S. Fraksi nafta dan gas etena–propena kemudian menjadi tulang punggung ==industri petrokimia== pembuat polietilena, polipropilena, PVC, dan deterjen."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Reaksi Kimia Pengolahan Lanjutan di Kilang",
+          "syarat": "Berbeda dari distilasi, cracking dan reforming melibatkan pemutusan serta penataan ulang ikatan kovalen C–C",
+          "rumus": "Cracking: C₁₆H₃₄ → C₈H₁₈ (oktana) + C₈H₁₆ (oktena) || Reforming: n-C₆H₁₄ → C₆H₆ (benzena) + 4 H₂",
+          "kapanDipakai": "Meningkatkan porsi bensin, memproduksi alkena petrokimia, dan menaikkan bilangan oktan",
+          "keterangan": [
+            { "simbol": "Cracking", "arti": "perengkahan termal (suhu tinggi) atau katalitik (katalis zeolit/SiO₂–Al₂O₃)", "satuan": "reaksi kimia" },
+            { "simbol": "Reforming", "arti": "penataan ulang struktur lurus menjadi bercabang atau cincin aromatik", "satuan": "reaksi kimia" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Alkena hasil cracking menjadi bahan baku utama reaksi adisi, eliminasi, dan polimerisasi pada industri petrokimia."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Nilai Strategis Petrokimia Indonesia",
+      "layout": "wide",
+      "paragraf": [
+        "Membedakan pemisahan fisis di menara distilasi dengan reaksi kimia di unit cracking merupakan kunci utama memahami alur kerja kilang minyak modern."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Minyak Bumi & Distilasi",
+          "item": [
+            {
+              "salah": "Proses distilasi bertingkat memutus rantai karbon panjang menjadi rantai pendek seperti bensin.",
+              "benar": "Distilasi bertingkat adalah pemisahan FISIKA tanpa memutus ikatan kovalen C–C.",
+              "alasan": "Yang diputus saat penguapan hanyalah gaya dispersi London antarmolekul. Pemutusan ikatan kovalen C–C hanya terjadi pada proses kimia cracking."
+            },
+            {
+              "salah": "Fraksi minyak bumi yang keluar dari setiap lubang menara berupa satu senyawa tunggal murni.",
+              "benar": "Setiap fraksi masih berupa campuran hidrokarbon dalam rentang titik didih tertentu.",
+              "alasan": "Misalnya fraksi bensin terdiri dari puluhan senyawa C₅ hingga C₁₀ dengan titik didih antara 30–180 °C."
+            },
+            {
+              "salah": "Karena berada di puncak menara, fraksi gas bersuhu paling panas dibandingkan aspal di dasar.",
+              "benar": "Puncak menara justru bersuhu paling rendah (±20–40 °C), sedangkan dasar menara paling panas (±350–380 °C).",
+              "alasan": "Hidrokarbon ringan tetap berbentuk uap hingga mencapai suhu dingin di puncak; hidrokarbon berat cepat mengembun di bagian bawah yang masih panas."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Hilirsasi Industri Petrokimia",
+          "item": [
+            {
+              "tag": "Olefin",
+              "konteks": "Etena (C₂H₄) & Propena (C₃H₆)",
+              "penjelasan": "Monomer dasar pembuatan plastik polietilena (kantong & pipa HDPE), polipropilena (kemasan makanan), hingga PVC."
+            },
+            {
+              "tag": "Aromatik",
+              "konteks": "BTX (Benzena, Toluena, Xilena)",
+              "penjelasan": "Bahan dasar pembuatan serat poliester (PET botol), nilon, stirena (styrofoam), pelarut cat, serta bahan baku obat."
+            },
+            {
+              "tag": "Gas Alam",
+              "konteks": "Metana sebagai Umpan Pupuk Urea",
+              "penjelasan": "Gas metana (CH₄) direaksikan dengan uap air (steam reforming) menghasilkan gas H₂ untuk sintesis amonia (NH₃) dan pupuk urea."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Menentukan Letak Pengembunan Fraksi di Menara Distilasi",
+      "soal": "Diketahui empat fraksi minyak bumi: kerosin (td 175–275 °C), bensin (td 30–180 °C), solar (td 250–350 °C), dan gas LPG (td < 20 °C). Urutkan fraksi tersebut dari yang paling tinggi letaknya (puncak menara) hingga paling bawah (dasar menara) beserta tren panjang rantainya.",
+      "diketahui": [
+        "Suhu puncak menara paling rendah (~20 °C), suhu dasar paling tinggi (>350 °C)",
+        "Titik didih: LPG < Bensin < Kerosin < Solar"
+      ],
+      "strategi": "Fraksi dengan titik didih paling rendah menguap paling jauh ke puncak; titik didih berbanding lurus dengan panjang rantai C.",
+      "langkahPenyelesaian": [
+        "Gas LPG (< 20 °C, C₁–C₄) keluar di paling puncak.",
+        "Bensin (30–180 °C, C₅–C₁₀) berada di bawah gas.",
+        "Kerosin (175–275 °C, C₁₁–C₁₆) berada di tengah.",
+        "Solar (250–350 °C, C₁₄–C₁₈) berada lebih dekat ke dasar menara."
+      ],
+      "jawabanAkhir": "Dari puncak ke dasar: Gas LPG → Bensin → Kerosin → Solar (panjang rantai karbon makin meningkat)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Produk Reaksi Perengkahan (Cracking)",
+      "soal": "Sebuah molekul heksadekana (C₁₆H₃₄) mengalami perengkahan katalitik menghasilkan satu molekul oktana (C₈H₁₈), satu molekul propena (C₃H₆), dan satu molekul hidrokarbon X. Tentukan rumus molekul dan golongan senyawa X.",
+      "diketahui": [
+        "Reaktan: C₁₆H₃₄",
+        "Produk diketahui: C₈H₁₈ dan C₃H₆",
+        "Persamaan: C₁₆H₃₄ → C₈H₁₈ + C₃H₆ + X"
+      ],
+      "strategi": "Terapkan kekekalan jumlah atom C dan H di ruas kiri dan kanan persamaan reaksi.",
+      "langkahPenyelesaian": [
+        "Jumlah atom C pada X = 16 − (8 + 3) = 5.",
+        "Jumlah atom H pada X = 34 − (18 + 6) = 10.",
+        "Rumus molekul X = C₅H₁₀."
+      ],
+      "jawabanAkhir": "Senyawa X adalah C₅H₁₀ (pentena, golongan alkena)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Rendemen Massa Fraksi Hasil Kilang",
+      "soal": "Sebuah kilang mengolah 200 ton minyak mentah. Sebelum cracking diperoleh 42 ton bensin, 60 ton solar, dan 58 ton residu. Setelah seluruh residu di-cracking, 50% massanya berhasil dikonversi menjadi bensin tambahan. Hitung persentase rendemen total bensin sekarang.",
+      "diketahui": [
+        "Massa umpan minyak mentah = 200 ton",
+        "Bensin awal = 42 ton; tambahan dari cracking residu = 50% × 58 ton"
+      ],
+      "strategi": "Jumlahkan massa bensin awal dan bensin hasil cracking, lalu bagi dengan massa umpan awal × 100%.",
+      "langkahPenyelesaian": [
+        "Bensin tambahan = 0,50 × 58 ton = 29 ton.",
+        "Total bensin = 42 + 29 = 71 ton.",
+        "Rendemen (%) = (71 / 200) × 100% = 35,5%."
+      ],
+      "jawabanAkhir": "Rendemen total bensin menjadi 35,5%."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengapa Fraksi Residu Menggunakan Distilasi Vakum?",
+      "soal": "Jika residu berantai panjang (> C₂₀) dipanaskan pada tekanan 1 atm hingga suhu di atas 400 °C untuk didistilasi, minyak pelumas justru rusak. Bagaimana kilang mengatasinya?",
+      "diketahui": [
+        "Titik didih pelumas pada 1 atm melebihi 350–400 °C",
+        "Pada suhu > 400 °C terjadi perengkahan termal yang merusak struktur pelumas"
+      ],
+      "strategi": "Hubungkan tekanan luar dengan titik didih cairan.",
+      "langkahPenyelesaian": [
+        "Titik didih terjadi saat tekanan uap cairan menyamai tekanan luar.",
+        "Dengan menurunkan tekanan di dalam kolom (distilasi vakum), titik didih fraksi pelumas dan lilin turun drastis sehingga dapat menguap di bawah suhu perengkahan."
+      ],
+      "jawabanAkhir": "Dilakukan distilasi vakum (penurunan tekanan) agar pelumas mendidih pada suhu lebih rendah tanpa terurai."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Persamaan Cracking",
+      "tipe": "hitungan",
+      "soal": "Suatu alkana rantai panjang C₁₈H₃₈ mengalami reaksi cracking menjadi 1 molekul dekana (C₁₀H₂₂), 2 molekul etena (C₂H₄), dan 1 molekul hidrokarbon Y. Tentukan rumus molekul senyawa Y dan tuliskan satu kemungkinan nama IUPAC-nya."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Rendemen Pengolahan Kilang",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 500 ton minyak mentah menghasilkan 110 ton fraksi nafta, 95 ton fraksi bensin langsung, dan 150 ton fraksi berat. Jika 40% dari fraksi berat diolah menjadi nafta dan sisanya menjadi solar/residu, hitung persentase rendemen total nafta terhadap umpan minyak mentah awal."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Prinsip Distilasi vs Cracking",
+      "tipe": "konsep",
+      "soal": "Jelaskan secara molekuler mengapa distilasi bertingkat dikategorikan sebagai pemisahan fisika, sedangkan perengkahan (cracking) dikategorikan sebagai reaksi kimia."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Gaya Antarmolekul Fraksi",
+      "tipe": "konsep",
+      "soal": "Bandingkan volatilitas, titik didih, dan kekentalan antara fraksi bensin (C₅–C₁₀) dan fraksi minyak pelumas (C₁₉–C₃₅) berdasarkan kekuatan gaya antarmolekulnya."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Desulfurisasi & Petrokimia",
+      "tipe": "konsep",
+      "soal": "Mengapa pengotor senyawa belerang dalam minyak bumi harus disingkirkan melalui hidrodesulfurisasi sebelum bensin atau nafta digunakan lebih lanjut?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Komponen hidrokarbon penyusun utama gas alam yang banyak dimanfaatkan untuk energi maupun bahan baku pupuk urea adalah ....",
+      "options": [
+        "Metana (CH₄)",
+        "Etena (C₂H₄)",
+        "Oktana (C₈H₁₈)",
+        "Benzena (C₆H₆)",
+        "Naftalena (C₁₀H₈)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Dasar pemisahan komponen-komponen minyak bumi di dalam menara distilasi bertingkat adalah perbedaan ....",
+      "options": [
+        "Kelarutan dalam air",
+        "Titik didih tiap fraksi",
+        "Warna dan bau fraksi",
+        "Kereaktifan terhadap asam sulfat",
+        "Bilangan oktan"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Fraksi minyak bumi yang keluar pada bagian atas hingga tengah menara secara berurutan dari puncak ke bawah adalah ....",
+      "options": [
+        "Residu → solar → kerosin → bensin",
+        "Bensin → gas LPG → solar → kerosin",
+        "Gas LPG → bensin → kerosin → solar",
+        "Kerosin → bensin → gas LPG → residu",
+        "Solar → kerosin → bensin → gas LPG"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Fraksi hasil distilasi minyak bumi dengan kisaran C₆–C₁₂ yang menjadi bahan baku utama industri plastik, serat sintetis, dan pelarut petrokimia adalah ....",
+      "options": [
+        "Aspal",
+        "Minyak pelumas",
+        "Parafin",
+        "Nafta",
+        "Gas alam"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Semakin ke dasar menara distilasi bertingkat, karakteristik fraksi yang tertampung menunjukkan ....",
+      "options": [
+        "Rantai karbon makin pendek dan mudah menguap",
+        "Titik didih makin rendah dan warna makin jernih",
+        "Gaya London makin lemah dan viskositas turun",
+        "Mr makin kecil dan sifatnya makin polar",
+        "Rantai karbon makin panjang, gaya London makin kuat, dan titik didih makin tinggi"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Proses pemecahan hidrokarbon rantai panjang dari fraksi berat menjadi molekul lebih pendek untuk memperbanyak bensin dan menghasilkan alkena disebut ....",
+      "options": [
+        "Cracking (perengkahan)",
+        "Distilasi vakum",
+        "Desulfurisasi",
+        "Kromatografi",
+        "Kristalisasi"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pada reaksi perengkahan C₁₄H₃₀ → C₈H₁₈ + X, rumus molekul senyawa X yang terbentuk adalah ....",
+      "options": [
+        "C₆H₁₄",
+        "C₆H₁₂",
+        "C₆H₁₀",
+        "C₇H₁₄",
+        "C₅H₁₂"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Untuk memisahkan minyak pelumas dan lilin parafin dari residu berat tanpa membuatnya terurai akibat suhu terlalu tinggi, kilang minyak menerapkan teknik ....",
+      "options": [
+        "Penambahan air dingin",
+        "Pembakaran parsial",
+        "Distilasi vakum (tekanan rendah)",
+        "Elektrolisis leburan",
+        "Polimerisasi adisi"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pernyataan yang BENAR mengenai perbedaan distilasi bertingkat dan reforming adalah ....",
+      "options": [
+        "Keduanya sama-sama tidak memutus atau membentuk ikatan kovalen",
+        "Distilasi mengubah alkana lurus menjadi benzena",
+        "Reforming memisahkan fraksi hanya dengan saringan mekanik",
+        "Distilasi adalah pemisahan fisika berdasarkan titik didih, sedangkan reforming adalah reaksi kimia penataan ulang struktur molekul",
+        "Reforming hanya berlaku pada fraksi aspal di bawah suhu kamar"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pengotor senyawa belerang pada minyak bumi harus dikurangi melalui proses hidrodesulfurisasi karena pembakaran senyawa belerang menghasilkan gas ....",
+      "options": [
+        "N₂ yang menyuburkan tanah",
+        "O₂ berlebih di atmosfer",
+        "He yang mudah menguap",
+        "Ar yang bersifat inert",
+        "SO₂ penyebab hujan asam dan korosi"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa posisi ketinggian keluaran fraksi di menara distilasi dapat diprediksi langsung hanya dengan melihat panjang rantai karbonnya?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Selain untuk bahan bakar kendaraan, sebutkan produk petrokimia di sekitarmu yang berasal dari fraksi nafta minyak bumi dan bagaimana cara menghematnya."
+    }
+  ]
+}

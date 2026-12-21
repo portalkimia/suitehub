@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "id": "gravimetri-penentuan-klorida-12",
+  "meta": {
+    "judul": "Gravimetri Pengendapan dan Penentuan Kadar Klorida (AgCl)",
+    "subjudul": "Menguasai prinsip analisis kuantitatif berbasis penimbangan endapan murni, perhitungan faktor gravimetri Cl/AgCl (≈ 0,2474), teknik pencucian-pengeringan konstan, serta identifikasi galat untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 7: Kimia Inti & Analisis Kuantitatif",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Stoikiometri reaksi pengendapan dan pereaksi pembatas",
+      "Konsep kelarutan dan hasil kali kelarutan (Ksp AgCl)",
+      "Perhitungan kadar zat (% massa) dalam campuran"
+    ],
+    "kataKunci": [
+      "gravimetri",
+      "pengendapan",
+      "perak klorida",
+      "faktor gravimetri",
+      "peptisasi",
+      "massa konstan"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan tahapan analisis gravimetri pengendapan mulai dari pelarutan sampel, pengendapan selektif, digesti, penyaringan, pencucian, hingga pengeringan massa konstan.",
+      "Menghitung massa analit dan kadar klorida (%Cl atau %NaCl) menggunakan faktor gravimetri Cl/AgCl (35,45 / 143,32 ≈ 0,2474).",
+      "Menganalisis pengaruh kesalahan eksperimen (kopresipitasi, peptisasi, pengeringan tak sempurna, dan fotodekomposisi) terhadap kadar hasil analisis."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا",
+    "arti": "dan Dia telah menciptakan segala sesuatu, lalu menetapkan ukuran-ukurannya dengan tepat.",
+    "sumber": "QS. Al-Furqan (25): 2",
+    "tadabbur": "Ketepatan ukuran dan timbangan dalam analisis gravimetri mencerminkan keteraturan hukum stoikiometri alam: setiap ion klorida berikatan dalam perbandingan satu banding satu dengan ion perak membentuk endapan AgCl yang terukur presisi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Analisis Gravimetri Klorida",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "gr-prinsip",
+        "label": "Prinsip & Tahapan Gravimetri",
+        "ringkasan": "Mengubah analit terlarut (Cl⁻) secara kuantitatif menjadi endapan sukar larut (AgCl) yang murni dan stabil untuk ditimbang.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "gr-stoik",
+        "label": "Pengendapan & Pereaksi Berlebih",
+        "ringkasan": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)↓; pengendap AgNO₃ ditambahkan sedikit berlebih agar seluruh Cl⁻ terendapkan sempurna.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "gr-faktor",
+        "label": "Faktor Gravimetri (f)",
+        "ringkasan": "f = (a × Mr analit) / (b × Mr endapan); untuk Cl dalam AgCl, f = 35,45 / 143,32 ≈ 0,2474.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "gr-galat",
+        "label": "Kontrol Kualitas & Anti-Miskonsepsi",
+        "ringkasan": "Pencucian dengan HNO₃ encer mencegah peptisasi, perlindungan dari cahaya mencegah fotodekomposisi, dan pengeringan sampai massa konstan memastikan bebas air.",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Faktor Gravimetri Umum",
+      "rumus": "f = [[a · Mr(analit)|b · Mr(endapan)]]",
+      "keterangan": "a dan b menyamakan jumlah atom kunci antara analit dan endapan yang ditimbang."
+    },
+    {
+      "label": "Faktor Gravimetri Cl dalam AgCl",
+      "rumus": "f(Cl/AgCl) = [[Ar(Cl)|Mr(AgCl)]] = [[35,45|143,32]] ≈ 0,2474",
+      "keterangan": "Setiap 1 mol AgCl tepat mengandung 1 mol Cl (a = 1, b = 1)."
+    },
+    {
+      "label": "Massa dan Kadar Analit dalam Sampel",
+      "rumus": "m(Cl) = f · m(AgCl) || %Cl = [[m(Cl)|m_sampel]] × 100%",
+      "keterangan": "m(AgCl) wajib merupakan massa endapan kering bersih setelah mencapai massa konstan."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Ar Cl", "nilai": "35,45 g/mol", "catatan": "Massa atom relatif klorin" },
+    { "simbol": "Ar Ag", "nilai": "107,87 g/mol", "catatan": "Massa atom relatif perak" },
+    { "simbol": "Mr AgCl", "nilai": "143,32 g/mol", "catatan": "Endapan putih sukar larut (Ksp ≈ 1,8 × 10⁻¹⁰)" },
+    { "simbol": "Mr NaCl", "nilai": "58,44 g/mol", "catatan": "Bila hasil dilaporkan sebagai %NaCl, f = 58,44 / 143,32 ≈ 0,4078" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana cara laboratorium kualitas air menentukan kadar ion klorida dalam sampel air payau hanya bermodalkan larutan perak nitrat dan neraca analitik tanpa alat elektronik canggih?",
+    "narasi": [
+      "Analisis ==gravimetri pengendapan== merupakan metode klasik berakurasi tinggi yang bertumpu pada pengukuran ==massa endapan murni==. Ketika larutan AgNO₃ diteteskan ke sampel mengandung ion Cl⁻, terbentuk endapan putih ==perak klorida (AgCl)== yang sangat sukar larut.",
+      "Agar penimbangan benar-benar mewakili jumlah klorida dalam sampel, endapan harus dipisahkan melalui penyaringan, dicuci dari ion pengotor tanpa melarutkan partikel koloidnya, lalu dikeringkan hingga ==massa konstan==."
+    ],
+    "gambar": {
+      "src": "./assets/img/gravimetri-penentuan-klorida-12/fenomena.webp",
+      "alt": "Corong penyaring di atas labu Erlenmeyer berisi filtrat kehijauan serta krus pengeringan di sebelah kanan.",
+      "caption": "Alat penyaringan endapan AgCl (kiri) untuk memisahkan filtrat dari padatan dan wadah pengeringan (kanan) menuju penimbangan massa konstan.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "gr-hs-corong",
+          "x": 31,
+          "y": 25,
+          "label": "Corong & Kertas Saring Bebas Abu",
+          "penjelasan": "Menahan partikel endapan AgCl yang telah mengalami pematangan kristal (digesti) agar tidak lolos ke filtrat."
+        },
+        {
+          "id": "gr-hs-filtrat",
+          "x": 37,
+          "y": 79,
+          "label": "Filtrat & Pengujian Tuntas",
+          "penjelasan": "Cairan lolos saring yang diuji dengan tetesan AgNO₃ untuk memastikan tidak ada lagi ion Cl⁻ tersisa sebelum pencucian."
+        },
+        {
+          "id": "gr-hs-endapan",
+          "x": 59,
+          "y": 29,
+          "label": "Endapan AgCl Hasil Pencucian",
+          "penjelasan": "Dicuci dengan larutan HNO₃ encer agar ion pengotor terbilas sekaligus mencegah pecahnya endapan menjadi koloid (peptisasi)."
+        },
+        {
+          "id": "gr-hs-krus",
+          "x": 86,
+          "y": 69,
+          "label": "Krus Pengeringan Massa Konstan",
+          "penjelasan": "Endapan dipanaskan pada ~110–130 °C di oven lalu didinginkan dalam desikator hingga dua penimbangan berurutan selisihnya ≤ 0,2 mg."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Prinsip & Urutan Kerja Gravimetri Pengendapan",
+      "layout": "wide",
+      "paragraf": [
+        "Keberhasilan gravimetri menuntut dua syarat utama: reaksi pengendapan berlangsung ==kuantitatif== (kelarutan endapan sangat kecil) dan endapan yang ditimbang memiliki ==susunan kimia pasti serta murni==.",
+        "Untuk meminimalkan jebakan pengotor (kopresipitasi) dan memperbesar ukuran partikel agar mudah disaring, campuran reaksi dipanaskan perlahan selama beberapa waktu dalam tahap ==digesti (pematangan endapan)==."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Enam Tahap Baku Gravimetri Klorida",
+          "langkah": [
+            "==Pelarutan & Pengasaman==: Timbang sampel akurat, larutkan dalam akuades, lalu asamkan sedikit dengan HNO₃ agar ion CO₃²⁻ atau OH⁻ pengganggu tidak ikut mengendap dengan Ag⁺.",
+            "==Pengendapan==: Tambahkan AgNO₃ berlebih sedikit demi sedikit sambil diaduk hingga terbentuk gumpalan putih AgCl.",
+            "==Digesti==: Hangatkan larutan pada suhu ~60–70 °C di tempat redup agar kristal kecil larut dan mengendap ulang pada kristal besar (mengurangi luas permukaan penjerap pengotor).",
+            "==Penyaringan & Pencucian==: Saring endapan dan cuci memakai ==larutan HNO₃ encer== (bukan air murni) untuk meluruhkan ion asing tanpa menimbulkan peptisasi.",
+            "==Pengeringan==: Keringkan endapan pada oven 110–130 °C dan dinginkan di desikator.",
+            "==Penimbangan Konstan & Perhitungan==: Ulangi pemanasan-penimbangan hingga massa tetap, lalu hitung %Cl."
+          ],
+          "kesimpulan": "Pengujian filtrat dengan 1–2 tetes AgNO₃ wajib dilakukan untuk menjamin Cl⁻ benar-benar menjadi pereaksi pembatas."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Stoikiometri Pengendapan AgCl & Pereaksi Pembatas",
+      "layout": "split",
+      "paragraf": [
+        "Persamaan ion pengendapan klorida adalah ==Ag⁺(aq) + Cl⁻(aq) → AgCl(s)↓== dengan rasio stoikiometri ==1 : 1 : 1==. Supaya jumlah mol AgCl yang terbentuk tepat sama dengan jumlah mol Cl⁻ dalam sampel, ion Ag⁺ harus diberikan ==berlebih== sehingga Cl⁻ bertindak sebagai pereaksi pembatas.",
+        "Penambahan Ag⁺ berlebih juga menggeser kesetimbangan kelarutan AgCl ke arah pembentukan padatan melalui ==efek ion senama==, sehingga Cl⁻ yang tertinggal terlarut menjadi sangat kecil."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Syarat Pereaksi Pengendap",
+          "isi": "Apabila jumlah mol Ag⁺ lebih kecil daripada Cl⁻, sebagian Cl⁻ masih tertinggal di filtrat sehingga massa AgCl terukur terlalu rendah dan kadar sampel terbaca lebih kecil dari kenyataan."
+        }
+      ],
+      "visual": {
+        "tipe": "reactionBalancerSim",
+        "config": { "mode": "limiting-yield", "variant": "gravimetry" },
+        "caption": "Simulasikan n(Ag⁺) berlebih terhadap n(Cl⁻) serta amati bagaimana kehilangan hasil (< 100%) menurunkan massa AgCl yang diperoleh."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Faktor Gravimetri (f) dan Perhitungan Kadar",
+      "layout": "wide",
+      "paragraf": [
+        "==Faktor gravimetri (f)== menyatakan rasio massa zat yang dicari terhadap massa endapan murni yang ditimbang. Faktor ini memperhitungkan perbandingan massa molar dan koefisien penyamaan atom unsur kunci."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Faktor Gravimetri & Kadar Klorida",
+          "syarat": "Endapan AgCl murni, kering hingga massa konstan, dan bebas fotodekomposisi",
+          "rumus": "f(Cl/AgCl) = [[Ar Cl|Mr AgCl]] = [[35,45|143,32]] ≈ 0,2474 || m(Cl) = f · m(AgCl) || %Cl = [[m(Cl)|m_sampel]] × 100%",
+          "kapanDipakai": "Menghitung massa dan persentase Cl (atau garam klorida seperti NaCl) dari massa endapan AgCl",
+          "keterangan": [
+            { "simbol": "f", "arti": "faktor gravimetri zat dicari per endapan", "satuan": "tanpa satuan" },
+            { "simbol": "m(AgCl)", "arti": "massa endapan AgCl kering konstan", "satuan": "gram (g)" },
+            { "simbol": "m_sampel", "arti": "massa sampel awal yang ditimbang", "satuan": "gram (g)" }
+          ],
+          "catatan": "Bila yang dicari adalah massa NaCl dari endapan AgCl, ubah pembilang menjadi Mr NaCl (58,44), sedangkan bila zat yang dicari Fe dari endapan Fe₂O₃, gunakan a = 2 pada pembilang: f = (2 × Ar Fe) / Mr Fe₂O₃."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Galat Eksperimen & Anti-Miskonsepsi Gravimetri",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam praktikum gravimetri, dua kesalahan yang arahnya berlawanan (misalnya sebagian endapan hilang saat menyaring sekaligus pengeringan kurang sempurna) dapat kebetulan saling menutupi. Namun secara ilmiah, prosedur tersebut tetap tidak sahih."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Dampak Kesalahan Prosedural terhadap Massa AgCl & Kadar Terhitung",
+          "kolom": ["Kesalahan Prosedur", "Arah Galat Massa AgCl", "Penyebab Molekuler"],
+          "baris": [
+            ["Air tertinggal / belum massa konstan", "Terlalu tinggi (+)", "Massa H₂O terhitung seolah-olah sebagai massa AgCl."],
+            ["Kopresipitasi pengotor berat", "Terlalu tinggi (+)", "Ion asing terjerap atau terperangkap di kisi kristal endapan."],
+            ["Pencucian memakai air murni", "Terlalu rendah (−)", "==Peptisasi==: koagulan koloid AgCl terdispersi kembali dan lolos lewat pori saringan."],
+            ["Paparan cahaya matahari langsung", "Terlalu rendah (−)", "==Fotodekomposisi== (2 AgCl → 2 Ag + Cl₂↑) melepas gas klorin sehingga massa berkurang."]
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Analisis Gravimetri",
+          "item": [
+            {
+              "salah": "Endapan AgCl sebaiknya dicuci dengan air suling sebanyak mungkin agar benar-benar bersih.",
+              "benar": "Pencucian dilakukan dengan elektrolit encer mudah menguap seperti HNO₃ encer.",
+              "alasan": "Air murni meluruhkan lapisan ion penstabil koagulat sehingga AgCl mengalami peptisasi menjadi partikel koloid kecil yang lolos kertas saring; HNO₃ akan menguap saat pengeringan."
+            },
+            {
+              "salah": "Jika kadar terhitung kebetulan mendekati nilai teoritis, berarti teknik pengeringan sudah pasti benar.",
+              "benar": "Akurasi kebetulan dapat terjadi akibat dua galat berlawanan saling meniadakan (misal kehilangan 10% endapan + sisa air lembap).",
+              "alasan": "Validitas prosedur gravimetri dibuktikan lewat pencapaian ==massa konstan== dan ketelitian berulang, bukan kecocokan angka semata."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Kadar Klorida dari Endapan AgCl",
+      "soal": "Sebanyak 0,500 g sampel garam dilarutkan dalam air dan diasamkan dengan HNO₃ encer, lalu ditambahkan larutan AgNO₃ berlebih. Setelah dicuci dan dikeringkan hingga massa konstan, diperoleh 0,7166 g endapan AgCl (Ar Cl = 35,45; Mr AgCl = 143,32). Hitunglah faktor gravimetri Cl/AgCl dan kadar klorida (%Cl) dalam sampel.",
+      "diketahui": [
+        "m_sampel = 0,500 g",
+        "m(AgCl) = 0,7166 g",
+        "Ar Cl = 35,45; Mr AgCl = 143,32"
+      ],
+      "strategi": "Hitung faktor gravimetri f = Ar Cl / Mr AgCl, kalikan dengan massa AgCl untuk mendapat massa Cl, lalu bagi terhadap massa sampel.",
+      "langkahPenyelesaian": [
+        "f(Cl/AgCl) = 35,45 / 143,32 ≈ 0,24735 (≈ 0,2474).",
+        "m(Cl) = (35,45 / 143,32) × 0,7166 = 35,45 × 0,00500 = 0,17725 g.",
+        "%Cl = (0,17725 / 0,500) × 100% = 35,45%."
+      ],
+      "jawabanAkhir": "f ≈ 0,2474 dan kadar klorida dalam sampel adalah 35,45%."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Kadar NaCl dalam Garam Dapur Tak Murni",
+      "soal": "Sebanyak 1,000 g sampel garam dapur tak murni dianalisis secara gravimetri dan menghasilkan 1,4332 g endapan AgCl kering (Mr NaCl = 58,44; Mr AgCl = 143,32). Tentukan persentase massa NaCl dalam sampel tersebut.",
+      "diketahui": [
+        "m_sampel = 1,000 g",
+        "m(AgCl) = 1,4332 g",
+        "1 mol AgCl berasal dari 1 mol NaCl"
+      ],
+      "strategi": "Gunakan faktor gravimetri NaCl/AgCl = Mr NaCl / Mr AgCl atau hitung langsung melalui jumlah mol AgCl.",
+      "langkahPenyelesaian": [
+        "n(AgCl) = 1,4332 / 143,32 = 0,0100 mol.",
+        "n(NaCl) = n(AgCl) = 0,0100 mol → m(NaCl) = 0,0100 × 58,44 = 0,5844 g.",
+        "%NaCl = (0,5844 / 1,000) × 100% = 58,44%."
+      ],
+      "jawabanAkhir": "Kadar NaCl dalam sampel sebesar 58,44%."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Faktor Gravimetri dengan Koefisien Stoikiometri Tidak Sama Satu",
+      "soal": "Pada gravimetri besi, endapan hidroksida dipijarkan menjadi Fe₂O₃ (Ar Fe = 55,85; Mr Fe₂O₃ = 159,70). Tentukan faktor gravimetri Fe terhadap Fe₂O₃.",
+      "diketahui": [
+        "1 mol Fe₂O₃ mengandung 2 mol atom Fe",
+        "a = 2, b = 1"
+      ],
+      "strategi": "Terapkan rumus umum f = (a × Ar analit) / (b × Mr endapan) agar jumlah atom Fe pada pembilang dan penyebut setara.",
+      "langkahPenyelesaian": [
+        "f(Fe/Fe₂O₃) = (2 × 55,85) / 159,70 = 111,70 / 159,70 ≈ 0,6994."
+      ],
+      "jawabanAkhir": "f(Fe/Fe₂O₃) ≈ 0,6994."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Pengaruh Penjemuran Endapan AgCl di Bawah Sinar Matahari",
+      "soal": "Seorang analis mengeringkan endapan AgCl basah di dekat jendela yang terkena sinar matahari langsung sehingga sebagian permukaan endapan berubah menjadi abu-abu keunguan. Bagaimana pengaruhnya terhadap kadar Cl yang terhitung?",
+      "diketahui": [
+        "AgCl peka cahaya mengalami fotodekomposisi: 2 AgCl(s) → 2 Ag(s) + Cl₂(g)↑"
+      ],
+      "strategi": "Tentukan perubahan massa endapan akibat lepasnya gas Cl₂, lalu hubungkan dengan rumus kadar.",
+      "langkahPenyelesaian": [
+        "Lepasnya gas Cl₂ menyebabkan massa padatan terukur lebih kecil daripada massa AgCl murni seharusnya.",
+        "Karena m(Cl) = f × m_terukur, maka massa Cl dan %Cl terhitung menjadi lebih rendah daripada kadar sebenarnya."
+      ],
+      "jawabanAkhir": "Kadar klorida yang terhitung menjadi terlalu rendah (galat negatif)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Perhitungan Kadar Klorida",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 0,800 g sampel padatan mengandung klorida diendapkan sempurna dengan AgNO₃ berlebih dan menghasilkan 0,5733 g endapan AgCl kering (Ar Cl = 35,45; Mr AgCl = 143,32). Hitung massa klorida dan kadar %Cl dalam sampel tersebut."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Menghitung Massa AgCl Ideal",
+      "tipe": "hitungan",
+      "soal": "Suatu sampel seberat 1,000 g diketahui memiliki kadar klorida murni tepat 20,0%. Berapa gram massa endapan AgCl kering ideal yang seharusnya terbentuk (Ar Cl = 35,45; Mr AgCl = 143,32)?"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Faktor Gravimetri BaSO₄",
+      "tipe": "hitungan",
+      "soal": "Pada analisis sulfat sebagai endapan BaSO₄ (Ar S = 32,06; O = 16,00; Mr BaSO₄ = 233,39), hitunglah faktor gravimetri S/BaSO₄ dan SO₄²⁻/BaSO₄ hingga empat angka desimal."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Pencegahan Peptisasi",
+      "tipe": "konsep",
+      "soal": "Mengapa pencucian endapan AgCl dianjurkan memakai larutan HNO₃ encer alih-alih air suling murni, dan mengapa asam tersebut harus mudah menguap?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Evaluasi Galat Pengeringan",
+      "tipe": "konsep",
+      "soal": "Jika endapan AgCl kehilangan 5% massanya selama penyaringan, namun masih mengandung sisa air yang belum menguap saat ditimbang, mengapa hasil kadar yang tampak mendekati nilai sebenarnya tetap tidak dapat diterima secara ilmiah?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Nilai faktor gravimetri (f) untuk menentukan massa klorida (Ar Cl = 35,45) dari endapan perak klorida (Mr AgCl = 143,32) adalah ....",
+      "options": [
+        "0,1433",
+        "0,2474",
+        "0,3545",
+        "0,4078",
+        "4,0429"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Tahap pemanasan perlahan campuran reaksi endapan sebelum disaring agar kristal membesar dan pengotor terlepas disebut ....",
+      "options": [
+        "Peptisasi",
+        "Kopresipitasi",
+        "Digesti (pematangan endapan)",
+        "Fotodekomposisi",
+        "Titrasi balik"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika 0,2866 g endapan AgCl kering (Mr = 143,32) diperoleh dari 0,500 g sampel (Ar Cl = 35,45), maka massa klorida yang terdapat pada endapan tersebut adalah ....",
+      "options": [
+        "0,0709 g",
+        "0,1418 g",
+        "0,1773 g",
+        "0,2474 g",
+        "0,3545 g"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Tujuan penambahan pereaksi AgNO₃ secara sedikit berlebih dalam analisis gravimetri klorida adalah ....",
+      "options": [
+        "Mempercepat penguapan pelarut air",
+        "Menjadikan Ag⁺ sebagai pereaksi pembatas",
+        "Melarutkan kembali endapan AgCl menjadi kompleks",
+        "Menjamin ion Cl⁻ mengendap tuntas dan menekan kelarutan lewat efek ion senama",
+        "Mengoksidasi ion Cl⁻ menjadi gas Cl₂"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Proses pecahnya gumpalan endapan menjadi partikel koloid halus yang lolos melewati kertas saring akibat dicuci dengan air murni disebut ....",
+      "options": [
+        "Oklusi",
+        "Digesti",
+        "Kalsinasi",
+        "Adsorpsi",
+        "Peptisasi"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Penimbangan endapan AgCl dinyatakan telah mencapai 'massa konstan' apabila ....",
+      "options": [
+        "Endapan sudah berwarna putih bersih",
+        "Kertas saring terlihat kering di bagian tepi",
+        "Selisih massa dua kali pemanasan-pendinginan-penimbangan berurutan tidak lebih dari ~0,2 mg",
+        "Suhu oven dinaikkan sampai 900 °C",
+        "Berat endapan sama dengan berat sampel awal"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Apabila endapan AgCl belum benar-benar kering saat ditimbang (masih mengandung sisa air), maka kadar Cl⁻ yang terhitung menjadi ....",
+      "options": [
+        "Lebih tinggi daripada kadar sebenarnya",
+        "Lebih rendah daripada kadar sebenarnya",
+        "Tepat sama dengan kadar sebenarnya",
+        "Bernilai nol",
+        "Tidak dapat dihitung karena tidak ada faktor gravimetri"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pengujian filtrat hasil penyaringan menggunakan beberapa tetes AgNO₃ bertujuan untuk memastikan bahwa ....",
+      "options": [
+        "Tidak ada endapan AgCl yang terurai oleh cahaya",
+        "Endapan sudah bebas dari kandungan uap air",
+        "Seluruh ion Cl⁻ di dalam larutan sudah mengendap sempurna",
+        "Larutan sudah bersifat basa kuat",
+        "Kertas saring tidak robek oleh HNO₃"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Faktor gravimetri unsur P (Ar = 31,0) dalam endapan Mg₂P₂O₇ (Mr = 222,6) adalah ....",
+      "options": [
+        "31,0 / 222,6",
+        "(2 × 31,0) / 222,6",
+        "222,6 / (2 × 31,0)",
+        "31,0 / (2 × 222,6)",
+        "(4 × 31,0) / 222,6"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pengeringan endapan AgCl dianjurkan dilakukan di ruang redup atau wadah tertutup cahaya untuk mencegah kesalahan berupa ....",
+      "options": [
+        "Penguapan seluruh ion Ag⁺",
+        "Pelarutan oleh gas CO₂ udara",
+        "Kenaikan suhu oven melebihi 500 °C",
+        "Reaksi AgCl dengan kaca desikator",
+        "Fotodekomposisi AgCl menjadi perak logam dan gas Cl₂"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa ketelitian fisik (pencucian, perlindungan dari cahaya, dan penimbangan sampai massa konstan) sama pentingnya dengan perhitungan faktor gravimetri?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Kesalahan prosedur gravimetri mana yang sebelumnya paling sering kamu anggap sepele, dan bagaimana kamu menghindarinya?"
+    }
+  ]
+}

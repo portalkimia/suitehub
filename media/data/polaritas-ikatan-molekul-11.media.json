@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "id": "polaritas-ikatan-molekul-11",
+  "meta": {
+    "judul": "Polaritas Ikatan dan Kepolaran Molekul",
+    "subjudul": "Membedakan kepolaran ikatan (ΔEN) dari kepolaran molekul (resultan vektor momen dipol 3D), menjelaskan mengapa CO₂ dan CCl₄ nonpolar, serta menguji prinsip kelarutan.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 1: Ikatan Kimia & Bentuk Molekul",
+    "estimasiMenit": 45,
+    "prasyarat": [
+      "Tren keelektronegatifan unsur pada tabel periodik",
+      "Struktur Lewis dan penentuan pasangan elektron bebas (PEB)",
+      "Bentuk geometri molekul 3D berdasarkan teori VSEPR"
+    ],
+    "kataKunci": [
+      "polaritas ikatan",
+      "kepolaran molekul",
+      "momen dipol",
+      "resultan vektor",
+      "simetri molekul",
+      "CO₂ dan CCl₄",
+      "like dissolves like"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan ikatan kovalen polar dan ikatan kovalen nonpolar berdasarkan selisih keelektronegatifan (ΔEN) dan pergeseran awan elektron.",
+      "Menentukan resultan momen dipol molekul (μ total) dengan menggabungkan kepolaran ikatan dan geometri VSEPR tiga dimensi.",
+      "Menjelaskan secara vektor mengapa molekul CO₂ (linear) dan CCl₄ (tetrahedral) bersifat nonpolar meskipun memiliki ikatan C=O dan C–Cl yang sangat polar.",
+      "Menerapkan konsep kepolaran molekul untuk meramalkan pembelokan aliran cairan dalam medan listrik dan kecenderungan kelarutan (like dissolves like)."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "أَلَمْ تَرَ أَنَّ اللَّهَ أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَسَلَكَهُ يَنَابِيعَ فِي الْأَرْضِ",
+    "arti": "Apakah engkau tidak memperhatikan bahwa Allah menurunkan air dari langit, lalu diaturnya menjadi sumber-sumber air di bumi?",
+    "sumber": "QS. Az-Zumar (39): 21",
+    "tadabbur": "Air hujan yang turun membasahi bumi dapat melarutkan garam mineral dan nutrien bagi tumbuhan semata-mata karena keunikan struktur polarnya. Gabungan bentuk bengkok 104,5° dan perbedaan keelektronegatifan O–H menciptakan dwikutub listrik yang memelihara siklus kehidupan di daratan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Kepolaran Ikatan vs Kepolaran Molekul",
+    "deskripsi": "Klik setiap simpul untuk memahami mengapa ikatan polar tidak selalu menghasilkan molekul polar.",
+    "nodes": [
+      {
+        "id": "pol-ikatan",
+        "label": "Polaritas Ikatan (ΔEN)",
+        "ringkasan": "Ketidakseimbangan tarikan elektron antar-dua atom membentuk kutub parsial δ+ dan δ−.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "pol-vektor",
+        "label": "Vektor Dipol & Simetri (CO₂, CCl₄)",
+        "ringkasan": "Jika vektor dipol ikatan saling meniadakan secara simetris (μ total = 0), molekul bersifat nonpolar.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "pol-asimetri",
+        "label": "Molekul Polar (H₂O, NH₃, CHCl₃)",
+        "ringkasan": "Bentuk asimetris akibat PEB atau ligan tak sejenis menghasilkan momen dipol total ≠ 0.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "pol-uji",
+        "label": "Uji Medan Listrik & Kelarutan",
+        "ringkasan": "Cairan polar berbelok saat didekati batang bermuatan dan mengikuti kaidah like dissolves like.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "pol-mis",
+        "label": "Pelurusan Miskonsepsi Kepolaran",
+        "ringkasan": "Membedakan molekul ber-PEB simetris (XeF₂, XeF₄ nonpolar) dari molekul polar sejati.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Selisih Keelektronegatifan Ikatan",
+      "rumus": "ΔEN = |EN(A) − EN(B)|",
+      "keterangan": "Semakin besar ΔEN, semakin besar kepolaran ikatan (kutub δ+ pada atom EN kecil, δ− pada atom EN besar)."
+    },
+    {
+      "label": "Momen Dipol Listrik Dwikutub",
+      "rumus": "μ = q · r",
+      "keterangan": "μ dalam satuan Debye (1 D = 3,336 × 10⁻³⁰ C·m); q = muatan parsial (C); r = jarak antarinti (m)."
+    },
+    {
+      "label": "Resultan Vektor Momen Dipol Molekul",
+      "rumus": "μ(total) = Σ μᵢ",
+      "keterangan": "Penjumlahan vektor seluruh dipol ikatan dan kontribusi PEB dalam ruang tiga dimensi."
+    },
+    {
+      "label": "Kriteria Kepolaran Molekul",
+      "rumus": "μ(total) = 0 → Nonpolar  ||  μ(total) ≠ 0 → Polar",
+      "keterangan": "Molekul dengan ikatan polar tetap menjadi nonpolar apabila geometri simetris membuat Σ μᵢ = 0."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "1 Debye (D)",
+      "nilai": "3,336 × 10⁻³⁰ C·m",
+      "catatan": "Satuan baku momen dipol molekul"
+    },
+    {
+      "simbol": "μ(H₂O)",
+      "nilai": "1,85 D",
+      "catatan": "Molekul polar kuat (bentuk bengkok)"
+    },
+    {
+      "simbol": "μ(NH₃)",
+      "nilai": "1,47 D",
+      "catatan": "Molekul polar (piramida trigonal)"
+    },
+    {
+      "simbol": "μ(HCl)",
+      "nilai": "1,08 D",
+      "catatan": "Diatomik polar (ΔEN = 0,96)"
+    },
+    {
+      "simbol": "μ(CO₂) / μ(CCl₄)",
+      "nilai": "0,00 D",
+      "catatan": "Nonpolar simetris meski ikatan polar"
+    },
+    {
+      "simbol": "EN(F / O / Cl / C / H)",
+      "nilai": "3,98 / 3,44 / 3,16 / 2,55 / 2,20",
+      "catatan": "Acuan arah vektor dipol (δ+ → δ−)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Ikatan C=O pada CO₂ dan C–Cl pada CCl₄ bersifat sangat polar karena selisih keelektronegatifannya besar. Lalu mengapa CO₂ dan CCl₄ tetap tidak membelok saat diuji dengan batang bermuatan listrik dan tidak larut dalam air?",
+    "narasi": [
+      "Pada satu ikatan kovalen antaratom berbeda, elektron ikatan tertarik lebih kuat ke atom yang lebih elektronegatif sehingga terbentuk kutub parsial positif (==δ+==) dan kutub parsial negatif (==δ−==). Inilah ==polaritas ikatan== yang digambarkan dengan panah vektor momen dipol.",
+      "Namun, ==kepolaran suatu molekul ditentukan oleh resultan vektor seluruh momen dipol dalam ruang 3D==, bukan oleh satu ikatan saja. Jika geometri molekul simetris penuh seperti CO₂ (linear 180°) atau CCl₄ (tetrahedral 109,5°), tarikan elektron ke segala arah saling meniadakan (==μ total = 0==) sehingga molekul menjadi ==nonpolar==."
+    ],
+    "gambar": {
+      "src": "./assets/img/polaritas-ikatan-molekul-11/fenomena.webp",
+      "alt": "Ilustrasi polaritas ikatan kovalen: awan elektron di antara dua atom bergeser lebih besar ke atom kanan yang lebih elektronegatif, disertai panah momen dipol dari kiri ke kanan.",
+      "caption": "Distribusi awan elektron tak simetris pada ikatan kovalen polar: kerapatan elektron menumpuk di sisi atom lebih elektronegatif (δ−) dan panah dipol mengarah dari δ+ ke δ−.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-ekor-panah",
+          "x": 29,
+          "y": 23,
+          "label": "Ekor Panah Dipol (Kutub Parsial δ+)",
+          "penjelasan": "Menunjukkan sisi atom yang keelektronegatifannya lebih rendah; kerapatan awan elektron di sekitar inti ini berkurang sehingga bermuatan parsial positif."
+        },
+        {
+          "id": "hs-kepala-panah",
+          "x": 72,
+          "y": 23,
+          "label": "Arah Kepala Panah Dipol (Kutub Parsial δ−)",
+          "penjelasan": "Konvensi kimia mengarahkan panah momen dipol dari atom kurang elektronegatif (δ+) menuju atom lebih elektronegatif (δ−)."
+        },
+        {
+          "id": "hs-awan-kiri",
+          "x": 19,
+          "y": 50,
+          "label": "Atom Kurang Elektronegatif (δ+)",
+          "penjelasan": "Misalnya atom H pada HCl (EN = 2,20) atau atom C pada ikatan C=O (EN = 2,55) yang elektron ikatannya ditarik menjauh."
+        },
+        {
+          "id": "hs-awan-kanan",
+          "x": 81,
+          "y": 50,
+          "label": "Atom Lebih Elektronegatif (δ−)",
+          "penjelasan": "Misalnya atom Cl pada HCl (EN = 3,16) atau atom O pada C=O (EN = 3,44) yang menarik awan elektron ikatan lebih kuat."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Polaritas Ikatan: Pergeseran Awan Elektron & Skala ΔEN",
+      "layout": "split",
+      "paragraf": [
+        "==Polaritas ikatan== merupakan sifat lokal antara dua atom yang berikatan kovalen. Apabila kedua atom identik (seperti H₂, Cl₂, N₂) atau memiliki selisih keelektronegatifan sangat kecil (seperti C–H dengan ΔEN = 0,35), pasangan elektron tersebar hampir merata dan disebut ==ikatan kovalen nonpolar==.",
+        "Sebaliknya, bila dua atom memiliki perbedaan keelektronegatifan cukup besar (0,4 ≤ ΔEN ≤ 1,7, misalnya H–Cl, O–H, C=O, C–Cl), awan elektron tertarik lebih dekat ke atom berelektronegatifan tinggi. Akibatnya timbul dwikutub listrik parsial (δ+ dan δ−) yang dinyatakan dengan ==momen dipol ikatan (μ)==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Selisih Keelektronegatifan & Momen Dipol Dwikutub",
+          "syarat": "Berlaku untuk ikatan antar-dua atom kovalen dengan muatan parsial ±q terpisah sejauh panjang ikatan r",
+          "rumus": "ΔEN = |EN(A) − EN(B)|  ||  μ = q · r",
+          "kapanDipakai": "Membandingkan besar kepolaran antar-ikatan kovalen",
+          "keterangan": [
+            {
+              "simbol": "ΔEN",
+              "arti": "selisih keelektronegatifan Pauling kedua atom",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "μ",
+              "arti": "momen dipol listrik ikatan",
+              "satuan": "Debye (D) atau C·m"
+            },
+            {
+              "simbol": "q",
+              "arti": "besar muatan parsial pada ujung kutub",
+              "satuan": "coulomb (C)"
+            },
+            {
+              "simbol": "r",
+              "arti": "jarak pemisahan antara kedua muatan (panjang ikatan)",
+              "satuan": "meter (m)"
+            }
+          ],
+          "catatan": "Pada molekul diatomik (hanya 1 ikatan), kepolaran molekul sama persis dengan kepolaran ikatannya: HCl dan CO adalah polar, sedangkan Cl₂ dan O₂ adalah nonpolar."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": {
+          "mode": "bond-type"
+        },
+        "caption": "Bandingkan selisih keelektronegatifan ikatan pada Cl₂ (nonpolar) dengan HCl dan H₂O (polar)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Kepolaran Molekul: Resultan Vektor 3D (Mengapa CO₂ & CCl₄ Nonpolar)",
+      "layout": "split",
+      "paragraf": [
+        "Untuk molekul poliatomik (terdiri atas 3 atom atau lebih), ==kepolaran molekul ditentukan oleh jumlah vektor semua momen dipol ikatan (μ total = Σ μᵢ) dalam geometri VSEPR 3D-nya==. Setiap ikatan polar bertindak seperti anak panah tarik-menarik dengan arah tertentu.",
+        "Pada ==CO₂ (linear, AX₂, 180°)==, kedua ikatan C=O memang sangat polar (ΔEN = 0,89), tetapi kedua vektor dipolnya mengarah berlawanan tepat 180° dengan besar sama sehingga saling menghapuskan (μ total = 0). Hal yang sama terjadi pada ==CCl₄ (tetrahedral, AX₄, 109,5°)==: keempat vektor ikatan C–Cl (ΔEN = 0,61) tersebar simetris penuh ke empat sudut ruang sehingga resultannya tepat nol!"
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Syarat Resultan Vektor Momen Dipol Molekul",
+          "syarat": "Vektor dipol ikatan bernilai sama apabila semua atom terminal di sekeliling atom pusat identik",
+          "rumus": "μ(total) = Σ μᵢ  ||  μ(total) = 0 → Nonpolar  ||  μ(total) ≠ 0 → Polar",
+          "kapanDipakai": "Menentukan kepolaran molekul poliatomik berdasarkan geometri VSEPR dan keseragaman ligan",
+          "keterangan": [
+            {
+              "simbol": "μ(total) = 0",
+              "arti": "molekul nonpolar (simetri vektor meniadakan seluruh dipol)",
+              "satuan": "Debye (D)"
+            },
+            {
+              "simbol": "μ(total) ≠ 0",
+              "arti": "molekul polar (vektor dipol tidak saling meniadakan)",
+              "satuan": "Debye (D)"
+            }
+          ],
+          "catatan": "Dua syarat agar molekul poliatomik berikatan polar menjadi NONPOLAR: (1) Geometri simetris sempurna (linear AX₂, trigonal planar AX₃, tetrahedral AX₄, trigonal bipiramida AX₅, oktahedral AX₆, atau ber-PEB simetris AX₂E₃/AX₄E₂), DAN (2) seluruh atom terminalnya identik."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": {
+          "defaultShape": "linear"
+        },
+        "caption": "Klik CO₂ (linear 180°), BF₃ (trigonal planar 120°), dan CH₄/CCl₄ (tetrahedral 109,5°): simetri geometrinya membuat resultan vektor dipol nol."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Molekul Polar: Peran PEB & Substitusi Atom Asimetris",
+      "layout": "split",
+      "paragraf": [
+        "Begitu kesimetrian vektor terganggu—baik karena ==keberadaan pasangan elektron bebas (PEB) yang asimetris== maupun karena ==perbedaan jenis atom terminal==—resultan momen dipol tidak lagi nol sehingga molekul menjadi ==polar==.",
+        "Contoh terbaik adalah ==H₂O (AX₂E₂, bengkok 104,5°)== dan ==NH₃ (AX₃E, piramida trigonal 107°)==: vektor dipol O–H dan N–H tidak saling berhadapan, malah searah menuju puncak atom pusat (ditambah kontribusi arah PEB), sehingga μ(H₂O) = 1,85 D dan μ(NH₃) = 1,47 D. Demikian pula bila satu atom Cl pada CCl₄ diganti menjadi H (membentuk ==kloroform, CHCl₃==), simetrinya rusak sehingga CHCl₃ bersifat polar (μ = 1,04 D)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Kepolaran Ikatan vs Kepolaran Molekul Berbagai Senyawa",
+          "kolom": [
+            "Molekul",
+            "Geometri VSEPR",
+            "Polaritas Ikatan",
+            "Simetri Vektor",
+            "Kepolaran Molekul (μ)"
+          ],
+          "baris": [
+            [
+              "CO₂",
+              "Linear (AX₂, 180°)",
+              "Polar (ΔEN = 0,89)",
+              "Simetris (2 O identik)",
+              "Nonpolar (0 D)"
+            ],
+            [
+              "CCl₄",
+              "Tetrahedral (AX₄, 109,5°)",
+              "Polar (ΔEN = 0,61)",
+              "Simetris (4 Cl identik)",
+              "Nonpolar (0 D)"
+            ],
+            [
+              "BF₃",
+              "Trigonal planar (AX₃, 120°)",
+              "Polar (ΔEN = 1,94)",
+              "Simetris (3 F identik)",
+              "Nonpolar (0 D)"
+            ],
+            [
+              "CHCl₃",
+              "Tetrahedral (AX₄)",
+              "Polar (C–Cl ≠ C–H)",
+              "Asimetris (1 H vs 3 Cl)",
+              "Polar (1,04 D)"
+            ],
+            [
+              "NH₃",
+              "Piramida trigonal (AX₃E)",
+              "Polar (ΔEN = 0,84)",
+              "Asimetris (ada 1 PEB)",
+              "Polar (1,47 D)"
+            ],
+            [
+              "H₂O",
+              "Bengkok / V (AX₂E₂)",
+              "Polar (ΔEN = 1,24)",
+              "Asimetris (ada 2 PEB)",
+              "Polar (1,85 D)"
+            ]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": {
+          "defaultShape": "bent"
+        },
+        "caption": "Pada geometri bengkok H₂O (AX₂E₂), kedua vektor dipol O–H menjumlah ke atas mengarah ke atom O sehingga μ total ≠ 0."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Uji Pembelokan Medan Listrik & Prinsip Like Dissolves Like",
+      "layout": "wide",
+      "paragraf": [
+        "Kepolaran molekul dapat dibuktikan langsung di laboratorium. Bila aliran tipis cairan dari buret didekati penggaris plastik bermuatan listrik (positif maupun negatif), ==aliran cairan polar seperti air (H₂O) atau aseton akan membelok tertarik ke penggaris== karena molekul dwikutubnya segera mengorientasikan kutub berlawanan ke arah penggaris. Sebaliknya, ==cairan nonpolar seperti CCl₄ atau heksana mengalir lurus tak terpengaruh==.",
+        "Dalam hal kelarutan berlaku kaidah ==\"like dissolves like\"==: zat polar dan ionik larut baik dalam pelarut polar (karena gaya tarik antardipol atau ion-dipol cukup kuat memisahkan partikelnya), sedangkan zat nonpolar larut baik dalam pelarut nonpolar (melalui gaya dispersi London)."
+      ],
+      "blok": [
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Konsep Kepolaran dalam Uji Lab & Kehidupan Sehari-hari",
+          "item": [
+            {
+              "tag": "Eksperimen",
+              "konteks": "Uji Buret dengan Batang Bermuatan",
+              "penjelasan": "Air (μ = 1,85 D) membelok tajam baik didekati batang bermuatan positif (+) maupun negatif (−), sedangkan CCl₄ (μ = 0 D) dan n-heksana tetap jatuh lurus."
+            },
+            {
+              "tag": "Pembersihan",
+              "konteks": "Cara Kerja Sabun sebagai Jembatan Polar–Nonpolar",
+              "penjelasan": "Molekul sabun bersifat amfifilik: ekor hidrokarbon nonpolar mengikat minyak/lemak, sementara kepala ionik polar mengikat air bilasan."
+            },
+            {
+              "tag": "Pemisahan",
+              "konteks": "Ekstraksi Pelarut dengan Corong Pisah",
+              "penjelasan": "Air (polar, ρ = 1,0 g/mL) dan CCl₄ (nonpolar, ρ = 1,59 g/mL) membentuk dua lapisan tak bercampur; I₂ nonpolar berpindah dari air ke lapisan bawah CCl₄ berwarna ungu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Miskonsepsi Kepolaran Molekul (Kasus PEB Simetris & Isomer)",
+      "layout": "wide",
+      "paragraf": [
+        "Aturan praktis yang sering disalahartikan siswa adalah anggapan bahwa 'setiap molekul yang memiliki pasangan elektron bebas (PEB) pada atom pusat pasti bersifat polar'. Anggapan ini sering benar (seperti pada NH₃, H₂O, SO₂, PCl₃), ==tetapi TIDAK mutlak benar pada geometri domain 5 dan 6 yang simetris==.",
+        "Contohnya adalah ==XeF₂ (AX₂E₃, linear 180°)== dan ==XeF₄ (AX₄E₂, segiempat planar 90°)==: meski atom Xe memiliki PEB, baik posisi PEB maupun ikatan Xe–F tersusun berseberangan simetris sehingga resultan momen dipol totalnya tetap nol (==nonpolar==). Demikian pula pada isomer geometri alkena: ==cis-1,2-dikloroetena bersifat polar== sedangkan ==trans-1,2-dikloroetena bersifat nonpolar==."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Kepolaran Ikatan & Molekul",
+          "item": [
+            {
+              "salah": "Karena ikatan C=O dan C–Cl bersifat polar, maka molekul CO₂ dan CCl₄ juga pasti polar.",
+              "benar": "Ikatan C=O dan C–Cl memang polar, tetapi molekul CO₂ dan CCl₄ secara keseluruhan bersifat NONPOLAR.",
+              "alasan": "Geometri linear (180°) dan tetrahedral simetris (109,5°) menyebabkan seluruh vektor dipol ikatan saling meniadakan (μ total = 0)."
+            },
+            {
+              "salah": "Semua molekul yang atom pusatnya memiliki PEB pasti bersifat polar.",
+              "benar": "Molekul ber-PEB dengan susunan simetris penuh seperti XeF₂ (AX₂E₃) dan XeF₄ (AX₄E₂) bersifat NONPOLAR.",
+              "alasan": "Pada XeF₂ kedua F berhadapan 180° dan 3 PEB di segitiga ekuatorial 120° saling meniadakan; pada XeF₄ keempat F di bujur sangkar 90° dan 2 PEB di posisi aksial 180° juga saling meniadakan."
+            },
+            {
+              "salah": "Molekul air bersifat nonpolar karena atom H di kanan dan kiri atom O menarik elektron sama kuatnya.",
+              "benar": "Molekul H₂O sangat polar (μ = 1,85 D) karena bentuknya bengkok (104,5°), bukan linear.",
+              "alasan": "Karena kedua ikatan O–H membentuk sudut 104,5°, komponen vektornya ke arah atom O tidak saling meniadakan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Membandingkan Kepolaran Ikatan Melalui ΔEN dan Momen Dipol",
+      "soal": "Diketahui nilai keelektronegatifan Pauling: H = 2,20; C = 2,55; N = 3,04; O = 3,44; F = 3,98. Urutkan kepolaran ikatan berikut dari yang paling kecil ke yang paling besar: C–H, N–H, O–H, dan H–F!",
+      "diketahui": [
+        "EN(H) = 2,20; EN(C) = 2,55; EN(N) = 3,04; EN(O) = 3,44; EN(F) = 3,98",
+        "Rumus: ΔEN = |EN(A) − EN(B)|"
+      ],
+      "strategi": "Hitung ΔEN setiap pasangan ikatan lalu urutkan dari nilai terkecil hingga terbesar.",
+      "langkahPenyelesaian": [
+        "ΔEN(C–H) = |2,55 − 2,20| = 0,35",
+        "ΔEN(N–H) = |3,04 − 2,20| = 0,84",
+        "ΔEN(O–H) = |3,44 − 2,20| = 1,24",
+        "ΔEN(H–F) = |3,98 − 2,20| = 1,78"
+      ],
+      "jawabanAkhir": "Urutan kepolaran ikatan naik: C–H (0,35) < N–H (0,84) < O–H (1,24) < H–F (1,78)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Analisis Vektor Kepolaran: CCl₄ (Nonpolar) vs CHCl₃ (Polar)",
+      "soal": "Baik karbon tetraklorida (CCl₄) maupun kloroform (CHCl₃) memiliki bentuk geometri tetrahedral dengan sudut ikatan sekitar 109,5°. Mengapa CCl₄ bersifat nonpolar sedangkan CHCl₃ bersifat polar?",
+      "diketahui": [
+        "EN(H) = 2,20; EN(C) = 2,55; EN(Cl) = 3,16",
+        "Keduanya bertipe VSEPR AX₄ (tetrahedral tanpa PEB di C)"
+      ],
+      "strategi": "Bandingkan besar dan arah empat vektor momen dipol ikatan di sekitar atom pusat C pada kedua molekul.",
+      "langkahPenyelesaian": [
+        "Pada CCl₄, keempat ikatan adalah C–Cl yang identik (ΔEN = 0,61) mengarah simetris ke empat sudut tetrahedron beraturan → resultan vektor Σ μᵢ = 0 → nonpolar.",
+        "Pada CHCl₃, terdapat 3 ikatan C–Cl (vektor dari C menuju Cl dengan ΔEN = 0,61) dan 1 ikatan C–H (vektor kecil dari H menuju C dengan ΔEN = 0,35).",
+        "Karena keempat vektor tidak sama besar, vektor dari ikatan C–H tidak meniadakan resultan tiga vektor C–Cl; justru memperkuat resultan ke arah sisi ketiga atom Cl → μ total = 1,04 D ≠ 0 → polar."
+      ],
+      "jawabanAkhir": "CCl₄ nonpolar karena 4 vektor C–Cl identik simetris saling meniadakan (μ = 0), sedangkan CHCl₃ polar karena substitusi 1 atom H merusak kesimetrian vektor (μ ≠ 0)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "penerapan",
+      "judul": "Meramalkan Uji Pembelokan Aliran Cairan dalam Medan Listrik",
+      "soal": "Empat buret masing-masing berisi cairan murni: (1) air (H₂O), (2) karbon tetraklorida (CCl₄), (3) amonia cair (NH₃), dan (4) n-heksana (C₆H₁₄). Jika penggaris plastik bermuatan negatif didekatkan ke aliran masing-masing cairan, cairan manakah yang membelok dan cairan manakah yang tetap lurus?",
+      "diketahui": [
+        "H₂O (AX₂E₂, bengkok, μ = 1,85 D); NH₃ (AX₃E, piramida trigonal, μ = 1,47 D)",
+        "CCl₄ (AX₄ simetris, μ = 0 D); C₆H₁₄ (hidrokarbon, hanya C–C dan C–H, μ ≈ 0 D)"
+      ],
+      "strategi": "Identifikasi molekul polar (μ ≠ 0) yang tertarik oleh medan listrik tidak seragam dari penggaris bermuatan, serta molekul nonpolar (μ = 0) yang tidak membelok.",
+      "langkahPenyelesaian": [
+        "Air (H₂O) dan amonia (NH₃) adalah molekul polar dengan dipol permanen; ketika didekati penggaris bermuatan negatif, ujung δ+ (atom H) berorientasi mendekati penggaris sehingga aliran tertarik dan membelok.",
+        "Karbon tetraklorida (CCl₄) dan n-heksana (C₆H₁₄) adalah molekul nonpolar tanpa dipol permanen sehingga aliran tetap jatuh vertikal lurus."
+      ],
+      "jawabanAkhir": "Membelok: H₂O dan NH₃ (polar) | Tetap lurus: CCl₄ dan C₆H₁₄ (nonpolar)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Prediksi Kelarutan Berdasar Prinsip Like Dissolves Like",
+      "soal": "Dalam sebuah tabung reaksi dimasukkan air (H₂O), cairan nonpolar benzena (C₆H₆), dan sedikit kristal iodin (I₂). Setelah dikocok dan didiamkan, campuran terpisah menjadi dua lapisan. Di lapisan manakah kristal I₂ sebagian besar melarut, dan apakah lapisan itu berada di atas atau di bawah air (diketahui ρ air = 1,00 g/mL; ρ benzena = 0,88 g/mL)?",
+      "diketahui": [
+        "Air = pelarut polar (ρ = 1,00 g/mL)",
+        "Benzena = pelarut nonpolar (ρ = 0,88 g/mL)",
+        "Iodin (I₂) = molekul diatomik homonuklir nonpolar (ΔEN = 0)"
+      ],
+      "strategi": "Terapkan kaidah like dissolves like untuk menentukan kelarutan I₂, lalu bandingkan massa jenis kedua cairan tak bercampur.",
+      "langkahPenyelesaian": [
+        "I₂ bersifat nonpolar sehingga sangat sedikit larut dalam air (polar), melainkan mudah larut dalam benzena (nonpolar) menghasilkan warna ungu.",
+        "Karena ρ(benzena) = 0,88 g/mL < ρ(air) = 1,00 g/mL, lapisan benzena yang mengandung I₂ berada di bagian atas, sedangkan lapisan air berada di bagian bawah."
+      ],
+      "jawabanAkhir": "Iodin (I₂) melarut dalam lapisan benzena yang terletak di bagian atas air."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Perhitungan ΔEN & Arah Dipol",
+      "tipe": "hitungan",
+      "soal": "Diketahui keelektronegatifan: B = 2,04; C = 2,55; N = 3,04; O = 3,44; F = 3,98. Hitung ΔEN ikatan B–F, C=O, dan N–F, lalu tentukan atom mana yang bermuatan parsial positif (δ+) dan parsial negatif (δ−) pada tiap ikatan!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Analisis Vektor CO₂ vs SO₂",
+      "tipe": "konsep",
+      "soal": "Jelaskan secara vektor tiga dimensi mengapa molekul CO₂ bersifat nonpolar (μ = 0 D) sedangkan molekul SO₂ bersifat polar (μ = 1,63 D), padahal kedua atom pusat mengikat dua atom oksigen yang sama!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Geometri & Simetri Ligan",
+      "tipe": "konsep",
+      "soal": "Bandingkan kepolaran pasangan molekul berikut dan jelaskan alasannya: (a) BF₃ dengan NF₃, serta (b) XeF₄ dengan SF₄!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Uji Medan Listrik & Kelarutan",
+      "tipe": "konsep",
+      "soal": "Seorang siswa mengalirkan cairan aseton (CH₃COCH₃, μ = 2,88 D) dan cairan pentana (C₅H₁₂, μ = 0 D) dari buret terpisah lalu mendekatkan batang kaca bermuatan positif. Prediksikan pengamatan pada kedua aliran serta apakah keduanya saling bercampur dengan air!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Perhitungan Momen Dipol",
+      "tipe": "hitungan",
+      "soal": "Sebuah molekul diatomik AB memiliki panjang ikatan r = 1,27 × 10⁻¹⁰ m dan momen dipol terukur μ = 1,08 D (1 D = 3,336 × 10⁻³⁰ C·m). Hitung besar muatan parsial q dalam coulomb (C) pada masing-masing ujung atomnya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Diketahui keelektronegatifan: H = 2,20; Br = 2,96; Cl = 3,16; F = 3,98. Molekul diatomik berikut yang paling polar adalah ....",
+      "options": [
+        "H₂",
+        "Cl₂",
+        "HBr",
+        "HF",
+        "HCl"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Meskipun ikatan C=O bersifat polar (ΔEN = 0,89), molekul karbon dioksida (CO₂) secara keseluruhan bersifat nonpolar karena ....",
+      "options": [
+        "Atom karbon memiliki 2 pasangan elektron bebas yang menyeimbangkan muatan",
+        "Bentuk molekulnya linear (180°) sehingga kedua vektor momen dipol saling meniadakan",
+        "Keelektronegatifan karbon lebih besar daripada oksigen",
+        "Ikatan C=O pada CO₂ sebenarnya adalah ikatan ionik",
+        "Elektron dalam ikatan rangkap dua tidak dapat bergeser ke arah oksigen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Di antara kelompok molekul berikut, manakah yang seluruhnya memiliki ikatan polar tetapi bersifat molekul NONPOLAR?",
+      "options": [
+        "CO₂, CCl₄, dan BF₃",
+        "H₂O, NH₃, dan HCl",
+        "CO₂, H₂O, dan CHCl₃",
+        "CCl₄, CHCl₃, dan SO₂",
+        "BF₃, NF₃, dan NH₃"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Molekul CCl₄ bersifat nonpolar, sedangkan molekul CHCl₃ bersifat polar. Penyebab perbedaan tersebut adalah ....",
+      "options": [
+        "CHCl₃ memiliki geometri piramida trigonal dengan 1 PEB pada atom C",
+        "CCl₄ memiliki ikatan kovalen nonpolar karena ΔEN(C–Cl) = 0",
+        "CHCl₃ berbentuk planar sehingga ikatan C–Cl berimpit",
+        "Pada CCl₄ atom Cl tidak lebih elektronegatif daripada C",
+        "Pada CHCl₃ substitusi satu atom H membuat keempat vektor dipol tidak simetris sehingga μ total ≠ 0"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Jika aliran cairan dari buret didekati batang bermuatan listrik dan ternyata aliran tersebut MEMBELOK mendekati batang, cairan tersebut kemungkinan besar adalah ....",
+      "options": [
+        "CCl₄ (karbon tetraklorida)",
+        "C₆H₁₄ (n-heksana)",
+        "H₂O (air)",
+        "CS₂ (karbon disulfida, linear)",
+        "C₆H₆ (benzena)"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pasangan molekul berikut yang sama-sama memiliki 4 domain elektron dan sama-sama bersifat POLAR adalah ....",
+      "options": [
+        "CH₄ dan CCl₄",
+        "CO₂ dan CS₂",
+        "BF₃ dan BCl₃",
+        "XeF₄ dan SF₆",
+        "NH₃ dan H₂O"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pernyataan yang benar tentang kepolaran molekul xenon tetrafluorida (XeF₄, notasi AX₄E₂) adalah ....",
+      "options": [
+        "Polar karena atom pusat Xe memiliki 2 pasangan elektron bebas",
+        "Polar karena ikatan Xe–F memiliki selisih keelektronegatifan kecil",
+        "Nonpolar karena geometri segiempat planar dan posisi 2 PEB yang berlawanan 180° meniadakan seluruh vektor dipol",
+        "Nonpolar karena xenon dan fluorin memiliki keelektronegatifan identik",
+        "Polar hanya ketika dilarutkan dalam pelarut nonpolar"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Berdasarkan prinsip like dissolves like, pasangan zat dan pelarut berikut yang paling MUDAH saling melarutkan secara homogen adalah ....",
+      "options": [
+        "Minyak goreng (nonpolar) dalam air (polar)",
+        "Etanol C₂H₅OH (polar) dalam air H₂O (polar)",
+        "Garam NaCl (ionik) dalam n-heksana (nonpolar)",
+        "Lilin parafin (nonpolar) dalam air dingin (polar)",
+        "Gas N₂ (nonpolar) dalam lelehan NaCl (ionik)"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada perbandingan molekul BF₃ (trigonal planar) dan NF₃ (piramida trigonal), pernyataan yang tepat adalah ....",
+      "options": [
+        "Keduanya bersifat nonpolar karena mengikat 3 atom F yang identik",
+        "BF₃ polar sedangkan NF₃ nonpolar",
+        "Keduanya berbentuk trigonal planar dengan sudut 120°",
+        "BF₃ nonpolar karena simetris tanpa PEB, sedangkan NF₃ polar karena memiliki 1 PEB asimetris",
+        "Ikatan B–F bersifat nonpolar sedangkan ikatan N–F bersifat ionik"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Sebuah molekul X memiliki bentuk geometri bengkok dengan 2 PEB pada atom pusat (AX₂E₂) dan dua atom terminal identik Y dengan EN(Y) > EN(X). Kesimpulan yang pasti benar mengenai molekul X adalah ....",
+      "options": [
+        "Molekul X bersifat polar karena kedua vektor dipol ikatan X–Y dan PEB tidak saling meniadakan",
+        "Molekul X bersifat nonpolar karena kedua atom Y identik",
+        "Momen dipol total molekul X pasti sama dengan nol",
+        "Sudut ikatan Y–X–Y tepat sebesar 180°",
+        "Aliran cairan molekul X tidak akan membelok bila didekati benda bermuatan"
+      ],
+      "answer": 0
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana kamu menjelaskan kepada teman sekelasmu mengapa CCl₄ dan CO₂ bersifat nonpolar walaupun keduanya memiliki ikatan yang sangat polar?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa untuk menentukan kepolaran suatu molekul kita harus menggabungkan pengetahuan tentang keelektronegatifan (ΔEN) sekaligus bentuk geometri VSEPR 3D-nya?"
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "unsur-transisi-konfigurasi-sifat-12",
+  "meta": {
+    "judul": "Unsur Transisi Periode Keempat: Konfigurasi Elektron, Warna, dan Sifat Magnetik",
+    "subjudul": "Memahami konfigurasi blok-d (pengecualian Cr dan Cu), aturan ionisasi 4s, multivalensi biloks, kemagnetan, warna ion, serta peran katalis logam transisi untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Kimia Unsur & Koordinasi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Prinsip Aufbau, aturan Hund, dan larangan Pauli",
+      "Bilangan kuantum dan diagram orbital subkulit d",
+      "Konsep bilangan oksidasi dan reaksi redoks"
+    ],
+    "kataKunci": [
+      "unsur transisi",
+      "blok d",
+      "pengecualian Cr dan Cu",
+      "paramagnetik",
+      "momen magnetik",
+      "transisi d-d",
+      "katalis",
+      "tanur tinggi"
+    ],
+    "tujuanPembelajaran": [
+      "Menuliskan konfigurasi elektron atom netral dan ion unsur transisi Periode 4 (₂₁Sc hingga ₃₀Zn) beserta pengecualian kestabilan setengah penuh dan penuh.",
+      "Menjelaskan penyebab keragaman bilangan oksidasi, titik leleh tinggi, warna larutan ion transisi, serta aktivitas katalitiknya.",
+      "Menentukan sifat kemagnetan (diamagnetik, paramagnetik, feromagnetik) dan menghitung momen magnetik spin (μ) berdasarkan jumlah elektron tak berpasangan."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ وَحُمْرٌ مُّخْتَلِفٌ أَلْوَانُهَا وَغَرَابِيبُ سُودٌ",
+    "arti": "Dan di antara gunung-gunung itu ada garis-garis putih dan merah yang beraneka macam warnanya dan ada (pula) yang hitam pekat.",
+    "sumber": "QS. Fatir (35): 27",
+    "tadabbur": "Keindahan warna batuan mineral di pegunungan—merah oksida besi, hijau tembaga karbonat, hingga biru kobalt—bersumber dari elektron subkulit d pada unsur transisi yang berinteraksi dengan cahaya tampak. Mempelajari orbital d menyingkap rahasia warna alam ciptaan Allah."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Unsur Transisi Periode Keempat",
+    "deskripsi": "Klik setiap simpul untuk menelusuri keterkaitan orbital 3d dengan sifat unik logam transisi, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ut-config",
+        "label": "Konfigurasi & Ionisasi 4s",
+        "ringkasan": "Pengecualian Cr ([Ar] 4s¹ 3d⁵) dan Cu ([Ar] 4s¹ 3d¹⁰); saat membentuk kation, elektron dilepas dari 4s dulu.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ut-ox",
+        "label": "Ikatan Logam & Multivalensi",
+        "ringkasan": "Elektron 4s dan 3d sama-sama ikut berikatan → titik leleh tinggi serta beragam biloks (Mn hingga +7, Cr hingga +6).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ut-mag",
+        "label": "Kemagnetan & Momen Spin",
+        "ringkasan": "Elektron tak berpasangan memicu sifat paramagnetik/feromagnetik dengan momen μ = √(n(n + 2)) BM.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ut-color",
+        "label": "Warna Ion & Katalis",
+        "ringkasan": "Pembelahan orbital 3d menghasilkan transisi d–d (ion d⁰ dan d¹⁰ tak berwarna); orbital d kosong mendukung fungsi katalis.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ut-metal",
+        "label": "Tanur Tinggi & Miskonsepsi",
+        "ringkasan": "Reduksi bijih hematit Fe₂O₃ menjadi besi dengan kokas/CO dan fluks CaCO₃, serta pelurusan miskonsepsi Zn²⁺ dan Fe²⁺.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Konfigurasi Umum Transisi Periode 4",
+      "rumus": "[Ar] 4s² 3dⁿ || Pengecualian: Cr ([Ar] 4s¹ 3d⁵) & Cu ([Ar] 4s¹ 3d¹⁰)",
+      "keterangan": "Saat mengion menjadi kation Mˣ⁺, elektron dilepaskan lebih dahulu dari subkulit 4s baru 3d."
+    },
+    {
+      "label": "Momen Magnetik Spin-Only (μ)",
+      "rumus": "μ = √(n(n + 2))",
+      "keterangan": "Satuan Bohr Magneton (BM); n = jumlah elektron tak berpasangan pada orbital 3d."
+    },
+    {
+      "label": "Reaksi Utama Tanur Tinggi (Ekstraksi Besi)",
+      "rumus": "Fe₂O₃(s) + 3 CO(g) → 2 Fe(l) + 3 CO₂(g)",
+      "keterangan": "Pengotor silika (SiO₂) diikat kapur tohor (CaO) menjadi terak kalsium silikat (CaSiO₃)."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Ar [Ar]", "nilai": "18 elektron", "catatan": "1s² 2s² 2p⁶ 3s² 3p⁶" },
+    { "simbol": "Deret 3d", "nilai": "₂₁Sc – ₃₀Zn", "catatan": "Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn" },
+    { "simbol": "μ (n = 1)", "nilai": "√3 ≈ 1,73 BM", "catatan": "Contoh: Ti³⁺ (3d¹), Cu²⁺ (3d⁹)" },
+    { "simbol": "μ (n = 5)", "nilai": "√35 ≈ 5,92 BM", "catatan": "Contoh: Mn²⁺ (3d⁵), Fe³⁺ (3d⁵)" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa larutan garam natrium dan kalsium selalu bening tak berwarna, sedangkan garam tembaga berwarna biru, nikel hijau, dan kalium permanganat berwarna ungu pekat?",
+    "narasi": [
+      "Keistimewaan tersebut lahir dari ==subkulit 3d yang belum terisi penuh== pada atom maupun ion logam transisi Periode 4. Selisih energi antara ==subkulit 4s dan 3d yang sangat berdekatan== memungkinkan elektron berpindah antar-tingkat energi sambil menyerap cahaya tampak, melepaskan jumlah elektron yang bervariasi, serta menghasilkan sifat magnetik.",
+      "Lebih dari itu, kemampuan orbital d mengikat reaktan secara sementara menjadikan logam transisi—seperti besi, nikel, dan vanadium—==katalis andalan industri kimia dunia==."
+    ],
+    "gambar": {
+      "src": "./assets/img/unsur-transisi-konfigurasi-sifat-12/fenomena.webp",
+      "alt": "Empat labu Erlenmeyer berjajar berisi larutan berwarna biru, hijau-toska, jingga-amber, dan ungu.",
+      "caption": "Spektrum warna khas larutan ion unsur transisi Periode 4: biru (Cu²⁺), hijau-toska (Ni²⁺ / Cr³⁺), jingga-amber (Cr₂O₇²⁻ / Fe³⁺), dan ungu (MnO₄⁻ / Ti³⁺).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ut-hs-1",
+          "x": 12,
+          "y": 72,
+          "label": "Labu 1 · Ion Tembaga(II) Biru (Cu²⁺, 3d⁹)",
+          "penjelasan": "Ion Cu²⁺ memiliki 1 elektron tak berpasangan di 3d⁹; transisi d–d menyerap cahaya jingga-merah sehingga larutan tampak biru."
+        },
+        {
+          "id": "ut-hs-2",
+          "x": 40,
+          "y": 38,
+          "label": "Labu 2 · Ion Kromium(III) / Nikel(II) Hijau",
+          "penjelasan": "Ion Cr³⁺ (3d³) dan Ni²⁺ (3d⁸) memiliki orbital 3d terisi sebagian yang menghasilkan warna hijau khas dalam kompleks berair."
+        },
+        {
+          "id": "ut-hs-3",
+          "x": 60,
+          "y": 38,
+          "label": "Labu 3 · Besi(III) & Dikromat Jingga-Amber",
+          "penjelasan": "Ion Fe³⁺ (3d⁵) berwarna kuning-cokelat dan ion dikromat Cr₂O₇²⁻ (biloks Cr = +6) berwarna jingga cerah."
+        },
+        {
+          "id": "ut-hs-4",
+          "x": 89,
+          "y": 72,
+          "label": "Labu 4 · Permanganat Ungu (MnO₄⁻)",
+          "penjelasan": "Mangan mampu mencapai biloks +7 pada MnO₄⁻ yang berwarna ungu pekat akibat transfer muatan dari ligan oksigen ke logam Mn."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Konfigurasi Elektron Blok-d, Pengecualian Cr & Cu, serta Aturan Ionisasi",
+      "layout": "split",
+      "paragraf": [
+        "Unsur transisi Periode 4 meliputi sepuluh unsur dari Skandium (₂₁Sc) sampai Seng (₃₀Zn) yang mengisi subkulit ==3d== setelah 4s. Karena tingkat energi 4s dan 3d hampir berimpit, ==₂₄Cr ([Ar] 4s¹ 3d⁵) dan ₂₉Cu ([Ar] 4s¹ 3d¹⁰)== mengalami promosi satu elektron dari 4s ke 3d demi mencapai ==kestabilan setengah penuh dan penuh==.",
+        "Saat membentuk ion positif (kation), elektron ==SELALU dilepaskan dari subkulit terluar 4s terlebih dahulu==, bukan dari 3d. Contoh: ₂₆Fe ([Ar] 4s² 3d⁶) membentuk Fe²⁺ = [Ar] 3d⁶ dan Fe³⁺ = [Ar] 3d⁵."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Status Khusus ₃₀Zn dalam Definisi Ketat IUPAC",
+          "isi": "Secara definisi IUPAC, unsur transisi adalah unsur yang memiliki subkulit d terisi sebagian (1–9 elektron) pada atom netralnya atau pada kation stabilnya. Seng (₃₀Zn = [Ar] 4s² 3d¹⁰) hanya membentuk ion Zn²⁺ ([Ar] 3d¹⁰), sehingga secara ketat digolongkan sebagai unsur golongan 12 (pasca-transisi) meski tetap dibahas bersama deret periode 4 sebagai pembanding."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "quantum" },
+        "caption": "Klik tombol 24 Cr, 26 Fe, dan 29 Cu untuk melihat pengisian kotak orbital 3d serta alasan kestabilan setengah penuh dan penuh."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Sifat Logam Kuat & Keragaman Bilangan Oksidasi (Multivalensi)",
+      "layout": "wide",
+      "paragraf": [
+        "Seluruh unsur transisi berupa logam keras berkerapatan tinggi dan bertitik leleh tinggi (di atas 1.000 °C, kecuali Zn = 420 °C) karena ==baik elektron 4s maupun elektron 3d tak berpasangan ikut berikatan logam==.",
+        "Dekatnya energi 4s dan 3d juga membuat logam transisi memiliki ==banyak tingkat bilangan oksidasi==. Biloks maksimum umumnya meningkat dari Sc (+3) hingga mencapai puncak +7 pada Mn, lalu menurun lagi menuju Zn (+2) karena tarikan inti makin kuat menahan elektron 3d."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Konfigurasi, Bilangan Oksidasi Umum, dan Warna Ion Transisi Periode 4",
+          "kolom": ["Unsur", "Konfigurasi Atom", "Biloks Penting", "Contoh Ion & Warna Larutan"],
+          "baris": [
+            ["₂₁Sc", "[Ar] 4s² 3d¹", "+3", "Sc³⁺ (3d⁰): tak berwarna"],
+            ["₂₂Ti", "[Ar] 4s² 3d²", "+2, +3, +4", "Ti³⁺ (3d¹): ungu; Ti⁴⁺ (3d⁰): tak berwarna"],
+            ["₂₃V", "[Ar] 4s² 3d³", "+2, +3, +4, +5", "V²⁺ (ungu), V³⁺ (hijau), VO²⁺ (biru), VO₂⁺ (kuning)"],
+            ["₂₄Cr", "[Ar] 4s¹ 3d⁵", "+2, +3, +6", "Cr³⁺ (hijau), CrO₄²⁻ (kuning), Cr₂O₇²⁻ (jingga)"],
+            ["₂₅Mn", "[Ar] 4s² 3d⁵", "+2, +4, +6, +7", "Mn²⁺ (merah muda pucat), MnO₄²⁻ (hijau), MnO₄⁻ (ungu)"],
+            ["₂₆Fe", "[Ar] 4s² 3d⁶", "+2, +3", "Fe²⁺ (3d⁶, hijau pucat); Fe³⁺ (3d⁵, kuning-cokelat)"],
+            ["₂₇Co", "[Ar] 4s² 3d⁷", "+2, +3", "Co²⁺ (3d⁷, merah muda)"],
+            ["₂₈Ni", "[Ar] 4s² 3d⁸", "+2", "Ni²⁺ (3d⁸, hijau)"],
+            ["₂₉Cu", "[Ar] 4s¹ 3d¹⁰", "+1, +2", "Cu⁺ (3d¹⁰, tak berwarna); Cu²⁺ (3d⁹, biru)"],
+            ["₃₀Zn", "[Ar] 4s² 3d¹⁰", "+2", "Zn²⁺ (3d¹⁰, tak berwarna)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Sifat Kemagnetan & Perhitungan Momen Magnetik Spin (μ)",
+      "layout": "wide",
+      "paragraf": [
+        "Interaksi unsur atau ion transisi terhadap medan magnet luar ditentukan oleh ==keberadaan elektron tak berpasangan di orbital 3d==. Makin banyak elektron tak berpasangan (n), makin kuat tarikan medan magnetnya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Momen Magnetik Spin-Only (Bohr Magneton)",
+          "syarat": "Berlaku untuk menentukan kekuatan paramagnetik dari cacah elektron tak berpasangan (n = 0..5)",
+          "rumus": "μ = √(n(n + 2)) || n = 0 → Diamagnetik  |  n ≥ 1 → Paramagnetik",
+          "kapanDipakai": "Membandingkan kuat sifat magnetik antar-ion transisi",
+          "keterangan": [
+            { "simbol": "μ", "arti": "momen magnetik spin-only", "satuan": "Bohr Magneton (BM)" },
+            { "simbol": "n", "arti": "jumlah elektron tak berpasangan pada 5 kotak orbital 3d", "satuan": "elektron" }
+          ],
+          "catatan": "Logam Fe, Co, dan Ni dalam keadaan padat memiliki interaksi domain magnetik kuat sehingga bersifat FEROMAGNETIK (dapat dijadikan magnet permanen)."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Klasifikasi Kemagnetan & Nilai Momen Spin Contoh Ion",
+          "kolom": ["Jenis Magnetik", "Kondisi Orbital 3d", "Contoh Spesies", "Nilai n & μ"],
+          "baris": [
+            ["Diamagnetik", "Semua elektron berpasangan (0 tunggal)", "Sc³⁺ (3d⁰), Cu⁺ (3d¹⁰), Zn²⁺ (3d¹⁰)", "n = 0; μ = 0 BM"],
+            ["Paramagnetik lemah", "1–2 elektron tak berpasangan", "Cu²⁺ (3d⁹), Ni²⁺ (3d⁸)", "n = 1 (1,73 BM); n = 2 (2,83 BM)"],
+            ["Paramagnetik kuat", "4–5 elektron tak berpasangan", "Fe²⁺ (3d⁶), Fe³⁺ (3d⁵), Mn²⁺ (3d⁵)", "n = 4 (4,90 BM); n = 5 (5,92 BM)"],
+            ["Feromagnetik", "Penyelarasan domain magnetik permanen", "Padatan Fe, Co, Ni", "Magnet kuat permanen"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Asal Warna Ion Transisi & Peran sebagai Katalis",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam larutan air, ion logam transisi dikelilingi molekul air sebagai ligan yang membelah lima orbital 3d menjadi dua tingkat energi (rendah dan tinggi). Ketika cahaya putih menembus larutan, ==elektron d berpindah dari tingkat rendah ke tingkat tinggi (transisi d–d)== dengan menyerap warna tertentu dan memantulkan/meneruskan ==warna komplementernya==.",
+        "Syarat terjadinya transisi d–d adalah orbital 3d harus terisi sebagian (3d¹ hingga 3d⁹). Oleh sebab itu, ion berkonfigurasi ==3d⁰ (Sc³⁺, Ti⁴⁺) maupun 3d¹⁰ (Cu⁺, Zn²⁺) umumnya tidak berwarna== karena tidak memiliki ruang atau elektron untuk berpindah antar-orbital 3d."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Mengapa Logam & Senyawa Transisi Unggul sebagai Katalis?",
+          "langkah": [
+            "Menyediakan orbital d kosong atau terisi sebagian untuk mengikat sementara molekul reaktan di permukaan katalis (adsorpsi), sehingga melemahkan ikatan awal reaktan.",
+            "Memiliki berbagai tingkat bilangan oksidasi yang mudah berubah bolak-balik, membuka jalur reaksi alternatif dengan energi aktivasi (Ea) lebih rendah.",
+            "Contoh industri: serbuk Fe (proses Haber–Bosch amonia), V₂O₅ (proses Kontak asam sulfat), logam Ni (hidrogenasi minyak nabati menjadi margarin), serta MnO₂ (peruraian H₂O₂)."
+          ],
+          "kesimpulan": "Katalis transisi mempercepat laju reaksi tanpa ikut habis bereaksi pada akhir siklus."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Catatan Khusus: Mengapa MnO₄⁻ Ungu Pekat Padahal Mn(+7) adalah 3d⁰?",
+          "isi": "Pada ion permanganat MnO₄⁻ (ungu) dan dikromat Cr₂O₇²⁻ (jingga), atom pusat berkonfigurasi d⁰ sehingga bukan transisi d–d. Warna pekatnya muncul akibat peristiwa transfer muatan (charge transfer) dari orbital penuh atom ligan O ke orbital d kosong logam pusat."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Pengolahan Besi di Tanur Tinggi & Anti-Miskonsepsi Unsur Transisi",
+      "layout": "wide",
+      "paragraf": [
+        "Besi merupakan logam transisi yang paling banyak diproduksi manusia. Bijih besi hematit (Fe₂O₃) atau magnetit (Fe₃O₄) direduksi di dalam tanur tinggi (blast furnace) bersuhu hingga ~1.900 °C menggunakan karbon (kokas) dan batu kapur."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rangkaian Reaksi di Tanur Tinggi Besi",
+          "syarat": "Reduktor utama di tanur tinggi adalah gas CO hasil pembakaran tak sempurna kokas",
+          "rumus": "C + O₂ → CO₂  ||  CO₂ + C → 2 CO || Fe₂O₃ + 3 CO → 2 Fe(l) + 3 CO₂ || CaO + SiO₂ → CaSiO₃ (terak)",
+          "kapanDipakai": "Memahami ekstraksi besi dan penghilangan pengotor silikat",
+          "keterangan": [
+            { "simbol": "CaCO₃", "arti": "batu kapur (fluks) yang terurai menjadi CaO + CO₂", "satuan": "padatan" },
+            { "simbol": "CaSiO₃", "arti": "terak (slag) yang mengapung melindungi lelehan besi kasar", "satuan": "cairan" }
+          ]
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Unsur Transisi",
+          "item": [
+            {
+              "salah": "Ion Fe²⁺ (Z=26) melepaskan dua elektron dari subkulit 3d menjadi [Ar] 4s² 3d⁴.",
+              "benar": "Ion Fe²⁺ melepaskan dua elektron dari kulit terluar 4s menjadi [Ar] 3d⁶.",
+              "alasan": "Pada pengisian awal 4s terisi lebih dahulu, tetapi setelah terisi, kulit n=4 merupakan kulit paling luar sehingga elektron 4s dilepas lebih dahulu saat ionisasi."
+            },
+            {
+              "salah": "Ion Zn²⁺ berwarna dan bersifat paramagnetik karena berada di deret transisi Periode 4.",
+              "benar": "Ion Zn²⁺ berkonfigurasi [Ar] 3d¹⁰ penuh sehingga tidak berwarna dan bersifat diamagnetik.",
+              "alasan": "Tidak ada elektron tak berpasangan dan tidak mungkin terjadi transisi elektronik d–d."
+            },
+            {
+              "salah": "Konfigurasi elektron atom netral ₂₄Cr adalah [Ar] 4s² 3d⁴ dan ₂₉Cu adalah [Ar] 4s² 3d⁹.",
+              "benar": "Konfigurasi keadaan dasar adalah ₂₄Cr = [Ar] 4s¹ 3d⁵ dan ₂₉Cu = [Ar] 4s¹ 3d¹⁰.",
+              "alasan": "Subkulit 3d setengah penuh (d⁵) dan penuh (d¹⁰) menghasilkan kestabilan energi pertukaran elektron yang lebih rendah."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Logam Transisi dalam Teknologi",
+          "item": [
+            {
+              "tag": "Konstruksi",
+              "konteks": "Baja Tahan Karat (Stainless Steel)",
+              "penjelasan": "Paduan besi (Fe) dengan kromium (Cr ≥ 10,5%) dan nikel (Ni) membentuk lapisan pasif Cr₂O₃ yang mencegah perkaratan."
+            },
+            {
+              "tag": "Medis & Dirgantara",
+              "konteks": "Logam Titanium (Ti)",
+              "penjelasan": "Titanium sangat kuat, ringan, tahan korosi air laut, dan biokompatibel sehingga dipakai untuk implan tulang serta rangka pesawat."
+            },
+            {
+              "tag": "Industri Katalis",
+              "konteks": "Konverter Katalitik & Proses Haber",
+              "penjelasan": "Besi mempercepat sintesis pupuk amonia, sementara platina/paladium/rodium pada knalpot mengubah gas beracun CO dan NOₓ menjadi gas ramah lingkungan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Konfigurasi Elektron, Ionisasi, dan Sifat Magnetik Ion Transisi",
+      "soal": "Tuliskan konfigurasi elektron dari atom ₂₄Cr, ion ₂₆Fe³⁺, dan ion ₂₉Cu⁺, lalu tentukan jumlah elektron tak berpasangan serta sifat kemagnetannya!",
+      "diketahui": [
+        "Nomor atom: Cr = 24, Fe = 26, Cu = 29",
+        "Konfigurasi gas mulia [Ar] = 18 elektron"
+      ],
+      "strategi": "Susun konfigurasi atom netral terlebih dahulu (ingat pengecualian Cr dan Cu), lalu lepaskan elektron dari subkulit 4s sebelum 3d untuk membentuk kation.",
+      "langkahPenyelesaian": [
+        "₂₄Cr (atom netral): [Ar] 4s¹ 3d⁵ → memiliki 1 elektron di 4s + 5 elektron di 3d = 6 elektron tak berpasangan → paramagnetik sangat kuat.",
+        "₂₆Fe = [Ar] 4s² 3d⁶ → lepaskan 2 dari 4s dan 1 dari 3d → Fe³⁺ = [Ar] 3d⁵ → memiliki 5 elektron tak berpasangan → paramagnetik kuat.",
+        "₂₉Cu = [Ar] 4s¹ 3d¹⁰ → lepaskan 1 dari 4s → Cu⁺ = [Ar] 3d¹⁰ → seluruh elektron berpasangan (n = 0) → diamagnetik."
+      ],
+      "jawabanAkhir": "Cr = [Ar] 4s¹ 3d⁵ (n=6, paramagnetik); Fe³⁺ = [Ar] 3d⁵ (n=5, paramagnetik); Cu⁺ = [Ar] 3d¹⁰ (n=0, diamagnetik)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Momen Magnetik Spin-Only (μ)",
+      "soal": "Hitung momen magnetik spin-only (μ) dari ion ₂₅Mn²⁺ dan ₂₈Ni²⁺ dalam satuan Bohr Magneton (BM), lalu tentukan mana yang lebih kuat ditarik medan magnet!",
+      "diketahui": [
+        "₂₅Mn = [Ar] 4s² 3d⁵ → Mn²⁺ = [Ar] 3d⁵",
+        "₂₈Ni = [Ar] 4s² 3d⁸ → Ni²⁺ = [Ar] 3d⁸"
+      ],
+      "strategi": "Hitung cacah elektron tunggal (n) pada 5 kotak orbital 3d sesuai aturan Hund, lalu substitusikan ke μ = √(n(n + 2)).",
+      "langkahPenyelesaian": [
+        "Mn²⁺ (3d⁵): 5 orbital masing-masing berisi 1 elektron → n = 5. μ = √(5 × (5 + 2)) = √35 ≈ 5,92 BM.",
+        "Ni²⁺ (3d⁸): 3 orbital berpasangan dan 2 orbital berisi 1 elektron → n = 2. μ = √(2 × (2 + 2)) = √8 ≈ 2,83 BM.",
+        "Karena μ(Mn²⁺) > μ(Ni²⁺), ion Mn²⁺ lebih kuat ditarik medan magnet."
+      ],
+      "jawabanAkhir": "μ(Mn²⁺) ≈ 5,92 BM; μ(Ni²⁺) ≈ 2,83 BM; Mn²⁺ lebih kuat ditarik medan magnet."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Memprediksi Warna Larutan Berdasarkan Konfigurasi 3d",
+      "soal": "Di antara ion-ion berikut: Sc³⁺ (Z=21), V³⁺ (Z=23), Cu²⁺ (Z=29), dan Zn²⁺ (Z=30), manakah yang larutannya berwarna dan manakah yang bening tak berwarna? Jelaskan!",
+      "diketahui": [
+        "Transisi d–d mensyaratkan orbital 3d¹ sampai 3d⁹"
+      ],
+      "strategi": "Tentukan konfigurasi 3d tiap ion lalu periksa apakah termasuk d⁰/d¹⁰ (tak berwarna) atau d¹..d⁹ (berwarna).",
+      "langkahPenyelesaian": [
+        "Sc³⁺ = [Ar] 3d⁰ (orbital d kosong) → tak berwarna.",
+        "V³⁺ = [Ar] 3d² (terisi sebagian) → berwarna (hijau).",
+        "Cu²⁺ = [Ar] 3d⁹ (terisi sebagian) → berwarna (biru).",
+        "Zn²⁺ = [Ar] 3d¹⁰ (orbital d penuh) → tak berwarna."
+      ],
+      "jawabanAkhir": "V³⁺ dan Cu²⁺ berwarna; Sc³⁺ dan Zn²⁺ tidak berwarna."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Ekstraksi Besi dari Bijih Hematit di Tanur Tinggi",
+      "soal": "Sebanyak 320 kg hematit murni (Fe₂O₃, Mr = 160 g/mol) direduksi sempurna dengan gas CO berlebih menurut reaksi: Fe₂O₃(s) + 3 CO(g) → 2 Fe(l) + 3 CO₂(g). Hitung massa besi murni (Ar Fe = 56) yang diperoleh!",
+      "diketahui": [
+        "m Fe₂O₃ = 320 kg = 320.000 g",
+        "Mr Fe₂O₃ = 160 g/mol; Ar Fe = 56 g/mol"
+      ],
+      "strategi": "Ubah massa Fe₂O₃ ke kilomol (kmol), gunakan perbandingan koefisien 1 : 2 untuk mencari kmol Fe, lalu kalikan Ar Fe.",
+      "langkahPenyelesaian": [
+        "n Fe₂O₃ = 320 kg / 160 kg/kmol = 2 kmol.",
+        "n Fe = 2 × n Fe₂O₃ = 2 × 2 = 4 kmol.",
+        "m Fe = 4 kmol × 56 kg/kmol = 224 kg."
+      ],
+      "jawabanAkhir": "Massa logam besi murni yang dihasilkan adalah 224 kg."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Momen Magnetik Ion Transisi",
+      "tipe": "hitungan",
+      "soal": "Hitung momen magnetik spin-only (μ dalam satuan BM) dari ion ₂₇Co²⁺ dan ion ₂₄Cr³⁺, lalu tentukan ion mana yang memiliki sifat paramagnetik lebih kuat!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Stoikiometri Tanur Tinggi",
+      "tipe": "hitungan",
+      "soal": "Jika sebuah tanur tinggi memproduksi 560 kg logam besi (Ar Fe = 56) per jam dari reduksi Fe₂O₃ dengan gas CO, berapa kilogram hematit murni (Mr Fe₂O₃ = 160) minimum yang diolah setiap jam?"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Konfigurasi & Ionisasi",
+      "tipe": "konsep",
+      "soal": "Tuliskan konfigurasi elektron atom ₂₆Fe dan ion Fe²⁺, lalu jelaskan mengapa elektron dilepas dari subkulit 4s terlebih dahulu dibandingkan 3d!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Warna Ion Transisi",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa larutan CuSO₄ berwarna biru cerah sedangkan larutan ZnSO₄ dan CuCl (yang mengandung Cu⁺) berwarna bening atau putih tak berwarna!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Peran Katalis & Fluks Tanur",
+      "tipe": "konsep",
+      "soal": "Jelaskan fungsi batu kapur (CaCO₃) di dalam tanur tinggi pengolahan besi dan mengapa logam transisi banyak digunakan sebagai katalis industri!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Konfigurasi elektron atom netral kromium (₂₄Cr) pada keadaan dasar adalah...",
+      "options": [
+        "[Ar] 4s² 3d⁴",
+        "[Ar] 4s¹ 3d⁵",
+        "[Ar] 4s² 3d⁵",
+        "[Ar] 4s⁰ 3d⁶",
+        "[Ar] 4s² 3d³ 4p¹"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Konfigurasi elektron yang tepat untuk ion besi(II) atau Fe²⁺ (nomor atom Fe = 26) adalah...",
+      "options": [
+        "[Ar] 4s² 3d⁴",
+        "[Ar] 4s¹ 3d⁵",
+        "[Ar] 4s² 3d⁶",
+        "[Ar] 3d⁶",
+        "[Ar] 3d⁵"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Di antara pasangan ion berikut, yang larutannya TIDAK BERWARNA karena tidak dapat melakukan transisi d–d adalah...",
+      "options": [
+        "Sc³⁺ dan Zn²⁺",
+        "Fe²⁺ dan Fe³⁺",
+        "Cu²⁺ dan Ni²⁺",
+        "Cr³⁺ dan Co²⁺",
+        "V³⁺ dan Mn²⁺"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ion berikut yang bersifat DIAMAGNETIK (memiliki jumlah elektron tak berpasangan n = 0) adalah...",
+      "options": [
+        "Ti³⁺ (Z = 22)",
+        "Cr³⁺ (Z = 24)",
+        "Mn²⁺ (Z = 25)",
+        "Fe²⁺ (Z = 26)",
+        "Cu⁺ (Z = 29)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Ion transisi dengan nilai momen magnetik spin-only μ paling besar (n = 5; μ ≈ 5,92 BM) di antara pilihan berikut adalah...",
+      "options": [
+        "₂₂Ti²⁺",
+        "₂₄Cr³⁺",
+        "₂₆Fe³⁺",
+        "₂₈Ni²⁺",
+        "₂₉Cu²⁺"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Bilangan oksidasi tertinggi yang dapat dicapai oleh atom mangan (₂₅Mn) seperti pada ion permanganat MnO₄⁻ adalah...",
+      "options": [
+        "+2",
+        "+4",
+        "+5",
+        "+6",
+        "+7"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Tiga unsur logam transisi Periode 4 yang bersifat FEROMAGNETIK (dapat membentuk magnet permanen kuat) adalah...",
+      "options": [
+        "Sc, Ti, V",
+        "Fe, Co, Ni",
+        "Cr, Mn, Cu",
+        "Cu, Zn, Sc",
+        "Ti, Cr, Zn"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada proses pengolahan besi di tanur tinggi, zat yang bertindak sebagai reduktor utama bijih Fe₂O₃ dan senyawa terak (slag) yang mengikat SiO₂ secara berturut-turut adalah...",
+      "options": [
+        "CO dan CaSiO₃",
+        "O₂ dan CaCO₃",
+        "CO₂ dan FeSiO₃",
+        "H₂ dan Na₂SiO₃",
+        "CaO dan CO₂"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Katalis yang tepat digunakan pada proses Haber–Bosch (pembuatan amonia) dan proses Kontak (pembuatan asam sulfat) secara berurutan adalah...",
+      "options": [
+        "V₂O₅ dan Cu",
+        "Ni dan MnO₂",
+        "Pt dan ZnO",
+        "Fe dan V₂O₅",
+        "Co dan TiCl₄"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Menurut definisi ketat IUPAC, unsur Periode 4 berakhiran 3d¹⁰ berikut yang TIDAK digolongkan sebagai unsur transisi sejati karena hanya membentuk ion berkonfigurasi 3d¹⁰ penuh adalah...",
+      "options": [
+        "Skandium (Sc)",
+        "Tembaga (Cu)",
+        "Seng (Zn)",
+        "Nikel (Ni)",
+        "Kromium (Cr)"
+      ],
+      "answer": 2
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa aturan pelepasan elektron pada pembentukan ion transisi selalu mendahulukan orbital 4s sebelum 3d?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana keterkaitan langsung antara cacah elektron tak berpasangan di subkulit 3d dengan warna larutan dan momen magnetik suatu ion transisi?"
+    }
+  ]
+}

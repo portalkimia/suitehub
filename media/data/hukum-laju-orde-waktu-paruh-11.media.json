@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "hukum-laju-orde-waktu-paruh-11",
+  "meta": {
+    "judul": "Hukum Laju Reaksi, Orde Reaksi, dan Waktu Paruh (t₁/₂)",
+    "subjudul": "Menentukan orde reaksi dari data eksperimen laju awal, satuan tetapan k, dan waktu paruh orde 0, 1, serta 2 untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 3: Kinetika & Laju Reaksi",
+    "estimasiMenit": 55,
+    "prasyarat": ["Faktor laju reaksi dan satuan molaritas (M/s)", "Operasi logaritma dan eksponen sederhana"],
+    "kataKunci": ["hukum laju", "orde reaksi", "tetapan laju k", "waktu paruh", "data laju awal"],
+    "tujuanPembelajaran": [
+      "Menentukan orde reaksi terhadap masing-masing reaktan dari tabel data percobaan laju awal.",
+      "Menentukan satuan tetapan laju k sesuai orde total reaksi.",
+      "Menghitung waktu paruh (t₁/₂) untuk reaksi orde 0, 1, dan 2."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+    "arti": "Sungguh, Kami menciptakan segala sesuatu menurut ukuran (perhitungan dan takaran yang tepat).",
+    "sumber": "QS. Al-Qamar (54): 49",
+    "tadabbur": "Orde reaksi menunjukkan betapa presisinya ketergantungan laju terhadap konsentrasi — dan tidak boleh ditebak sembarangan dari koefisien, melainkan wajib dibuktikan melalui data eksperimen."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Hukum Laju & Orde Reaksi",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "hl-eq", "label": "Persamaan Laju", "ringkasan": "v = k[A]ˣ[B]ʸ; eksponen x, y wajib dicari dari eksperimen.", "targetStepIndex": 0 },
+      { "id": "hl-data", "label": "Metode Laju Awal", "ringkasan": "Bandingkan dua percobaan dengan satu konsentrasi tetap untuk isolasi orde.", "targetStepIndex": 1 },
+      { "id": "hl-k", "label": "Satuan Tetapan k", "ringkasan": "Orde 0: M·s⁻¹; Orde 1: s⁻¹; Orde 2: M⁻¹·s⁻¹.", "targetStepIndex": 2 },
+      { "id": "hl-half", "label": "Waktu Paruh (t₁/₂)", "ringkasan": "Khusus orde 1, t₁/₂ = 0,693/k tidak bergantung pada [A]₀!", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Persamaan Hukum Laju", "rumus": "v = k · [A]ˣ · [B]ʸ", "keterangan": "Orde total = x + y; nilai x dan y ditentukan dari data eksperimen." },
+    { "label": "Waktu Paruh per Orde", "rumus": "Orde 0: t₁/₂ = [[ [A]₀ | 2k ]] || Orde 1: t₁/₂ = [[ 0,693 | k ]] || Orde 2: t₁/₂ = [[ 1 | k[A]₀ ]]", "keterangan": "Pada orde 1, t₁/₂ bersifat konstan." }
+  ],
+  "konstanta": [
+    { "simbol": "ln 2", "nilai": "≈ 0,693", "catatan": "Dipakai pada t₁/₂ reaksi orde 1" },
+    { "simbol": "Satuan k (orde n)", "nilai": "M^(1−n) · s⁻¹", "catatan": "Orde 1 → s⁻¹; Orde 2 → M⁻¹·s⁻¹" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Jika konsentrasi suatu reaktan digandakan menjadi 2 kali lipat, mengapa laju reaksi terkadang tetap, terkadang naik 2×, dan terkadang melonjak 4× lipat?",
+    "narasi": [
+      "Respons laju reaksi terhadap perubahan konsentrasi dirangkum dalam ==orde reaksi (eksponen x dan y)==. Orde reaksi ==tidak selalu sama dengan koefisien reaksi setara== — hanya reaksi elementer satu tahap yang boleh langsung menyamakannya."
+    ],
+    "gambar": {
+      "src": "./assets/img/hukum-laju-orde-waktu-paruh-11/fenomena.webp",
+      "alt": "Grafik perbandingan kurva peluruhan konsentrasi terhadap waktu untuk reaksi orde 0 (linear), orde 1 (eksponensial), dan orde 2.",
+      "caption": "Perbedaan bentuk kurva penurunan konsentrasi [A] terhadap waktu (t) untuk reaksi orde 0, orde 1, dan orde 2.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "hl-hs-0", "x": 20, "y": 24, "label": "Orde 0 (Garis Lurus)", "penjelasan": "Laju konstan (v = k); [A] berkurang secara linear terhadap waktu." },
+        { "id": "hl-hs-1", "x": 52, "y": 46, "label": "Orde 1 (Eksponensial)", "penjelasan": "Waktu paruh t₁/₂ = 0,693/k selalu tetap tak bergantung [A]₀." },
+        { "id": "hl-hs-2", "x": 38, "y": 64, "label": "Orde 2 (Curam Awal)", "penjelasan": "Penurunan sangat cepat saat [A] tinggi; t₁/₂ berbanding terbalik dengan [A]₀." },
+        { "id": "hl-hs-axis", "x": 85, "y": 78, "label": "Sumbu Waktu (t)", "penjelasan": "Laju sesaat adalah gradien garis singgung kurva di waktu tertentu." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Menentukan Orde dari Data Laju Awal",
+      "layout": "split",
+      "paragraf": [
+        "Gunakan prinsip isolasi variabel: pilih ==dua nomor percobaan di mana konsentrasi salah satu zat tetap==, lalu bandingkan rasio laju terhadap rasio konsentrasi: ==([A]₂ / [A]₁)ˣ = v₂ / v₁==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Rasio Penentuan Orde x",
+          "syarat": "Pilih 2 data eksperimen dengan [B] tetap",
+          "rumus": "([[ [A]₂ | [A]₁ ]])ˣ = [[ v₂ | v₁ ]]",
+          "kapanDipakai": "Mencari orde reaksi dari tabel laju awal",
+          "keterangan": [
+            { "simbol": "x = 0", "arti": "[A] × 2 → v × 1 (tetap)", "satuan": "orde nol" },
+            { "simbol": "x = 1", "arti": "[A] × 2 → v × 2", "satuan": "orde satu" },
+            { "simbol": "x = 2", "arti": "[A] × 2 → v × 4", "satuan": "orde dua" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "kineticsRateSim",
+        "config": { "mode": "rate-law" },
+        "caption": "Bandingkan bentuk kurva dan rumus waktu paruh (t₁/₂) untuk orde 0, 1, dan 2."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Satuan Tetapan Laju (k) & Waktu Paruh (t₁/₂)",
+      "layout": "wide",
+      "paragraf": [
+        "==Satuan k berubah bergantung pada orde total (n = x + y)== agar satuan laju (v) selalu konsisten dalam M/s. Sementara itu, reaksi peluruhan obat dan radioaktif umumnya mengikuti ==orde 1== yang waktu paruhnya selalu tetap."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Ciri Orde 0, 1, dan 2",
+          "kolom": ["Orde Total", "Hukum Laju", "Satuan k", "Waktu Paruh (t₁/₂)"],
+          "baris": [
+            ["0", "v = k", "M·s⁻¹", "[A]₀ / (2k)"],
+            ["1", "v = k[A]", "s⁻¹", "0,693 / k (konstan)"],
+            ["2", "v = k[A]²", "M⁻¹·s⁻¹", "1 / (k[A]₀)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi Hukum Laju",
+      "layout": "wide",
+      "paragraf": ["Ingat selalu: laju reaksi hanya boleh ditentukan dari eksperimen, bukan disalin langsung dari koefisien!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Orde Reaksi",
+          "item": [
+            { "salah": "Untuk 2 N₂O₅ → 4 NO₂ + O₂ pasti berlaku v = k[N₂O₅]².", "benar": "Berdasarkan eksperimen, v = k[N₂O₅]¹ (orde 1).", "alasan": "Orde reaksi ditentukan oleh tahap penentu laju (lambat), bukan koefisien reaksi total." },
+            { "salah": "Jika data diberikan berupa waktu (t), maka v = t.", "benar": "v berbanding terbalik dengan waktu (v ∝ 1/t).", "alasan": "Semakin cepat reaksi berlangsung, semakin kecil waktu t yang diperlukan." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Menentukan Orde dari Data", "soal": "Saat [A] digandakan (×2) dan [B] tetap, laju naik 4×. Saat [A] tetap dan [B] digandakan, laju naik 2×. Tulis hukum laju & orde total.", "diketahui": ["2ˣ = 4 → x = 2", "2ʸ = 2 → y = 1"], "strategi": "Susun v = k[A]ˣ[B]ʸ.", "langkahPenyelesaian": ["Orde total = 2 + 1 = 3."], "jawabanAkhir": "v = k[A]²[B]; orde total = 3." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Waktu Paruh Reaksi Orde 1", "soal": "Reaksi orde 1 memiliki k = 0,0693 s⁻¹. Hitung t₁/₂ dan sisa [A] setelah 20 detik dari [A]₀ = 0,8 M.", "diketahui": ["t₁/₂ = 0,693 / 0,0693 = 10 s"], "strategi": "n = t / t₁/₂ = 2 → [A] = [A]₀ × (½)².", "langkahPenyelesaian": ["[A] = 0,8 × 0,25 = 0,2 M."], "jawabanAkhir": "t₁/₂ = 10 s; [A] sisa = 0,2 M." },
+    { "id": "cs-3", "kategori": "perhitungan", "judul": "Menghitung Tetapan Laju k", "soal": "Diketahui v = k[A][B]. Bila [A] = 0,2 M, [B] = 0,5 M, dan v = 0,04 M/s, hitung k beserta satuannya.", "diketahui": ["Orde total = 2 → satuan M⁻¹·s⁻¹"], "strategi": "k = v / ([A][B]).", "langkahPenyelesaian": ["k = 0,04 / (0,2 × 0,5) = 0,04 / 0,1 = 0,4 M⁻¹·s⁻¹."], "jawabanAkhir": "k = 0,4 M⁻¹·s⁻¹." },
+    { "id": "cs-4", "kategori": "teori", "judul": "Data Berbentuk Waktu Reaksi", "soal": "Jika [A] diperbesar 3× dan waktu reaksi berkurang dari 90 s menjadi 10 s, berapa orde terhadap A?", "diketahui": ["Rasio laju v₂/v₁ = t₁/t₂ = 90/10 = 9"], "strategi": "3ˣ = 9.", "langkahPenyelesaian": ["x = 2 (orde dua)."], "jawabanAkhir": "Orde 2." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Penentuan Orde & k", "tipe": "hitungan", "soal": "Untuk reaksi A + B → C: (1) [A]=0,1 M, [B]=0,1 M, v=0,02 M/s; (2) [A]=0,2 M, [B]=0,1 M, v=0,04 M/s; (3) [A]=0,2 M, [B]=0,3 M, v=0,36 M/s. Tentukan hukum laju, orde total, dan nilai k." },
+    { "id": "latihan-mandiri-2", "kategori": "Waktu Paruh Orde 1", "tipe": "hitungan", "soal": "Suatu obat terurai mengikuti kinetika orde 1 dengan tetapan k = 0,1386 jam⁻¹. Hitung waktu paruhnya (t₁/₂) dan persen obat tersisa setelah 15 jam." },
+    { "id": "latihan-mandiri-3", "kategori": "Orde dari Data Waktu", "tipe": "hitungan", "soal": "Ketika konsentrasi pereaksi diperbesar 2×, waktu reaksi turun dari 40 s menjadi 10 s. Hitung orde reaksi terhadap pereaksi tersebut." },
+    { "id": "latihan-mandiri-4", "kategori": "Miskonsepsi Koefisien", "tipe": "konsep", "soal": "Mengapa orde reaksi tidak boleh langsung disalin dari koefisien persamaan reaksi setara?" },
+    { "id": "latihan-mandiri-5", "kategori": "Keistimewaan Orde 1", "tipe": "konsep", "soal": "Jelaskan apa yang membedakan waktu paruh reaksi orde 1 dibandingkan orde 0 dan orde 2 saat konsentrasi awal digandakan." }
+  ],
+  "evaluasi": [
+    { "q": "Bila konsentrasi zat A digandakan (×2) dan laju reaksi tidak berubah, maka orde reaksi terhadap A adalah ....", "options": ["0", "1", "2", "3", "−1"], "answer": 0 },
+    { "q": "Bila konsentrasi zat A diperbesar 2× dan laju menjadi 4× lipat, maka orde terhadap A adalah ....", "options": ["0", "1", "2", "3", "4"], "answer": 2 },
+    { "q": "Satuan tetapan laju (k) untuk reaksi orde total 1 adalah ....", "options": ["M·s⁻¹", "s⁻¹", "M⁻¹·s⁻¹", "M⁻²·s⁻¹", "M·s"], "answer": 1 },
+    { "q": "Satuan tetapan laju (k) untuk reaksi orde total 2 adalah ....", "options": ["M·s⁻¹", "s⁻¹", "M⁻¹·s⁻¹", "M⁻²·s⁻¹", "L/mol"], "answer": 2 },
+    { "q": "Untuk reaksi orde 1 dengan k = 0,0693 s⁻¹, waktu paruhnya (t₁/₂) adalah ....", "options": ["1 s", "5 s", "10 s", "20 s", "69,3 s"], "answer": 2 },
+    { "q": "Pada reaksi v = k[A]²[B], bila [A] dan [B] masing-masing diperbesar 2×, maka laju menjadi ... kali semula.", "options": ["2", "4", "6", "8", "16"], "answer": 3 },
+    { "q": "Hubungan antara laju reaksi (v) dan waktu reaksi (t) adalah ....", "options": ["v berbanding lurus dengan t", "v berbanding terbalik dengan t (v ∝ 1/t)", "v = t²", "Tidak berhubungan", "v selalu 1/2 t"], "answer": 1 },
+    { "q": "Reaksi yang waktu paruhnya (t₁/₂) TIDAK bergantung pada konsentrasi awal [A]₀ adalah ....", "options": ["Orde 0", "Orde 1", "Orde 2", "Orde 3", "Semua orde"], "answer": 1 },
+    { "q": "Orde reaksi secara umum wajib ditentukan melalui ....", "options": ["Koefisien reaksi setara", "Massa molar reaktan", "Data percobaan (eksperimen)", "Entalpi reaksi", "Nomor atom"], "answer": 2 },
+    { "q": "Orde total dari persamaan laju v = k[X][Y]³ adalah ....", "options": ["1", "2", "3", "4", "5"], "answer": 3 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Apa keuntungan memahami satuan tetapan k sebagai cara cepat mengecek orde total suatu reaksi?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa kinetika orde 1 sangat relevan dalam penentuan dosis ulang obat di tubuh manusia?" }
+  ]
+}

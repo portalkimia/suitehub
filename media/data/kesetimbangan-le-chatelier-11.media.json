@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "kesetimbangan-le-chatelier-11",
+  "meta": {
+    "judul": "Kesetimbangan Kimia Dinamis & Asas Le Chatelier Terpadu",
+    "subjudul": "Menyatukan konsep reaksi reversibel, derajat disosiasi (α), tabel M–B–S kesetimbangan, serta respons Asas Le Chatelier untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 4: Kesetimbangan Kimia Dinamis",
+    "estimasiMenit": 55,
+    "prasyarat": ["Persamaan reaksi setara", "Konsep mol dan konsentrasi molar (M)"],
+    "kataKunci": ["reaksi reversibel", "derajat disosiasi", "tabel M-B-S", "Kc", "Le Chatelier"],
+    "tujuanPembelajaran": [
+      "Membedakan reaksi ireversibel dan reaksi reversibel (setimbang).",
+      "Menghitung derajat disosiasi (α) dan nilai Kc menggunakan tabel M–B–S.",
+      "Merangkum pengaruh gangguan konsentrasi, suhu, tekanan/volume, dan katalis terhadap kesetimbangan."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالسَّمَاۤءَ رَفَعَهَا وَوَضَعَ الْمِيْزَانَ",
+    "arti": "Dan langit telah ditinggikan-Nya dan Dia ciptakan keseimbangan (neraca).",
+    "sumber": "QS. Ar-Rahman (55): 7",
+    "tadabbur": "Keteraturan reaksi bolak-balik yang mencapai kesetimbangan dinamis menjadi cerminan hukum keseimbangan alam semesta (al-mizan)."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Terpadu Kesetimbangan",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "kl-rev", "label": "Reaksi Reversibel", "ringkasan": "Berlangsung dua arah (⇌) di dalam sistem tertutup.", "targetStepIndex": 0 },
+      { "id": "kl-alpha", "label": "Derajat Disosiasi (α)", "ringkasan": "α = mol terurai / mol mula-mula (0 ≤ α ≤ 1).", "targetStepIndex": 1 },
+      { "id": "kl-mbs", "label": "Tabel M–B–S", "ringkasan": "Gunakan mol setimbang dibagi volume (L) untuk mencari Kc.", "targetStepIndex": 2 },
+      { "id": "kl-lc", "label": "Asas Le Chatelier", "ringkasan": "Sistem menggeser kesetimbangan untuk meminimalkan gangguan luar.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Derajat Disosiasi (α)", "rumus": "α = [[n(terurai)|n(mula-mula)]]", "keterangan": "Berada pada rentang 0 ≤ α ≤ 1 (sering ditulis dalam %)." },
+    { "label": "Konsentrasi Saat Setimbang", "rumus": "[X] = [[n(setimbang)|V(liter)]]", "keterangan": "Jangan lupa membagi mol setimbang dengan volume wadah (L) sebelum menghitung Kc!" }
+  ],
+  "konstanta": [
+    { "simbol": "Rentang α", "nilai": "0 ≤ α ≤ 1", "catatan": "α = 0 tak terurai; α = 1 terurai sempurna" },
+    { "simbol": "Sistem Syarat", "nilai": "Tertutup & suhu tetap", "catatan": "Agar tercapai kesetimbangan dinamis" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana kita menghitung berapa persen gas PCl₅ yang terurai pada wadah tertutup saat sistem mencapai keadaan setimbang?",
+    "narasi": [
+      "Di dalam wadah tertutup, gas yang terurai akan ==kembali bergabung membentuk reaktan awal==. Dengan mengetahui ==derajat disosiasi (α)== dan tabel ==Mula-mula – Bereaksi – Setimbang==, seluruh komposisi setimbang dan nilai Kc dapat ditentukan dengan presisi."
+    ],
+    "gambar": {
+      "src": "./assets/img/kesetimbangan-le-chatelier-11/fenomena.webp",
+      "alt": "Dua labu reaksi tertutup berwarna amber dan teal dihubungkan panah dua arah kesetimbangan.",
+      "caption": "Perubahan warna yang menandakan pergeseran komposisi pada reaksi kesetimbangan reversibel.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "kl-hs-l", "x": 18, "y": 30, "label": "Keadaan Reaktan", "penjelasan": "Pada t = 0 hanya reaktan yang ada; laju maju bernilai maksimum." },
+        { "id": "kl-hs-f", "x": 50, "y": 46, "label": "Panah Reversibel (⇌)", "penjelasan": "Menunjukkan reaksi berjalan ke kanan dan ke kiri bersamaan." },
+        { "id": "kl-hs-r", "x": 82, "y": 30, "label": "Keadaan Produk", "penjelasan": "Laju balik naik seiring bertambahnya produk hingga sama dengan laju maju." },
+        { "id": "kl-hs-b", "x": 50, "y": 74, "label": "Sistem Tertutup", "penjelasan": "Wajib agar tidak ada spesi gas yang lepas keluar." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Derajat Disosiasi (α) & Tabel M–B–S Kesetimbangan",
+      "layout": "split",
+      "paragraf": [
+        "==Derajat disosiasi (α)== menyatakan bagian mol zat yang terurai saat mencapai setimbang: ==α = n(bereaksi) / n(mula-mula)==. Gunakan tabel M–B–S dalam mol, lalu ==bagi dengan volume wadah (L)== sebelum disubstitusikan ke rumus Kc."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Derajat Disosiasi (α)",
+          "syarat": "Berlaku untuk reaksi penguraian pada sistem tertutup",
+          "rumus": "α = [[n(bereaksi)|n(mula-mula)]]",
+          "kapanDipakai": "Mencari mol terurai dari persen disosiasi atau sebaliknya",
+          "keterangan": [
+            { "simbol": "α", "arti": "derajat disosiasi (desimal atau %)", "satuan": "tanpa satuan" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "reactionEquilibriumSim",
+        "config": { "reaction": "2 NO₂(g) ⇌ N₂O₄(g)", "deltaH": -57.2 },
+        "caption": "Eksplorasi bagaimana gangguan suhu & tekanan menggeser titik setimbang baru."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Ringkasan Asas Le Chatelier",
+      "layout": "wide",
+      "paragraf": ["==Bila suatu kesetimbangan diganggu, sistem bergeser untuk mengurangi gangguan tersebut== dan membentuk kesetimbangan baru."],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Respon Cepat Kesetimbangan",
+          "kolom": ["Gangguan", "Respon Sistem", "Status K"],
+          "baris": [
+            ["Tambah reaktan (g/aq)", "Bergeser ke kanan", "Tetap"],
+            ["Suhu naik", "Bergeser ke arah endoterm", "Berubah"],
+            ["Tekanan naik / V turun", "Bergeser ke Σ koef gas kecil", "Tetap"],
+            ["Katalis", "Tidak bergeser (lebih cepat)", "Tetap"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi M–B–S",
+      "layout": "wide",
+      "paragraf": ["Jangan pernah memasukkan angka mol langsung ke Kc jika volume wadah ≠ 1 L!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Hitungan Kc",
+          "item": [
+            { "salah": "Langsung memakai mol setimbang pada wadah bervolume 2 L.", "benar": "Bagi dulu mol setimbang dengan V = 2 L.", "alasan": "Kc memakai konsentrasi molar (mol/L), bukan mol saja." },
+            { "salah": "Menganggap α dapat bernilai 1,5 (150%).", "benar": "Selalu 0 ≤ α ≤ 1 (0%–100%).", "alasan": "Mol yang terurai tidak mungkin melebihi mol mula-mula." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Disosiasi HI dalam Wadah 2 L", "soal": "2 mol HI dimasukkan ke wadah 2 L dan terurai 50% (2 HI ⇌ H₂ + I₂). Hitung Kc.", "diketahui": ["n HI terurai = 50% × 2 = 1 mol"], "strategi": "Susun M–B–S lalu bagi V = 2 L.", "langkahPenyelesaian": ["Setimbang: HI = 1 mol (0,5 M), H₂ = 0,5 mol (0,25 M), I₂ = 0,5 mol (0,25 M).", "Kc = (0,25 × 0,25) / (0,5)² = 0,25."], "jawabanAkhir": "Kc = 0,25." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Menghitung Derajat Disosiasi α", "soal": "Dari 4 mol PCl₅, tersisa 3 mol PCl₅ saat setimbang. Hitung α dalam persen.", "diketahui": ["n terurai = 4 − 3 = 1 mol"], "strategi": "α = 1/4 × 100%.", "langkahPenyelesaian": ["α = 0,25 = 25%."], "jawabanAkhir": "α = 25%." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Syarat Wadah Kesetimbangan", "soal": "Mengapa penguraian CaCO₃ dalam wadah terbuka tidak pernah mencapai kesetimbangan?", "diketahui": ["Gas CO₂ lepas keluar"], "strategi": "Cek syarat sistem tertutup.", "langkahPenyelesaian": ["Karena CO₂ keluar, reaksi balik tidak terjadi dan reaksi berjalan terus ke kanan sampai habis."], "jawabanAkhir": "Karena sistem terbuka." },
+    { "id": "cs-4", "kategori": "teori", "judul": "Efek Pendinginan Reaksi Eksoterm", "soal": "Pada A ⇌ B (ΔH = −40 kJ), ke mana arah geser saat didinginkan?", "diketahui": ["Eksoterm ke kanan"], "strategi": "T turun → eksoterm.", "langkahPenyelesaian": ["Bergeser ke kanan dan Kc meningkat."], "jawabanAkhir": "Geser ke kanan." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Tabel M–B–S & Kc", "tipe": "hitungan", "soal": "Sebanyak 2 mol PCl₅ dimasukkan ke dalam wadah 2 L dan terurai 50% menurut PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). Hitung nilai Kc." },
+    { "id": "latihan-mandiri-2", "kategori": "Derajat Disosiasi", "tipe": "hitungan", "soal": "Dari 5 mol N₂O₄ yang dimasukkan ke wadah, terbentuk 2 mol gas NO₂ (N₂O₄ ⇌ 2 NO₂). Hitung mol N₂O₄ yang terurai dan nilai α-nya." },
+    { "id": "latihan-mandiri-3", "kategori": "Konversi Mol ke Molaritas", "tipe": "hitungan", "soal": "Jika terdapat 0,6 mol gas A dan 1,2 mol gas B setimbang dalam wadah 3 L pada reaksi A(g) ⇌ 2 B(g), hitung Kc." },
+    { "id": "latihan-mandiri-4", "kategori": "Reaksi Reversibel vs Ireversibel", "tipe": "konsep", "soal": "Jelaskan perbedaan reaksi satu arah (ireversibel) dan dua arah (reversibel) beserta masing-masing satu contoh." },
+    { "id": "latihan-mandiri-5", "kategori": "Pengaruh Volume pada Kc", "tipe": "konsep", "soal": "Mengapa memperbesar volume wadah dapat menggeser posisi kesetimbangan tetapi tidak mengubah nilai Kc?" }
+  ],
+  "evaluasi": [
+    { "q": "Rumus derajat disosiasi (α) yang benar adalah ....", "options": ["n(mula-mula) / n(terurai)", "n(terurai) / n(mula-mula)", "n(sisa) / V", "n(produk) × V", "Kc / Kp"], "answer": 1 },
+    { "q": "Jika dari 4 mol PCl₅ tersisa 1 mol saat setimbang, maka derajat disosiasinya adalah ....", "options": ["25%", "50%", "60%", "75%", "80%"], "answer": 3 },
+    { "q": "Reaksi kesetimbangan hanya dapat tercapai apabila berlangsung dalam sistem ....", "options": ["Terbuka", "Tertutup pada suhu tetap", "Bertekanan nol", "Berisi padatan saja", "Suhu terus berubah"], "answer": 1 },
+    { "q": "Dalam wadah 2 L terdapat 2 mol A dan 4 mol B setimbang untuk A(g) ⇌ B(g). Nilai Kc adalah ....", "options": ["0,5", "1", "2", "4", "8"], "answer": 2 },
+    { "q": "Bila suatu kesetimbangan memiliki nilai α = 0,4, dari 5 mol reaktan mula-mula jumlah mol yang terurai adalah ....", "options": ["1 mol", "2 mol", "3 mol", "4 mol", "5 mol"], "answer": 1 },
+    { "q": "Pada reaksi eksoterm A ⇌ B (ΔH < 0), memperbesar suhu menggeser kesetimbangan ke ....", "options": ["Kanan", "Kiri", "Tidak bergeser", "Menaikkan K", "Menghabiskan A"], "answer": 1 },
+    { "q": "Penambahan katalis pada reaksi reversibel menyebabkan ....", "options": ["Nilai K naik", "Nilai K turun", "Laju maju dan balik sama-sama dipercepat", "Geser ke produk", "Reaksi menjadi ireversibel"], "answer": 2 },
+    { "q": "Pada reaksi 2 NH₃ ⇌ N₂ + 3 H₂, jika 2 mol NH₃ terurai 50%, maka jumlah mol gas H₂ terbentuk adalah ....", "options": ["0,5 mol", "1,0 mol", "1,5 mol", "2,0 mol", "3,0 mol"], "answer": 2 },
+    { "q": "Rentang nilai yang mungkin untuk derajat disosiasi (α) adalah ....", "options": ["−1 ≤ α ≤ 1", "0 ≤ α ≤ 1", "1 ≤ α ≤ 2", "0 ≤ α ≤ 10", "Bebas tak terbatas"], "answer": 1 },
+    { "q": "Saat menghitung Kc, jumlah mol setimbang wajib dibagi dengan ....", "options": ["Massa molar (Mr)", "Volume wadah dalam liter (L)", "Suhu dalam kelvin", "Tekanan dalam atm", "Jumlah elektron"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Langkah mana dalam tabel M–B–S kesetimbangan yang paling perlu diperiksa dua kali?" },
+    { "id": "refleksi-2", "pertanyaan": "Bagaimana membedakan 'menggeser kesetimbangan' dari 'mengubah nilai Kc'?" }
+  ]
+}

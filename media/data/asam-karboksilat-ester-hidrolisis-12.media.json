@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "asam-karboksilat-ester-hidrolisis-12",
+  "meta": {
+    "judul": "Asam Karboksilat, Ester, Esterifikasi, dan Hidrolisis / Saponifikasi",
+    "subjudul": "Memahami gugus karboksil (–COOH) dan ester (–COO–), tata nama asam alkanoat & alkil alkanoat, isomer fungsi CₙH₂ₙO₂, reaksi esterifikasi Fischer, hidrolisis, serta saponifikasi untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Tata nama alkohol dan aldehida",
+      "Konsep kesetimbangan kimia dan Asas Le Chatelier",
+      "Stoikiometri netralisasi asam-basa"
+    ],
+    "kataKunci": [
+      "asam karboksilat",
+      "asam alkanoat",
+      "ester",
+      "alkil alkanoat",
+      "isomer fungsi",
+      "esterifikasi",
+      "hidrolisis",
+      "saponifikasi"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan struktur gugus fungsi, sifat keasaman, interaksi antarmolekul, serta tata nama IUPAC dan trivial asam karboksilat dan ester.",
+      "Menganalisis kesetimbangan reaksi esterifikasi Fischer serta perbedaan hidrolisis ester dalam suasana asam dan basa (saponifikasi).",
+      "Menghitung stoikiometri reaksi netralisasi asam karboksilat, rendemen esterifikasi, dan penyabunan ester/trigliserida."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَإِنَّ لَكُمْ فِي الْأَنْعَامِ لَعِبْرَةً ۖ نُّسْقِيكُم مِّمَّا فِي بُطُونِهِ مِن بَيْنِ فَرْثٍ وَدَمٍ لَّبَنًا خَالِصًا سَائِغًا لِّلشَّارِبِينَ",
+    "arti": "Dan sesungguhnya pada binatang ternak itu benar-benar terdapat pelajaran bagi kamu. Kami memberimu minum daripada apa yang berada dalam perutnya berupa susu murni antara kotoran dan darah, yang mudah ditelan bagi orang-orang yang meminumnya.",
+    "sumber": "QS. An-Nahl (16): 66",
+    "tadabbur": "Susu murni mengandung trigliserida (ester alami dari gliserol dan asam lemak) serta asam organik seperti asam butanoat dan asam laktat. Keteraturan reaksi pembentukan dan pemecahan ester dalam metabolisme menunjukkan kesempurnaan ciptaan Allah SWT."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Asam Karboksilat, Ester & Hidrolisis",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ke-karboksilat",
+        "label": "Asam Karboksilat (–COOH)",
+        "ringkasan": "Asam organik lemah dengan ikatan hidrogen dimer sehingga bertitik didih sangat tinggi.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ke-ester",
+        "label": "Ester & Isomer CₙH₂ₙO₂",
+        "ringkasan": "Alkil alkanoat beraroma buah; pasangan isomer fungsi asam karboksilat mulai n ≥ 2.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ke-esterifikasi",
+        "label": "Esterifikasi Fischer",
+        "ringkasan": "Asam karboksilat + alkohol ⇌ ester + air (katalis H₂SO₄ pekat, kesetimbangan).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ke-hidrolisis",
+        "label": "Hidrolisis & Saponifikasi",
+        "ringkasan": "Hidrolisis asam reversibel menghasilkan asam; saponifikasi NaOH searah membentuk sabun.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ke-qc",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Posisi alkil vs alkanoat, peran katalis vs Le Chatelier, perisa buah, dan biodiesel.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Rumus Umum & Isomer Fungsi",
+      "rumus": "CₙH₂ₙO₂  (asam alkanoat: n ≥ 1 || ester: n ≥ 2)",
+      "keterangan": "Contoh C₃H₆O₂: asam propanoat, metil etanoat, dan etil metanoat."
+    },
+    {
+      "label": "Esterifikasi Fischer (Kesetimbangan)",
+      "rumus": "R–COOH + R′–OH ⇌ R–COO–R′ + H₂O || Kc = [[ [R–COO–R′] · [H₂O] | [R–COOH] · [R′–OH] ]]",
+      "keterangan": "Katalis H₂SO₄ pekat mempercepat laju tanpa menggeser nilai Kc pada suhu tetap."
+    },
+    {
+      "label": "Hidrolisis Asam vs Saponifikasi (Basa)",
+      "rumus": "R–COO–R′ + H₂O ⇌ R–COOH + R′–OH (H⁺) || R–COO–R′ + NaOH → R–COONa + R′–OH",
+      "keterangan": "Saponifikasi berlangsung searah menghasilkan garam karboksilat (sabun) dan alkohol."
+    },
+    {
+      "label": "Penyabunan Trigliserida (Lemak/Minyak)",
+      "rumus": "1 mol Trigliserida + 3 mol NaOH → 1 mol Gliserol + 3 mol Sabun (R–COONa)",
+      "keterangan": "Setiap molekul trigliserida memiliki 3 ikatan ester yang diputus basa kuat."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Asam Etanoat",
+      "nilai": "CH₃COOH · Mr = 60 g/mol",
+      "catatan": "Asam asetat / cuka; Ka ≈ 1,8 × 10⁻⁵"
+    },
+    {
+      "simbol": "Etil Etanoat",
+      "nilai": "CH₃COOC₂H₅ · Mr = 88 g/mol",
+      "catatan": "Ester beraroma buah; netral"
+    },
+    {
+      "simbol": "Metil Etanoat",
+      "nilai": "CH₃COOCH₃ · Mr = 74 g/mol",
+      "catatan": "Isomer fungsi asam propanoat"
+    },
+    {
+      "simbol": "Natrium Etanoat",
+      "nilai": "CH₃COONa · Mr = 82 g/mol",
+      "catatan": "Produk garam saponifikasi etanoat"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana asam cuka yang berbau menyengat dapat bereaksi dengan alkohol membentuk ester beraroma manis buah nanas, lalu bagaimana minyak goreng berubah menjadi sabun ketika dipanaskan dengan larutan NaOH?",
+    "narasi": [
+      "Reaksi antara ==asam karboksilat (R–COOH)== dan ==alkohol (R′–OH)== menghasilkan ==ester (R–COO–R′)== yang beraroma harum buah-buahan serta air; reaksi kondensasi reversibel ini dikenal sebagai ==esterifikasi Fischer==.",
+      "Sebaliknya, pemecahan ikatan ester oleh air dalam suasana asam menghasilkan kembali asam karboksilat dan alkohol (==hidrolisis==), sedangkan pemecahan ester atau trigliserida dengan basa kuat NaOH/KOH menghasilkan garam karboksilat atau ==sabun (saponifikasi)==."
+    ],
+    "gambar": {
+      "src": "./assets/img/asam-karboksilat-ester-hidrolisis-12/fenomena.webp",
+      "alt": "Alur transformasi senyawa karbonil-karboksilat: asam etanoat dan etanol bereaksi membentuk etil etanoat beraroma buah, serta pemecahan ester melalui hidrolisis dan saponifikasi menjadi sabun.",
+      "caption": "Siklus esterifikasi dan hidrolisis: penggabungan asam karboksilat + alkohol membentuk ester harum, serta pemutusan ester dalam basa (saponifikasi) membentuk sabun.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ke-hs-acid",
+          "x": 11,
+          "y": 24,
+          "label": "Asam Karboksilat (R–COOH)",
+          "penjelasan": "Bersifat asam lemah, memerahkan lakmus biru, dan memiliki titik didih tinggi akibat dimer ikatan hidrogen."
+        },
+        {
+          "id": "ke-hs-esterif",
+          "x": 14,
+          "y": 78,
+          "label": "Esterifikasi (Katalis H₂SO₄ Pekat)",
+          "penjelasan": "Reaksi kesetimbangan kondensasi: gugus –OH dari asam dan –H dari alkohol bergabung melepas H₂O."
+        },
+        {
+          "id": "ke-hs-ester",
+          "x": 86,
+          "y": 24,
+          "label": "Ester Beraroma Buah (R–COO–R′)",
+          "penjelasan": "Tidak memiliki ikatan O–H sehingga bertitik didih lebih rendah dari asam induknya dan beraroma khas buah."
+        },
+        {
+          "id": "ke-hs-sapo",
+          "x": 88,
+          "y": 78,
+          "label": "Saponifikasi (Basa Kuat NaOH)",
+          "penjelasan": "Hidrolisis ester dalam basa berlangsung searah menghasilkan alkohol/gliserol dan garam natrium karboksilat (sabun)."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Asam Karboksilat (–COOH): Keasaman, Dimer, & Tata Nama",
+      "layout": "wide",
+      "paragraf": [
+        "==Asam karboksilat (asam alkanoat)== memiliki gugus karboksil ==–COOH== yang memadukan gugus karbonil (C=O) dan hidroksil (–OH) pada atom karbon yang sama. Di dalam air, gugus –COOH melepaskan proton H⁺ secara parsial membentuk ion karboksilat yang distabilkan resonansi sehingga bersifat ==asam lemah== (memerahkan lakmus biru, bereaksi dengan NaOH membentuk garam, serta bereaksi dengan NaHCO₃ menghasilkan gas CO₂).",
+        "Antarmolekul asam karboksilat membentuk ==ikatan hidrogen ganda (dimer)== yang sangat kuat. Itulah sebabnya titik didih asam karboksilat jauh lebih tinggi daripada alkohol, aldehida, maupun ester yang ber-Mr sama. Pada penamaan IUPAC, gugus –COOH selalu menjadi C-1 dengan pola ==asam [cabang] alkanoat== (contoh: CH₃–CH(CH₃)–COOH = asam 2-metilpropanoat)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Asam Karboksilat vs Ester (CₙH₂ₙO₂)",
+          "kolom": ["Kriteria", "Asam Karboksilat (R–COOH)", "Ester (R–COO–R′)"],
+          "baris": [
+            ["Sifat dalam Air", "Asam lemah (lakmus biru → merah)", "Netral (tidak mengubah lakmus)"],
+            ["Reaksi dengan NaHCO₃", "==Menghasilkan gelembung CO₂==", "Tidak bereaksi"],
+            ["Ikatan H Antarmolekul", "==Sangat kuat (membentuk dimer)==", "Tidak ada (hanya gaya dipol)"],
+            ["Titik Didih (Mr setara)", "Sangat tinggi (asam asetat 118 °C)", "Jauh lebih rendah (metil format 32 °C)"],
+            ["Aroma & Kelarutan", "Asam tajam; suku pendek larut air", "Harum buah; sukar larut dalam air"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Ester (Alkil Alkanoat) & Isomer Fungsi CₙH₂ₙO₂",
+      "layout": "wide",
+      "paragraf": [
+        "==Ester (alkil alkanoat)== memiliki gugus fungsi ==–COO–== dengan rumus umum ==R–COO–R′==. Molekul ester terbentuk ketika atom H pada gugus –COOH asam karboksilat digantikan oleh gugus alkil R′. Ester berantai pendek berbau harum menyerupai aroma buah alami sehingga banyak dimanfaatkan sebagai esens makanan dan pelarut.",
+        "Asam karboksilat dan ester dengan jumlah karbon yang sama (mulai ==n ≥ 2==) merupakan pasangan ==isomer fungsi== berumus molekul ==CₙH₂ₙO₂==. Sebagai contoh, rumus C₃H₆O₂ dimiliki bersama oleh asam propanoat (CH₃CH₂COOH), metil etanoat (CH₃COOCH₃), dan etil metanoat (HCOOCH₂CH₃)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Cara Jitu Menamai Ester Tanpa Tertukar Alkil & Alkanoat",
+          "langkah": [
+            "==Langkah 1 — Pisahkan di ikatan C–O tunggal==: temukan gugus karbonil (C=O). Bagian yang MEMBAWA C=O adalah gugus ==alkanoat== (R–COO–), sedangkan gugus yang menempel pada oksigen tunggal (–O–R′) adalah gugus ==alkil==.",
+            "==Langkah 2 — Sebutkan nama alkil dahulu==: contoh pada HCOOCH₂CH₃, gugus pada –O– adalah –CH₂CH₃ (==etil==).",
+            "==Langkah 3 — Ikuti dengan nama alkanoatnya==: bagian HCOO– memiliki 1 atom karbon sehingga disebut ==metanoat==. Gabungannya menjadi ==etil metanoat== (berbeda dengan CH₃COOCH₃ yang bernama ==metil etanoat==)."
+          ],
+          "kesimpulan": "Selalu baca dari oksigen tunggal (alkil) terlebih dahulu, lalu bagian berikatan rangkap C=O (alkanoat)."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Esterifikasi Fischer & Pengendalian Kesetimbangan",
+      "layout": "split",
+      "paragraf": [
+        "==Esterifikasi Fischer== adalah reaksi antara asam karboksilat dan alkohol dengan pemanasan serta katalis asam kuat (biasanya H₂SO₄ pekat) membentuk ester dan air. Reaksi ini bersifat ==reversibel (setimbang)== dengan perbandingan stoikiometri ==1 : 1 : 1 : 1==.",
+        "Pelabelan isotop ¹⁸O membuktikan bahwa atom O pada molekul ester berasal dari alkohol, sedangkan gugus –OH dari asam karboksilat dilepaskan bersama atom H alkohol menjadi air (H₂O). Untuk memperbesar hasil ester sesuai ==Asas Le Chatelier==, salah satu pereaksi (biasanya alkohol) dibuat berlebih atau air hasil reaksi diserap secara kontinu."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Kesetimbangan Esterifikasi Fischer",
+          "syarat": "Campuran asam karboksilat dan alkohol dipanaskan bersama katalis H₂SO₄ pekat",
+          "rumus": "R–COOH + R′–OH ⇌ R–COO–R′ + H₂O || Kc = [[ [R–COO–R′] · [H₂O] | [R–COOH] · [R′–OH] ]]",
+          "kapanDipakai": "Menghitung mol ester pada kesetimbangan atau persen rendemen sintesis ester",
+          "keterangan": [
+            { "simbol": "R–COOH", "arti": "asam karboksilat awal / sisa", "satuan": "mol atau M" },
+            { "simbol": "R′–OH", "arti": "alkohol awal / sisa", "satuan": "mol atau M" },
+            { "simbol": "Kc", "arti": "tetapan kesetimbangan (tetap pada suhu konstan)", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Katalis H₂SO₄ pekat hanya mempercepat tercapainya kesetimbangan, tidak mengubah harga Kc."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Pilih tab Esterifikasi dan Saponifikasi untuk meninjau pola persamaan dan aturan reaksinya."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Hidrolisis Asam vs Hidrolisis Basa (Saponifikasi)",
+      "layout": "split",
+      "paragraf": [
+        "==Hidrolisis ester dalam suasana asam== (memakai H₂O berlebih dengan katalis HCl atau H₂SO₄ encer) merupakan kebalikan langsung dari esterifikasi: bersifat ==reversibel== dan menghasilkan ==asam karboksilat serta alkohol==.",
+        "Sebaliknya, ==hidrolisis ester dalam suasana basa (saponifikasi)== menggunakan larutan NaOH atau KOH berlangsung ==searah (tidak reversibel)== karena asam karboksilat yang terbentuk langsung dinetralkan menjadi ==garam karboksilat (R–COONa)== yang stabil. Ketika diterapkan pada trigliserida (lemak/minyak), 1 mol trigliserida membutuhkan ==3 mol NaOH== menghasilkan 1 mol gliserol dan 3 mol sabun."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Hidrolisis Basa (Saponifikasi)",
+          "syarat": "Pemanasan ester atau trigliserida bersama basa kuat NaOH atau KOH (berlangsung tuntas)",
+          "rumus": "R–COO–R′ + NaOH → R–COONa + R′–OH || 1 Trigliserida + 3 NaOH → 1 Gliserol + 3 Sabun (R–COONa)",
+          "kapanDipakai": "Menentukan massa sabun/garam karboksilat atau volume NaOH penyabunan",
+          "keterangan": [
+            { "simbol": "R–COONa", "arti": "garam natrium karboksilat (sabun jika R rantai panjang)", "satuan": "mol / gram" },
+            { "simbol": "R′–OH", "arti": "alkohol (atau gliserol pada trigliserida)", "satuan": "mol / gram" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Bandingkan stoikiometri Esterifikasi (1:1) dengan Saponifikasi Trigliserida (1:3)."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Aplikasi Asam Karboksilat – Ester",
+      "layout": "wide",
+      "paragraf": [
+        "Waspadai jebakan tata nama ester terbalik serta perbedaan antara reaksi esterifikasi, hidrolisis, dan saponifikasi."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Asam Karboksilat & Ester",
+          "item": [
+            {
+              "salah": "Pada ester R–COO–R′, gugus sebelah kiri selalu bernama alkil dan sebelah kanan selalu bernama alkanoat.",
+              "benar": "Gugus yang mengikat C=O adalah alkanoat, sedangkan gugus yang terikat pada –O– adalah alkil.",
+              "alasan": "Pada CH₃–O–CO–CH₂CH₃, oksigen tunggal mengikat CH₃ (metil), sedangkan C=O menyambung ke –CH₂CH₃ (propanoat) → metil propanoat."
+            },
+            {
+              "salah": "Menambah katalis H₂SO₄ lebih banyak akan meningkatkan nilai Kc esterifikasi sehingga produk ester bertambah.",
+              "benar": "Katalis tidak mengubah nilai Kc; ia hanya mempercepat tercapainya kesetimbangan.",
+              "alasan": "Untuk menggeser kesetimbangan ke kanan, gunakan alkohol/asam berlebih atau buang air produk."
+            },
+            {
+              "salah": "Hidrolisis ester dengan NaOH langsung menghasilkan asam karboksilat bebas.",
+              "benar": "Hasil langsung saponifikasi dengan NaOH adalah garam natrium karboksilat (R–COONa) dan alkohol.",
+              "alasan": "Dalam suasana basa, asam karboksilat langsung bereaksi membentuk garamnya; asam bebas baru muncul setelah diasamkan."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Manfaat Asam Karboksilat & Ester dalam Kehidupan",
+          "item": [
+            {
+              "tag": "Pangan & Aroma",
+              "konteks": "Esens Buah Sintetis & Cuka",
+              "penjelasan": "Etil butanoat (aroma nanas), oktil etanoat (jeruk), dan isopentil etanoat (pisang) dipakai sebagai perisa; asam etanoat 3–5% menjadi cuka dapur."
+            },
+            {
+              "tag": "Kebersihan",
+              "konteks": "Sabun dari Saponifikasi Minyak",
+              "penjelasan": "Sabun (garam karboksilat rantai panjang) bersifat amfifilik: ekor nonpolar mengikat minyak/kotoran dan kepala ionik larut dalam air."
+            },
+            {
+              "tag": "Energi Terbarukan",
+              "konteks": "Biodiesel (Transesterifikasi)",
+              "penjelasan": "Minyak nabati direaksikan dengan metanol berkatalis basa menghasilkan metil ester asam lemak (FAME / biodiesel) dan gliserol."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Kesetimbangan Reaksi Esterifikasi Fischer",
+      "soal": "Sebanyak 1 mol asam etanoat dicampurkan dengan 1 mol etanol pada suhu tertentu hingga mencapai kesetimbangan dengan Kc = 4. Hitung jumlah mol etil etanoat yang terbentuk pada kesetimbangan.",
+      "diketahui": [
+        "n awal asam = 1 mol",
+        "n awal etanol = 1 mol",
+        "Kc = 4"
+      ],
+      "strategi": "Susun tabel MRS (Mula-mula, Reaksi, Setimbang) dengan pemisalan x mol bereaksi, lalu substitusi ke ungkapan Kc.",
+      "langkahPenyelesaian": [
+        "Persamaan: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (rasio 1 : 1 : 1 : 1).",
+        "Saat setimbang: asam = (1 − x), etanol = (1 − x), ester = x, air = x.",
+        "Kc = x² / (1 − x)² = 4 → tarik akar kedua ruas: x / (1 − x) = 2.",
+        "x = 2 − 2x → 3x = 2 → x = 2/3 ≈ 0,67 mol."
+      ],
+      "jawabanAkhir": "Jumlah mol etil etanoat setimbang = 2/3 mol (≈ 0,67 mol)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Saponifikasi Etil Etanoat",
+      "soal": "Sebanyak 8,8 g etil etanoat (CH₃COOC₂H₅, Mr = 88) dipanaskan dengan larutan NaOH berlebih hingga terhidrolisis sempurna. Hitung massa garam natrium etanoat (CH₃COONa, Mr = 82) yang terbentuk.",
+      "diketahui": [
+        "m(etil etanoat) = 8,8 g",
+        "Mr etil etanoat = 88",
+        "Mr CH₃COONa = 82"
+      ],
+      "strategi": "Hitung mol ester awal, gunakan rasio 1 : 1 pada reaksi saponifikasi, lalu kalikan dengan Mr CH₃COONa.",
+      "langkahPenyelesaian": [
+        "n(CH₃COOC₂H₅) = 8,8 / 88 = 0,10 mol.",
+        "Reaksi: CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH.",
+        "n(CH₃COONa) = 0,10 mol → m = 0,10 × 82 = 8,2 g."
+      ],
+      "jawabanAkhir": "Massa natrium etanoat (CH₃COONa) = 8,2 g."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Menamai Ester & Produk Hidrolisis Asamnya",
+      "soal": "Tuliskan nama IUPAC serta produk hidrolisis asam (HCl encer) dari dua senyawa ester berikut: (a) HCOOCH₂CH₂CH₃ dan (b) CH₃CH₂COOCH₃.",
+      "diketahui": [
+        "Hidrolisis asam memutus ikatan ester menjadi asam karboksilat + alkohol"
+      ],
+      "strategi": "Identifikasi bagian alkil (terikat pada –O–) dan bagian alkanoat (mengikat C=O) untuk menamai sekaligus memprediksi hasil hidrolisis.",
+      "langkahPenyelesaian": [
+        "(a) HCOOCH₂CH₂CH₃: alkil –CH₂CH₂CH₃ (propil) + alkanoat HCOO– (metanoat) → propil metanoat. Hidrolisis asam menghasilkan asam metanoat (HCOOH) + propan-1-ol (CH₃CH₂CH₂OH).",
+        "(b) CH₃CH₂COOCH₃: alkil –CH₃ (metil) + alkanoat CH₃CH₂COO– (propanoat) → metil propanoat. Hidrolisis asam menghasilkan asam propanoat (CH₃CH₂COOH) + metanol (CH₃OH)."
+      ],
+      "jawabanAkhir": "(a) Propil metanoat → asam metanoat + propan-1-ol; (b) Metil propanoat → asam propanoat + metanol."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Optimalisasi Esterifikasi & Kebutuhan Basa Trigliserida",
+      "soal": "Mengapa pembuatan sabun dari 1 mol trigliserida minyak nabati memerlukan 3 mol NaOH, dan mengapa reaksi esterifikasi di laboratorium kerap dilakukan dengan menambahkan alkohol berlebih?",
+      "diketahui": [
+        "Trigliserida adalah triester dari gliserol dan tiga rantai asam lemak",
+        "Esterifikasi merupakan kesetimbangan reversibel"
+      ],
+      "strategi": "Hubungkan jumlah gugus ester per molekul trigliserida dengan kebutuhan NaOH, serta terapkan Asas Le Chatelier pada esterifikasi.",
+      "langkahPenyelesaian": [
+        "Satu molekul trigliserida memiliki 3 gugus fungsi ester (–COO–), sehingga pemutusan seluruh ikatan esternya membutuhkan tepat 3 mol NaOH per mol trigliserida.",
+        "Menambahkan alkohol berlebih pada reaksi esterifikasi menggeser kesetimbangan ke kanan sehingga konversi asam karboksilat menjadi ester meningkat."
+      ],
+      "jawabanAkhir": "Trigliserida memiliki 3 ikatan ester (perlu 3 NaOH); alkohol berlebih menggeser kesetimbangan ke produk ester."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Persen Rendemen Esterifikasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 12 g asam etanoat (Mr = 60) direaksikan dengan etanol berlebih menghasilkan 13,2 g etil etanoat (Mr = 88). Hitung persentase rendemen (hasil) ester yang diperoleh."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Stoikiometri Saponifikasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 7,4 g metil etanoat (CH₃COOCH₃, Mr = 74) tepat habis disabunkan menggunakan larutan NaOH 0,5 M. Hitung volume larutan NaOH yang dibutuhkan (dalam mL)."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Tata Nama & Isomer C₄H₈O₂",
+      "tipe": "konsep",
+      "soal": "Tuliskan nama IUPAC untuk: (a) CH₃–CH(CH₃)–COOH dan (b) CH₃–COO–CH₂–CH₂–CH₃, kemudian sebutkan dua nama ester yang merupakan isomer fungsi dari asam butanoat (C₄H₈O₂)."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Interaksi Antarmolekul",
+      "tipe": "konsep",
+      "soal": "Asam etanoat (Mr = 60) memiliki titik didih 118 °C, sedangkan metil metanoat (Mr = 60) mendidih pada 32 °C. Jelaskan penyebab perbedaan titik didih yang sangat jauh tersebut."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Hidrolisis Asam vs Basa",
+      "tipe": "konsep",
+      "soal": "Jelaskan dua perbedaan utama antara hidrolisis ester dalam suasana asam (H₂SO₄ encer) dengan hidrolisis ester dalam suasana basa kuat (NaOH)."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Gugus fungsi yang menjadi ciri khas senyawa golongan asam karboksilat adalah ....",
+      "options": [
+        "–COOH",
+        "–COO–",
+        "–CHO",
+        "–CO–",
+        "–OH"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Nama IUPAC yang benar untuk senyawa ester dengan struktur CH₃–CH₂–COO–CH₃ adalah ....",
+      "options": [
+        "Propil metanoat",
+        "Metil propanoat",
+        "Etil etanoat",
+        "Metil etanoat",
+        "Etil propanoat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Reaksi esterifikasi antara asam etanoat (CH₃COOH) dan propan-1-ol (CH₃CH₂CH₂OH) dengan katalis H₂SO₄ pekat menghasilkan ....",
+      "options": [
+        "Etil propanoat dan air",
+        "Propil etanoat dan gas hidrogen",
+        "Propil etanoat dan air",
+        "Etil etanoat dan karbon dioksida",
+        "Asam propanoat dan etanol"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Senyawa berikut yang merupakan pasangan isomer fungsi dari asam butanoat (C₄H₈O₂) adalah ....",
+      "options": [
+        "Butanal",
+        "Butanon",
+        "Butan-1-ol",
+        "Etil etanoat",
+        "Dietil eter"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Hidrolisis senyawa metil butanoat (CH₃CH₂CH₂COOCH₃) menggunakan larutan NaOH berlebih menghasilkan ....",
+      "options": [
+        "Metanol dan asam butanoat",
+        "Etanol dan natrium butanoat",
+        "Natrium metanoat dan butan-1-ol",
+        "Asam metanoat dan butan-1-ol",
+        "Natrium butanoat dan metanol"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pada kesetimbangan esterifikasi R–COOH + R′–OH ⇌ R–COO–R′ + H₂O, cara paling tepat menurut Asas Le Chatelier untuk meningkatkan jumlah ester yang terbentuk adalah ....",
+      "options": [
+        "Menambahkan salah satu pereaksi berlebih atau menyerap air yang terbentuk",
+        "Menambahkan air berlebih ke dalam campuran reaksi",
+        "Menambah jumlah katalis H₂SO₄ tanpa mengubah konsentrasi zat lain",
+        "Mengencerkan larutan dengan pelarut air murni",
+        "Mengeluarkan seluruh alkohol dari wadah sebelum kesetimbangan tercapai"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Dalam reaksi penyabunan (saponifikasi), 1 mol trigliserida tepat habis bereaksi dengan 3 mol NaOH menghasilkan 1 mol gliserol dan ....",
+      "options": [
+        "1 mol garam natrium asam lemak",
+        "3 mol garam natrium asam lemak (sabun)",
+        "2 mol garam natrium asam lemak",
+        "3 mol metil ester asam lemak",
+        "1 mol asam lemak bebas"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Di antara senyawa berikut, yang bersifat asam lemah, memerahkan kertas lakmus biru, dan melepaskan gas CO₂ saat ditetesi NaHCO₃ adalah ....",
+      "options": [
+        "Etil etanoat",
+        "Propanon",
+        "Asam propanoat",
+        "Metil metanoat",
+        "Etanol"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 30 g asam etanoat (Mr = 60) direaksikan dengan metanol berlebih dengan rendemen 80%. Massa metil etanoat (Mr = 74) yang dihasilkan adalah ....",
+      "options": [
+        "14,8 g",
+        "18,5 g",
+        "24,0 g",
+        "29,6 g",
+        "37,0 g"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Nama trivial yang paling umum untuk asam metanoat (HCOOH) dan asam etanoat (CH₃COOH) secara berturut-turut adalah ....",
+      "options": [
+        "Asam butirat dan asam propionat",
+        "Asam oksalat dan asam laktat",
+        "Asam benzoat dan asam salisilat",
+        "Asam stearat dan asam oleat",
+        "Asam format (semut) dan asam asetat (cuka)"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana trik pribadimu untuk menentukan bagian alkil dan alkanoat ketika diberikan rumus struktur ester yang ditulis terbalik (misalnya R′–O–CO–R)?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa reaksi saponifikasi (dengan NaOH) lebih dipilih untuk pembuatan sabun dibandingkan hidrolisis asam biasa?"
+    }
+  ]
+}

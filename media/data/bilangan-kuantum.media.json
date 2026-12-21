@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "id": "bilangan-kuantum",
+  "meta": {
+    "judul": "Bilangan Kuantum & Bentuk Orbital Model Mekanika Kuantum",
+    "subjudul": "Memahami transisi dari orbit Bohr ke orbital gelombang Schrödinger, syarat batas keempat bilangan kuantum (n, l, m, s), jumlah orbital tiap subkulit, larangan Pauli, aturan Hund, dan penentuan bilangan kuantum elektron terakhir.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Partikel dasar atom dan nomor atom Z",
+      "Konfigurasi elektron kulit K–L–M–N model Bohr",
+      "Pemahaman awal subkulit s, p, d, f"
+    ],
+    "kataKunci": [
+      "mekanika kuantum",
+      "orbital atom",
+      "bilangan kuantum utama n",
+      "bilangan kuantum azimut l",
+      "bilangan kuantum magnetik m",
+      "bilangan kuantum spin s",
+      "larangan Pauli",
+      "aturan Hund"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan konsep orbital sebagai daerah kebolehjadian terbesar menemukan elektron berdasarkan mekanika kuantum.",
+      "Menentukan nilai dan batas yang diizinkan bagi keempat bilangan kuantum (n, l, m, s).",
+      "Membedakan bentuk serta jumlah orientasi ruang orbital s, p, d, dan f.",
+      "Menentukan keempat bilangan kuantum elektron terakhir suatu atom berdasarkan asas Aufbau, aturan Hund, dan larangan Pauli."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+    "arti": "Sesungguhnya Kami menciptakan segala sesuatu menurut ukuran (ketentuan).",
+    "sumber": "QS. Al-Qamar (54): 49",
+    "tadabbur": "Kata 'qadar' menunjukkan keterukuran dan ketepatan hukum alam. Di tingkat subatomik, elektron tidak pernah menempati ruang atau energi secara serampangan—semuanya tunduk pada seperangkat bilangan kuantum (n, l, m, s) dengan aturan batas yang sangat presisi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Bilangan Kuantum & Orbital",
+    "deskripsi": "Klik setiap simpul untuk membaca ringkasan konsepnya, lalu tekan Pelajari untuk melompat ke sub-materi.",
+    "nodes": [
+      {
+        "id": "bk-mekanika",
+        "label": "Orbital & Mekanika Kuantum",
+        "ringkasan": "Dualisme partikel-gelombang de Broglie, ketidakpastian Heisenberg, dan persamaan orbital Schrödinger.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "bk-empat",
+        "label": "Empat Bilangan Kuantum",
+        "ringkasan": "Syarat mutlak: n ≥ 1, 0 ≤ l ≤ n − 1, −l ≤ m ≤ +l, dan s = +½ atau −½.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "bk-bentuk",
+        "label": "Bentuk & Kapasitas Orbital",
+        "ringkasan": "Jumlah orbital per subkulit (2l + 1), bentuk s (bola), p (cuping), dan d (4 cuping).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "bk-akhir",
+        "label": "Bilangan Kuantum Elektron Terakhir",
+        "ringkasan": "Menentukan (n, l, m, s) elektron terakhir dengan diagram kotak Hund dan larangan Pauli.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "bk-miskonsepsi",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Meluruskan set bilangan kuantum mustahil dan aplikasi warna senyawa transisi / MRI.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Aturan Batas Empat Bilangan Kuantum",
+      "rumus": "n ≥ 1 || 0 ≤ l ≤ n − 1 || −l ≤ m ≤ +l || s = ±[[1|2]]",
+      "keterangan": "Setiap set bilangan kuantum yang melanggar salah satu pertidaksamaan ini dinyatakan TIDAK MUNGKIN / terlarang."
+    },
+    {
+      "label": "Jumlah Orbital & Kapasitas Maksimum Subkulit",
+      "rumus": "Jumlah orbital = 2l + 1 || e(maks subkulit) = 2(2l + 1)",
+      "keterangan": "l=0 (s: 1 orbital, 2 e⁻); l=1 (p: 3 orbital, 6 e⁻); l=2 (d: 5 orbital, 10 e⁻); l=3 (f: 7 orbital, 14 e⁻)."
+    },
+    {
+      "label": "Kapasitas Maksimum Kulit Utama ke-n",
+      "rumus": "Jumlah orbital kulit = n² || e(maks kulit) = 2n²",
+      "keterangan": "Penjumlahan seluruh orbital s, p, d, f pada kulit ke-n."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Subkulit s (l = 0)",
+      "nilai": "1 orbital (m = 0)",
+      "catatan": "Kapasitas maks. 2 elektron · bentuk bola"
+    },
+    {
+      "simbol": "Subkulit p (l = 1)",
+      "nilai": "3 orbital (m = −1, 0, +1)",
+      "catatan": "Kapasitas maks. 6 elektron · bentuk cuping (dumbbell)"
+    },
+    {
+      "simbol": "Subkulit d (l = 2)",
+      "nilai": "5 orbital (m = −2, −1, 0, +1, +2)",
+      "catatan": "Kapasitas maks. 10 elektron · bentuk 4 cuping / donat"
+    },
+    {
+      "simbol": "Subkulit f (l = 3)",
+      "nilai": "7 orbital (m = −3 s.d. +3)",
+      "catatan": "Kapasitas maks. 14 elektron · bentuk kompleks"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Jika elektron tidak bergerak pada lintasan lingkaran pipih seperti planet, bagaimana wujud ruang 3 dimensi tempat elektron paling mungkin ditemukan di sekitar inti atom?",
+    "narasi": [
+      "Model atom Bohr mengandaikan elektron beredar pada garis lintasan tetap. Namun ==Werner Heisenberg== membuktikan bahwa posisi dan momentum elektron tidak dapat ditentukan sekaligus secara pasti (==asas ketidakpastian==), sementara ==Louis de Broglie== menunjukkan elektron bersifat seperti gelombang.",
+      "Oleh karena itu, ==Erwin Schrödinger== merumuskan model mekanika kuantum: elektron menempati daerah kebolehjadian 3 dimensi bernama ==orbital==—mulai dari bentuk bola (orbital s), dua cuping (orbital p), hingga empat cuping (orbital d)—yang masing-masing diberi 'alamat' unik oleh ==empat bilangan kuantum (n, l, m, s)==."
+    ],
+    "gambar": {
+      "src": "./assets/img/bilangan-kuantum/fenomena.webp",
+      "alt": "Tiga bentuk orbital atom 3D berdampingan: bola hijau kebiruan (orbital s) di kiri, bentuk dua cuping vertikal oranye-hijau (orbital p) di tengah, dan bentuk empat cuping daun semanggi oranye-hijau (orbital d) di kanan.",
+      "caption": "Representasi kerapatan probabilitas elektron pada tiga subkulit utama: orbital s (l = 0), orbital p (l = 1), dan orbital d (l = 2).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "bk-hs-s",
+          "x": 15,
+          "y": 50,
+          "label": "Orbital s (l = 0, m = 0)",
+          "penjelasan": "Memiliki simetri bola ke segala arah sehingga hanya ada satu orientasi ruang (m = 0) yang dapat menampung maksimal 2 elektron."
+        },
+        {
+          "id": "bk-hs-p-top",
+          "x": 50,
+          "y": 20,
+          "label": "Orbital p (l = 1, cuping berpasangan)",
+          "penjelasan": "Terdiri atas dua cuping berlawanan arah sepanjang sumbu x, y, atau z; subkulit p selalu memiliki 3 orbital (px, py, pz) dengan m = −1, 0, +1."
+        },
+        {
+          "id": "bk-hs-p-bot",
+          "x": 50,
+          "y": 80,
+          "label": "Orientasi Ruang & Bidang Simpul",
+          "penjelasan": "Bidang di tengah inti pada orbital p memiliki probabilitas nol menemukan elektron (bidang simpul/node) yang memisahkan kedua fase cuping."
+        },
+        {
+          "id": "bk-hs-d",
+          "x": 92,
+          "y": 50,
+          "label": "Orbital d (l = 2, lima orientasi ruang)",
+          "penjelasan": "Umumnya berbentuk empat cuping dan memiliki 5 orbital (m = −2, −1, 0, +1, +2) dengan kapasitas total hingga 10 elektron; berperan penting pada unsur transisi."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Dari Lintasan Bohr ke Orbital Mekanika Kuantum",
+      "layout": "wide",
+      "paragraf": [
+        "Model mekanika kuantum (1926) dibangun atas tiga pilar: ==dualisme gelombang-partikel Louis de Broglie== (partikel bergerak memiliki panjang gelombang), ==asas ketidakpastian Werner Heisenberg== (mustahil mengetahui posisi dan kecepatan elektron sekaligus secara eksak), dan ==persamaan gelombang Erwin Schrödinger==.",
+        "Penyelesaian persamaan Schrödinger menghasilkan fungsi gelombang (ψ) yang kuadratnya (ψ²) menyatakan ==peluang menemukan elektron di suatu ruang 3 dimensi yang disebut orbital==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbedaan Tegas Orbit (Bohr) vs Orbital (Mekanika Kuantum)",
+          "kolom": ["Aspek Pembanding", "Orbit (Model Bohr)", "Orbital (Mekanika Kuantum)"],
+          "baris": [
+            ["Bentuk ruang", "Lintasan melingkar 2 dimensi yang pasti", "Awan kebolehjadian 3 dimensi (s, p, d, f)"],
+            ["Kepastian posisi", "Jarak dan jari-jari lintasan dianggap eksak", "Mengikuti asas ketidakpastian Heisenberg (peluang ψ²)"],
+            ["Kesesuaian spektrum", "Hanya akurat untuk atom berelektron tunggal (H)", "Akurat untuk semua atom berelektron banyak & efek Zeeman"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Keempat Bilangan Kuantum (n, l, m, s) & Syarat Batasnya",
+      "layout": "wide",
+      "paragraf": [
+        "Setiap elektron di dalam atom diidentifikasi oleh 'alamat empat bagian' berupa bilangan kuantum ==n, l, m, dan s==. Tiga bilangan pertama (n, l, m) berasal dari solusi persamaan gelombang Schrödinger untuk ukuran, bentuk, dan orientasi orbital, sedangkan ==bilangan kuantum spin (s)== ditambahkan oleh Uhlenbeck dan Goudsmit untuk menyatakan arah rotasi/spin elektron.",
+        "Memeriksa keabsahan suatu set bilangan kuantum wajib mengikuti ==syarat batas matematis==: nilai l dibatasi oleh n, dan nilai m dibatasi oleh l."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Aturan Syarat Batas Keempat Bilangan Kuantum",
+          "syarat": "Berlaku untuk seluruh elektron yang terikat di dalam atom; n dan l adalah bilangan bulat",
+          "rumus": "n = 1, 2, 3, ... (n ≥ 1) || 0 ≤ l ≤ n − 1 || −l ≤ m ≤ +l || s = +[[1|2]] atau −[[1|2]]",
+          "kapanDipakai": "Memeriksa apakah suatu kombinasi (n, l, m, s) valid atau mustahil",
+          "keterangan": [
+            { "simbol": "n", "arti": "bilangan kuantum utama (menentukan kulit & tingkat energi)", "satuan": "1, 2, 3, ..." },
+            { "simbol": "l", "arti": "bilangan kuantum azimut (menentukan subkulit & bentuk orbital)", "satuan": "0(s), 1(p), 2(d), 3(f)" },
+            { "simbol": "m", "arti": "bilangan kuantum magnetik (orientasi ruang orbital)", "satuan": "−l s.d. +l" },
+            { "simbol": "s", "arti": "bilangan kuantum spin (arah perputaran elektron)", "satuan": "+½ (↑) atau −½ (↓)" }
+          ],
+          "catatan": "Contoh set TERLARANG: (n=2, l=2, m=0, s=+½) tidak mungkin karena untuk n=2, nilai l maksimum hanya n − 1 = 1 (tidak ada subkulit 2d!)."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Jumlah Orbital, Bentuk Subkulit, & Asas Larangan Pauli",
+      "layout": "wide",
+      "paragraf": [
+        "Untuk setiap nilai l, banyaknya orientasi ruang (jumlah kotak orbital) dirumuskan dengan ==2l + 1==. Karena setiap satu orbital paling banyak ditempati ==2 elektron berspin berlawanan== (+½ dan −½), kapasitas maksimum tiap subkulit adalah ==2(2l + 1)==.",
+        "==Asas Larangan Pauli== menegaskan bahwa di dalam satu atom ==tidak boleh ada dua elektron yang memiliki keempat bilangan kuantum (n, l, m, s) yang sama persis==. Jika n, l, dan m sama (berada di satu orbital yang sama), nilai s keduanya wajib berlawanan."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Hubungan Subkulit, Nilai l, Rentang m, & Kapasitas Elektron",
+          "kolom": ["Subkulit", "Nilai l", "Rentang Nilai m", "Jumlah Orbital (2l + 1)", "Maksimum Elektron"],
+          "baris": [
+            ["s (sharp)", "0", "0", "1 kotak", "2 elektron"],
+            ["p (principal)", "1", "−1, 0, +1", "3 kotak", "6 elektron"],
+            ["d (diffuse)", "2", "−2, −1, 0, +1, +2", "5 kotak", "10 elektron"],
+            ["f (fundamental)", "3", "−3, −2, −1, 0, +1, +2, +3", "7 kotak", "14 elektron"]
+          ]
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Kapasitas Orbital & Elektron per Subkulit dan Kulit",
+          "syarat": "l = 0, 1, 2, ..., n − 1; setiap orbital menampung maksimal 2 elektron (Pauli)",
+          "rumus": "Orbital(subkulit) = 2l + 1 || e(maks subkulit) = 2(2l + 1) || e(maks kulit) = 2n²",
+          "kapanDipakai": "Menghitung jumlah kotak diagram orbital dan daya tampung elektron subkulit/kulit",
+          "keterangan": [
+            { "simbol": "2l + 1", "arti": "jumlah orbital pada subkulit dengan azimut l", "satuan": "orbital" },
+            { "simbol": "n²", "arti": "jumlah total orbital pada seluruh subkulit di kulit ke-n", "satuan": "orbital" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Menentukan Bilangan Kuantum Elektron Terakhir (Hund & Diagram Kotak)",
+      "layout": "split",
+      "paragraf": [
+        "Untuk menentukan bilangan kuantum (n, l, m, s) bagi elektron terakhir suatu atom, tuliskan konfigurasi elektronnya (Aufbau), lalu isi kotak-kotak orbital subkulit terakhir sesuai ==aturan Hund==: ==elektron mengisi tiap orbital secara sendiri-sendiri dengan spin sejajar (+½ / ↑) terlebih dahulu sebelum berpasangan (−½ / ↓)==.",
+        "Di Indonesia, konvensi pengisian standar dimulai dari kotak paling kiri (nilai m paling negatif, seperti −1 untuk p atau −2 untuk d) dengan panah ke atas (+½), kemudian baru berpasangan dari kiri lagi dengan panah ke bawah (−½)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Langkah Menentukan (n, l, m, s) Elektron Terakhir",
+          "langkah": [
+            "Susun konfigurasi elektron subkulit atom netral (perhatikan pengecualian setengah penuh/penuh seperti Cr 3d⁵ dan Cu 3d¹⁰).",
+            "Ambil subkulit terakhir yang diisi (misal 3d⁶ pada ₂₆Fe): angka di depan memberi n = 3, dan huruf subkulit memberi l (d → l = 2).",
+            "Gambar kotak orbital sejumlah 2l + 1 dengan label m dari −l di kiri sampai +l di kanan.",
+            "Masukkan elektron sesuai aturan Hund (isi satu-satu panah ↑ dari −l ke +l, lalu sisanya pasangkan panah ↓ dari −l).",
+            "Kotak dan arah panah elektron paling akhir yang dimasukkan menentukan nilai m dan s."
+          ],
+          "kesimpulan": "Pada ₂₆Fe ([Ar] 4s² 3d⁶), elektron ke-6 di 3d berpasangan di kotak pertama (m = −2) dengan spin ↓, sehingga n = 3, l = 2, m = −2, s = −½."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "quantum" },
+        "caption": "Pilih unsur C, N, O, Cr, Fe, atau Cu untuk melihat pengisian diagram kotak orbital (aturan Hund) dan keempat bilangan kuantum elektron terakhirnya."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Miskonsepsi Bilangan Kuantum & Aplikasi Sifat Magnetik",
+      "layout": "wide",
+      "paragraf": [
+        "Banyak siswa lupa bahwa nilai l selalu mulai dari nol (bukan satu!), sehingga mengira kulit n = 3 hanya berhenti di l = 3. Padahal ==nilai l maksimal adalah n − 1==, sehingga pada n = 3 hanya ada l = 0 (3s), l = 1 (3p), dan l = 2 (3d)—subkulit 3f tidak pernah ada.",
+        "Pengisian orbital aturan Hund juga menjelaskan ==sifat magnetik zat==: atom dengan elektron tak berpasangan bersifat ==paramagnetik/feromagnetik== (ditarik magnet, seperti O₂ dan Fe), sedangkan atom yang seluruh elektronnya berpasangan bersifat ==diamagnetik== (ditolak lemah oleh magnet)."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Klasik tentang Bilangan Kuantum",
+          "item": [
+            {
+              "salah": "Subkulit 2d ada pada kulit kedua (n = 2) dengan nilai n = 2, l = 2.",
+              "benar": "Tidak ada subkulit 2d; pada n = 2 nilai l maksimum adalah n − 1 = 1 (hanya 2s dan 2p).",
+              "alasan": "Syarat batas bilangan kuantum azimut adalah 0 ≤ l ≤ n − 1 sehingga nilai l tidak pernah boleh sama dengan n."
+            },
+            {
+              "salah": "Untuk ₆C (1s² 2s² 2p²), kedua elektron 2p langsung dimasukkan berpasangan ke kotak m = −1.",
+              "benar": "Elektron ke-1 di m = −1 (↑) dan elektron ke-2 di m = 0 (↑) dengan spin sejajar.",
+              "alasan": "Aturan Hund meminimalkan tolakan antarelektron dengan menempatkan elektron pada orbital berbeda sebelum berpasangan."
+            },
+            {
+              "salah": "Bilangan kuantum elektron terakhir selalu memiliki spin s = +½.",
+              "benar": "Spin bernilai +½ saat mengisi kotak kosong (↑) dan −½ saat mulai berpasangan (↓).",
+              "alasan": "Contohnya pada ₈O (2p⁴) atau ₂₆Fe (3d⁶), elektron terakhir sudah berpasangan sehingga s = −½."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Kaitan Bilangan Kuantum dengan Teknologi Modern",
+          "item": [
+            {
+              "tag": "Kedokteran",
+              "konteks": "Mesin MRI (Magnetic Resonance Imaging)",
+              "penjelasan": "Memanfaatkan sifat kuantum spin inti dan medan magnet untuk mencitrakan jaringan lunak tubuh manusia tanpa radiasi sinar-X."
+            },
+            {
+              "tag": "Material",
+              "konteks": "Magnet Permanen & Logam Transisi",
+              "penjelasan": "Banyaknya elektron tak berpasangan pada orbital 3d (seperti Fe dengan 4 elektron tunggal) dan 4f (neodimium) menghasilkan magnet kuat."
+            },
+            {
+              "tag": "Optik",
+              "konteks": "Warna Cerah Batu Permata & Kompleks Transisi",
+              "penjelasan": "Pemisahan tingkat energi lima orbital d oleh ligan di sekitarnya membuat senyawa logam transisi menyerap warna cahaya tampak tertentu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Menguji Keabsahan Empat Set Bilangan Kuantum",
+      "soal": "Periksalah mana di antara keempat kombinasi bilangan kuantum (n, l, m, s) berikut yang DIIZINKAN dan mana yang TERLARANG beserta alasannya: (1) (3, 2, −1, +½), (2) (2, 2, 0, −½), (3) (4, 1, −2, +½), dan (4) (3, 0, 0, −½).",
+      "diketahui": [
+        "Syarat validitas: n ≥ 1; 0 ≤ l ≤ n − 1; −l ≤ m ≤ +l; s = ±½."
+      ],
+      "strategi": "Uji setiap parameter secara berurutan dari n → l → m → s terhadap syarat batas.",
+      "langkahPenyelesaian": [
+        "(1) (3, 2, −1, +½): n=3 ≥ 1; l=2 ≤ 3−1 (valid, subkulit 3d); −2 ≤ −1 ≤ +2 (valid); s=+½ (valid) → DIIZINKAN.",
+        "(2) (2, 2, 0, −½): n=2 mensyaratkan l ≤ 2−1 = 1, tetapi di sini l = 2 → TERLARANG.",
+        "(3) (4, 1, −2, +½): l=1 mensyaratkan −1 ≤ m ≤ +1, tetapi m = −2 berada di luar rentang → TERLARANG.",
+        "(4) (3, 0, 0, −½): n=3 ≥ 1; l=0 ≤ 2 (valid, 3s); m=0 (valid); s=−½ (valid) → DIIZINKAN."
+      ],
+      "jawabanAkhir": "Set (1) dan (4) DIIZINKAN; set (2) dan (3) TERLARANG."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Jumlah Orbital dan Kapasitas Subkulit dari Nilai l",
+      "soal": "Berapakah jumlah orbital dan kapasitas maksimum elektron pada subkulit dengan bilangan kuantum n = 4 dan l = 3? Tuliskan nama subkulit beserta seluruh kemungkinan nilai bilangan kuantum magnetiknya (m).",
+      "diketahui": [
+        "n = 4 dan l = 3."
+      ],
+      "strategi": "Gunakan jumlah orbital = 2l + 1, kapasitas elektron = 2(2l + 1), dan rentang m = −l sampai +l.",
+      "langkahPenyelesaian": [
+        "l = 3 sesuai dengan subkulit f, sehingga namanya adalah 4f.",
+        "Jumlah orbital = 2(3) + 1 = 7 orbital.",
+        "Kapasitas maksimum elektron = 2 × 7 = 14 elektron.",
+        "Nilai m yang mungkin: −3, −2, −1, 0, +1, +2, +3."
+      ],
+      "jawabanAkhir": "Subkulit 4f · 7 orbital · maks. 14 elektron · m = −3, −2, −1, 0, +1, +2, +3."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Keempat Bilangan Kuantum Elektron Terakhir Klorin (₁₇Cl)",
+      "soal": "Tentukan konfigurasi elektron dan keempat bilangan kuantum (n, l, m, s) bagi elektron terakhir atom klorin (Z = 17).",
+      "diketahui": [
+        "Z = 17 (atom netral memiliki 17 elektron)."
+      ],
+      "strategi": "Tulis konfigurasi Aufbau, fokus pada subkulit terakhir 3p⁵, lalu isi 3 kotak orbital p (−1, 0, +1) mengikuti aturan Hund.",
+      "langkahPenyelesaian": [
+        "Konfigurasi ₁₇Cl: 1s² 2s² 2p⁶ 3s² 3p⁵ → elektron terakhir berada pada 3p⁵ (n = 3, l = 1).",
+        "Subkulit p memiliki 3 kotak (m = −1, 0, +1). Masukkan 5 elektron: elektron 1–3 mengisi m=−1 (↑), m=0 (↑), m=+1 (↑); elektron ke-4 di m=−1 (↓); elektron ke-5 di m=0 (↓).",
+        "Elektron terakhir (ke-5) berada di kotak tengah m = 0 dengan arah panah ke bawah (s = −½)."
+      ],
+      "jawabanAkhir": "3p⁵ → n = 3, l = 1, m = 0, s = −½."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Menentukan Unsur dari Set Bilangan Kuantum Elektron Terakhir",
+      "soal": "Suatu atom netral X memiliki elektron terakhir dengan bilangan kuantum n = 3, l = 2, m = −2, dan s = −½. Jika atom tersebut memiliki 30 neutron, tentukan nomor atom (Z), nomor massa (A), dan jumlah elektron tak berpasangannya.",
+      "diketahui": [
+        "Elektron terakhir: n = 3, l = 2 (subkulit 3d), m = −2, s = −½.",
+        "Jumlah neutron = 30."
+      ],
+      "strategi": "Rekonstruksi isi kotak subkulit 3d (−2 s.d. +2) hingga elektron terakhir mendarat di m = −2 dengan panah ↓, lalu hitung total elektron dari 1s².",
+      "langkahPenyelesaian": [
+        "Pada 5 kotak 3d (−2, −1, 0, +1, +2), agar elektron terakhir berada di kotak paling kiri (m = −2) dengan spin −½ (↓), kelima kotak harus terisi penuh 1 elektron ↑ dahulu (5 e⁻), lalu elektron ke-6 masuk ke m = −2 (↓) → subkulit akhir adalah 3d⁶.",
+        "Konfigurasi lengkap: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶ → total elektron Z = 26 (unsur Besi, Fe).",
+        "Nomor massa A = Z + n = 26 + 30 = 56.",
+        "Pada 3d⁶ terdapat 1 kotak berpasangan (m = −2) dan 4 kotak berisi masing-masing 1 elektron tunggal → 4 elektron tak berpasangan."
+      ],
+      "jawabanAkhir": "Z = 26 (Fe), A = 56, dan memiliki 4 elektron tak berpasangan."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Bilangan Kuantum Elektron Terakhir",
+      "tipe": "hitungan",
+      "soal": "Tentukan konfigurasi elektron subkulit serta keempat bilangan kuantum (n, l, m, s) dari elektron terakhir atom fosforus (₁₅P) dan atom skandium (₂₁Sc)."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Rekonstruksi Nomor Atom",
+      "tipe": "hitungan",
+      "soal": "Elektron terakhir suatu atom netral Y memiliki bilangan kuantum n = 3, l = 1, m = +1, dan s = −½. Hitung nomor atom (Z) dan jumlah seluruh elektron yang berpasangan pada subkulit terakhir atom Y."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Kapasitas Orbital Kulit",
+      "tipe": "hitungan",
+      "soal": "Hitung jumlah total orbital dan jumlah elektron maksimum yang dapat ditampung pada seluruh kulit utama ke-4 (n = 4) beserta rincian nama subkulitnya."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Validitas Set Bilangan Kuantum",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa kombinasi bilangan kuantum (n = 3, l = 3, m = 0, s = +½) dan (n = 2, l = 1, m = −2, s = −½) keduanya mustahil ada di dalam atom."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Larangan Pauli & Aturan Hund",
+      "tipe": "konsep",
+      "soal": "Jelaskan perbedaan peran antara Asas Larangan Pauli dan Aturan Hund saat mengisi elektron ke dalam orbital-orbital suatu subkulit, serta berikan satu contoh penerapannya pada atom nitrogen (₇N)."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Dalam model mekanika kuantum, daerah ruang 3 dimensi dengan kebolehjadian terbesar untuk menemukan elektron disebut ....",
+      "options": [
+        "Orbit lingkaran stasioner",
+        "Orbital atom",
+        "Inti nukleon",
+        "Spektrum emisi",
+        "Awan proton"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Bilangan kuantum yang menentukan bentuk subkulit orbital (s, p, d, f) adalah bilangan kuantum ....",
+      "options": [
+        "Utama (n)",
+        "Magnetik (m)",
+        "Spin (s)",
+        "Azimut (l)",
+        "Massa (A)"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Jika bilangan kuantum utama bernilai n = 3, maka nilai bilangan kuantum azimut (l) yang diizinkan adalah ....",
+      "options": [
+        "0, 1, dan 2",
+        "1, 2, dan 3",
+        "0, 1, 2, dan 3",
+        "−2, −1, 0, +1, dan +2",
+        "Hanya +½ dan −½"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Kombinasi bilangan kuantum (n, l, m, s) berikut yang TIDAK MUNGKIN (terlarang) dimiliki oleh suatu elektron adalah ....",
+      "options": [
+        "n = 1, l = 0, m = 0, s = +½",
+        "n = 2, l = 1, m = −1, s = −½",
+        "n = 3, l = 2, m = +2, s = +½",
+        "n = 4, l = 3, m = −3, s = −½",
+        "n = 2, l = 2, m = 0, s = +½"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Banyaknya orbital dalam subkulit d (l = 2) dan kapasitas maksimum elektronnya adalah ....",
+      "options": [
+        "3 orbital dan 6 elektron",
+        "5 orbital dan 10 elektron",
+        "7 orbital dan 14 elektron",
+        "1 orbital dan 2 elektron",
+        "4 orbital dan 8 elektron"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Orbital dengan bilangan kuantum l = 1 umumnya digambarkan berbentuk ....",
+      "options": [
+        "Bola simetris (sferis)",
+        "Empat cuping daun semanggi",
+        "Dua cuping berlawanan arah (dumbbell)",
+        "Lingkaran pipih 2 dimensi",
+        "Kubus berongga"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Elektron terakhir pada atom oksigen (₈O: 1s² 2s² 2p⁴) memiliki keempat bilangan kuantum ....",
+      "options": [
+        "n = 2, l = 1, m = −1, s = −½",
+        "n = 2, l = 1, m = +1, s = +½",
+        "n = 2, l = 0, m = 0, s = −½",
+        "n = 2, l = 1, m = 0, s = −½",
+        "n = 2, l = 1, m = −1, s = +½"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Menurut aturan Hund, pada atom karbon (₆C: 1s² 2s² 2p²), dua elektron pada subkulit 2p akan menempati ....",
+      "options": [
+        "Satu orbital yang sama secara berpasangan (↑↓)",
+        "Dua orbital berbeda dengan arah spin berlawanan (↑ dan ↓)",
+        "Dua orbital berbeda dengan arah spin sejajar (↑ dan ↑)",
+        "Orbital 3s yang lebih tinggi tingkat energinya",
+        "Kotak m = −1 dan m = +1 dengan spin berlawanan"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Suatu atom netral memiliki elektron terakhir dengan bilangan kuantum n = 3, l = 1, m = +1, dan s = +½. Nomor atom unsur tersebut adalah ....",
+      "options": [
+        "13",
+        "14",
+        "16",
+        "15",
+        "18"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pernyataan yang paling tepat mengenai Asas Larangan Pauli adalah ....",
+      "options": [
+        "Elektron harus mengisi subkulit berenergi terendah lebih dahulu",
+        "Orbital dengan energi sama diisi satu elektron ber-spin sejajar sebelum berpasangan",
+        "Jumlah maksimum elektron pada kulit ke-n selalu sama dengan n²",
+        "Setiap elektron dalam subkulit p selalu memiliki nilai m = 0",
+        "Tidak ada dua elektron dalam satu atom yang boleh memiliki keempat bilangan kuantum sama persis"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara cepat bagimu untuk memeriksa apakah sebuah set bilangan kuantum (n, l, m, s) valid atau melanggar aturan batas?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa aturan Hund menghasilkan susunan elektron yang lebih stabil dibanding langsung memasangkan dua elektron di satu orbital yang sama?"
+    }
+  ]
+}

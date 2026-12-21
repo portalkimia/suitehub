@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "id": "kurva-kalibrasi-spektrofotometri-12",
+  "meta": {
+    "judul": "Spektrofotometri UV-Vis dan Kurva Kalibrasi: Hukum Lambert–Beer",
+    "subjudul": "Menghitung hubungan transmitansi (%T) dan absorbansi (A = −log T = ε·b·c), merancang kurva kalibrasi deret standar, serta menentukan konsentrasi sampel tak dikenal untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 7: Kimia Inti & Analisis Kuantitatif",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Konsentrasi molaritas (M), ppm, dan pengenceran bertingkat (M₁·V₁ = M₂·V₂)",
+      "Fungsi logaritma basis 10 (log 10ⁿ = n)",
+      "Persamaan garis lurus (y = m·x + c) dan warna komplementer larutan"
+    ],
+    "kataKunci": [
+      "spektrofotometri",
+      "Hukum Lambert-Beer",
+      "absorbansi",
+      "transmitansi",
+      "kurva kalibrasi",
+      "panjang gelombang maksimum"
+    ],
+    "tujuanPembelajaran": [
+      "Menghubungkan transmitansi (T atau %T) dengan absorbansi (A = −log T) serta besaran ε, b, dan c melalui Hukum Lambert–Beer (A = ε·b·c).",
+      "Menjelaskan peran pemilihan panjang gelombang maksimum (λ_maks) dan larutan blanko dalam pengukuran spektrofotometri UV-Vis.",
+      "Menentukan konsentrasi sampel (termasuk yang mengalami pengenceran) menggunakan kurva kalibrasi deret larutan standar."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ",
+    "arti": "Allah (Pemberi) cahaya (kepada) langit dan bumi. Perumpamaan cahaya-Nya adalah seperti sebuah lubang yang tidak tembus, yang di dalamnya ada pelita besar.",
+    "sumber": "QS. An-Nur (24): 35",
+    "tadabbur": "Cahaya bukan sekadar penerang pandangan, melainkan juga pembawa informasi kuantitatif tentang materi. Ketika seberkas cahaya monokromatik menembus larutan, sebagian foton diserap oleh molekul sesuai Hukum Lambert–Beer sehingga kita dapat membaca kadar zat hanya dari intensitas cahaya yang lolos."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Spektrofotometri & Kurva Kalibrasi",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "sp-trans",
+        "label": "Transmitansi (T) vs Absorbansi (A)",
+        "ringkasan": "T = I / I₀ menurun eksponensial terhadap konsentrasi, sedangkan A = −log(T) = 2 − log(%T) naik linear.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "sp-beer",
+        "label": "Hukum Lambert–Beer (A = ε·b·c)",
+        "ringkasan": "Absorbansi berbanding lurus dengan absorptivitas molar (ε), tebal kuvet (b), dan konsentrasi analit (c).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "sp-kalibrasi",
+        "label": "Kurva Kalibrasi, λ_maks & Blanko",
+        "ringkasan": "Diukur pada λ_maks setelah dikalibrasi dengan blanko (A = 0); konsentrasi sampel diinterpolasi dari garis regresi deret standar.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "sp-limit",
+        "label": "Batas Linearitas & Anti-Miskonsepsi",
+        "ringkasan": "Hukum Lambert–Beer menyimpang pada konsentrasi terlalu pekat (A > 1), cahaya polikromatik, atau interaksi kimia larutan.",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Transmitansi & Absorbansi",
+      "rumus": "T = [[I|I₀]] || A = −log(T) = log([[I₀|I]]) = 2 − log(%T)",
+      "keterangan": "%T = T × 100%; bila %T = 10% maka T = 0,10 dan A = 1,00."
+    },
+    {
+      "label": "Hukum Lambert–Beer",
+      "rumus": "A = ε · b · c",
+      "keterangan": "A tanpa satuan; ε (M⁻¹·cm⁻¹); b tebal kuvet (cm, umumnya 1 cm); c konsentrasi (M)."
+    },
+    {
+      "label": "Persamaan Kurva Kalibrasi",
+      "rumus": "A = m · c + A₀ || c_awal = c_terukur × F_pengenceran",
+      "keterangan": "Gradien m ≈ ε·b; kalikan konsentrasi hasil kurva dengan faktor pengenceran bila sampel diencerkan."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "b (kuvet standar)",
+      "nilai": "1,00 cm",
+      "catatan": "Lebar jalur optik kuvet UV-Vis kuarsa/kaca"
+    },
+    {
+      "simbol": "Rentang A optimal",
+      "nilai": "0,2 – 0,8",
+      "catatan": "Kesalahan pembacaan fotometrik minimum"
+    },
+    {
+      "simbol": "log 2 · log 5",
+      "nilai": "0,301 · 0,699",
+      "catatan": "%T = 50% → A = 0,301; %T = 10% → A = 1,000"
+    },
+    {
+      "simbol": "Cahaya Tampak",
+      "nilai": "400 – 750 nm",
+      "catatan": "UV: 200–400 nm (memerlukan kuvet kuarsa)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa sirup yang lebih pekat tampak jauh lebih gelap ketika dilewati cahaya, dan bagaimana spektrofotometer menerjemahkan kepekatan warna itu menjadi angka konsentrasi yang presisi?",
+    "narasi": [
+      "Ketika cahaya monokromatik berintensitas awal ==I₀== menembus kuvet berisi larutan berwarna, sebagian foton diserap oleh molekul terlarut sehingga intensitas cahaya keluar ==I== melemah. Perbandingan I/I₀ disebut ==transmitansi (T)==, yang turun secara logaritmik saat larutan makin pekat.",
+      "Untuk memudahkan analisis kuantitatif, spektrofotometer mengubah T menjadi ==absorbansi (A = −log T)== yang menurut ==Hukum Lambert–Beer== naik secara ==linear== terhadap konsentrasi. Dengan memetakan absorbansi beberapa larutan standar ke dalam grafik, terbentuklah ==kurva kalibrasi==."
+    ],
+    "gambar": {
+      "src": "./assets/img/kurva-kalibrasi-spektrofotometri-12/fenomena.webp",
+      "alt": "Skema spektrofotometer: sumber cahaya memancarkan berkas ke kuvet larutan lalu sinar diteruskan dan dipetakan sebagai grafik garis lurus kurva kalibrasi.",
+      "caption": "Alur spektrofotometri UV-Vis: berkas cahaya monokromatik menembus kuvet sampel (kiri) dan menghasilkan hubungan linear absorbansi terhadap konsentrasi (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "sp-hs-sumber",
+          "x": 10,
+          "y": 49,
+          "label": "Sumber Cahaya Monokromatik (I₀)",
+          "penjelasan": "Lampu dan monokromator memilih satu pita panjang gelombang sempit (λ_maks) sebelum mengenai larutan."
+        },
+        {
+          "id": "sp-hs-kuvet",
+          "x": 38,
+          "y": 31,
+          "label": "Kuvet Sampel dengan Tebal Lintasan b",
+          "penjelasan": "Wadah optis berjalur cahaya b (biasanya 1 cm); makin tinggi konsentrasi c atau tebal b, makin banyak foton terserap."
+        },
+        {
+          "id": "sp-hs-trans",
+          "x": 47,
+          "y": 57,
+          "label": "Sinar Tertransmisi (I) Menuju Detektor",
+          "penjelasan": "Intensitas I yang lebih kecil daripada I₀ diukur detektor untuk menghasilkan T = I/I₀ dan A = −log(T)."
+        },
+        {
+          "id": "sp-hs-kurva",
+          "x": 85,
+          "y": 32,
+          "label": "Kurva Kalibrasi Linear (A = ε·b·c)",
+          "penjelasan": "Garis regresi dari deret larutan standar bergradien ε·b yang dipakai menentukan konsentrasi sampel tak dikenal."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Transmitansi (%T), Absorbansi (A), dan Hukum Lambert–Beer",
+      "layout": "split",
+      "paragraf": [
+        "==Transmitansi (T = I/I₀)== mengukur fraksi cahaya yang berhasil lolos menembus larutan, sedangkan ==absorbansi (A = −log T)== mengukur seberapa kuat cahaya diserap. Karena berskala logaritmik, setiap kenaikan A sebesar 1 satuan berarti intensitas cahaya yang lolos menyusut menjadi ==sepersepuluhnya==.",
+        "Hukum Lambert–Beer menyatakan bahwa pada panjang gelombang monokromatik tertentu, absorbansi berbanding lurus terhadap konsentrasi analit (==c==) dan panjang lintasan kuvet (==b==)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Hubungan T, A, dan Hukum Lambert–Beer",
+          "syarat": "Cahaya monokromatik, larutan encer homogen, tidak berfluoresensi atau keruh",
+          "rumus": "A = −log(T) = 2 − log(%T) || A = ε · b · c",
+          "kapanDipakai": "Mengonversi %T ke A atau menghitung konsentrasi larutan dengan nilai ε yang diketahui",
+          "keterangan": [
+            {
+              "simbol": "A",
+              "arti": "absorbansi (serapan cahaya)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "T / %T",
+              "arti": "transmitansi (I/I₀) / persen transmitansi",
+              "satuan": "0–1 / 0–100%"
+            },
+            {
+              "simbol": "ε",
+              "arti": "absorptivitas molar khas zat pada λ tertentu",
+              "satuan": "L·mol⁻¹·cm⁻¹"
+            },
+            {
+              "simbol": "b",
+              "arti": "tebal lintasan kuvet",
+              "satuan": "cm"
+            },
+            {
+              "simbol": "c",
+              "arti": "konsentrasi molar analit",
+              "satuan": "mol/L (M)"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": {
+          "mode": "beer-lambert"
+        },
+        "caption": "Ubah konsentrasi larutan (c) untuk mengamati naiknya absorbansi (A) secara linear dan turunnya %T secara logaritmik."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Pemilihan λ_maks dan Fungsi Larutan Blanko",
+      "layout": "wide",
+      "paragraf": [
+        "Sebelum membuat kurva kalibrasi, analis melakukan pemindaian spektrum untuk menemukan ==panjang gelombang serapan maksimum (λ_maks)==. Pengukuran wajib dijalankan tepat di puncak λ_maks, bukan di lereng kurva yang miring.",
+        "Selain itu, setiap pengukuran harus diawali dengan ==larutan blanko== — yakni larutan yang berisi pelarut dan seluruh reagen pembentuk warna tanpa zat analit — untuk meniadakan serapan latar kuvet dan pelarut (menyetel alat ke ==A = 0== atau ==%T = 100%==)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Alasan Teknis Pemilihan λ_maks dan Larutan Blanko",
+          "kolom": [
+            "Parameter Pengukuran",
+            "Ketentuan Baku",
+            "Dampak Jika Diabaikan"
+          ],
+          "baris": [
+            [
+              "Panjang gelombang (λ)",
+              "Dipilih pada puncak serapan (λ_maks)",
+              "Sensitivitas tertinggi (ΔA/Δc terbesar) dan penyimpangan akibat lebar pita cahaya paling kecil."
+            ],
+            [
+              "Larutan blanko",
+              "Pelarut + reagen tanpa analit (disetel A = 0)",
+              "Mengoreksi pantulan kuvet dan serapan pelarut agar A murni berasal dari analit."
+            ],
+            [
+              "Material kuvet",
+              "Kaca/plastik untuk sinar tampak; ==kuarsa== untuk UV",
+              "Kuvet kaca/plastik menyerap kuat sinar UV (< 340 nm) sehingga mengacaukan pembacaan."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Merancang Kurva Kalibrasi & Mengolah Pengenceran Sampel",
+      "layout": "wide",
+      "paragraf": [
+        "==Kurva kalibrasi== dibangun dengan menyiapkan 4–6 larutan standar dengan konsentrasi bertingkat yang diketahui pasti, lalu mengukur absorbansinya pada λ_maks. Dari plot A (sumbu y) terhadap c (sumbu x) diperoleh persamaan garis regresi ==A = m·c + A₀==.",
+        "Bila konsentrasi sampel asli terlalu pekat sehingga absorbansinya melampaui batas linear (misal A > 1,0), sampel wajib diencerkan dahulu sebelum diukur, lalu konsentrasi terukur dikalikan dengan ==faktor pengenceran==."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Langkah Penentuan Kadar Sampel lewat Kurva Kalibrasi",
+          "langkah": [
+            "Siapkan deret standar (misal 0,02; 0,04; 0,06; 0,08 mM) dan blanko dari larutan stok yang sama.",
+            "Kalibrasi alat dengan blanko (A = 0) pada λ_maks, lalu ukur absorbansi seluruh deret standar dari encer ke pekat.",
+            "Tentukan persamaan regresi linear A = m·c + A₀ (nilai koefisien determinasi R² ideal mendekati 1, seperti ≥ 0,995).",
+            "Masukkan A_sampel ke persamaan regresi untuk memperoleh c_ukur, lalu kalikan dengan faktor pengenceran (V_akhir / V_pipet) bila sampel diencerkan."
+          ],
+          "kesimpulan": "Hindari ekstrapolasi jauh di luar rentang standar tertinggi dan terendah pada kurva kalibrasi."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Penyimpangan Hukum Lambert–Beer & Anti-Miskonsepsi",
+      "layout": "wide",
+      "paragraf": [
+        "Kurva kalibrasi tidak selalu lurus selamanya. Pada konsentrasi terlalu tinggi (c > 0,01 M), jarak rata-rata antarpartikel menjadi dekat sehingga terjadi interaksi elektrostatik yang mengubah nilai ==ε== dan membengkokkan kurva ke bawah."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Spektrofotometri UV-Vis",
+          "item": [
+            {
+              "salah": "Jika %T turun menjadi separuhnya (dari 100% ke 50%), maka absorbansi A turun atau naik menjadi 0,50.",
+              "benar": "Saat %T = 50% (T = 0,50), absorbansi bernilai A = −log(0,50) ≈ 0,301; sedangkan A = 1,00 terjadi pada %T = 10%.",
+              "alasan": "Hubungan A dan T bersifat ==logaritmik==, bukan berbanding lurus atau berbanding terbalik biasa."
+            },
+            {
+              "salah": "Warna larutan yang terlihat oleh mata adalah warna cahaya yang diserap molekul larutan.",
+              "benar": "Warna yang tampak oleh mata adalah ==warna cahaya yang diteruskan (komplementer)==, bukan yang diserap.",
+              "alasan": "Larutan CuSO₄ tampak biru karena menyerap cahaya komplementer merah-jingga (~600–700 nm) dan meneruskan biru."
+            },
+            {
+              "salah": "Jika sampel terlalu pekat dan menghasilkan A = 2,4, cukup lanjutkan memakai persamaan kurva kalibrasi.",
+              "benar": "Sampel harus ==diencerkan== hingga terbaca pada rentang optimal A ≈ 0,2–0,8 lalu dikalikan faktor pengenceran.",
+              "alasan": "Pada A = 2,4, kurang dari 0,4% cahaya yang lolos ke detektor sehingga derau instrumen dan deviasi kimia membuat hasil sangat tidak akurat."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Kurva Kalibrasi UV-Vis",
+          "item": [
+            {
+              "tag": "Pangan",
+              "konteks": "Kadar Pewarna & Kafein Minuman",
+              "penjelasan": "Menentukan konsentrasi pewarna makanan sintetis atau kafein secara cepat menggunakan kurva deret standar."
+            },
+            {
+              "tag": "Kualitas Air",
+              "konteks": "Analisis Fosfat, Nitrit, & Besi Jejak",
+              "penjelasan": "Analit tak berwarna direaksikan dengan ligan pembentuk kompleks berwarna kuat sebelum diukur pada λ_maks."
+            },
+            {
+              "tag": "Klinis",
+              "konteks": "Uji Kadar Protein & Glukosa Darah",
+              "penjelasan": "Spektrofotometer klinis membaca absorbansi kompleks warna enzimatik untuk mendiagnosis kondisi pasien."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Mengonversi Persen Transmitansi (%T) Menjadi Absorbansi (A)",
+      "soal": "Sebuah larutan standar menunjukkan pembacaan transmitansi sebesar 10% pada panjang gelombang 520 nm. Hitunglah nilai absorbansi (A) larutan tersebut dan berapakah nilai %T untuk larutan lain yang memiliki A = 0,301 (log 2 ≈ 0,301)?",
+      "diketahui": [
+        "%T₁ = 10% → T₁ = 0,10",
+        "A₂ = 0,301 dengan log 2 ≈ 0,301"
+      ],
+      "strategi": "Gunakan A = −log(T) = 2 − log(%T) untuk konversi dua arah antara T dan A.",
+      "langkahPenyelesaian": [
+        "Untuk %T₁ = 10%: A₁ = −log(0,10) = 1,00 (atau 2 − log 10 = 2 − 1 = 1,00).",
+        "Untuk A₂ = 0,301: −log(T₂) = 0,301 → log(1/T₂) = log 2 → T₂ = 1/2 = 0,50.",
+        "%T₂ = 0,50 × 100% = 50%."
+      ],
+      "jawabanAkhir": "A₁ = 1,00 dan %T₂ = 50%."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Konsentrasi dengan Hukum Lambert–Beer",
+      "soal": "Kompleks [Fe(SCN)]²⁺ diukur pada λ_maks = 447 nm dalam kuvet berlebar lintasan b = 1,00 cm dan diketahui memiliki absorptivitas molar ε = 4.500 L·mol⁻¹·cm⁻¹. Bila absorbansi sampel terbaca A = 0,540, berapakah konsentrasi molar [Fe(SCN)]²⁺?",
+      "diketahui": [
+        "A = 0,540",
+        "ε = 4.500 L·mol⁻¹·cm⁻¹",
+        "b = 1,00 cm"
+      ],
+      "strategi": "Susun ulang persamaan Hukum Lambert–Beer menjadi c = A / (ε · b).",
+      "langkahPenyelesaian": [
+        "c = 0,540 / (4.500 × 1,00)",
+        "c = 1,2 × 10⁻⁴ mol/L = 0,12 mM."
+      ],
+      "jawabanAkhir": "Konsentrasi kompleks adalah 1,2 × 10⁻⁴ M (0,12 mM)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Kadar Sampel dari Persamaan Kurva Kalibrasi & Pengenceran",
+      "soal": "Pengukuran deret larutan standar menghasilkan persamaan kurva kalibrasi A = 12,5 · c + 0,020 (dengan c dalam mM). Suatu sampel minuman berenergi diencerkan tepat 10 kali, kemudian absorbansinya terukur sebesar 0,520. Hitung konsentrasi awal analit dalam sampel sebelum pengenceran.",
+      "diketahui": [
+        "Persamaan kurva: A = 12,5 · c + 0,020",
+        "A_sampel_encer = 0,520",
+        "Faktor pengenceran = 10×"
+      ],
+      "strategi": "Substitusi nilai A ke persamaan garis untuk mendapat konsentrasi terencerkan, lalu kalikan dengan faktor pengenceran 10.",
+      "langkahPenyelesaian": [
+        "0,520 = 12,5 · c_encer + 0,020",
+        "12,5 · c_encer = 0,500 → c_encer = 0,500 / 12,5 = 0,040 mM.",
+        "c_awal = 10 × 0,040 mM = 0,40 mM."
+      ],
+      "jawabanAkhir": "Konsentrasi awal analit dalam sampel adalah 0,40 mM."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "teori",
+      "judul": "Menilai Kelayakan Kuvet dan Pengaruh Sisi Bening Kuvet Kotor",
+      "soal": "Sebelum memasukkan kuvet ke spektrofotometer, praktikan lupa mengelap bekas sidik jari yang menempel pada sisi bening jalur cahaya kuvet sampel (namun kuvet blanko bersih). Bagaimana pengaruhnya terhadap nilai A terukur?",
+      "diketahui": [
+        "Sidik jari menghamburkan dan menyerap sebagian cahaya datang sebelum mencapai detektor"
+      ],
+      "strategi": "Tentukan perubahan intensitas I yang diterima detektor dan dampaknya pada A = log(I₀/I).",
+      "langkahPenyelesaian": [
+        "Cahaya yang terhambur oleh sidik jari menurunkan intensitas I yang sampai ke detektor.",
+        "Karena I mengecil sementara I₀ (dari blanko bersih) tetap, rasio I₀/I membesar sehingga absorbansi terukur lebih tinggi dan konsentrasi terbaca melebihi nilai sebenarnya."
+      ],
+      "jawabanAkhir": "Absorbansi dan konsentrasi terhitung menjadi terlalu tinggi (galat positif)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Konversi A dan %T",
+      "tipe": "hitungan",
+      "soal": "Suatu larutan menghasilkan transmitansi %T = 25% saat diukur dalam spektrofotometer (log 2 ≈ 0,301). Hitunglah nilai absorbansi (A) larutan tersebut dan perkirakan %T jika konsentrasinya dilipatduakan sesuai Hukum Lambert–Beer."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Hukum Lambert–Beer",
+      "tipe": "hitungan",
+      "soal": "Larutan KMnO₄ 2,0 × 10⁻⁴ M diukur dalam kuvet setebal 1,00 cm pada λ = 525 nm dan memberikan absorbansi A = 0,480. Hitunglah nilai absorptivitas molar (ε) KMnO₄ pada panjang gelombang tersebut."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Kurva Kalibrasi & Pengenceran",
+      "tipe": "hitungan",
+      "soal": "Kurva kalibrasi fosfat (dalam satuan ppm) memenuhi persamaan linear A = 0,080 · c + 0,010. Sebanyak 5,0 mL sampel air sungai diencerkan dengan reagen warna hingga tepat 50,0 mL di labu ukur, lalu memberikan absorbansi A = 0,490. Hitung kadar fosfat dalam sampel air sungai asli (dalam ppm)."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Peran λ_maks dan Blanko",
+      "tipe": "konsep",
+      "soal": "Jelaskan dua keuntungan mengukur pada panjang gelombang maksimum (λ_maks) dan mengapa air suling murni kadang tidak memadai sebagai larutan blanko bila pereaksi pembentuk warna sedikit berwarna."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Penyimpangan Lambert–Beer",
+      "tipe": "konsep",
+      "soal": "Mengapa kurva kalibrasi cenderung melengkung mendatar (tidak lagi linear) ketika konsentrasi analit dibuat terlalu pekat? Sebutkan tindakan praktis di laboratorium untuk mengatasinya."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Hubungan matematis yang tepat antara absorbansi (A) dan transmitansi (T = I/I₀) adalah ....",
+      "options": [
+        "A = log(T)",
+        "A = −log(T)",
+        "A = 1 / T",
+        "A = 100 − %T",
+        "A = T²"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika sebuah larutan memiliki nilai transmitansi sebesar 10% (T = 0,10), maka nilai absorbansinya adalah ....",
+      "options": [
+        "0,10",
+        "0,50",
+        "1,00",
+        "2,00",
+        "10,0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Dalam persamaan Hukum Lambert–Beer (A = ε · b · c), besaran b menyatakan ....",
+      "options": [
+        "Panjang gelombang cahaya yang dipilih",
+        "Molaritas larutan standar",
+        "Panjang lintasan cahaya di dalam kuvet",
+        "Intensitas awal sumber lampu",
+        "Suhu ruang pengukuran"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Larutan X dengan konsentrasi 0,020 mM memiliki absorbansi 0,300 pada kuvet 1 cm. Apabila larutan X diukur pada konsentrasi dua kali lebih pekat (0,040 mM) pada kondisi yang sama, absorbansi idealnya adalah ....",
+      "options": [
+        "0,600",
+        "0,150",
+        "0,300",
+        "0,900",
+        "1,200"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Fungsi utama larutan blanko saat mengkalibrasi spektrofotometer sebelum mengukur standar adalah ....",
+      "options": [
+        "Menentukan panjang gelombang maksimum secara otomatis",
+        "Mengencerkan sampel pekat secara langsung di kuvet",
+        "Memperkuat intensitas lampu UV hingga dua kali lipat",
+        "Menetapkan titik nol absorbansi (A = 0) untuk mengoreksi serapan pelarut, reagen latar, dan kuvet",
+        "Mengendapkan zat pengotor dalam sampel"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Suatu larutan analit dalam kuvet b = 1,0 cm memiliki ε = 2.000 L·mol⁻¹·cm⁻¹ dan memberikan absorbansi A = 0,400. Konsentrasi larutan tersebut adalah ....",
+      "options": [
+        "2,0 × 10⁻³ M",
+        "5,0 × 10⁻⁴ M",
+        "8,0 × 10⁻⁴ M",
+        "2,0 × 10⁻⁵ M",
+        "2,0 × 10⁻⁴ M"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pengukuran kuantitatif pada kurva kalibrasi selalu dipilih pada panjang gelombang maksimum (λ_maks) karena pada titik tersebut ....",
+      "options": [
+        "Sensitivitas (ΔA/Δc) paling tinggi dan galat akibat lebar pita cahaya paling kecil",
+        "Absorbansi larutan selalu tepat bernilai nol",
+        "Kuvet tidak perlu dibersihkan terlebih dahulu",
+        "Semua jenis pelarut menyerap cahaya secara maksimal",
+        "Transmitansi larutan mencapai 100%"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pada persamaan kurva kalibrasi A = 20 · c (c dalam mM), sebuah sampel yang telah diencerkan 5× menghasilkan absorbansi A = 0,400. Konsentrasi sampel asli sebelum diencerkan adalah ....",
+      "options": [
+        "0,020 mM",
+        "0,100 mM",
+        "0,004 mM",
+        "0,200 mM",
+        "0,400 mM"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Rentang absorbansi yang dianggap paling akurat dan ideal untuk pengukuran spektrofotometri UV-Vis rutin adalah ....",
+      "options": [
+        "0,00 – 0,02",
+        "0,05 – 0,10",
+        "0,20 – 0,80",
+        "2,50 – 4,00",
+        "5,00 – 10,0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Kuvet berbahan kaca biasa atau plastik tidak dapat dipakai untuk pengukuran pada daerah UV (λ ≈ 220 nm) karena ....",
+      "options": [
+        "Harganya terlalu mahal dibandingkan kuvet kuarsa",
+        "Kaca biasa akan meleleh pada panjang gelombang 220 nm",
+        "Larutan selalu membeku di dalam kuvet plastik",
+        "Kaca dan plastik sangat mudah melarutkan air",
+        "Material kaca/plastik menyerap kuat sinar UV sehingga menghalangi berkas mencapai sampel"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana kamu menjelaskan hubungan logaritmik antara berkurangnya %T dan naiknya absorbansi A kepada teman sekelas?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa langkah pengenceran dan pengukuran blanko sangat menentukan keabsahan hasil pembacaan kurva kalibrasi?"
+    }
+  ]
+}

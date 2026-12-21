@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "id": "reaksi-inti-fisi-fusi-12",
+  "meta": {
+    "judul": "Reaksi Inti Fisi dan Fusi: Defek Massa, Energi Ikat, dan Reaktor Nuklir",
+    "subjudul": "Menganalisis kestabilan inti melalui energi ikat per nukleon, menghitung defek massa (1 sma = 931,5 MeV), serta membedakan mekanisme reaksi fisi berantai dan fusi termonuklir untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 7: Kimia Inti & Analisis Kuantitatif",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Notasi nuklida (nomor massa A dan nomor atom Z)",
+      "Partikel dasar inti (proton, neutron) dan isotop",
+      "Hukum kekekalan massa-energi serta kesetaraan joule dan MeV"
+    ],
+    "kataKunci": [
+      "reaksi inti",
+      "fisi nuklir",
+      "fusi nuklir",
+      "defek massa",
+      "energi ikat inti",
+      "reaksi berantai",
+      "PLTN"
+    ],
+    "tujuanPembelajaran": [
+      "Menyetarakan persamaan reaksi inti berdasarkan kekekalan nomor massa (A) dan nomor atom (Z).",
+      "Menghitung defek massa (Δm) serta energi ikat inti dan energi reaksi nuklir menggunakan kesetaraan 1 sma = 931,5 MeV.",
+      "Membandingkan mekanisme, syarat suhu/neutron, produk, dan pengendalian reaksi fisi berantai pada PLTN dengan reaksi fusi termonuklir."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَإِذَا الْبِحَارُ سُجِّرَتْ",
+    "arti": "dan apabila lautan dipanaskan,",
+    "sumber": "QS. At-Takwir (81): 6",
+    "tadabbur": "Air laut menyimpan cadangan deuterium dan tritium dalam skala sangat besar yang secara teoretis mampu memicu reaksi fusi berenergi dahsyat. Dari sebutir inti atom yang tak kasatmata, tersimpan energi ikat luar biasa yang tunduk pada keteraturan hukum fisika dan kimia ciptaan Allah."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Reaksi Inti Fisi & Fusi",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ri-defek",
+        "label": "Defek Massa & Energi Ikat",
+        "ringkasan": "Massa inti selalu lebih kecil daripada jumlah massa proton dan neutron penyusunnya; selisih massa Δm berubah menjadi energi ikat E = Δm × 931,5 MeV.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ri-kurva",
+        "label": "Kurva Energi Ikat per Nukleon",
+        "ringkasan": "Inti ringan (fusi) dan inti sangat berat (fisi) sama-sama menuju daerah kestabilan puncak di sekitar Fe-56 (~8,8 MeV/nukleon) sambil melepas energi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ri-fisi",
+        "label": "Reaksi Fisi & PLTN",
+        "ringkasan": "Penembakan neutron termis membelah U-235 menjadi dua inti lebih ringan dan 2–3 neutron baru yang dikendalikan oleh moderator serta batang kendali.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ri-fusi",
+        "label": "Reaksi Fusi Termonuklir",
+        "ringkasan": "Penggabungan inti ringan seperti Deuterium dan Tritium menjadi Helium membutuhkan suhu jutaan kelvin untuk mengatasi tolakan elektrostatik inti.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ri-miskonsepsi",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Membedakan kekekalan jumlah nukleon (A) dengan kekekalan massa diam, serta aplikasi energi nuklir dan kedokteran.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Defek Massa Pembentukan Inti",
+      "rumus": "Δm = [Z · mₚ + (A − Z) · mₙ] − m_inti",
+      "keterangan": "Δm dinyatakan dalam sma (satuan massa atom); mₚ = massa proton/¹₁H, mₙ = massa neutron."
+    },
+    {
+      "label": "Defek Massa Reaksi Inti",
+      "rumus": "Δm = Σ m_reaktan − Σ m_produk",
+      "keterangan": "Jika Δm > 0, reaksi melepas energi (eksotermik); jika Δm < 0, reaksi menyerap energi."
+    },
+    {
+      "label": "Kesetaraan Massa–Energi Inti",
+      "rumus": "E = Δm · 931,5 MeV || E = Δm · c² (dalam satuan SI)",
+      "keterangan": "1 sma setara dengan 931,5 MeV energi; untuk energi per nukleon, bagi E dengan nomor massa A."
+    },
+    {
+      "label": "Energi Ikat per Nukleon",
+      "rumus": "E_nukleon = [[E_ikat|A]]",
+      "keterangan": "Ukuran kestabilan inti; semakin besar E_nukleon, inti semakin stabil (puncak pada ⁵⁶Fe ≈ 8,8 MeV/nukleon)."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "1 sma (u)", "nilai": "931,5 MeV", "catatan": "1,6605 × 10⁻²⁷ kg" },
+    { "simbol": "1 MeV", "nilai": "1,602 × 10⁻¹³ J", "catatan": "10⁶ elektron-volt" },
+    { "simbol": "mₚ (¹₁H)", "nilai": "1,0078 sma", "catatan": "Massa atom hidrogen-1 (proton + 1 e⁻)" },
+    { "simbol": "mₙ (¹₀n)", "nilai": "1,0087 sma", "catatan": "Massa neutron bebas" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa pembelahan hanya 1 gram uranium-235 di dalam reaktor nuklir dapat menghasilkan energi panas yang setara dengan pembakaran hampir 3 ton batu bara?",
+    "narasi": [
+      "Pada reaksi kimia biasa seperti pembakaran batu bara, yang berubah hanyalah susunan ==elektron valensi== antaratom sehingga energi yang dilepaskan hanya berkisar beberapa elektron-volt (eV) per atom. Sebaliknya, pada reaksi inti, perubahan terjadi langsung di dalam ==nukleus== yang diikat oleh gaya nuklir kuat.",
+      "Saat inti berat seperti Uranium-235 ditembak neutron dan terbelah (==fisi==), atau saat dua inti ringan hidrogen bergabung membentuk Helium (==fusi==), sebagian kecil massa diam berubah langsung menjadi energi kinetik dan radiasi sesuai persamaan ==E = Δm · c²==."
+    ],
+    "gambar": {
+      "src": "./assets/img/reaksi-inti-fisi-fusi-12/fenomena.webp",
+      "alt": "Diagram skematis reaksi fisi nuklir: neutron kecil menumbuk inti berat oranye lalu membelah menjadi dua inti lebih kecil disertai pancaran energi.",
+      "caption": "Skema pembelahan inti berat (fisi) akibat tumbukan neutron yang menghasilkan dua inti belahan baru beserta pelepasan energi.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ri-hs-neutron",
+          "x": 12,
+          "y": 50,
+          "label": "Neutron Termis Penembak (¹₀n)",
+          "penjelasan": "Partikel tak bermuatan listrik sehingga mampu menembus awan elektron dan mendekati inti positif tanpa mengalami gaya tolak Coulomb."
+        },
+        {
+          "id": "ri-hs-u235",
+          "x": 35,
+          "y": 28,
+          "label": "Inti Berat Target (²³⁵₉₂U)",
+          "penjelasan": "Menangkap neutron menjadi inti majemuk U-236 yang tidak stabil dan bergetar hebat hingga terbelah."
+        },
+        {
+          "id": "ri-hs-frag",
+          "x": 75,
+          "y": 24,
+          "label": "Inti Belahan Lebih Ringan",
+          "penjelasan": "Misalnya Ba-141 dan Kr-92 yang memiliki energi ikat per nukleon lebih tinggi daripada U-235."
+        },
+        {
+          "id": "ri-hs-energi",
+          "x": 89,
+          "y": 50,
+          "label": "Pelepasan Energi & Neutron Cepat",
+          "penjelasan": "Selisih massa (Δm) dilepaskan sebagai energi (~200 MeV per inti U-235) beserta 2–3 neutron baru pemicu reaksi berantai."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Defek Massa (Δm) dan Energi Ikat Inti",
+      "layout": "split",
+      "paragraf": [
+        "Jika massa sebuah inti stabil ditimbang dengan spektrometer massa, nilainya selalu ==lebih kecil daripada jumlah massa proton dan neutron bebas penyusunnya==. Selisih massa tersebut disebut ==defek massa (Δm)==.",
+        "Massa yang tampak 'hilang' itu sesungguhnya tidak musnah, melainkan telah dikonversi menjadi ==energi ikat inti== yang merekatkan proton-proton bermuatan positif agar tidak saling tolak-menolak di dalam ruang inti yang sangat sempit."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Defek Massa & Energi Ikat",
+          "syarat": "Massa nuklida dan partikel dalam satuan massa atom (sma); gunakan massa atom netral agar massa elektron saling meniadakan",
+          "rumus": "Δm = [Z · mₚ + (A − Z) · mₙ] − m_inti || E_ikat = Δm · 931,5 MeV",
+          "kapanDipakai": "Menghitung energi yang mengikat nukleon dalam suatu nuklida atau energi yang dilepas pada reaksi inti",
+          "keterangan": [
+            { "simbol": "Z", "arti": "jumlah proton (nomor atom)", "satuan": "partikel" },
+            { "simbol": "A − Z", "arti": "jumlah neutron (N)", "satuan": "partikel" },
+            { "simbol": "Δm", "arti": "defek massa inti", "satuan": "sma" },
+            { "simbol": "931,5", "arti": "faktor konversi 1 sma ke MeV", "satuan": "MeV/sma" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "fission-fusion" },
+        "caption": "Geser nilai defek massa (Δm) untuk mengamati lonjakan energi nuklir dalam satuan MeV dan joule per inti."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Kurva Energi Ikat per Nukleon & Penyetaraan Reaksi Inti",
+      "layout": "wide",
+      "paragraf": [
+        "Kestabilan suatu inti tidak ditentukan oleh total energi ikatnya, melainkan oleh ==energi ikat rata-rata per nukleon (E_ikat / A)==. Inti-inti di sekitar Besi-56 (⁵⁶Fe) menempati puncak kestabilan sekitar ==8,8 MeV/nukleon==.",
+        "Oleh karena itu, inti ringan (A < 56) cenderung mengalami ==fusi== (penggabungan) dan inti sangat berat (A > 200) cenderung mengalami ==fisi== (pembelahan) menuju kestabilan yang lebih tinggi sambil melepas energi."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Aturan Emas Penyetaraan Persamaan Reaksi Inti",
+          "langkah": [
+            "Jumlahkan seluruh nomor massa (indeks atas, A) di ruas kiri dan pastikan ==sama persis dengan ruas kanan== (Σ A_kiri = Σ A_kanan).",
+            "Jumlahkan seluruh nomor atom/muatan (indeks bawah, Z) di ruas kiri dan pastikan ==sama persis dengan ruas kanan== (Σ Z_kiri = Σ Z_kanan).",
+            "Kenali notasi partikel ringan: proton (¹₁p atau ¹₁H), neutron (¹₀n), alfa (⁴₂He), beta/elektron (⁰₋₁e), dan positron (⁰₊₁e)."
+          ],
+          "kesimpulan": "Kekekalan A dan Z wajib terpenuhi sebelum menghitung Δm = Σ m_reaktan − Σ m_produk."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Reaksi Fisi Berantai dan Komponen Reaktor PLTN",
+      "layout": "wide",
+      "paragraf": [
+        "Pada reaksi fisi, sebuah inti berat seperti ²³⁵₉₂U menyerap ==neutron lambat (neutron termis)== lalu membelah menjadi dua inti bermassa sedang (misalnya ¹⁴¹₅₆Ba dan ⁹²₃₆Kr) disertai ==2 hingga 3 neutron baru==.",
+        "Neutron baru hasil fisi dapat menumbuk inti U-235 lain sehingga memicu ==reaksi berantai==. Di dalam PLTN, reaksi berantai harus dijaga tepat pada kondisi kritis (rata-rata hanya 1 neutron per pembelahan yang memicu pembelahan berikutnya)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Komponen Utama Pengendali Reaksi Fisi di PLTN",
+          "kolom": ["Komponen", "Contoh Bahan", "Fungsi Kritis di Teras Reaktor"],
+          "baris": [
+            ["Bahan Bakar Fisil", "UO₂ diperkaya (3–5% U-235)", "Menyediakan inti target yang mudah membelah saat menangkap neutron termis."],
+            ["Moderator", "Air ringan (H₂O), air berat (D₂O), grafit", "==Memperlambat neutron cepat== menjadi neutron termis agar peluang fisi meningkat."],
+            ["Batang Kendali", "Kadmium (Cd) atau Boron (B)", "==Menyerap kelebihan neutron== untuk mengatur laju reaksi atau menghentikan reaktor."],
+            ["Pendingin (Coolant)", "Air bertekanan, logam Na cair", "Mengangkut kalor hasil fisi ke generator uap untuk memutar turbin listrik."]
+          ],
+          "catatan": "Ledakan nuklir tak terkendali pada PLTN modern dicegah karena pengayaan U-235 rendah (< 5%) dan adanya batang kendali otomatis."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Reaksi Fusi Termonuklir: Energi Matahari",
+      "layout": "wide",
+      "paragraf": [
+        "Reaksi fusi menggabungkan dua inti ringan menjadi inti yang lebih berat, seperti reaksi utama di matahari dan reaktor eksperimental tokamak: ==²₁H (deuterium) + ³₁H (tritium) → ⁴₂He + ¹₀n + 17,5 MeV==.",
+        "Meskipun fusi melepaskan energi per gram bahan bakar jauh lebih besar daripada fisi dan tidak menghasilkan limbah radioaktif berumur panjang seperti hasil belahan U-235, fusi membutuhkan ==suhu puluhan hingga ratusan juta kelvin== agar inti bermuatan positif memiliki energi kinetik cukup untuk mengatasi gaya tolak Coulomb."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Lengkap Reaksi Fisi vs Reaksi Fusi",
+          "kolom": ["Aspek Pembanding", "Reaksi Fisi (Pembelahan)", "Reaksi Fusi (Penggabungan)"],
+          "baris": [
+            ["Jenis Inti Pereaksi", "Inti sangat berat (U-235, Pu-239)", "Inti sangat ringan (²H, ³H, ¹H)"],
+            ["Pemicu / Syarat", "Tumbukan neutron termis (dapat berlangsung pada suhu ruang)", "==Suhu sangat tinggi (~10⁷–10⁸ K)== membentuk plasma"],
+            ["Energi per Reaksi vs per Gram", "~173–200 MeV per inti U-235 (besar per inti)", "~17,5 MeV per reaksi D–T (==~3–4× lebih besar per gram==)"],
+            ["Limbah Radioaktif", "Produk belahan berumur panjang (Sr-90, Cs-137)", "Relatif bersih (He stabil; aktivasi dinding reaktor rendah)"],
+            ["Pemanfaatan Saat Ini", "Sudah beroperasi komersial di PLTN", "Masih tahap riset (ITER/Tokamak) dan terjadi alami di bintang"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Reaksi Inti & Penerapan",
+      "layout": "wide",
+      "paragraf": [
+        "Memahami perbedaan mendasar antara ==kekekalan jumlah nukleon== dan ==perubahan massa diam== mencegah kesalahan umum saat menyelesaikan soal kimia inti."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Umum Fisi dan Fusi",
+          "item": [
+            {
+              "salah": "Karena Σ A kiri sama dengan Σ A kanan, maka total massa reaktan dan produk dalam gram/sma juga sama persis.",
+              "benar": "Jumlah nukleon (A) kekal, tetapi total massa diam berkurang sebesar Δm.",
+              "alasan": "Selisih massa diam Δm itulah yang berubah menjadi energi reaksi sebesar E = Δm · 931,5 MeV."
+            },
+            {
+              "salah": "Moderator di PLTN berfungsi menyerap neutron agar reaksi berhenti.",
+              "benar": "==Moderator memperlambat neutron cepat==; yang menyerap neutron adalah ==batang kendali== (Cd/B).",
+              "alasan": "U-235 jauh lebih efektif menangkap neutron berenergi rendah (termis) dibanding neutron cepat."
+            },
+            {
+              "salah": "Satu reaksi fisi tunggal melepaskan energi lebih kecil daripada satu reaksi fusi D–T.",
+              "benar": "Per satu kejadian reaksi, fisi U-235 (~200 MeV) > fusi D–T (17,5 MeV); namun ==per gram bahan bakar==, fusi jauh lebih besar.",
+              "alasan": "Massa molar deuterium–tritium (5 g/mol) jauh lebih kecil daripada U-235 (235 g/mol) sehingga jumlah inti per gram jauh lebih banyak."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Teknologi Reaksi Inti",
+          "item": [
+            {
+              "tag": "Energi Bersih",
+              "konteks": "PLTN Rendah Emisi Karbon",
+              "penjelasan": "Menghasilkan listrik beban dasar tanpa emisi CO₂ dari pembakaran fosil menggunakan bahan bakar UO₂."
+            },
+            {
+              "tag": "Astrofisika",
+              "konteks": "Siklus Proton–Proton di Matahari",
+              "penjelasan": "Menggabungkan inti hidrogen menjadi helium sehingga memancarkan cahaya dan panas penopang kehidupan di Bumi."
+            },
+            {
+              "tag": "Medis & Riset",
+              "konteks": "Produksi Radioisotop Teknesium-99m",
+              "penjelasan": "Produk sampingan fisi Mo-99 di reaktor riset dimanfaatkan untuk pencitraan diagnostik organ tubuh di rumah sakit."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Defek Massa dan Energi Ikat Inti Helium-4",
+      "soal": "Diketahui massa atom ¹₁H = 1,0078 sma, massa neutron ¹₀n = 1,0087 sma, dan massa atom ⁴₂He = 4,0026 sma. Jika 1 sma = 931,5 MeV, hitunglah energi ikat inti dan energi ikat per nukleon ⁴₂He.",
+      "diketahui": [
+        "Z = 2 proton; N = A − Z = 4 − 2 = 2 neutron",
+        "mₚ = 1,0078 sma; mₙ = 1,0087 sma; m(⁴₂He) = 4,0026 sma"
+      ],
+      "strategi": "Hitung massa total penyusun inti terlebih dahulu, kurangkan dengan massa inti aktual untuk mendapat Δm, lalu kalikan dengan 931,5 MeV.",
+      "langkahPenyelesaian": [
+        "Massa penyusun = 2(1,0078) + 2(1,0087) = 2,0156 + 2,0174 = 4,0330 sma.",
+        "Δm = 4,0330 − 4,0026 = 0,0304 sma.",
+        "E_ikat = 0,0304 × 931,5 MeV = 28,3176 MeV ≈ 28,32 MeV.",
+        "E_ikat per nukleon = 28,3176 / 4 = 7,08 MeV/nukleon."
+      ],
+      "jawabanAkhir": "E_ikat = 28,32 MeV dan energi ikat per nukleon = 7,08 MeV/nukleon."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Energi Reaksi Fisi Uranium-235",
+      "soal": "Perhatikan reaksi fisi: ²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n. Diketahui m(U-235) = 235,0439 sma, m(n) = 1,0087 sma, m(Ba-141) = 140,9144 sma, dan m(Kr-92) = 91,9262 sma. Berapa MeV energi yang dilepaskan setiap pembelahan 1 inti U-235?",
+      "diketahui": [
+        "Σ m_reaktan = 235,0439 + 1,0087 = 236,0526 sma",
+        "Σ m_produk = 140,9144 + 91,9262 + 3(1,0087) = 235,8667 sma"
+      ],
+      "strategi": "Cari Δm = Σ m_reaktan − Σ m_produk, kemudian kalikan dengan 931,5 MeV/sma.",
+      "langkahPenyelesaian": [
+        "Δm = 236,0526 − 235,8667 = 0,1859 sma.",
+        "E = 0,1859 × 931,5 MeV = 173,16585 MeV ≈ 173,17 MeV."
+      ],
+      "jawabanAkhir": "Energi yang dilepaskan sebesar 173,17 MeV per inti U-235."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Energi Reaksi Fusi Deuterium–Tritium",
+      "soal": "Pada reaktor fusi berlangsung reaksi ²₁H + ³₁H → ⁴₂He + ¹₀n. Diketahui m(²₁H) = 2,0141 sma, m(³₁H) = 3,0160 sma, m(⁴₂He) = 4,0026 sma, dan m(¹₀n) = 1,0087 sma. Hitung energi yang dibebaskan dalam MeV.",
+      "diketahui": [
+        "Σ m_reaktan = 2,0141 + 3,0160 = 5,0301 sma",
+        "Σ m_produk = 4,0026 + 1,0087 = 5,0113 sma"
+      ],
+      "strategi": "Hitung defek massa reaksi fusi lalu konversikan ke MeV dengan faktor 931,5 MeV/sma.",
+      "langkahPenyelesaian": [
+        "Δm = 5,0301 − 5,0113 = 0,0188 sma.",
+        "E = 0,0188 × 931,5 MeV = 17,5122 MeV ≈ 17,51 MeV."
+      ],
+      "jawabanAkhir": "E = 17,51 MeV."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "teori",
+      "judul": "Menentukan Jumlah Neutron pada Penyetaraan Reaksi Fisi",
+      "soal": "Lengkapi persamaan reaksi fisi berikut: ²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + x ¹₀n. Tentukan nilai x dan jelaskan perannya dalam reaktor nuklir.",
+      "diketahui": [
+        "Σ A_kiri = 235 + 1 = 236",
+        "Σ Z_kiri = 92 + 0 = 92"
+      ],
+      "strategi": "Terapkan hukum kekekalan nomor massa A dan nomor atom Z pada kedua ruas.",
+      "langkahPenyelesaian": [
+        "Kekekalan Z: 92 = 56 + 36 + x(0) → 92 = 92 (terpenuhi).",
+        "Kekekalan A: 236 = 144 + 89 + x(1) → 236 = 233 + x → x = 3.",
+        "Ketiga neutron ini berperan menumbuk inti U-235 tetangga untuk melangsungkan reaksi berantai."
+      ],
+      "jawabanAkhir": "Nilai x = 3 neutron bebas pemicu reaksi berantai."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Defek Massa Inti",
+      "tipe": "hitungan",
+      "soal": "Inti karbon ¹²₆C memiliki massa atom tepat 12,0000 sma. Jika massa proton (¹₁H) = 1,0078 sma dan massa neutron = 1,0087 sma, hitunglah defek massa, energi ikat total (MeV), serta energi ikat per nukleon inti ¹²₆C (1 sma = 931,5 MeV)."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Energi Reaksi Fusi",
+      "tipe": "hitungan",
+      "soal": "Sebuah reaksi fusi menghasilkan defek massa sebesar 0,0240 sma per peristiwa penggabungan inti. Hitunglah energi yang dilepaskan dalam satuan MeV maupun dalam satuan joule (1 MeV = 1,602 × 10⁻¹³ J)."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Penyetaraan Reaksi Fisi",
+      "tipe": "hitungan",
+      "soal": "Pada salah satu jalur fisi ²³⁵₉₂U + ¹₀n → ¹³⁹₅₄Xe + ⁹⁵₃₈Sr + y ¹₀n, tentukan nilai y dan jelaskan bagaimana batang kendali mengatur keberadaan partikel tersebut di dalam PLTN."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Syarat Suhu Fusi vs Fisi",
+      "tipe": "konsep",
+      "soal": "Mengapa reaksi fisi U-235 dapat dimulai oleh neutron pada suhu ruang, sedangkan reaksi fusi antara dua inti deuterium membutuhkan suhu puluhan juta kelvin?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Peran Moderator dan Pendingin",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa hilangnya sistem pendingin (loss-of-coolant) lebih berbahaya bagi keselamatan teras reaktor fisi dibandingkan penarikan penuh batang kendali ke luar teras."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Kesetaraan massa dan energi menunjukkan bahwa defek massa sebesar 1 sma setara dengan energi sebesar ....",
+      "options": [
+        "931,5 MeV",
+        "186,3 MeV",
+        "93,15 MeV",
+        "1,602 MeV",
+        "9,315 × 10³ MeV"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika massa inti stabil ¹⁶₈O lebih kecil 0,137 sma daripada jumlah massa 8 proton dan 8 neutron penyusunnya, maka energi ikat inti ¹⁶₈O mendekati ....",
+      "options": [
+        "63,8 MeV",
+        "127,6 MeV",
+        "137,0 MeV",
+        "255,2 MeV",
+        "931,5 MeV"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada kurva energi ikat per nukleon, unsur yang memiliki kestabilan inti paling tinggi berada di sekitar ....",
+      "options": [
+        "Hidrogen-1 (¹H)",
+        "Helium-4 (⁴He)",
+        "Karbon-12 (¹²C)",
+        "Besi-56 (⁵⁶Fe)",
+        "Uranium-235 (²³⁵U)"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada reaksi fisi ²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₅Cs + ⁹³₃₇Rb + x ¹₀n, nilai x yang tepat adalah ....",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Fungsi utama bahan moderator seperti air berat (D₂O) atau grafit di dalam reaktor PLTN adalah ....",
+      "options": [
+        "Menyerap seluruh neutron agar reaksi padam",
+        "Memperlambat neutron cepat menjadi neutron termis",
+        "Menghasilkan proton untuk reaksi fusi",
+        "Meningkatkan kadar U-238 menjadi Pu-239 secara langsung",
+        "Mengubah energi panas langsung menjadi gelombang radio"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Suatu reaksi inti memiliki total massa reaktan 5,0301 sma dan total massa produk 5,0113 sma. Energi yang dilepaskan pada reaksi tersebut adalah ....",
+      "options": [
+        "17,51 MeV",
+        "18,80 MeV",
+        "4,67 MeV",
+        "35,02 MeV",
+        "93,15 MeV"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Reaksi berikut yang tergolong reaksi fusi nuklir adalah ....",
+      "options": [
+        "²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n",
+        "²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He",
+        "¹⁴₆C → ¹⁴₇N + ⁰₋₁e",
+        "²³⁹₉₄Pu + ¹₀n → ¹³⁷₅₄Xe + ¹⁰⁰₄₀Zr + 3 ¹₀n",
+        "²₁H + ³₁H → ⁴₂He + ¹₀n"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Penyebab utama reaksi fusi inti ringan jauh lebih sulit diwujudkan di Bumi dibandingkan reaksi fisi adalah ....",
+      "options": [
+        "Inti ringan tidak memiliki defek massa",
+        "Dibutuhkan neutron berenergi sangat tinggi",
+        "Gaya tolak elektrostatik (Coulomb) antarinti bermuatan positif memerlukan suhu jutaan kelvin",
+        "Helium sebagai produk bersifat sangat radioaktif",
+        "Bahan baku hidrogen sangat langka di alam"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pernyataan yang benar mengenai perbedaan batang kendali dan bahan bakar pada reaktor fisi adalah ....",
+      "options": [
+        "Batang kendali terbuat dari U-235 untuk memicu pembelahan",
+        "Batang kendali hanya bekerja apabila seluruh pendingin habis",
+        "Batang kendali mengandung B atau Cd untuk menyerap kelebihan neutron",
+        "Bahan bakar PLTN tidak perlu pengayaan sama sekali",
+        "Batang kendali mempercepat gerak neutron termis"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika 1 pembelahan inti U-235 melepaskan energi sebesar 200 MeV, maka nilai energi tersebut dalam satuan joule (1 MeV = 1,602 × 10⁻¹³ J) adalah ....",
+      "options": [
+        "3,204 × 10⁻¹⁵ J",
+        "3,204 × 10⁻¹⁴ J",
+        "1,602 × 10⁻¹¹ J",
+        "3,204 × 10⁻¹¹ J",
+        "3,204 × 10⁻¹⁰ J"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana konsep energi ikat per nukleon membantumu memahami alasan inti ringan melepaskan energi lewat fusi sedangkan inti berat lewat fisi?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagian mana dalam perhitungan defek massa dan penyetaraan reaksi inti yang paling perlu kamu latih ketelitiannya?"
+    }
+  ]
+}

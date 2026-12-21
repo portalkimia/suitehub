@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 1,
+  "id": "kimia-unsur-golongan-utama-12",
+  "meta": {
+    "judul": "Kimia Unsur Golongan Utama: Gas Mulia, Halogen, Alkali, dan Alkali Tanah",
+    "subjudul": "Menelaah kecenderungan sifat fisis, reaktivitas redoks, uji nyala, kelarutan, serta penerapan senyawa golongan IA, IIA, VIIA, dan VIIIA untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Kimia Unsur & Koordinasi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Konfigurasi elektron dan letak unsur dalam sistem periodik",
+      "Sifat keperiodikan unsur (jari-jari atom, energi ionisasi, keelektronegatifan)",
+      "Konsep redoks dan potensial reduksi standar (E°)"
+    ],
+    "kataKunci": [
+      "gas mulia",
+      "halogen",
+      "logam alkali",
+      "alkali tanah",
+      "uji nyala",
+      "reaksi pendesakan",
+      "kesadahan air",
+      "asam oksi"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan keteraturan sifat fisis dan kimia unsur golongan VIIIA (gas mulia), VIIA (halogen), IA (alkali), dan IIA (alkali tanah).",
+      "Memprediksi keberlangsungan reaksi pendesakan halogen serta urutan kekuatan asam halida dan asam oksi.",
+      "Menganalisis reaktivitas logam alkali dan alkali tanah terhadap air, warna uji nyala, tren kelarutan hidroksida serta sulfat, dan cara menghilangkan kesadahan air."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ",
+    "arti": "Sesungguhnya pada penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda (kebesaran Allah bagi orang yang berakal).",
+    "sumber": "QS. Al-Baqarah (2): 164",
+    "tadabbur": "Keteraturan sifat unsur-unsur dari satu golongan ke golongan lain bukanlah kebetulan, melainkan sunnatullah yang sangat presisi. Dari gas mulia yang nyaris tak bereaksi hingga logam alkali yang menyala seketika saat menyentuh air, setiap unsur diciptakan dengan peran khas bagi keseimbangan bumi dan kehidupan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Unsur Golongan Utama",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasan sifat tiap golongan, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ku-noble",
+        "label": "Gas Mulia (VIIIA)",
+        "ringkasan": "Konfigurasi stabil duplet/oktet, sangat inert; Xe mampu bereaksi dengan F₂ membentuk XeF₂, XeF₄, dan XeF₆.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ku-halogen",
+        "label": "Halogen (VIIA)",
+        "ringkasan": "Oksidator kuat (F₂ > Cl₂ > Br₂ > I₂), reaksi pendesakan, asam halida (HF < HCl < HBr < HI), dan asam oksi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ku-alkali",
+        "label": "Logam Alkali (IA)",
+        "ringkasan": "Konfigurasi ns¹, reduktor sangat kuat, bereaksi hebat dengan air membentuk MOH + H₂, dan memberi warna nyala khas.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ku-alkaline-earth",
+        "label": "Alkali Tanah (IIA)",
+        "ringkasan": "Konfigurasi ns², tren kelarutan M(OH)₂ naik ke bawah sedangkan MSO₄ turun, serta penyebab kesadahan air (Ca²⁺, Mg²⁺).",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ku-app",
+        "label": "Aplikasi & Anti-Miskonsepsi",
+        "ringkasan": "Pelurusan miskonsepsi HF vs HI, kestabilan Xe, serta aplikasi nyata dari kembang api hingga pengolahan air sadah.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Reaksi Pendesakan Halogen",
+      "rumus": "X₂ + 2 Y⁻ → 2 X⁻ + Y₂",
+      "keterangan": "Berlangsung spontan bila E°(X₂/X⁻) > E°(Y₂/Y⁻); kekuatan oksidator: F₂ > Cl₂ > Br₂ > I₂."
+    },
+    {
+      "label": "Reaksi Logam Alkali (M) dengan Air",
+      "rumus": "2 M(s) + 2 H₂O(l) → 2 MOH(aq) + H₂(g)",
+      "keterangan": "Menghasilkan larutan basa kuat dan gas hidrogen; laju reaksi meningkat dari Li ke Cs."
+    },
+    {
+      "label": "Reaksi Logam Alkali Tanah (Ca, Sr, Ba) dengan Air",
+      "rumus": "M(s) + 2 H₂O(l) → M(OH)₂(aq) + H₂(g)",
+      "keterangan": "Be tidak bereaksi dengan air; Mg bereaksi lambat dengan air panas/uap membentuk MgO atau Mg(OH)₂."
+    },
+    {
+      "label": "Penghilangan Kesadahan Sementara",
+      "rumus": "Ca(HCO₃)₂(aq) → CaCO₃(s) + H₂O(l) + CO₂(g)",
+      "keterangan": "Dipanaskan hingga ion bikarbonat terurai dan Ca²⁺ mengendap sebagai CaCO₃."
+    },
+    {
+      "label": "Penghilangan Kesadahan Tetap",
+      "rumus": "CaSO₄(aq) + Na₂CO₃(aq) → CaCO₃(s) + Na₂SO₄(aq)",
+      "keterangan": "Penambahan soda cuci (Na₂CO₃) mengendapkan ion Ca²⁺ dan Mg²⁺ sebagai karbonatnya."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "E° F₂/F⁻", "nilai": "+2,87 V", "catatan": "Oksidator terkuat dalam deret halogen" },
+    { "simbol": "E° Cl₂/Cl⁻", "nilai": "+1,36 V", "catatan": "Mendesak Br⁻ dan I⁻" },
+    { "simbol": "E° Br₂/Br⁻", "nilai": "+1,07 V", "catatan": "Mendesak I⁻" },
+    { "simbol": "E° I₂/I⁻", "nilai": "+0,54 V", "catatan": "Oksidator terlemah di antara halogen stabil" },
+    { "simbol": "E° Li⁺/Li", "nilai": "−3,04 V", "catatan": "Reduktor standar terkuat dalam larutan berair" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa natrium harus disimpan di dalam minyak tanah agar tidak meledak saat terkena uap air, sementara gas mulia seperti argon justru dipakai untuk melindungi filamen lampu agar tidak terbakar?",
+    "narasi": [
+      "Perbedaan perilaku ekstrem tersebut berakar pada ==konfigurasi elektron valensi== setiap golongan. Logam alkali memiliki ==satu elektron valensi (ns¹) yang sangat mudah dilepas== untuk mencapai kestabilan oktet, sehingga bereaksi eksplosif dengan air dan oksigen.",
+      "Sebaliknya, halogen (ns² np⁵) sangat rakus menarik satu elektron tambahan, sedangkan gas mulia (ns² np⁶) telah memiliki ==kulit valensi penuh== sehingga amat sukar bereaksi pada kondisi biasa."
+    ],
+    "gambar": {
+      "src": "./assets/img/kimia-unsur-golongan-utama-12/fenomena.webp",
+      "alt": "Empat tabung reaksi berisi larutan berwarna hijau-toska, jingga-amber, ungu, dan biru di sebelah kiri serta panel vertikal berisi tiga bola unsur ungu, jingga, dan hijau-toska di sebelah kanan.",
+      "caption": "Keragaman sifat unsur golongan utama: larutan garam dan ekstrak halogen dengan variasi warna khas (kiri) serta perbandingan tingkat energi/ukuran partikel antarunsur segolongan (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ku-hs-1",
+          "x": 19,
+          "y": 18,
+          "label": "Tabung Reaksi 1 · Klorin & Senyawa Hijau-Kuning",
+          "penjelasan": "Klorin (Cl₂) berwujud gas kuning kehijauan dan berperan sebagai oksidator kuat yang mampu mendesak bromida dan iodida dari larutannya."
+        },
+        {
+          "id": "ku-hs-2",
+          "x": 35,
+          "y": 18,
+          "label": "Tabung Reaksi 2 · Bromin dalam Pelarut",
+          "penjelasan": "Bromin (Br₂) merupakan satu-satunya nonlogam berwujud cair pada suhu kamar yang menghasilkan larutan berwarna jingga kecokelatan."
+        },
+        {
+          "id": "ku-hs-3",
+          "x": 51,
+          "y": 18,
+          "label": "Tabung Reaksi 3 · Iodin dalam Pelarut Nonpolar",
+          "penjelasan": "Iodin (I₂) padat berwarna hitam keunguan mudah menyublim menghasilkan uap ungu dan larut berwarna ungu dalam pelarut nonpolar seperti CCl₄."
+        },
+        {
+          "id": "ku-hs-4",
+          "x": 91,
+          "y": 45,
+          "label": "Panel Perbandingan Jari-Jari Segolongan",
+          "penjelasan": "Dari atas ke bawah dalam satu golongan, bertambahnya jumlah kulit elektron memperbesar jari-jari atom sekaligus menurunkan energi ionisasi."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Gas Mulia (Golongan VIIIA / 18): Kestabilan Oktet & Senyawa Xenon",
+      "layout": "split",
+      "paragraf": [
+        "Unsur gas mulia (He, Ne, Ar, Kr, Xe, Rn) memiliki konfigurasi valensi penuh—==duplet (1s²) pada He dan oktet (ns² np⁶) pada Ne hingga Rn==. Karena kulit terluarnya sudah penuh, energi ionisasinya sangat tinggi dan afinitas elektronnya mendekati nol sehingga berada di alam sebagai ==atom tunggal (monoatomik)==.",
+        "Dari atas ke bawah (He → Rn), nomor atom dan massa atom meningkat sehingga awan elektron makin mudah terpolarisasi. Akibatnya, ==gaya dispersi London menguat dan titik didih naik teratur== dari He (−269 °C) hingga Rn (−62 °C), sedangkan energi ionisasi menurun."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Data Tren Sifat Fisis Gas Mulia (VIIIA)",
+          "kolom": ["Unsur", "Konfigurasi Valensi", "EI₁ (kJ/mol)", "Titik Didih (°C)", "Keberadaan / Kegunaan"],
+          "baris": [
+            ["₂He", "1s²", "2.372", "−269", "Balon cuaca, campuran udara penyelam"],
+            ["₁₀Ne", "2s² 2p⁶", "2.081", "−246", "Lampu reklame merah-jingga"],
+            ["₁₈Ar", "3s² 3p⁶", "1.521", "−186", "Gas mulia terbanyak di atmosfer (0,93%); pengisi bola lampu"],
+            ["₃₆Kr", "4s² 4p⁶", "1.351", "−153", "Lampu kilat berintensitas tinggi; membentuk KrF₂"],
+            ["₅₄Xe", "5s² 5p⁶", "1.170", "−108", "Lampu proyektor, anestesi; membentuk XeF₂, XeF₄, XeF₆"],
+            ["₈₆Rn", "6s² 6p⁶", "1.037", "−62", "Radioaktif (hasil peluruhan uranium); terapi radiasi tertentu"]
+          ],
+          "catatan": "Pada 1962, Neil Bartlett berhasil mensintesis senyawa gas mulia pertama XePtF₆ karena energi ionisasi Xe (1.170 kJ/mol) hampir menyamai molekul O₂ (1.175 kJ/mol)."
+        },
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Mengapa Xenon Bisa Membentuk XeF₂ dan XeF₄, sedangkan Helium Tidak?",
+          "isi": "Jari-jari atom Xe jauh lebih besar sehingga elektron terluar (5p) kurang terikat kuat ke inti (EI₁ = 1.170 kJ/mol). Fluorin (F₂) yang sangat elektronegatif mampu mengoksidasi Xe pada suhu dan tekanan terkontrol, sedangkan He dan Ne memiliki EI₁ di atas 2.000 kJ/mol sehingga tetap inert."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "trends" },
+        "caption": "Gunakan grafik keperiodikan ini untuk mengamati pola jari-jari atom, energi ionisasi, dan keelektronegatifan yang menjadi dasar reaktivitas unsur."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Halogen (Golongan VIIA / 17): Wujud, Daya Oksidasi & Asam Halogen",
+      "layout": "wide",
+      "paragraf": [
+        "Halogen (F, Cl, Br, I, At) memiliki konfigurasi valensi ==ns² np⁵== dan sangat mudah menangkap 1 elektron membentuk ion halida X⁻. Di alam unsur bebasnya berwujud molekul diatomik (X₂) dengan wujud suhu kamar berubah teratur: ==F₂ dan Cl₂ gas, Br₂ cair, serta I₂ padat== akibat kenaikan gaya dispersi London.",
+        "Kekuatan oksidator (kemampuan menarik elektron) ==menurun dari F₂ ke I₂==. Halogen di bagian atas tabel periodik sanggup ==mendesak (mengoksidasi) ion halida di bawahnya==, tetapi tidak berlaku sebaliknya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Aturan Reaksi Pendesakan Halogen",
+          "syarat": "Halogen bebas X₂ terletak lebih atas daripada ion halida Y⁻ (E° X₂ > E° Y₂)",
+          "rumus": "X₂(g/aq) + 2 Y⁻(aq) → 2 X⁻(aq) + Y₂(aq/s) || Urutan Oksidator: F₂ > Cl₂ > Br₂ > I₂",
+          "kapanDipakai": "Memprediksi spontanitas reaksi antarhalogen",
+          "keterangan": [
+            { "simbol": "X₂", "arti": "halogen pengoksidasi lebih kuat (di atas)", "satuan": "molekul diatomik" },
+            { "simbol": "Y⁻", "arti": "ion halida reduktor lebih kuat (di bawah)", "satuan": "ion bermuatan −1" }
+          ],
+          "catatan": "F₂ sangat reaktif hingga mengoksidasi air menghasilkan O₂ (2 F₂ + 2 H₂O → 4 HF + O₂), sehingga reaksi pendesakan di larutan berair umumnya diuji menggunakan Cl₂, Br₂, dan I₂."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Kekuatan Asam Halida (HX) dan Asam Oksi Klorin",
+          "kolom": ["Kelompok Asam", "Urutan Kekuatan Asam", "Alasan Kimia Utama"],
+          "baris": [
+            ["Asam Halida (HX)", "HF < HCl < HBr < HI", "Ikatan H–F paling pendek dan kuat serta membentuk ikatan hidrogen; ikatan H–I terpanjang sehingga H⁺ paling mudah lepas."],
+            ["Asam Oksi Klorin", "HClO < HClO₂ < HClO₃ < HClO₄", "Makin tinggi biloks Cl (+1 → +7) dan makin banyak atom O elektronegatif, ikatan O–H makin polar sehingga H⁺ makin mudah terionisasi."]
+          ],
+          "catatan": "Walaupun F paling elektronegatif, HF di dalam air adalah ASAM LEMAH (Ka ≈ 6,8 × 10⁻⁴), sedangkan HCl, HBr, dan HI tergolong asam kuat."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Logam Alkali (Golongan IA / 1): Reduktor Kuat & Uji Nyala Khas",
+      "layout": "split",
+      "paragraf": [
+        "Logam alkali (Li, Na, K, Rb, Cs) memiliki konfigurasi valensi ==ns¹== dan hanya membentuk bilangan oksidasi ==+1==. Karena hanya melepas satu elektron dengan jari-jari atom yang besar di periodenya, logam alkali merupakan ==reduktor terkuat== sekaligus sangat lunak (dapat dipotong pisau) dan ringan.",
+        "Dari Li ke Cs, ==titik leleh menurun== (Li 181 °C → Cs 28,5 °C) karena ikatan logam melemah akibat bertambahnya jari-jari kation, sedangkan ==reaktivitas terhadap air meningkat tajam==. Saat dipanaskan dalam nyala api, elektron terluar tereksitasi lalu kembali ke tingkat dasar sambil memancarkan ==warna nyala spesifik==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Reaksi Karakteristik Logam Alkali (M)",
+          "syarat": "Semua logam IA bereaksi eksotermik dengan air tanpa pemanasan",
+          "rumus": "2 M(s) + 2 H₂O(l) → 2 MOH(aq) + H₂(g) || E° reduksi sangat negatif (< −2,7 V)",
+          "kapanDipakai": "Menghitung gas H₂ atau pH basa kuat hasil reaksi alkali",
+          "keterangan": [
+            { "simbol": "M", "arti": "logam alkali (Li, Na, K, Rb, Cs)", "satuan": "mol" },
+            { "simbol": "MOH", "arti": "hidroksida alkali (basa kuat terion sempurna)", "satuan": "mol/L" }
+          ],
+          "catatan": "Perhatikan anomali reduksi standar dalam air: E°(Li⁺/Li) = −3,04 V paling negatif karena energi hidrasi ion Li⁺ yang kecil sangat besar, walau secara kinetik Cs bereaksi lebih eksplosif dengan air."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Identifikasi Kation Alkali Lewat Warna Uji Nyala",
+          "langkah": [
+            "Litium (Li⁺) memancarkan warna merah karmin (~671 nm).",
+            "Natrium (Na⁺) memancarkan warna kuning keemasan terang (~589 nm).",
+            "Kalium (K⁺) memancarkan warna ungu pucat / lila (~404 dan 766 nm).",
+            "Rubidium (Rb⁺) merah keunguan dan Sesium (Cs⁺) biru keunguan."
+          ],
+          "kesimpulan": "Warna nyala berasal dari foton yang dipancarkan saat elektron valensi kembali dari keadaan tereksitasi ke keadaan dasar."
+        }
+      ],
+      "visual": {
+        "tipe": "atomOrbitalDiagram",
+        "config": {
+          "defaultZ": 11,
+          "showFlameTest": true,
+          "showExcitation": true
+        },
+        "caption": "Pilih Li (3), Na (11), K (19), atau Ca (20) lalu tekan Berikan Energi (Eksitasi) untuk melihat spektrum warna uji nyala masing-masing logam."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Logam Alkali Tanah (Golongan IIA / 2): Kelarutan & Kesadahan Air",
+      "layout": "wide",
+      "paragraf": [
+        "Logam alkali tanah (Be, Mg, Ca, Sr, Ba) mempunyai konfigurasi valensi ==ns²== dan bilangan oksidasi ==+2==. Dibanding alkali seperiode, atom IIA berukuran lebih kecil dan melepas dua elektron untuk ikatan logam sehingga ==lebih keras, titik leleh lebih tinggi, dan kurang reaktif==.",
+        "Dalam golongan IIA, terdapat dua tren kelarutan yang saling berkebalikan: ==kelarutan basa M(OH)₂ bertambah ke bawah== (Be(OH)₂ amfoter tak larut → Ba(OH)₂ basa kuat larut), sedangkan ==kelarutan garam sulfat MSO₄ berkurang ke bawah== (MgSO₄ mudah larut → BaSO₄ mengendap putih)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Tren Sifat Logam Alkali Tanah (IIA)",
+          "kolom": ["Unsur", "Reaksi dengan Air", "Warna Nyala", "Kelarutan M(OH)₂", "Kelarutan MSO₄"],
+          "baris": [
+            ["₄Be", "Tidak bereaksi (termasuk uap)", "Tidak tampak", "Tak larut (amfoter)", "Mudah larut"],
+            ["₁₂Mg", "Lambat dengan air panas/uap", "Putih terang (bakar)", "Sukar larut (antasida)", "Mudah larut"],
+            ["₂₀Ca", "Bereaksi sedang dengan air dingin", "Merah bata (~622 nm)", "Agak sukar larut (air kapur)", "Sedikit larut"],
+            ["₃₈Sr", "Bereaksi cepat dengan air dingin", "Merah tua / karmin", "Cukup larut", "Sukar larut"],
+            ["₅₆Ba", "Bereaksi sangat cepat dengan air dingin", "Hijau kekuningan", "Mudah larut (basa kuat)", "Sangat sukar larut (mengendap)"]
+          ],
+          "catatan": "Kelarutan garam karbonat (MCO₃) juga rendah dan makin sukar larut untuk CaCO₃, SrCO₃, serta BaCO₃; prinsip ini dipakai untuk mengendapkan ion penyebab kesadahan air."
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Membedakan dan Menghilangkan Kesadahan Air",
+          "langkah": [
+            "Air sadah mengandung ion Ca²⁺ dan Mg²⁺ berlebih sehingga menghambat pembusaan sabun (membentuk endapan buih sabun Ca-stearat) dan menimbulkan kerak ketel.",
+            "Kesadahan sementara mengandung anion bikarbonat HCO₃⁻ (misalnya Ca(HCO₃)₂): dihilangkan cukup dengan pemanasan hingga terbentuk endapan CaCO₃.",
+            "Kesadahan tetap mengandung anion Cl⁻ atau SO₄²⁻ (misalnya CaSO₄, MgCl₂): tidak hilang dengan pemanasan; harus ditambah soda cuci (Na₂CO₃) atau dilewatkan resin penukar ion (zeolit/kation Na⁺)."
+          ],
+          "kesimpulan": "Pemanasan hanya menanggulangi kesadahan sementara; kesadahan tetap memerlukan Na₂CO₃ atau resin penukar ion."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Penerapan Unsur Golongan Utama",
+      "layout": "wide",
+      "paragraf": [
+        "Menguasai kimia unsur golongan utama menuntut ketelitian membedakan pola tren yang konsisten dari anomali yang muncul akibat ukuran atom, ikatan hidrogen, atau energi hidrasi."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Kimia Unsur Golongan Utama",
+          "item": [
+            {
+              "salah": "Karena F paling elektronegatif, HF adalah asam halida paling kuat di antara HX.",
+              "benar": "Di dalam air, HF adalah asam lemah, sedangkan urutan kekuatan asam adalah HF < HCl < HBr < HI.",
+              "alasan": "Energi ikatan H–F sangat besar (jari-jari F kecil) dan molekul HF terikat kuat melalui ikatan hidrogen sehingga sukar melepaskan proton H⁺."
+            },
+            {
+              "salah": "Semua gas mulia mustahil membentuk senyawa kimia apa pun.",
+              "benar": "Xenon (Xe) dan Kripton (Kr) dapat bereaksi dengan unsur sangat elektronegatif seperti F₂ dan O₂.",
+              "alasan": "Energi ionisasi Xe (1.170 kJ/mol) cukup rendah untuk dioksidasi fluorin menghasilkan XeF₂, XeF₄, XeF₆, dan XeO₃."
+            },
+            {
+              "salah": "Air sadah tetap dapat dilunakkan hanya dengan merebus air hingga mendidih.",
+              "benar": "Perebusan hanya menghilangkan kesadahan sementara (bikarbonat), tidak menghilangkan kesadahan tetap (Cl⁻ / SO₄²⁻).",
+              "alasan": "Garam CaSO₄ dan MgCl₂ tidak terurai menjadi endapan karbonat saat dipanaskan sehingga butuh tambahan Na₂CO₃ atau resin penukar ion."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Strategis Golongan Utama di Dunia Nyata",
+          "item": [
+            {
+              "tag": "Kesehatan",
+              "konteks": "BaSO₄ Kontras Sinar-X & Antasida Mg(OH)₂",
+              "penjelasan": "BaSO₄ sangat sukar larut sehingga aman ditelan sebagai pelapis saluran cerna pada foto rontgen (ion Ba²⁺ bebas beracun tidak terserap), sementara suspensi Mg(OH)₂ menetralkan asam lambung berlebih."
+            },
+            {
+              "tag": "Sanitasi & Industri",
+              "konteks": "Klorinasi Air & Kembang Api",
+              "penjelasan": "Gas Cl₂ atau NaClO dipakai sebagai disinfektan air bersih, NaF ditambahkan pada pasta gigi untuk menguatkan email gigi, dan garam Sr/Ba/Na menghasilkan warna nyala kembang api."
+            },
+            {
+              "tag": "Energi & Teknologi",
+              "konteks": "Baterai Litium & Lampu Gas Mulia",
+              "penjelasan": "Potensial reduksi Li sangat negatif (−3,04 V) dan massa jenisnya paling ringan sehingga ideal untuk baterai Li-ion; gas Ar melindungi pengelasan logam dari oksidasi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Prediksi Reaksi Pendesakan Halogen",
+      "soal": "Tentukan apakah reaksi berikut dapat berlangsung spontan pada kondisi standar: (a) Cl₂(g) + 2 KBr(aq) → ... dan (b) I₂(s) + 2 KCl(aq) → ... Tuliskan alasannya berdasarkan potensial reduksi standar!",
+      "diketahui": [
+        "E°(Cl₂/Cl⁻) = +1,36 V",
+        "E°(Br₂/Br⁻) = +1,07 V",
+        "E°(I₂/I⁻) = +0,54 V"
+      ],
+      "strategi": "Halogen dengan E° lebih besar akan mengalami reduksi dan mendesak halida dengan E° lebih kecil.",
+      "langkahPenyelesaian": [
+        "(a) E°(Cl₂) = +1,36 V > E°(Br₂) = +1,07 V. Selisih E° sel = 1,36 − 1,07 = +0,29 V (> 0), sehingga Cl₂ spontan mengoksidasi Br⁻: Cl₂(g) + 2 KBr(aq) → 2 KCl(aq) + Br₂(l).",
+        "(b) E°(I₂) = +0,54 V < E°(Cl₂) = +1,36 V. Selisih E° sel = 0,54 − 1,36 = −0,82 V (< 0), sehingga I₂ tidak sanggup mengoksidasi Cl⁻."
+      ],
+      "jawabanAkhir": "(a) Spontan menghasilkan 2 KCl + Br₂; (b) Tidak bereaksi."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Stoikiometri Reaksi Logam Natrium dengan Air",
+      "soal": "Sebanyak 4,6 gram logam natrium (Ar Na = 23) direaksikan sempurna ke dalam air hingga volume larutan menjadi 2 Liter pada keadaan STP (22,4 L/mol). Hitung volume gas H₂ yang terbentuk dan pH larutan yang dihasilkan!",
+      "diketahui": [
+        "m Na = 4,6 g (Ar = 23) → n Na = 0,2 mol",
+        "V larutan = 2 L",
+        "Vₘ (STP) = 22,4 L/mol"
+      ],
+      "strategi": "Gunakan persamaan setara 2 Na(s) + 2 H₂O(l) → 2 NaOH(aq) + H₂(g), lalu konversi mol H₂ ke volume STP dan mol NaOH ke [OH⁻] untuk menghitung pH.",
+      "langkahPenyelesaian": [
+        "n Na = 4,6 / 23 = 0,2 mol.",
+        "n H₂ = (1 / 2) × 0,2 mol = 0,1 mol → V H₂ (STP) = 0,1 × 22,4 = 2,24 Liter.",
+        "n NaOH = (2 / 2) × 0,2 mol = 0,2 mol → [NaOH] = 0,2 mol / 2 L = 0,1 M.",
+        "Karena NaOH basa kuat: [OH⁻] = 0,1 = 10⁻¹ M → pOH = 1 → pH = 14 − 1 = 13."
+      ],
+      "jawabanAkhir": "V gas H₂ (STP) = 2,24 L dan pH larutan = 13."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Bilangan Oksidasi dan Urutan Kekuatan Asam Oksi Klorin",
+      "soal": "Tentukan bilangan oksidasi atom Cl dalam keempat asam oksi berikut: HClO, HClO₂, HClO₃, dan HClO₄, lalu urutkan dari asam terlemah hingga terkuat!",
+      "diketahui": [
+        "Biloks H = +1 dan O = −2 pada senyawa asam oksi netral"
+      ],
+      "strategi": "Hitung biloks Cl dari jumlah muatan netral (= 0), lalu kaitkan tingginya biloks dan jumlah atom O dengan kemudahan pelepasan H⁺.",
+      "langkahPenyelesaian": [
+        "HClO: (+1) + Cl + (−2) = 0 → Cl = +1.",
+        "HClO₂: (+1) + Cl + 2(−2) = 0 → Cl = +3.",
+        "HClO₃: (+1) + Cl + 3(−2) = 0 → Cl = +5.",
+        "HClO₄: (+1) + Cl + 4(−2) = 0 → Cl = +7.",
+        "Makin tinggi biloks pusat Cl dan makin banyak atom O penarik elektron, ikatan O–H makin lemah dan basa konjugasinya makin stabil."
+      ],
+      "jawabanAkhir": "Biloks Cl: +1, +3, +5, +7; Urutan kekuatan asam: HClO < HClO₂ < HClO₃ < HClO₄."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Analisis dan Penanganan Air Sadah di Ketel Industri",
+      "soal": "Dua sampel air sumur diuji: Sampel A melunak setelah direbus dan meninggalkan kerak putih CaCO₃, sedangkan Sampel B tetap sukar berbusa dengan sabun setelah direbus tetapi menjadi lunak saat ditambah soda cuci (Na₂CO₃). Identifikasi jenis kesadahan dan ion pengotor masing-masing sampel!",
+      "diketahui": [
+        "Sampel A hilang kesadahannya dengan pemanasan",
+        "Sampel B hanya lunak setelah penambahan Na₂CO₃"
+      ],
+      "strategi": "Cocokkan respons pemanasan dan reaksi karbonat terhadap jenis anion pasangan ion Ca²⁺/Mg²⁺.",
+      "langkahPenyelesaian": [
+        "Sampel A mengalami kesadahan sementara karena mengandung garam bikarbonat terlarut (Ca(HCO₃)₂ / Mg(HCO₃)₂) yang terurai saat dipanaskan membentuk endapan CaCO₃.",
+        "Sampel B mengalami kesadahan tetap karena mengandung garam sulfat atau klorida (CaSO₄, MgSO₄, CaCl₂, MgCl₂) yang hanya dapat diendapkan oleh ion CO₃²⁻ dari Na₂CO₃ menjadi CaCO₃ atau MgCO₃."
+      ],
+      "jawabanAkhir": "Sampel A = kesadahan sementara (HCO₃⁻); Sampel B = kesadahan tetap (Cl⁻ atau SO₄²⁻)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Stoikiometri Alkali Tanah",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 2,0 gram logam kalsium (Ar Ca = 40) direaksikan sempurna dengan air berlebih menghasilkan kalsium hidroksida dan gas hidrogen. Hitung volume gas H₂ yang dihasilkan pada kondisi STP (22,4 L/mol)!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Kelarutan & Pengendapan Kesadahan",
+      "tipe": "hitungan",
+      "soal": "Suatu sampel air sadah tetap mengandung 0,02 mol ion Ca²⁺ dari CaSO₄. Hitung massa minimum Na₂CO₃ (Mr = 106 g/mol) yang diperlukan untuk mengendapkan seluruh ion Ca²⁺ tersebut sebagai CaCO₃!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Daya Oksidasi Halogen",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa air klorin (Cl₂ dalam air) dapat mengubah larutan KI tak berwarna menjadi cokelat kekuningan, sedangkan penambahan air iodin (I₂) ke dalam larutan NaCl tidak menghasilkan perubahan apa pun!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Keasaman HF vs HI",
+      "tipe": "konsep",
+      "soal": "Meskipun fluorin lebih elektronegatif daripada iodin, mengapa larutan HF bersifat asam lemah sedangkan larutan HI merupakan asam halida terkuat?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Tren Kelarutan IIA",
+      "tipe": "konsep",
+      "soal": "Bandingkan kecenderungan kelarutan senyawa hidroksida M(OH)₂ dengan senyawa sulfat MSO₄ pada golongan alkali tanah dari Mg hingga Ba, lalu berikan satu contoh pemanfaatannya di bidang kesehatan!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Sifat berikut yang MENURUN dari atas ke bawah dalam golongan gas mulia (He → Rn) adalah...",
+      "options": [
+        "Massa atom relatif",
+        "Energi ionisasi pertama",
+        "Jari-jari atom",
+        "Titik didih",
+        "Kekuatan gaya dispersi London"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Senyawa gas mulia yang pertama kali berhasil disintesis oleh Neil Bartlett pada tahun 1962 melibatkan unsur...",
+      "options": [
+        "Helium (He)",
+        "Neon (Ne)",
+        "Argon (Ar)",
+        "Xenon (Xe)",
+        "Radon (Rn)"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pasangan reaksi pendesakan halogen di bawah ini yang dapat berlangsung spontan dalam larutan berair adalah...",
+      "options": [
+        "Br₂(aq) + 2 KI(aq)",
+        "I₂(aq) + 2 KBr(aq)",
+        "I₂(aq) + 2 KCl(aq)",
+        "Br₂(aq) + 2 NaCl(aq)",
+        "I₂(aq) + 2 NaF(aq)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Urutan kekuatan asam oksi klorin dari yang PALING LEMAH ke yang PALING KUAT adalah...",
+      "options": [
+        "HClO₄ < HClO₃ < HClO₂ < HClO",
+        "HClO₂ < HClO < HClO₃ < HClO₄",
+        "HClO₃ < HClO₄ < HClO₂ < HClO",
+        "HClO < HClO₃ < HClO₂ < HClO₄",
+        "HClO < HClO₂ < HClO₃ < HClO₄"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Warna nyala khas yang dihasilkan ketika garam natrium (Na⁺) dan kalium (K⁺) berturut-turut diuji di atas nyala api adalah...",
+      "options": [
+        "Merah karmin dan hijau terang",
+        "Merah bata dan biru langit",
+        "Kuning keemasan dan ungu pucat",
+        "Hijau kekuningan dan merah bata",
+        "Ungu pucat dan kuning keemasan"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 0,1 mol logam kalium (K) bereaksi sempurna dengan air berlebih menghasilkan larutan KOH dan gas H₂. Pada STP (22,4 L/mol), volume gas H₂ yang dihasilkan adalah...",
+      "options": [
+        "1,12 Liter",
+        "2,24 Liter",
+        "4,48 Liter",
+        "11,2 Liter",
+        "22,4 Liter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Di antara senyawa alkali tanah berikut, pasangan yang berturut-turut memiliki kelarutan PALING BESAR untuk hidroksida dan PALING KECIL untuk sulfat dalam air adalah...",
+      "options": [
+        "Mg(OH)₂ dan MgSO₄",
+        "Ca(OH)₂ dan CaSO₄",
+        "Ba(OH)₂ dan BaSO₄",
+        "Be(OH)₂ dan SrSO₄",
+        "Mg(OH)₂ dan BaSO₄"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Zat yang ditambahkan ke dalam air untuk menghilangkan kesadahan tetap yang disebabkan oleh CaSO₄ dan MgCl₂ adalah...",
+      "options": [
+        "Asam klorida (HCl)",
+        "Natrium klorida (NaCl)",
+        "Kalsium sulfat (CaSO₄)",
+        "Kalium permanganat (KMnO₄)",
+        "Natrium karbonat (Na₂CO₃)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Asam halida berikut yang pada suhu kamar memiliki titik didih paling tinggi karena adanya ikatan hidrogen antarmolekul adalah...",
+      "options": [
+        "HCl",
+        "HF",
+        "HBr",
+        "HI",
+        "Semua memiliki titik didih sama"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Unsur golongan alkali tanah yang bersifat amfoter pada hidroksidanya serta tidak bereaksi dengan air maupun uap air panas adalah...",
+      "options": [
+        "Magnesium (Mg)",
+        "Kalsium (Ca)",
+        "Stronsium (Sr)",
+        "Berilium (Be)",
+        "Barium (Ba)"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa kecenderungan reaktivitas dari atas ke bawah pada golongan alkali (IA) berlawanan arah dengan golongan halogen (VIIA)?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Konsep atau aturan golongan utama mana (uji nyala, reaksi pendesakan, asam halida/oksi, atau kesadahan air) yang menurutmu paling menarik penerapannya dalam kehidupan sehari-hari?"
+    }
+  ]
+}

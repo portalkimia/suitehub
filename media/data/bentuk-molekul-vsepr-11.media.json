@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "id": "bentuk-molekul-vsepr-11",
+  "meta": {
+    "judul": "Bentuk Geometri Molekul dan Teori Domain Elektron (VSEPR)",
+    "subjudul": "Meramalkan geometri 3D molekul dari tolakan pasangan elektron ikatan dan bebas, menganalisis penyusutan sudut CH₄–NH₃–H₂O, hingga geometri hipervalen.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 1: Ikatan Kimia & Bentuk Molekul",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Penyusunan struktur Lewis molekul dan ion poliatomik",
+      "Penentuan jumlah pasangan elektron ikatan (PEI) dan pasangan elektron bebas (PEB)",
+      "Pengecualian aturan oktet pada atom pusat periode ketiga ke bawah"
+    ],
+    "kataKunci": [
+      "teori VSEPR",
+      "domain elektron",
+      "notasi AXₙEₘ",
+      "sudut ikatan",
+      "tetrahedral",
+      "piramida trigonal",
+      "bentuk bengkok",
+      "oktahedral"
+    ],
+    "tujuanPembelajaran": [
+      "Menentukan jumlah domain elektron (PEI dan PEB) pada atom pusat serta menuliskan notasi VSEPR AXₙEₘ.",
+      "Membedakan geometri domain elektron dari geometri molekul apabila terdapat pasangan elektron bebas (PEB).",
+      "Menjelaskan pengaruh kekuatan tolakan PEB–PEB > PEB–PEI > PEI–PEI terhadap penyusutan sudut ikatan pada deret CH₄ (109,5°), NH₃ (107°), dan H₂O (104,5°).",
+      "Meramalkan bentuk molekul untuk 2 hingga 6 domain elektron, termasuk geometri hipervalen seperti SF₄, ClF₃, XeF₂, BrF₅, dan XeF₄."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "الَّذِي خَلَقَكَ فَسَوَّاكَ فَعَدَلَكَ ۝ فِي أَيِّ صُورَةٍ مَا شَاءَ رَكَّبَكَ",
+    "arti": "Yang telah menciptakanmu lalu menyempurnakan kejadianmu dan menjadikan (susunan tubuh)mu seimbang, dalam bentuk apa saja yang Dia kehendaki, Dia menyusun tubuhmu.",
+    "sumber": "QS. Al-Infitar (82): 7–8",
+    "tadabbur": "Keindahan bentuk di alam selalu berakar pada keseimbangan gaya. Pada skala molekul, awan elektron di sekitar atom pusat secara alami saling menolak hingga menempati sudut tiga dimensi yang paling seimbang dan berenergi terendah—dari sudut bengkok air 104,5° yang menopang kehidupan hingga simetri tetrahedral intan yang luar biasa keras."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Geometri Molekul & Teori VSEPR",
+    "deskripsi": "Klik setiap simpul untuk memahami cara tolakan domain elektron membentuk arsitektur 3D molekul.",
+    "nodes": [
+      {
+        "id": "vs-domain",
+        "label": "Prinsip Domain Elektron",
+        "ringkasan": "Setiap ikatan (tunggal atau rangkap) dan setiap PEB di atom pusat dihitung sebagai 1 domain elektron.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "vs-dasar",
+        "label": "Geometri Dasar (AX₂–AX₄)",
+        "ringkasan": "Tanpa PEB, domain menyebar simetris: linear (180°), trigonal planar (120°), tetrahedral (109,5°).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "vs-peb",
+        "label": "Kompresi Sudut oleh PEB",
+        "ringkasan": "Tolakan PEB > PEI menekan sudut tetrahedral: CH₄ (109,5°) → NH₃ (107°) → H₂O (104,5°).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "vs-hiper",
+        "label": "Domain 5 & 6 (Hipervalen)",
+        "ringkasan": "Geometri trigonal bipiramida (PCl₅) dan oktahedral (SF₆) beserta turunannya yang memiliki PEB.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "vs-mis",
+        "label": "Miskonsepsi & Peran Biokimia",
+        "ringkasan": "Mengapa bentuk 3D menentukan fungsi enzim, obat, dan sifat unik molekul air.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Jumlah Domain Elektron Atom Pusat",
+      "rumus": "Domain Total = n (PEI) + m (PEB)",
+      "keterangan": "Ikatan tunggal, rangkap dua, maupun rangkap tiga antara dua atom dihitung sebagai 1 PEI (1 domain)."
+    },
+    {
+      "label": "Rumus Cepat Jumlah PEB (m) Atom Pusat",
+      "rumus": "m = [[EV(pusat) − Σ(elektron ikatan ligan) − q(ion)|2]]",
+      "keterangan": "Valensi ligan H/F/Cl/Br/I = 1; O/S terminal = 2; N terminal = 3. Untuk anion −k, q = −k sehingga −q = +k."
+    },
+    {
+      "label": "Hierarki Kekuatan Tolakan VSEPR",
+      "rumus": "Tolakan: PEB–PEB > PEB–PEI > PEI–PEI",
+      "keterangan": "PEB hanya ditarik satu inti atom sehingga awannya lebih lebar dan menekan sudut ikatan di sekitarnya."
+    },
+    {
+      "label": "Deret Sudut Domain 4 (Tetrahedral)",
+      "rumus": "CH₄ (109,5°) > NH₃ (107°) > H₂O (104,5°)",
+      "keterangan": "Bertambahnya 1 PEB menekan sudut ikatan H–A–H sekitar 2,5° lebih sempit."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "AX₂", "nilai": "180°", "catatan": "Linear (BeCl₂, CO₂)" },
+    { "simbol": "AX₃", "nilai": "120°", "catatan": "Trigonal planar (BF₃, SO₃)" },
+    { "simbol": "AX₄", "nilai": "109,5°", "catatan": "Tetrahedral (CH₄, CCl₄, NH₄⁺)" },
+    { "simbol": "AX₃E", "nilai": "107°", "catatan": "Piramida trigonal (NH₃, PCl₃)" },
+    { "simbol": "AX₂E₂", "nilai": "104,5°", "catatan": "Bengkok / huruf V (H₂O, OF₂)" },
+    { "simbol": "AX₅ / AX₆", "nilai": "90° & 120° / 90°", "catatan": "Trigonal bipiramida (PCl₅) / Oktahedral (SF₆)" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Karbon dioksida (CO₂) dan air (H₂O) sama-sama memiliki tiga atom dengan satu atom pusat dan dua atom luar. Mengapa CO₂ berbentuk garis lurus (180°), sedangkan H₂O berbentuk huruf V dengan sudut tepat 104,5°?",
+    "narasi": [
+      "Jika digambar datar di kertas, banyak siswa menyangka H–O–H lurus seperti O=C=O. Padahal, ==teori VSEPR (Valence Shell Electron Pair Repulsion)== menjelaskan bahwa seluruh domain elektron di sekitar atom pusat—baik pasangan elektron ikatan (PEI) maupun pasangan elektron bebas (PEB)—==saling tolak-menolak agar berjarak sejauh mungkin dalam ruang 3D==.",
+      "Pada CO₂, atom karbon pusat hanya memiliki ==2 domain ikatan tanpa PEB== sehingga membentuk sudut 180° (linear). Sebaliknya, atom oksigen pada H₂O memiliki ==2 PEI dan 2 PEB (total 4 domain)==; tolakan kuat dari dua PEB memaksa kedua ikatan O–H menekuk membentuk sudut ==104,5°==."
+    ],
+    "gambar": {
+      "src": "./assets/img/bentuk-molekul-vsepr-11/fenomena.webp",
+      "alt": "Tiga model geometri molekul 3D: trigonal planar sudut 120 derajat di kiri, bentuk bengkok (V) di tengah, dan linear sudut 180 derajat di kanan.",
+      "caption": "Perbandingan tiga bentuk molekul VSEPR dasar: trigonal planar AX₃ (kiri), bentuk bengkok AX₂E₂ (tengah), dan linear AX₂ (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-trigonal-atas",
+          "x": 22,
+          "y": 26,
+          "label": "Geometri Trigonal Planar (AX₃)",
+          "penjelasan": "Tiga domain elektron tanpa PEB (seperti BF₃) menyebar sebidang membentuk segitiga sama sisi dengan sudut ikatan tepat 120°."
+        },
+        {
+          "id": "hs-trigonal-sudut",
+          "x": 11,
+          "y": 68,
+          "label": "Sudut Antar-Domain 120°",
+          "penjelasan": "Susunan simetris 120° meminimalkan tolakan elektrostatik antara ketiga pasangan elektron ikatan pada satu bidang datar."
+        },
+        {
+          "id": "hs-bent-pusat",
+          "x": 50,
+          "y": 39,
+          "label": "Bentuk Bengkok / V (AX₂E₂)",
+          "penjelasan": "Dua pasangan elektron bebas (PEB) pada atom pusat oksigen di H₂O menempati ruang di sisi atas dan menekan kedua ikatan O–H ke sudut 104,5°."
+        },
+        {
+          "id": "hs-linear-kanan",
+          "x": 91,
+          "y": 50,
+          "label": "Geometri Linear (AX₂)",
+          "penjelasan": "Dua domain elektron tanpa PEB (seperti CO₂ atau BeCl₂) berada pada sisi berlawanan tepat 180°."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Prinsip Domain Elektron & Notasi VSEPR AXₙEₘ",
+      "layout": "split",
+      "paragraf": [
+        "==Domain elektron== adalah wilayah kerapatan elektron di sekitar atom pusat. Aturan emas VSEPR adalah: ==1 ikatan tunggal = 1 domain, 1 ikatan rangkap dua = 1 domain, 1 ikatan rangkap tiga = 1 domain, dan 1 pasangan elektron bebas (PEB) = 1 domain==. Jadi ikatan rangkap pada C=O tetap dihitung satu arah tolakan saja.",
+        "Notasi VSEPR ditulis sebagai ==AXₙEₘ==, dengan A adalah atom pusat, X adalah jumlah atom terminal yang terikat (n = jumlah PEI), dan E adalah jumlah pasangan elektron bebas di atom pusat (m = jumlah PEB). Jumlah domain total sama dengan ==n + m==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Penentuan Domain Elektron & PEB Atom Pusat",
+          "syarat": "Berlaku untuk molekul/ion poliatomik golongan utama beratom pusat tunggal dengan ligan terminal standar",
+          "rumus": "Domain Total = n + m  ||  m = [[EV(pusat) − Σ(ikatan ligan) − q(ion)|2]]",
+          "kapanDipakai": "Menentukan notasi AXₙEₘ secara cepat sebelum menetapkan geometri molekul",
+          "keterangan": [
+            { "simbol": "n", "arti": "jumlah atom terikat ke atom pusat (PEI)", "satuan": "domain" },
+            { "simbol": "m", "arti": "jumlah pasangan elektron bebas pada atom pusat (PEB)", "satuan": "domain" },
+            { "simbol": "EV(pusat)", "arti": "elektron valensi atom pusat (nomor golongan A)", "satuan": "elektron" },
+            { "simbol": "q(ion)", "arti": "muatan total spesi (+ untuk kation, − untuk anion)", "satuan": "muatan" }
+          ],
+          "catatan": "Untuk oksigen terminal (seperti pada SO₂, CO₂, CO₃²⁻), tiap O memerlukan 2 elektron ikatan dari pusat; untuk H atau halogen terminal (F, Cl, Br, I), tiap ligan memerlukan 1 elektron."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "linear" },
+        "caption": "Klik tombol molekul CO₂, BF₃, CH₄, dan H₂O untuk membandingkan susunan ikatan dan sudut VSEPR-nya."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Geometri Dasar Tanpa PEB (Domain 2, 3, dan 4)",
+      "layout": "split",
+      "paragraf": [
+        "Apabila atom pusat tidak memiliki pasangan elektron bebas (m = 0), seluruh domain identik sehingga ==geometri molekul sama persis dengan geometri domain elektronnya==. Domain 2 membentuk garis lurus ==linear (180°)==, contohnya BeCl₂ dan CO₂.",
+        "Domain 3 membentuk bidang segitiga sama sisi ==trigonal planar (120°)==, contohnya BF₃ dan CO₃²⁻. Domain 4 menyebar ke empat sudut ruang tiga dimensi membentuk ==tetrahedral dengan sudut 109,5°==, contohnya CH₄, CCl₄, dan ion NH₄⁺."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Geometri Dasar Simetris Tanpa PEB (AX₂ sampai AX₆)",
+          "kolom": ["Domain", "Notasi", "Geometri Molekul", "Sudut Ikatan", "Contoh"],
+          "baris": [
+            ["2", "AX₂", "Linear", "180°", "BeCl₂, CO₂, HCN"],
+            ["3", "AX₃", "Trigonal planar", "120°", "BF₃, BCl₃, SO₃, NO₃⁻"],
+            ["4", "AX₄", "Tetrahedral", "109,5°", "CH₄, CCl₄, SiH₄, NH₄⁺"],
+            ["5", "AX₅", "Trigonal bipiramida", "90° (aksial) & 120° (ekuatorial)", "PCl₅, PF₅"],
+            ["6", "AX₆", "Oktahedral", "90°", "SF₆, PCl₆⁻"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "tetrahedral" },
+        "caption": "Amati geometri tetrahedral CH₄ (AX₄) dengan empat ikatan identik bersudut 109,5° di ruang tiga dimensi."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Pengaruh PEB pada Sudut Ikatan: Deret CH₄, NH₃, dan H₂O",
+      "layout": "split",
+      "paragraf": [
+        "Ketika sebagian domain ditempati oleh pasangan elektron bebas (PEB), kita harus membedakan ==geometri domain elektron== (dihitung dari PEI + PEB) dengan ==geometri molekul== (hanya melihat posisi inti atom-atomnya). Molekul CH₄, NH₃, dan H₂O sama-sama memiliki ==4 domain elektron (geometri domain tetrahedral)==, namun jumlah PEB-nya berbeda.",
+        "Karena PEB hanya tertarik oleh satu inti atom, awan elektronnya lebih mengembang dibanding PEI yang tertarik dua inti. Akibat urutan tolakan ==PEB–PEB > PEB–PEI > PEI–PEI==, sudut ikatan makin menyusut: ==CH₄ (0 PEB) = 109,5°== → ==NH₃ (1 PEB, piramida trigonal) = 107°== → ==H₂O (2 PEB, bentuk bengkok/V) = 104,5°==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Tiga Molekul Isodomain (4 Domain Elektron)",
+          "kolom": ["Molekul", "PEI (n)", "PEB (m)", "Notasi", "Geometri Molekul", "Sudut Ikatan"],
+          "baris": [
+            ["CH₄", "4", "0", "AX₄", "Tetrahedral", "109,5°"],
+            ["NH₃", "3", "1", "AX₃E", "Piramida trigonal", "107°"],
+            ["H₂O", "2", "2", "AX₂E₂", "Bengkok / huruf V", "104,5°"]
+          ],
+          "catatan": "Ikatan rangkap dua juga menempati ruang sedikit lebih lebar dari ikatan tunggal. Pada formaldehida (CH₂O, AX₃), sudut H–C=O ≈ 122° sedangkan H–C–H ≈ 116°."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "bent" },
+        "caption": "Bandingkan bentuk bengkok H₂O (104,5°) dengan tetrahedral CH₄ (109,5°) dan linear CO₂ (180°)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Geometri Domain 5 dan 6 (Molekul Hipervalen Ber-PEB)",
+      "layout": "wide",
+      "paragraf": [
+        "Pada geometri dasar ==5 domain (trigonal bipiramida)== terdapat dua posisi tak setara: 3 posisi ==ekuatorial== (sudut 120° antar-ekuatorial, hanya ada 2 tetangga 90°) dan 2 posisi ==aksial== (berhadapan 90° dengan 3 ikatan ekuatorial). Untuk meminimalkan tolakan 90°, ==PEB pada domain 5 SELALU menempati posisi ekuatorial==.",
+        "Sebaliknya, pada geometri ==6 domain (oktahedral)== keenam posisinya identik (semuanya 90°). Jika terdapat 1 PEB (AX₅E), terbentuk ==piramida segiempat== (contoh BrF₅). Jika terdapat 2 PEB (AX₄E₂), PEB kedua menempati sisi berseberangan 180° agar tolakan PEB–PEB minimum, menghasilkan bentuk ==segiempat planar== (contoh XeF₄)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Geometri Molekul Turunan Domain 5 (Trigonal Bipiramida) & Domain 6 (Oktahedral)",
+          "kolom": ["Domain", "Notasi", "Geometri Molekul", "Posisi PEB", "Sudut Utama", "Contoh"],
+          "baris": [
+            ["5", "AX₅", "Trigonal bipiramida", "Tidak ada", "90° & 120°", "PCl₅"],
+            ["5", "AX₄E", "Jungkat-jungkit (seesaw)", "1 di ekuatorial", "< 90° & < 120°", "SF₄"],
+            ["5", "AX₃E₂", "Bentuk-T (T-shaped)", "2 di ekuatorial", "< 90°", "ClF₃, BrF₃"],
+            ["5", "AX₂E₃", "Linear", "3 di ekuatorial", "180°", "XeF₂, I₃⁻"],
+            ["6", "AX₆", "Oktahedral", "Tidak ada", "90°", "SF₆"],
+            ["6", "AX₅E", "Piramida segiempat", "Sembarang (setara)", "< 90°", "BrF₅, IF₅"],
+            ["6", "AX₄E₂", "Segiempat planar", "2 berlawanan 180°", "90°", "XeF₄, ICl₄⁻"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Miskonsepsi VSEPR & Peran Geometri Molekul di Alam",
+      "layout": "wide",
+      "paragraf": [
+        "Bentuk 3D molekul bukanlah sekadar hafalan geometri, melainkan penentu langsung fungsi biologis dan sifat materi. Di dalam tubuh manusia, ==enzim dan reseptor obat bekerja dengan prinsip kunci dan gembok (lock-and-key)==: hanya molekul dengan bentuk ruang dan sudut ikatan komplementer yang dapat berikatan.",
+        "Demikian pula bentuk bengkok molekul air (104,5°) membuat distribusi muatannya tidak simetris sehingga air menjadi pelarut universal kehidupan, sedangkan bentuk linear CO₂ membuat molekulnya simetris meski ikatannya polar."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Teori VSEPR",
+          "item": [
+            {
+              "salah": "Molekul H₂O, BeCl₂, dan XeF₂ memiliki bentuk yang sama karena sama-sama berumus AB₂.",
+              "benar": "BeCl₂ (AX₂) dan XeF₂ (AX₂E₃) berbentuk linear (180°), sedangkan H₂O (AX₂E₂) berbentuk bengkok (104,5°).",
+              "alasan": "Jumlah PEB di atom pusat menentukan geometri domain: 2 domain (BeCl₂) & 5 domain (XeF₂) menata dua ligan 180°, sedangkan 4 domain (H₂O) menekuknya."
+            },
+            {
+              "salah": "Ikatan rangkap dua pada SO₂ atau CO₂ dihitung sebagai 2 domain elektron di VSEPR.",
+              "benar": "Setiap ikatan rangkap dua maupun rangkap tiga dihitung sebagai 1 domain elektron saja.",
+              "alasan": "Seluruh elektron dalam satu ikatan ganda berada di wilayah ruang yang sama di antara kedua inti atom."
+            },
+            {
+              "salah": "Geometri molekul NH₃ disebut tetrahedral karena memiliki 4 domain elektron.",
+              "benar": "Geometri domain elektron NH₃ adalah tetrahedral, tetapi geometri molekulnya adalah piramida trigonal (107°).",
+              "alasan": "Penamaan geometri molekul hanya meninjau posisi atom-atom yang terikat, sedangkan PEB tetap memengaruhi sudutnya."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Dampak Nyata Bentuk Molekul dalam Sains & Teknologi",
+          "item": [
+            {
+              "tag": "Farmasi",
+              "konteks": "Pengenalan Reseptor Obat & Aroma",
+              "penjelasan": "Sel penciuman hidung dan reseptor saraf membedakan molekul berdasarkan kontur geometri 3D dan posisi gugus fungsi."
+            },
+            {
+              "tag": "Material",
+              "konteks": "Kekerasan Intan (sp³ Tetrahedral) vs Grafit (sp² Planar)",
+              "penjelasan": "Jaringan tetrahedral 109,5° di intan memberi kekakuan 3D luar biasa, sedangkan lembaran planar 120° di grafit mudah tergelincir."
+            },
+            {
+              "tag": "Lingkungan",
+              "konteks": "Penyerapan Inframerah Gas Rumah Kaca",
+              "penjelasan": "Vibrasi tekuk dan ulur molekul bengkok H₂O serta linear CO₂ menyerap radiasi inframerah bumi pada panjang gelombang spesifik."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Domain Elektron dan Notasi VSEPR Molekul ClF₃ dan SF₄",
+      "soal": "Tentukan jumlah PEI (n), PEB (m), notasi AXₙEₘ, dan bentuk molekul untuk ClF₃ dan SF₄!",
+      "diketahui": [
+        "EV(Cl) = 7; EV(S) = 6; setiap atom F butuh 1 elektron ikatan",
+        "Rumus cepat: m = [EV(pusat) − Σ(ikatan ligan)] / 2"
+      ],
+      "strategi": "Hitung n dari jumlah atom F terikat, hitung m dengan rumus cepat, lalu cocokan n + m dengan turunan trigonal bipiramida.",
+      "langkahPenyelesaian": [
+        "Untuk ClF₃: n = 3 (3 atom F). m = (7 − 3(1)) / 2 = 4 / 2 = 2 PEB. Domain = 3 + 2 = 5 → notasi AX₃E₂.",
+        "Pada domain 5 (trigonal bipiramida), 2 PEB menempati 2 posisi ekuatorial → geometri molekul ClF₃ = bentuk-T (T-shaped).",
+        "Untuk SF₄: n = 4 (4 atom F). m = (6 − 4(1)) / 2 = 2 / 2 = 1 PEB. Domain = 4 + 1 = 5 → notasi AX₄E.",
+        "Pada domain 5, 1 PEB menempati 1 posisi ekuatorial → geometri molekul SF₄ = jungkat-jungkit (seesaw)."
+      ],
+      "jawabanAkhir": "ClF₃ = AX₃E₂ (bentuk-T) | SF₄ = AX₄E (jungkat-jungkit / seesaw)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Geometri Ion Poliatomik XeF₄ dan SO₃²⁻",
+      "soal": "Gunakan rumus domain elektron untuk menentukan notasi VSEPR dan bentuk molekul dari XeF₄ serta ion sulfit (SO₃²⁻)!",
+      "diketahui": [
+        "EV(Xe) = 8; ligan F butuh 1 e⁻ per atom",
+        "EV(S) = 6; ligan O butuh 2 e⁻ per atom; muatan ion SO₃²⁻ = −2 (menambah 2 e⁻)"
+      ],
+      "strategi": "Terapkan m = [EV(pusat) − Σ(elektron ikatan ligan) − q(ion)] / 2 dengan tetap memperhatikan tanda muatan anion.",
+      "langkahPenyelesaian": [
+        "XeF₄: n = 4. m = (8 − 4(1) − 0) / 2 = 4 / 2 = 2 PEB. Domain = 4 + 2 = 6 → notasi AX₄E₂.",
+        "Pada oktahedral (6 domain), 2 PEB berposisi berseberangan 180° sehingga keempat F sebidang → segiempat planar (sudut 90°).",
+        "SO₃²⁻: n = 3. m = (6 − 3(2) − (−2)) / 2 = (6 − 6 + 2) / 2 = 1 PEB. Domain = 3 + 1 = 4 → notasi AX₃E.",
+        "Notasi AX₃E menghasilkan geometri piramida trigonal (sudut < 109,5°)."
+      ],
+      "jawabanAkhir": "XeF₄ = AX₄E₂ (segiempat planar, 90°) | SO₃²⁻ = AX₃E (piramida trigonal)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Penjelasan Kuantitatif Kompresi Sudut Ikatan CH₄, NH₃, dan H₂O",
+      "soal": "Molekul CH₄, NH₃, dan H₂O sama-sama memiliki 4 domain elektron di sekitar atom pusatnya. Mengapa sudut ikatan berturut-turut menyusut dari 109,5° menjadi 107° dan 104,5°?",
+      "diketahui": [
+        "CH₄ (AX₄): 4 PEI, 0 PEB → sudut H–C–H = 109,5°",
+        "NH₃ (AX₃E): 3 PEI, 1 PEB → sudut H–N–H = 107°",
+        "H₂O (AX₂E₂): 2 PEI, 2 PEB → sudut H–O–H = 104,5°"
+      ],
+      "strategi": "Bandingkan kerapatan ruang pasangan elektron bebas (PEB) yang hanya terikat satu inti dengan pasangan elektron ikatan (PEI) yang terikat dua inti.",
+      "langkahPenyelesaian": [
+        "PEI tertarik oleh dua inti atom sehingga awan elektronnya lebih ramping dan memanjang di sepanjang sumbu ikatan.",
+        "PEB hanya ditarik oleh satu inti atom pusat sehingga awan elektronnya menyebar lebih lebar dan menghasilkan tolakan elektrostatik lebih kuat (PEB–PEB > PEB–PEI > PEI–PEI).",
+        "Pada NH₃, 1 PEB menekan ketiga ikatan N–H dari 109,5° menjadi 107°. Pada H₂O, tolakan dua PEB menekan kedua ikatan O–H lebih kuat lagi menjadi 104,5°."
+      ],
+      "jawabanAkhir": "Karena urutan kekuatan tolakan PEB–PEB > PEB–PEI > PEI–PEI; semakin banyak PEB pada atom pusat, semakin sempit sudut antar-PEI (109,5° > 107° > 104,5°)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengapa CO₂ Linear Sedangkan SO₂ Berbentuk Bengkok?",
+      "soal": "Gas CO₂ dan gas SO₂ sama-sama berformula AB₂ (satu atom pusat dan dua atom oksigen). Prediksikan bentuk geometri dan perkiraan sudut ikatan masing-masing gas tersebut!",
+      "diketahui": [
+        "CO₂: atom pusat C (EV = 4), 2 ligan O (butuh 2 e⁻ masing-masing)",
+        "SO₂: atom pusat S (EV = 6), 2 ligan O (butuh 2 e⁻ masing-masing)"
+      ],
+      "strategi": "Hitung n dan m untuk C pada CO₂ dan S pada SO₂, lalu bedakan notasi VSEPR-nya.",
+      "langkahPenyelesaian": [
+        "Pada CO₂: n = 2. m = (4 − 2(2)) / 2 = 0 PEB → AX₂ → bentuk linear, sudut ikatan tepat 180°.",
+        "Pada SO₂: n = 2. m = (6 − 2(2)) / 2 = 1 PEB → AX₂E (domain = 3, geometri domain trigonal planar).",
+        "Adanya 1 PEB di atom S menekan sudut O–S–O sedikit di bawah 120° (sekitar 119°) dengan bentuk molekul bengkok / huruf V."
+      ],
+      "jawabanAkhir": "CO₂ = linear (AX₂, 180°) | SO₂ = bengkok / V (AX₂E, ≈ 119°)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Notasi VSEPR & Bentuk",
+      "tipe": "hitungan",
+      "soal": "Tentukan jumlah PEI (n), jumlah PEB (m), notasi AXₙEₘ, serta bentuk molekul dari: (a) BCl₃, (b) PH₃, dan (c) CCl₄!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Molekul Hipervalen",
+      "tipe": "hitungan",
+      "soal": "Gunakan rumus domain elektron untuk menentukan notasi AXₙEₘ, posisi PEB, dan bentuk molekul dari BrF₅ (EV Br = 7) dan XeF₂ (EV Xe = 8)!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Kompresi Sudut Ikatan",
+      "tipe": "konsep",
+      "soal": "Mengapa sudut ikatan pada ion amonium (NH₄⁺) kembali melebar menjadi 109,5° dibandingkan molekul amonia (NH₃) yang bersudut 107°?"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Posisi PEB Domain 5",
+      "tipe": "konsep",
+      "soal": "Pada molekul SF₄ (AX₄E, geometri domain trigonal bipiramida), mengapa pasangan elektron bebas lebih memilih menempati posisi ekuatorial daripada posisi aksial? Hitung banyaknya tolakan sudut 90° pada kedua kemungkinan tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Ion Poliatomik",
+      "tipe": "hitungan",
+      "soal": "Tentukan jumlah PEI, PEB, notasi VSEPR, dan perkiraan sudut ikatan untuk ion karbonat (CO₃²⁻) dan ion triiodida (I₃⁻, dengan satu atom I sebagai pusat)!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Berdasarkan teori VSEPR, urutan kekuatan gaya tolakan antar-domain elektron dari yang paling kuat ke paling lemah adalah ....",
+      "options": [
+        "PEI–PEI > PEB–PEI > PEB–PEB",
+        "PEB–PEI > PEB–PEB > PEI–PEI",
+        "PEB–PEB > PEB–PEI > PEI–PEI",
+        "PEB–PEB = PEB–PEI = PEI–PEI",
+        "PEI–PEI > PEB–PEB > PEB–PEI"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pasangan notasi VSEPR dan sudut ikatan ideal yang tepat untuk molekul metana (CH₄) adalah ....",
+      "options": [
+        "AX₄ dengan sudut 109,5°",
+        "AX₄ dengan sudut 90°",
+        "AX₃E dengan sudut 107°",
+        "AX₂E₂ dengan sudut 104,5°",
+        "AX₄E₂ dengan sudut 90°"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Molekul amonia (NH₃) memiliki 3 ikatan N–H dan 1 pasangan elektron bebas pada atom N. Geometri molekul dan sudut ikatan H–N–H adalah ....",
+      "options": [
+        "Trigonal planar, 120°",
+        "Tetrahedral, 109,5°",
+        "Bengkok, 104,5°",
+        "Linear, 180°",
+        "Piramida trigonal, 107°"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Nilai sudut ikatan H–O–H pada molekul air (H₂O) adalah 104,5° karena ....",
+      "options": [
+        "Atom oksigen hanya memiliki 2 domain elektron tanpa PEB",
+        "Atom oksigen memiliki 2 PEB yang menekan kedua ikatan O–H lebih kuat daripada tolakan di CH₄ dan NH₃",
+        "Ikatan O–H adalah ikatan rangkap dua sehingga tolakannya melemah",
+        "Hidrogen saling tarik-menarik membentuk ikatan logam antarsesama H",
+        "Geometri domain elektron air adalah linear"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Molekul dengan atom pusat memiliki 3 PEI dan 0 PEB (notasi AX₃) seperti BF₃ berbentuk ....",
+      "options": [
+        "Piramida trigonal dengan sudut 107°",
+        "Bentuk-T dengan sudut 90°",
+        "Linear dengan sudut 180°",
+        "Trigonal planar dengan sudut 120°",
+        "Tetrahedral dengan sudut 109,5°"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Meskipun memiliki ikatan rangkap dua C=O, molekul CO₂ berbentuk linear (180°) karena pada atom pusat C terdapat ....",
+      "options": [
+        "4 domain ikatan tanpa PEB",
+        "2 domain ikatan dan 0 PEB",
+        "2 domain ikatan dan 2 PEB",
+        "3 domain ikatan dan 1 PEB",
+        "1 domain ikatan dan 3 PEB"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Molekul SF₄ (EV S = 6) memiliki 4 ikatan S–F dan 1 PEB (AX₄E). Bentuk geometri molekul SF₄ adalah ....",
+      "options": [
+        "Tetrahedral",
+        "Segiempat planar",
+        "Piramida segiempat",
+        "Jungkat-jungkit (seesaw)",
+        "Oktahedral"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Molekul XeF₄ (EV Xe = 8) memiliki 4 PEI dan 2 PEB (notasi AX₄E₂). Bentuk geometri molekul XeF₄ adalah ....",
+      "options": [
+        "Segiempat planar",
+        "Tetrahedral",
+        "Jungkat-jungkit",
+        "Piramida trigonal",
+        "Bentuk-T"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Molekul berikut yang memiliki bentuk geometri linear meskipun atom pusatnya dikelilingi 5 domain elektron (AX₂E₃) adalah ....",
+      "options": [
+        "H₂O",
+        "SO₂",
+        "XeF₂",
+        "ClF₃",
+        "NH₃"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Urutan sudut ikatan molekul dari yang PALING KECIL ke PALING BESAR adalah ....",
+      "options": [
+        "CO₂ < BF₃ < CH₄ < NH₃ < H₂O",
+        "NH₃ < H₂O < CH₄ < BF₃ < CO₂",
+        "CH₄ < NH₃ < H₂O < BF₃ < CO₂",
+        "BF₃ < CO₂ < CH₄ < NH₃ < H₂O",
+        "H₂O (104,5°) < NH₃ (107°) < CH₄ (109,5°) < BF₃ (120°) < CO₂ (180°)"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa mengetahui jumlah pasangan elektron bebas (PEB) sama pentingnya dengan mengetahui jumlah atom terikat saat meramalkan sudut ikatan dan bentuk molekul?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Dari materi hari ini, bagaimana hubungan antara perbedaan sudut CH₄ (109,5°), NH₃ (107°), dan H₂O (104,5°) dengan cara kerja tolakan domain elektron VSEPR?"
+    }
+  ]
+}

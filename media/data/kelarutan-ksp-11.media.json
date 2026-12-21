@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "kelarutan-ksp-11",
+  "meta": {
+    "judul": "Kelarutan (s) dan Tetapan Hasil Kali Kelarutan (Ksp)",
+    "subjudul": "Menghubungkan kesetimbangan heterogen garam sukar larut dengan ungkapan Ksp berdasarkan stoikiometri ion (s², 4s³, 27s⁴, 108s⁵) untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Buffer, Hidrolisis & Kelarutan (Ksp)",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Kesetimbangan kimia heterogen (padatan murni tidak masuk rumus K)",
+      "Konsep mol, massa molar (Mr), dan molaritas larutan (M)",
+      "Penulisan ionisasi garam dan penyetaraan muatan ion"
+    ],
+    "kataKunci": [
+      "kelarutan molar s",
+      "hasil kali kelarutan Ksp",
+      "larutan tepat jenuh",
+      "kesetimbangan heterogen",
+      "stoikiometri ion",
+      "AB, AB₂, AB₃, A₂B₃"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan makna fisis kelarutan molar (s) dan tetapan hasil kali kelarutan (Ksp) pada larutan tepat jenuh.",
+      "Menurunkan hubungan matematis Ksp dengan s untuk berbagai tipe stoikiometri garam sukar larut (AB, AB₂, AB₃, dan A₂B₃).",
+      "Membandingkan kelarutan nyata dua garam berbeda stoikiometri tanpa terjebak membandingkan nilai Ksp secara langsung."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَنَزَّلْنَا مِنَ السَّمَاءِ مَاءً مُبَارَكًا فَأَنبَتْنَا بِهِ جَنَّاتٍ وَحَبَّ الْحَصِيدِ",
+    "arti": "Dan Kami turunkan dari langit air yang penuh keberkahan, lalu Kami tumbuhkan dengan air itu kebun-kebun dan biji-biji tanaman yang dapat dipanen.",
+    "sumber": "QS. Qaf (50): 9",
+    "tadabbur": "Air hujan yang meresap ke bebatuan kapur melarutkan mineral sesuai batas kesetimbangan kelarutan (Ksp) yang sangat terukur. Jika mineral larut terlalu bebas, tulang dan batuan akan runtuh; jika tak larut sama sekali, tumbuhan tak akan memperoleh unsur hara terlarut."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Kelarutan (s) dan Ksp",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan konsep lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ksp-definisi",
+        "label": "Kelarutan (s) & Jenuh",
+        "ringkasan": "Kelarutan (s) adalah konsentrasi maksimum zat terlarut dalam larutan tepat jenuh (mol/L atau g/L).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ksp-ungkapan",
+        "label": "Ungkapan Ksp Heterogen",
+        "ringkasan": "Ksp = [Aʸ⁺]ˣ [Bˣ⁻]ʸ; padatan murni tidak ditulis dalam rumus dan Ksp hanya bergantung suhu.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ksp-eksponen",
+        "label": "Hubungan Ksp dan s",
+        "ringkasan": "AB → s²; AB₂/A₂B → 4s³; AB₃/A₃B → 27s⁴; A₂B₃/A₃B₂ → 108s⁵.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ksp-banding",
+        "label": "Bandingkan Kelarutan Nyata",
+        "ringkasan": "Garam dengan tipe stoikiometri berbeda tidak bisa dibandingkan kelarutannya hanya dari besar-kecilnya Ksp.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ksp-miskon",
+        "label": "Anti-Miskonsepsi & Konteks",
+        "ringkasan": "Menambah padatan ke larutan jenuh tidak meningkatkan s maupun Ksp; relevan untuk batu ginjal dan kapur stalaktit.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Konversi Kelarutan Massa ke Kelarutan Molar",
+      "rumus": "s = [[massa terlarut (g)|Mr × V (L)]]",
+      "keterangan": "Satuan kelarutan molar s adalah mol/L (M); untuk mengonversi ke g/L kalikan s dengan Mr."
+    },
+    {
+      "label": "Kelarutan Garam Tipe AB (x=1, y=1)",
+      "rumus": "Ksp = s² || s = √Ksp",
+      "keterangan": "Contoh: AgCl, BaSO₄, CaCO₃, PbS (total 2 ion)."
+    },
+    {
+      "label": "Kelarutan Garam Tipe AB₂ atau A₂B (x=1, y=2)",
+      "rumus": "Ksp = 4s³ || s = ∛([[Ksp|4]])",
+      "keterangan": "Contoh: PbI₂, Mg(OH)₂, CaF₂, Ag₂CrO₄ (total 3 ion)."
+    },
+    {
+      "label": "Kelarutan Garam Tipe AB₃ atau A₃B (x=1, y=3)",
+      "rumus": "Ksp = 27s⁴ || s = ⁴√([[Ksp|27]])",
+      "keterangan": "Contoh: Fe(OH)₃, Al(OH)₃, Ag₃PO₄ (total 4 ion)."
+    },
+    {
+      "label": "Kelarutan Garam Tipe A₂B₃ atau A₃B₂ (x=2, y=3)",
+      "rumus": "Ksp = 108s⁵ || s = ⁵√([[Ksp|108]])",
+      "keterangan": "Contoh: Ca₃(PO₄)₂, Bi₂S₃, Al₂(CO₃)₃ (total 5 ion)."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Ksp AgCl",
+      "nilai": "1,8 × 10⁻¹⁰ (25 °C)",
+      "catatan": "Tipe AB (s ≈ 1,34 × 10⁻⁵ M)"
+    },
+    {
+      "simbol": "Ksp Ag₂CrO₄",
+      "nilai": "1,1 × 10⁻¹² (25 °C)",
+      "catatan": "Tipe A₂B (s ≈ 6,5 × 10⁻⁵ M)"
+    },
+    {
+      "simbol": "Ksp Mg(OH)₂",
+      "nilai": "1,8 × 10⁻¹¹ (25 °C)",
+      "catatan": "Tipe AB₂ (komponen antasida)"
+    },
+    {
+      "simbol": "Ksp Ca₃(PO₄)₂",
+      "nilai": "2,0 × 10⁻²⁹ (25 °C)",
+      "catatan": "Tipe A₃B₂ (mineral utama tulang dan gigi)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Saat garam dapur terus ditambahkan ke air hingga tak mau larut lagi dan tersisa endapan di dasar gelas, apakah proses melarut benar-benar berhenti, dan mengapa Ksp Ag₂CrO₄ lebih kecil daripada AgCl tetapi kelarutan molarnya justru lebih besar?",
+    "narasi": [
+      "Di dalam gelas kimia berisi ==larutan tepat jenuh== bersama endapan kristal di dasarnya, berlangsung ==kesetimbangan dinamis heterogen==: kecepatan ion-ion melepaskan diri dari permukaan kristal sama persis dengan kecepatan ion-ion di larutan mengendap kembali ke kisi kristal.",
+      "Batas maksimum konsentrasi zat yang sanggup larut dalam 1 liter pelarut pada suhu tertentu disebut ==kelarutan molar (s)==, sedangkan hasil kali konsentrasi ion-ion penyusunnya dipangkatkan koefisien masing-masing disebut ==tetapan hasil kali kelarutan (Ksp)==."
+    ],
+    "gambar": {
+      "src": "./assets/img/kelarutan-ksp-11/fenomena.webp",
+      "alt": "Gelas kimia berisi larutan jenuh berwarna hijau toska dengan bola ion kation dan anion terlarut di dalam cairan serta dua gundukan endapan kristal putih di dasar gelas.",
+      "caption": "Kesetimbangan dinamis pada larutan jenuh: laju pelarutan padatan kristal di dasar gelas sama dengan laju pengendapan kembali ion terlarut.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-solvent",
+          "x": 35,
+          "y": 46,
+          "label": "Medium Pelarut Air (Larutan Tepat Jenuh)",
+          "penjelasan": "Menampung konsentrasi ion maksimum yang diizinkan oleh Ksp pada suhu tetap; penambahan padatan lebih lanjut tidak menaikkan konsentrasi larutan."
+        },
+        {
+          "id": "hs-cation",
+          "x": 52,
+          "y": 38,
+          "label": "Kation Terlarut (Aʸ⁺)",
+          "penjelasan": "Ion bermuatan positif yang terhidrasi oleh molekul air; jumlah konsentrasinya mengikuti koefisien x pada stoikiometri garam AₓBᵧ."
+        },
+        {
+          "id": "hs-anion",
+          "x": 64,
+          "y": 59,
+          "label": "Anion Terlarut (Bˣ⁻)",
+          "penjelasan": "Ion bermuatan negatif terhidrasi dengan konsentrasi y·s dalam larutan jenuh murni."
+        },
+        {
+          "id": "hs-precipitate",
+          "x": 50,
+          "y": 80,
+          "label": "Padatan Endapan Kristal (AₓBᵧ(s))",
+          "penjelasan": "Padatan murni memiliki aktivitas tetap (= 1) sehingga tidak dituliskan di dalam persamaan Ksp, namun tetap menyediakan permukaan kesetimbangan dinamis."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Kelarutan (s) dan Kesetimbangan Dinamis Larutan Jenuh",
+      "layout": "split",
+      "paragraf": [
+        "==Kelarutan (solubility, s)== adalah jumlah maksimum suatu zat yang dapat larut dalam sejumlah tertentu pelarut pada suhu tertentu untuk membentuk larutan tepat jenuh. Dalam perhitungan kimia kesetimbangan, kelarutan dinyatakan sebagai ==kelarutan molar (mol/L atau M)==.",
+        "Untuk padatan ionik sukar larut seperti AgCl, ketika dicampur dengan air terjadi dua proses berlawanan secara bersamaan: pelarutan kristal menjadi ion Ag⁺ dan Cl⁻ serta pengendapan kembali ion menjadi padatan AgCl(s). Saat ==laju pelarutan = laju pengendapan==, larutan disebut jenuh dan konsentrasi ion tidak lagi berubah."
+      ],
+      "poinKunci": [
+        "Satuan kelarutan: mol/L (M) untuk perhitungan Ksp, atau g/L dan g/100 mL air",
+        "Larutan jenuh bersifat dinamis (reaksi maju dan balik terus berlangsung dengan laju sama)",
+        "Kelarutan zat padat dalam air umumnya meningkat jika suhu dinaikkan (pelarutan endoterm)"
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "ksp" },
+        "caption": "Eksplorasi hubungan antara konsentrasi ion [Ag⁺] dan [Cl⁻] terhadap nilai hasil kali ion Qsp dan ambang kelarutan jenuh Ksp AgCl (1,8 × 10⁻¹⁰)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Menuliskan Ungkapan Tetapan Hasil Kali Kelarutan (Ksp)",
+      "layout": "wide",
+      "paragraf": [
+        "Perhatikan persamaan kesetimbangan umum garam sukar larut: ==AₓBᵧ(s) ⇌ x Aʸ⁺(aq) + y Bˣ⁻(aq)==. Karena kesetimbangan ini melibatkan fasa padat dan fasa larutan (heterogen), maka ==padatan murni AₓBᵧ(s) memiliki konsentrasi tetap dan tidak dimasukkan ke dalam tetapan kesetimbangan==.",
+        "Tetapan kesetimbangan yang tersisa disebut tetapan hasil kali kelarutan (Ksp), yaitu perkalian konsentrasi molar ion-ion dalam larutan tepat jenuh yang masing-masing dipangkatkan koefisien stoikiometrinya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Definisi Umum Tetapan Hasil Kali Kelarutan (Ksp)",
+          "syarat": "Larutan berada dalam kondisi tepat jenuh (setimbang) pada suhu konstan; fasa padat (s) diabaikan",
+          "rumus": "AₓBᵧ(s) ⇌ x Aʸ⁺(aq) + y Bˣ⁻(aq) || Ksp = [Aʸ⁺]ˣ · [Bˣ⁻]ʸ",
+          "kapanDipakai": "Menuliskan persamaan Ksp garam sukar larut dari reaksi ionisasi setaranya",
+          "keterangan": [
+            { "simbol": "Ksp", "arti": "tetapan hasil kali kelarutan (konstan selama T tetap)", "satuan": "tanpa satuan" },
+            { "simbol": "[Aʸ⁺], [Bˣ⁻]", "arti": "konsentrasi kesetimbangan ion dalam larutan jenuh", "satuan": "mol/L (M)" },
+            { "simbol": "x, y", "arti": "koefisien stoikiometri kation dan anion", "satuan": "bilangan bulat" }
+          ],
+          "catatan": "Ksp hanya dipengaruhi oleh suhu (T). Menambah padatan AₓBᵧ(s) lebih banyak ke dasar wadah tidak mengubah nilai Ksp."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Hubungan Ksp dan Kelarutan Molar (s) Berbagai Tipe Garam",
+      "layout": "wide",
+      "paragraf": [
+        "Jika dalam pelarut air murni kelarutan molar garam AₓBᵧ adalah ==s== mol/L, maka menurut perbandingan koefisien reaksi disosiasi dihasilkan ==[Aʸ⁺] = x·s== dan ==[Bˣ⁻] = y·s==. Substitusi ke persamaan Ksp menghasilkan rumus pangkat yang khas untuk setiap jumlah ion.",
+        "Jangan menghafal rumus akhir secara membabi buta—biasakan selalu menurunkan dari koefisien ionisasinya agar tidak tertukar antara tipe AB₂ (4s³), AB₃ (27s⁴), dan A₂B₃ (108s⁵)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Hubungan Ksp dan Kelarutan Molar (s) dalam Air Murni",
+          "syarat": "Berlaku HANYA untuk garam yang dilarutkan dalam air murni (tanpa ion senama dan tanpa reaksi hidrolisis lanjut)",
+          "rumus": "Ksp = (x·s)ˣ · (y·s)ʸ = xˣ · yʸ · s⁽ˣ⁺ʸ⁾ || AB: s²  |  AB₂: 4s³  |  AB₃: 27s⁴  |  A₂B₃: 108s⁵",
+          "kapanDipakai": "Menghitung nilai Ksp dari kelarutan s, atau mencari kelarutan molar s dalam air murni dari data Ksp",
+          "keterangan": [
+            { "simbol": "s", "arti": "kelarutan molar garam dalam air murni", "satuan": "mol/L (M)" },
+            { "simbol": "x + y", "arti": "jumlah total koefisien ion per satuan rumus garam (n)", "satuan": "ion" }
+          ]
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tabel Turunan Ksp untuk Empat Tipe Stoikiometri Garam",
+          "kolom": ["Tipe Garam", "Reaksi Ionisasi", "Konsentrasi Ion", "Rumus Ksp", "Rumus s"],
+          "baris": [
+            ["AB (n = 2)", "AgCl(s) ⇌ Ag⁺ + Cl⁻", "[Ag⁺] = s, [Cl⁻] = s", "==Ksp = s²==", "s = √Ksp"],
+            ["AB₂ / A₂B (n = 3)", "PbI₂(s) ⇌ Pb²⁺ + 2I⁻", "[Pb²⁺] = s, [I⁻] = 2s", "==Ksp = 4s³==", "s = ∛(Ksp / 4)"],
+            ["AB₃ / A₃B (n = 4)", "Fe(OH)₃(s) ⇌ Fe³⁺ + 3OH⁻", "[Fe³⁺] = s, [OH⁻] = 3s", "==Ksp = 27s⁴==", "s = ⁴√(Ksp / 27)"],
+            ["A₂B₃ / A₃B₂ (n = 5)", "Ca₃(PO₄)₂(s) ⇌ 3Ca²⁺ + 2PO₄³⁻", "[Ca²⁺] = 3s, [PO₄³⁻] = 2s", "==Ksp = 108s⁵==", "s = ⁵√(Ksp / 108)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Menghindari Jebakan Membandingkan Ksp Lintas Stoikiometri",
+      "layout": "wide",
+      "paragraf": [
+        "Aturan emas Ksp: ==nilai Ksp dapat langsung dipakai untuk mengurutkan kelarutan HANYA JIKA tipe stoikiometri garamnya sama== (misalnya sesama tipe AB: AgCl vs AgBr vs AgI).",
+        "Apabila jumlah ionnya berbeda—misalnya membandingkan ==AgCl (AB, Ksp = 1,8 × 10⁻¹⁰)== dengan ==Ag₂CrO₄ (A₂B, Ksp = 1,1 × 10⁻¹²)==—kamu wajib menghitung nilai ==s== masing-masing terlebih dahulu. Terbukti s(AgCl) = √(1,8×10⁻¹⁰) ≈ 1,34 × 10⁻⁵ M, sedangkan s(Ag₂CrO₄) = ∛(1,1×10⁻¹² / 4) ≈ 6,5 × 10⁻⁵ M. Jadi Ag₂CrO₄ hampir 5 kali lebih mudah larut daripada AgCl!"
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Langkah Aman Mengurutkan Kelarutan Beberapa Garam",
+          "langkah": [
+            "Tulis reaksi ionisasi masing-masing garam dan tentukan jumlah total ionnya (n = 2, 3, 4, atau 5).",
+            "Jika seluruh garam bertipe sama (misal semua AB), garam dengan Ksp terbesar langsung memiliki s terbesar.",
+            "Jika tipenya berbeda (campuran AB, AB₂, AB₃), hitung s tiap garam memakai rumus s², 4s³, 27s⁴, atau 108s⁵ lalu urutkan nilai s-nya."
+          ],
+          "kesimpulan": "Ksp kecil pada garam bervalensi tinggi (n = 3 atau 4) sering kali menghasilkan kelarutan molar s yang lebih besar daripada garam n = 2."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Makna Ksp dalam Biologi serta Geologi",
+      "layout": "wide",
+      "paragraf": [
+        "Kesetimbangan kelarutan berperan krusial menjaga struktur mineral tubuh dan bentang alam karst di bumi."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Kelarutan dan Ksp",
+          "item": [
+            {
+              "salah": "Nilai Ksp lebih besar pasti berarti garam tersebut lebih mudah larut dalam air.",
+              "benar": "Hanya berlaku bila jumlah total ion per molekul garam sama.",
+              "alasan": "Pada Ag₂CrO₄ (3 ion), akar pangkat tiga dari Ksp/4 menghasilkan nilai s lebih besar dibanding akar kuadrat Ksp AgCl (2 ion) meski Ksp Ag₂CrO₄ lebih kecil."
+            },
+            {
+              "salah": "Pada rumus Ksp PbI₂ = [Pb²⁺][I⁻]², jika [I⁻] = 2s maka [I⁻]² ditulis sebagai (s)² atau 2s².",
+              "benar": "Koefisien 2 masuk ke dalam konsentrasi SEBELUM dikuadratkan: [I⁻]² = (2s)² = 4s².",
+              "alasan": "Kesalahan lupa menguadratkan angka koefisien akan mengubah 4s³ menjadi 2s³ yang keliru."
+            },
+            {
+              "salah": "Menambah padatan AgCl ke dalam larutan jenuh AgCl akan meningkatkan kelarutan atau nilai Ksp.",
+              "benar": "Penambahan padatan murni tidak mengubah [Ag⁺], [Cl⁻], s, maupun Ksp.",
+              "alasan": "Larutan sudah berada pada kapasitas maksimumnya dan padatan beraktivitas konstan (= 1)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Ksp dalam Kesehatan dan Alam",
+          "item": [
+            {
+              "tag": "Medis",
+              "konteks": "Batu Ginjal Kalsium Oksalat (CaC₂O₄)",
+              "penjelasan": "Ksp CaC₂O₄ sangat kecil (2,3 × 10⁻⁹); kekurangan minum meningkatkan konsentrasi Ca²⁺ dan C₂O₄²⁻ urin hingga melewati batas Ksp dan mengkristal."
+            },
+            {
+              "tag": "Radiologi",
+              "konteks": "Suspensi Barium Sulfat (BaSO₄)",
+              "penjelasan": "Ion Ba²⁺ sangat beracun, namun BaSO₄ aman diminum sebagai zat kontras sinar-X karena Ksp-nya sangat kecil (1,1 × 10⁻¹⁰) sehingga hampir tidak melepas ion bebas."
+            },
+            {
+              "tag": "Geologi",
+              "konteks": "Stalaktit dan Stalagmit Gua Kapur",
+              "penjelasan": "Kesetimbangan CaCO₃ (Ksp = 4,5 × 10⁻⁹) tergeser perlahan saat gas CO₂ terlepas dari tetesan air gua, mengendapkan mineral kapur ribuan tahun."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Merumuskan Hubungan Ksp dan s untuk Tiga Tipe Garam",
+      "soal": "Tuliskan reaksi kesetimbangan kelarutan, ungkapan Ksp, dan rumus Ksp dalam kelarutan molar s untuk: (a) Ag₂CrO₄, (b) Al(OH)₃, dan (c) Ca₃(PO₄)₂!",
+      "diketahui": [
+        "Muatan ion: Ag⁺, CrO₄²⁻, Al³⁺, OH⁻, Ca²⁺, PO₄³⁻"
+      ],
+      "strategi": "Setarakan reaksi disosiasi padatan garam, nyatakan konsentrasi tiap ion dalam kelipatan s, lalu substitusikan ke persamaan Ksp.",
+      "langkahPenyelesaian": [
+        "(a) Ag₂CrO₄(s) ⇌ 2 Ag⁺(aq) + CrO₄²⁻(aq) → [Ag⁺] = 2s, [CrO₄²⁻] = s → Ksp = [Ag⁺]²[CrO₄²⁻] = (2s)²(s) = 4s³.",
+        "(b) Al(OH)₃(s) ⇌ Al³⁺(aq) + 3 OH⁻(aq) → [Al³⁺] = s, [OH⁻] = 3s → Ksp = [Al³⁺][OH⁻]³ = (s)(3s)³ = 27s⁴.",
+        "(c) Ca₃(PO₄)₂(s) ⇌ 3 Ca²⁺(aq) + 2 PO₄³⁻(aq) → [Ca²⁺] = 3s, [PO₄³⁻] = 2s → Ksp = [Ca²⁺]³[PO₄³⁻]² = (3s)³(2s)² = 27s³ · 4s² = 108s⁵."
+      ],
+      "jawabanAkhir": "(a) Ksp = 4s³; (b) Ksp = 27s⁴; (c) Ksp = 108s⁵."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Nilai Ksp PbI₂ dari Data Kelarutan Molar",
+      "soal": "Pada suhu 25 °C, kelarutan molar timbal(II) iodida (PbI₂) dalam air murni adalah 1,5 × 10⁻³ mol/L. Hitunglah nilai Ksp PbI₂ pada suhu tersebut!",
+      "diketahui": [
+        "s(PbI₂) = 1,5 × 10⁻³ M",
+        "PbI₂(s) ⇌ Pb²⁺(aq) + 2 I⁻(aq) (tipe AB₂)"
+      ],
+      "strategi": "Tentukan [Pb²⁺] = s dan [I⁻] = 2s, lalu masukkan ke Ksp = 4s³.",
+      "langkahPenyelesaian": [
+        "[Pb²⁺] = 1,5 × 10⁻³ M dan [I⁻] = 2 × 1,5 × 10⁻³ = 3,0 × 10⁻³ M.",
+        "Ksp = [Pb²⁺][I⁻]² = (1,5 × 10⁻³) × (3,0 × 10⁻³)²",
+        "Ksp = (1,5 × 10⁻³) × (9,0 × 10⁻⁶) = 1,35 × 10⁻⁸."
+      ],
+      "jawabanAkhir": "Ksp PbI₂ = 1,35 × 10⁻⁸."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Kelarutan Molar dan Massa Terlarut Mg(OH)₂",
+      "soal": "Diketahui Ksp Mg(OH)₂ = 3,2 × 10⁻¹¹ dan Mr Mg(OH)₂ = 58 g/mol. Hitunglah kelarutan molar (mol/L) dan massa maksimum Mg(OH)₂ (dalam mg) yang dapat larut dalam 1 liter air!",
+      "diketahui": [
+        "Ksp Mg(OH)₂ = 3,2 × 10⁻¹¹ = 32 × 10⁻¹²",
+        "Mg(OH)₂(s) ⇌ Mg²⁺(aq) + 2 OH⁻(aq) (Ksp = 4s³)",
+        "Mr Mg(OH)₂ = 58 g/mol; V = 1 L"
+      ],
+      "strategi": "Cari s dari Ksp = 4s³, kemudian kalikan s dengan Mr dan V untuk memperoleh massa terlarut dalam gram dan miligram.",
+      "langkahPenyelesaian": [
+        "4s³ = 32 × 10⁻¹² → s³ = 8 × 10⁻¹² → s = 2,0 × 10⁻⁴ mol/L.",
+        "Massa dalam 1 L = n × Mr = (2,0 × 10⁻⁴ mol) × 58 g/mol = 0,0116 g.",
+        "Konversi ke miligram: 0,0116 g × 1.000 = 11,6 mg."
+      ],
+      "jawabanAkhir": "s = 2,0 × 10⁻⁴ mol/L; massa terlarut maksimum dalam 1 L air = 11,6 mg."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Membandingkan Kelarutan Nyata AgCl vs Ag₂CrO₄",
+      "soal": "Diketahui Ksp AgCl = 1,6 × 10⁻¹⁰ (√1,6 ≈ 1,26) dan Ksp Ag₂CrO₄ = 4,0 × 10⁻¹². Garam manakah yang memiliki kelarutan molar lebih besar dalam air murni?",
+      "diketahui": [
+        "AgCl (tipe AB): Ksp = s² = 1,6 × 10⁻¹⁰",
+        "Ag₂CrO₄ (tipe A₂B): Ksp = 4s³ = 4,0 × 10⁻¹²"
+      ],
+      "strategi": "Hitung kelarutan molar s masing-masing garam terlebih dahulu karena stoikiometrinya berbeda.",
+      "langkahPenyelesaian": [
+        "s(AgCl) = √(1,6 × 10⁻¹⁰) ≈ 1,26 × 10⁻⁵ mol/L.",
+        "s(Ag₂CrO₄) = ∛(4,0 × 10⁻¹² / 4) = ∛(1,0 × 10⁻¹²) = 1,0 × 10⁻⁴ mol/L.",
+        "Bandingkan: 1,0 × 10⁻⁴ M > 1,26 × 10⁻⁵ M (hampir 8 kali lipat lebih larut)."
+      ],
+      "jawabanAkhir": "Ag₂CrO₄ memiliki kelarutan molar lebih besar (1,0 × 10⁻⁴ M) meskipun nilai Ksp-nya lebih kecil daripada AgCl."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Menghitung Ksp dari Kelarutan",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 0,0143 g padatan AgCl (Mr = 143 g/mol) tepat jenuh melarut dalam 10 liter air pada suhu 25 °C. Hitunglah kelarutan molar s dan nilai Ksp AgCl pada suhu tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Menghitung Kelarutan Tipe AB₃",
+      "tipe": "hitungan",
+      "soal": "Diketahui Ksp basa sukar larut L(OH)₃ = 2,7 × 10⁻¹⁵ pada suhu 25 °C. Hitunglah kelarutan molar L(OH)₃ dalam air murni dan tentukan pH larutan jenuhnya!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Stoikiometri Tipe A₂B₃",
+      "tipe": "hitungan",
+      "soal": "Jika kelarutan molar garam A₂B₃ dalam air murni dinyatakan sebagai 1,0 × 10⁻⁴ mol/L, hitunglah konsentrasi masing-masing ion A³⁺ dan B²⁻ serta nilai Ksp garam tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Perbandingan Lintas Stoikiometri",
+      "tipe": "konsep",
+      "soal": "Mengapa nilai Ksp tidak boleh langsung dipakai untuk menyimpulkan garam mana yang lebih mudah larut apabila garam-garam tersebut memiliki jumlah ion yang berbeda (misal tipe AB dibanding AB₂)?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Kesetimbangan Heterogen & Penambahan Padatan",
+      "tipe": "konsep",
+      "soal": "Ke dalam gelas kimia berisi 250 mL larutan jenuh BaSO₄ yang sudah memiliki endapan di dasarnya, ditambahkan lagi 5 gram serbuk BaSO₄ padat pada suhu tetap. Apakah konsentrasi [Ba²⁺] dan nilai Ksp bertambah? Jelaskan alasannya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Ungkapan tetapan hasil kali kelarutan (Ksp) yang BENAR untuk garam besi(III) hidroksida, Fe(OH)₃, adalah ....",
+      "options": [
+        "Ksp = [Fe³⁺][OH⁻]",
+        "Ksp = [Fe³⁺][OH⁻]³",
+        "Ksp = [Fe³⁺]³[OH⁻]",
+        "Ksp = [Fe³⁺][3 OH⁻]³ / [Fe(OH)₃]",
+        "Ksp = [Fe³⁺]²[OH⁻]³"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika kelarutan molar garam Ca₃(PO₄)₂ dalam air murni dinyatakan dengan s mol/L, maka hubungan Ksp terhadap s adalah ....",
+      "options": [
+        "Ksp = 4s³",
+        "Ksp = 27s⁴",
+        "Ksp = 36s⁵",
+        "Ksp = 108s⁵",
+        "Ksp = 6s⁵"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Diketahui Ksp AgBr = 4,9 × 10⁻¹³ pada 25 °C. Kelarutan molar AgBr dalam air murni adalah ....",
+      "options": [
+        "7,0 × 10⁻⁷ M",
+        "7,0 × 10⁻⁶ M",
+        "4,9 × 10⁻⁷ M",
+        "2,45 × 10⁻¹³ M",
+        "3,5 × 10⁻⁷ M"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika Ksp L(OH)₂ adalah 4,0 × 10⁻¹², maka kelarutan molar basa sukar larut L(OH)₂ dalam air murni adalah ....",
+      "options": [
+        "2,0 × 10⁻⁶ M",
+        "1,0 × 10⁻⁶ M",
+        "4,0 × 10⁻⁴ M",
+        "2,0 × 10⁻⁴ M",
+        "1,0 × 10⁻⁴ M"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Suatu larutan jenuh garam X(OH)₃ dalam air memiliki pH = 10 pada 25 °C. Nilai Ksp X(OH)₃ adalah ....",
+      "options": [
+        "1,0 × 10⁻¹⁶",
+        "2,7 × 10⁻¹⁵",
+        "3,33 × 10⁻¹⁷",
+        "1,0 × 10⁻¹²",
+        "9,0 × 10⁻¹⁶"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Garam berikut yang memiliki kelarutan molar PALING BESAR dalam air murni adalah ....",
+      "options": [
+        "AB (Ksp = 1,0 × 10⁻⁸)",
+        "AC (Ksp = 1,0 × 10⁻¹⁰)",
+        "AD (Ksp = 4,0 × 10⁻¹²)",
+        "AE (Ksp = 9,0 × 10⁻¹⁴)",
+        "AF (Ksp = 1,6 × 10⁻¹⁶)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Sebanyak 1 liter larutan jenuh PbSO₄ (Mr = 303 g/mol) mengandung 3,03 × 10⁻² gram zat terlarut. Nilai Ksp PbSO₄ adalah ....",
+      "options": [
+        "1,0 × 10⁻⁴",
+        "1,0 × 10⁻⁶",
+        "1,0 × 10⁻⁸",
+        "4,0 × 10⁻¹²",
+        "3,03 × 10⁻⁸"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Diketahui Ksp beberapa garam tipe A₂B dan AB₂: CuI (AB) = 1 × 10⁻¹², Ag₂S (A₂B) = 4 × 10⁻⁵¹, dan PbCl₂ (AB₂) = 3,2 × 10⁻⁵. Alasan mengapa PbCl₂ jauh lebih mudah larut daripada CuI adalah ....",
+      "options": [
+        "PbCl₂ memiliki massa molekul relatif lebih kecil",
+        "Ion Cl⁻ bersifat basa kuat sehingga terhidrolisis sempurna",
+        "Nilai Ksp PbCl₂ jauh lebih kecil daripada CuI",
+        "Padatan PbCl₂ masuk dalam penyebut rumus Ksp",
+        "Kelarutan molar PbCl₂ (∛(Ksp/4) = 2 × 10⁻² M) jauh lebih besar daripada CuI (10⁻⁶ M)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Faktor utama yang mengubah nilai numerik tetapan hasil kali kelarutan (Ksp) suatu garam sukar larut adalah ....",
+      "options": [
+        "Penambahan padatan garam yang sama",
+        "Perubahan suhu sistem",
+        "Penambahan volume air murni",
+        "Penambahan ion senama ke dalam larutan",
+        "Pengadukan mekanis yang lebih cepat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika Ksp Al(OH)₃ = 2,7 × 10⁻¹⁹, maka konsentrasi ion OH⁻ dalam larutan tepat jenuh Al(OH)₃ dalam air murni adalah ....",
+      "options": [
+        "1,0 × 10⁻⁵ M",
+        "3,0 × 10⁻⁶ M",
+        "9,0 × 10⁻⁵ M",
+        "3,0 × 10⁻⁵ M",
+        "2,7 × 10⁻⁵ M"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara memastikan kamu tidak salah menentukan koefisien pangkat pada rumus Ksp = 4s³, 27s⁴, dan 108s⁵?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa membandingkan nilai Ksp secara langsung untuk dua garam berbeda jumlah ion dapat menghasilkan kesimpulan yang keliru?"
+    }
+  ]
+}

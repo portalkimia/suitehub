@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "kesetimbangan-dinamis-kc-qc-11",
+  "meta": {
+    "judul": "Kesetimbangan Kimia Dinamis, Tetapan Kc & Kp, dan Kuosien Reaksi (Qc)",
+    "subjudul": "Membedakan v maju = v balik dari konsentrasi sama, menghitung Kc, Kp = Kc(RT)^Δn, dan memprediksi arah reaksi dengan Qc untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 4: Kesetimbangan Kimia Dinamis",
+    "estimasiMenit": 55,
+    "prasyarat": ["Laju reaksi", "Konsentrasi molar (M) dan tekanan parsial gas (atm)"],
+    "kataKunci": ["kesetimbangan dinamis", "Kc", "Kp", "Qc", "heterogen", "kuosien reaksi"],
+    "tujuanPembelajaran": [
+      "Menjelaskan makna kesetimbangan dinamis (v maju = v balik, konsentrasi konstan).",
+      "Menulis dan menghitung harga Kc dan Kp (mengabaikan padatan murni & cairan murni).",
+      "Memprediksi arah pergeseran reaksi spontan dengan membandingkan Qc terhadap Kc."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ ۝ أَلَّا تَطْغَوْا فِي الْمِيزَانِ ۝ وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ",
+    "arti": "Dan langit telah ditinggikan-Nya dan Dia ciptakan keseimbangan (neraca). Agar kamu jangan merusak keseimbangan itu, dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu.",
+    "sumber": "QS. Ar-Rahman (55): 7–9",
+    "tadabbur": "Kesetimbangan kimia bersifat dinamis: kedua arah reaksi terus berlangsung dengan laju sama besar sehingga sistem tampak tenang dan seimbang."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Kc, Kp, dan Qc",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "kq-din", "label": "Kesetimbangan Dinamis", "ringkasan": "v maju = v balik; konsentrasi reaktan dan produk tetap (tidak harus sama!).", "targetStepIndex": 0 },
+      { "id": "kq-kc", "label": "Kc & Kp", "ringkasan": "Hanya spesi (g) dan (aq) untuk Kc; hanya (g) untuk Kp.", "targetStepIndex": 1 },
+      { "id": "kq-rel", "label": "Kp = Kc(RT)^Δn", "ringkasan": "Δn = Σ koef gas produk − Σ koef gas reaktan.", "targetStepIndex": 2 },
+      { "id": "kq-qc", "label": "Kuosien Reaksi (Qc)", "ringkasan": "Qc < Kc → kanan; Qc = Kc → setimbang; Qc > Kc → kiri.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Tetapan Kc (aA + bB ⇌ cC + dD)", "rumus": "Kc = [[ [C]^c · [D]^d | [A]^a · [B]^b ]]", "keterangan": "Abaikan zat padat (s) dan cairan murni (l)." },
+    { "label": "Hubungan Kp dan Kc", "rumus": "Kp = Kc · (R · T)^Δn(gas)", "keterangan": "R = 0,082 L·atm/(mol·K); T dalam kelvin (K)." },
+    { "label": "Uji Arah Reaksi dengan Qc", "rumus": "Qc < Kc → geser kanan || Qc > Kc → geser kiri", "keterangan": "Rumus Qc identik dengan Kc tetapi memakai konsentrasi saat ini." }
+  ],
+  "konstanta": [
+    { "simbol": "R", "nilai": "0,082 L·atm/(mol·K)", "catatan": "Untuk konversi Kp ↔ Kc" },
+    { "simbol": "Syarat Setimbang", "nilai": "v(maju) = v(balik)", "catatan": "Bukan [reaktan] = [produk]" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Apakah pada keadaan setimbang reaksi kimia benar-benar berhenti total, atau justru terus berjalan dengan laju maju dan balik yang sama?",
+    "narasi": [
+      "Kesetimbangan kimia di dalam wadah tertutup bersifat ==dinamis==: molekul reaktan tetap berubah menjadi produk dan molekul produk tetap kembali menjadi reaktan pada ==laju yang sama persis (v maju = v balik)==. Akibatnya, jumlah total masing-masing zat tampak konstan dari waktu ke waktu."
+    ],
+    "gambar": {
+      "src": "./assets/img/kesetimbangan-dinamis-kc-qc-11/fenomena.webp",
+      "alt": "Dua wadah molekul reaktan dan produk dihubungkan panah dua arah setimbang berwarna teal dan amber.",
+      "caption": "Ilustrasi kesetimbangan dinamis: laju perpindahan ke kanan (teal) sama dengan laju balik ke kiri (amber).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "kq-hs-left", "x": 18, "y": 30, "label": "Wadah Reaktan", "penjelasan": "Konsentrasi konstan saat setimbang (tidak harus sama dengan produk)." },
+        { "id": "kq-hs-fwd", "x": 50, "y": 42, "label": "Laju Maju (v₁)", "penjelasan": "Sama besar dengan laju balik pada keadaan setimbang." },
+        { "id": "kq-hs-rev", "x": 50, "y": 60, "label": "Laju Balik (v₂)", "penjelasan": "Menjaga komposisi makroskopis tetap stabil." },
+        { "id": "kq-hs-right", "x": 82, "y": 30, "label": "Wadah Produk", "penjelasan": "Besarnya Kc mengukur perbandingan produk terhadap reaktan saat setimbang." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Ungkapan Kc & Kp (Homogen vs Heterogen)",
+      "layout": "split",
+      "paragraf": [
+        "==Zat berfasa padat (s) dan cairan murni (l) memiliki konsentrasi tetap== sehingga ==TIDAK ditulis dalam ungkapan Kc, Kp, maupun Qc==. Untuk ==Kp==, hanya spesi berfasa ==gas (g)== yang dimasukkan."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Hubungan Kp dan Kc",
+          "syarat": "T dalam kelvin (K); R = 0,082 L·atm/(mol·K)",
+          "rumus": "Kp = Kc · (R · T)^Δn(gas)",
+          "kapanDipakai": "Mengonversi tetapan kesetimbangan konsentrasi ke tekanan parsial",
+          "keterangan": [
+            { "simbol": "Δn(gas)", "arti": "Σ koef produk gas − Σ koef reaktan gas", "satuan": "bilangan bulat" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "reactionEquilibriumSim",
+        "config": { "reaction": "2 NO₂(g) ⇌ N₂O₄(g)", "deltaH": -57.2 },
+        "caption": "Simulasi kesetimbangan dinamis gas NO₂/N₂O₄."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Manipulasi Nilai K & Kuosien Reaksi (Qc)",
+      "layout": "wide",
+      "paragraf": [
+        "Bila persamaan reaksi ==dibalik==, nilai K menjadi ==1/K==. Bila koefisien ==dikali n==, nilai K menjadi ==Kⁿ==. Bila dua reaksi ==dijumlahkan==, nilai K total adalah ==K₁ × K₂==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Qc vs Kc untuk Memprediksi Arah Reaksi",
+          "kolom": ["Kondisi", "Arti Kimia", "Arah Spontan"],
+          "baris": [
+            ["Qc < Kc", "Produk masih terlalu sedikit", "Bergeser ke KANAN (produk)"],
+            ["Qc = Kc", "Sudah setimbang", "Tidak bergeser"],
+            ["Qc > Kc", "Produk berlebih", "Bergeser ke KIRI (reaktan)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi Kc & Kesetimbangan",
+      "layout": "wide",
+      "paragraf": ["Hindari kesalahan paling klasik dalam definisi setimbang dan kesetimbangan heterogen."],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Kc & Qc",
+          "item": [
+            { "salah": "Saat setimbang, [reaktan] wajib sama dengan [produk].", "benar": "Yang sama adalah LAJU maju dan balik (v₁ = v₂).", "alasan": "Konsentrasi hanya perlu konstan, boleh jauh berbeda." },
+            { "salah": "Memasukkan [CaCO₃(s)] ke dalam rumus Kc.", "benar": "Kc = [CO₂] saja.", "alasan": "Padatan dan cairan murni diabaikan dalam tetapan K." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Menghitung Kc dari Konsentrasi Setimbang", "soal": "Pada A(g) + B(g) ⇌ 2 C(g), saat setimbang [A]=0,2 M, [B]=0,5 M, [C]=0,4 M. Hitung Kc.", "diketahui": ["Kc = [C]² / ([A][B])"], "strategi": "Substitusi langsung.", "langkahPenyelesaian": ["Kc = (0,4)² / (0,2 × 0,5) = 0,16 / 0,10 = 1,6."], "jawabanAkhir": "Kc = 1,6." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Konversi Kc ke Kp", "soal": "Untuk N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), Δn = −2. Jika Kc = 10 pada T = 300 K, tulis persamaan Kp.", "diketahui": ["Δn = 2 − 4 = −2", "RT = 0,082 × 300 = 24,6"], "strategi": "Kp = Kc (RT)⁻².", "langkahPenyelesaian": ["Kp = 10 / (24,6)² ≈ 0,0165."], "jawabanAkhir": "Kp ≈ 0,0165." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Memprediksi Arah dengan Qc", "soal": "Jika Kc = 4 dan hasil hitung Qc = 9, ke mana reaksi bergerak?", "diketahui": ["Qc (9) > Kc (4)"], "strategi": "Bandingkan Qc dengan Kc.", "langkahPenyelesaian": ["Karena Qc > Kc, reaksi bergeser ke kiri membentuk reaktan."], "jawabanAkhir": "Ke kiri (reaktan)." },
+    { "id": "cs-4", "kategori": "teori", "judul": "Manipulasi Nilai K", "soal": "Jika A ⇌ B memiliki K = 4, berapa nilai K untuk 2 B ⇌ 2 A?", "diketahui": ["Reaksi dibalik (1/4) lalu dikali 2"], "strategi": "(1/4)².", "langkahPenyelesaian": ["K' = (1/4)² = 1/16."], "jawabanAkhir": "K' = 1/16." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Hitung Kc", "tipe": "hitungan", "soal": "Dalam wadah 2 L terjadi reaksi 2 HI(g) ⇌ H₂(g) + I₂(g). Saat setimbang terdapat 2 mol HI, 1 mol H₂, dan 1 mol I₂. Hitung Kc." },
+    { "id": "latihan-mandiri-2", "kategori": "Hitung Kp", "tipe": "hitungan", "soal": "Untuk reaksi PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), saat setimbang P(PCl₅)=1 atm, P(PCl₃)=2 atm, P(Cl₂)=2 atm. Hitung Kp." },
+    { "id": "latihan-mandiri-3", "kategori": "Uji Arah Qc", "tipe": "hitungan", "soal": "Untuk 2 A(g) ⇌ B(g) dengan Kc = 0,5, suatu campuran berisi [A]=2 M dan [B]=1 M. Hitung Qc dan tentukan apakah sudah setimbang." },
+    { "id": "latihan-mandiri-4", "kategori": "Kesetimbangan Heterogen", "tipe": "konsep", "soal": "Tuliskan ungkapan Kc dan Kp untuk reaksi CaCO₃(s) ⇌ CaO(s) + CO₂(g) dan jelaskan mengapa padatan diabaikan." },
+    { "id": "latihan-mandiri-5", "kategori": "Dinamis vs Statis", "tipe": "konsep", "soal": "Mengapa pernyataan 'pada kesetimbangan reaksi berhenti dan konsentrasi produk = konsentrasi reaktan' dianggap keliru?" }
+  ],
+  "evaluasi": [
+    { "q": "Ciri mutlak tercapainya kesetimbangan kimia dinamis adalah ....", "options": ["Reaksi berhenti total", "v maju = v balik dan konsentrasi konstan", "[reaktan] = [produk]", "Massa produk selalu nol", "Suhu terus naik"], "answer": 1 },
+    { "q": "Ungkapan Kc yang benar untuk CaCO₃(s) ⇌ CaO(s) + CO₂(g) adalah ....", "options": ["[CaO][CO₂]/[CaCO₃]", "[CO₂]/[CaCO₃]", "[CO₂]", "[CaO]/[CaCO₃]", "1/[CO₂]"], "answer": 2 },
+    { "q": "Jika hasil perhitungan Qc > Kc, maka reaksi akan ....", "options": ["Bergeser ke kanan", "Bergeser ke kiri", "Sudah setimbang", "Berhenti", "Menaikkan nilai Kc"], "answer": 1 },
+    { "q": "Nilai Kp = Kc berlaku apabila ....", "options": ["T = 0 K", "Δn(gas) = 0", "Ada padatan", "Tekanan 10 atm", "ΔH = 0"], "answer": 1 },
+    { "q": "Jika A ⇌ B memiliki K = 3, maka nilai K untuk 2 A ⇌ 2 B adalah ....", "options": ["3", "6", "9", "1/3", "1/9"], "answer": 2 },
+    { "q": "Jika A ⇌ B memiliki K = 5, maka nilai K untuk B ⇌ A adalah ....", "options": ["−5", "1/5", "5", "25", "1/25"], "answer": 1 },
+    { "q": "Dalam ungkapan Kp, hanya spesi berfasa ... yang dimasukkan.", "options": ["(s)", "(l)", "(g)", "(aq)", "Semua fasa"], "answer": 2 },
+    { "q": "Untuk N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), nilai Δn(gas) adalah ....", "options": ["−2", "−1", "0", "+1", "+2"], "answer": 0 },
+    { "q": "Jika [A] = 0,5 M dan [B] = 1 M pada A(g) ⇌ B(g) dengan Kc = 4, maka nilai Qc adalah ....", "options": ["0,5", "1", "2", "4", "8"], "answer": 2 },
+    { "q": "Jika K sangat besar (K ≫ 1), maka pada saat setimbang sistem didominasi oleh ....", "options": ["Reaktan", "Produk", "Katalis", "Pelarut", "Padatan saja"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana konsep Qc membantumu memastikan apakah suatu sistem sedang bergerak ke kanan atau ke kiri?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa ketelitian mengecek fasa (s)/(l)/(g)/(aq) sangat penting saat menulis rumus Kc?" }
+  ]
+}

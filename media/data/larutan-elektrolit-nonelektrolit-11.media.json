@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "id": "larutan-elektrolit-nonelektrolit-11",
+  "meta": {
+    "judul": "Larutan Elektrolit, Nonelektrolit, dan Derajat Disosiasi (α)",
+    "subjudul": "Menjelaskan mekanisme hantaran listrik oleh ion bergerak bebas dalam larutan, perbedaan elektrolit kuat, lemah, dan nonelektrolit, serta membedakan padatan ionik, lelehan, dan larutan berair untuk Kelas XI Fase F.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Larutan Asam Basa & Titrasi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Ikatan ion dan ikatan kovalen polar vs nonpolar",
+      "Konsep muatan kation (+) dan anion (−)",
+      "Konsep mol dan konsentrasi molaritas sederhana"
+    ],
+    "kataKunci": [
+      "larutan elektrolit",
+      "nonelektrolit",
+      "ion bergerak bebas",
+      "derajat disosiasi",
+      "elektrolit kuat",
+      "elektrolit lemah",
+      "senyawa ionik vs kovalen polar"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan syarat terjadinya daya hantar listrik pada larutan berdasarkan keberadaan ion-ion yang bergerak bebas.",
+      "Membedakan sifat hantaran listrik senyawa ionik dan kovalen polar pada wujud padatan (s), lelehan (l), dan larutan berair (aq).",
+      "Mengklasifikasikan elektrolit kuat (α = 1), elektrolit lemah (0 < α < 1), dan nonelektrolit (α = 0) dari uji nyala lampu, gelembung gas, dan nilai derajat disosiasi (α).",
+      "Menghitung derajat disosiasi (α) dan jumlah mol ion efektif dalam larutan elektrolit."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ",
+    "arti": "Allah (Pemberi) cahaya (kepada) langit dan bumi. Perumpamaan cahaya Allah, adalah seperti sebuah lubang yang tak tembus, yang di dalamnya ada pelita besar.",
+    "sumber": "QS. An-Nur (24): 35",
+    "tadabbur": "Menyalanya lampu pijar pada uji daya hantar larutan elektrolit menjadi tanda nyata adanya ion-ion bermuatan yang bergerak teratur menghantarkan arus. Sebagaimana cahaya pelita membutuhkan bahan bakar dan sumbu yang tepat, keteraturan aliran ion di dalam air dan cairan tubuh (elektrolit Na⁺, K⁺, Cl⁻) adalah rahmat Allah yang menjaga sinyal saraf dan detak jantung manusia."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Daya Hantar Listrik Larutan",
+    "deskripsi": "Klik setiap simpul untuk meninjau inti konsepnya lalu tekan Pelajari untuk langsung menuju sub-materi.",
+    "nodes": [
+      {
+        "id": "el-mekanisme",
+        "label": "Syarat Hantaran Ion",
+        "ringkasan": "Larutan menghantarkan listrik hanya jika terdapat ion bermuatan (kation & anion) yang bergerak bebas.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "el-alfa",
+        "label": "Derajat Disosiasi (α)",
+        "ringkasan": "α = n(terurai) / n(mula-mula): kuat α = 1, lemah 0 < α < 1, nonelektrolit α = 0.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "el-ikatan",
+        "label": "Ikatan & Wujud Zat (s, l, aq)",
+        "ringkasan": "Kristal ionik NaCl(s) tidak menghantarkan listrik karena ion terkunci di kisi; lelehan NaCl(l) dan larutan NaCl(aq) menghantarkan.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "el-aplikasi",
+        "label": "Miskonsepsi & Biologi/Industri",
+        "ringkasan": "Oralit rehidrasi, elektrolit aki H₂SO₄, serta bahaya korsleting air keran yang mengandung ion terlarut.",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Derajat Disosiasi / Ionisasi (α)",
+      "rumus": "α = [[n(zat terurai)|n(zat mula-mula)]] || % Ionisasi = α × 100%",
+      "keterangan": "Rentang nilai 0 ≤ α ≤ 1; tidak bersatuan."
+    },
+    {
+      "label": "Jumlah Ion Terbentuk (Elektrolit Kuat)",
+      "rumus": "AₓBᵧ(aq) → x Aʸ⁺(aq) + y Bˣ⁻(aq) || n(ion total) = (x + y) × n(zat)",
+      "keterangan": "Berlaku untuk α = 1 (terionisasi sempurna, misal NaCl menghasilkan 2 mol ion per mol)."
+    },
+    {
+      "label": "Konsentrasi Ion Elektrolit Lemah",
+      "rumus": "[Ion] = valensi × α × M || [Zat utuh] = (1 − α) × M",
+      "keterangan": "Pada elektrolit lemah (0 < α < 1), sebagian besar zat tetap berbentuk molekul netral."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "α = 1", "nilai": "Elektrolit Kuat", "catatan": "Contoh: HCl, H₂SO₄, HNO₃, NaOH, KOH, NaCl, CaCl₂" },
+    { "simbol": "0 < α < 1", "nilai": "Elektrolit Lemah", "catatan": "Contoh: CH₃COOH, HF, H₂CO₃, NH₃(aq), HCN" },
+    { "simbol": "α = 0", "nilai": "Nonelektrolit", "catatan": "Contoh: glukosa (C₆H₁₂O₆), sukrosa, urea, etanol" },
+    { "simbol": "H₂O murni", "nilai": "≈ 0,055 µS/cm", "catatan": "Daya hantar sangat kecil (autoprotolisis [H⁺] = 10⁻⁷ M)" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa air garam menyalakan lampu alat uji dengan terang disertai gelembung gas, sedangkan air gula dan garam dapur kering di dalam mangkuk justru membiarkan lampu padam total?",
+    "narasi": [
+      "Ketika dua elektroda dihubungkan ke baterai dan dicelupkan ke dalam larutan NaCl(aq), lampu uji langsung menyala terang dan muncul gelembung gas di sekitar elektroda. Hal sebaliknya terjadi pada larutan gula C₁₂H₂₂O₁₁(aq) maupun akuades murni: lampu tetap padam tanpa gelembung gas.",
+      "Kuncinya terletak pada ==keberadaan ion-ion bermuatan yang dapat bergerak bebas==. Di dalam larutan gula, molekul sukrosa hanya tersebar sebagai molekul netral tanpa menghasilkan ion (==nonelektrolit, α = 0==). Sementara pada kristal padat NaCl(s), ion Na⁺ dan Cl⁻ memang sudah ada, namun ==terkunci rapat dalam kisi kristal== sehingga tidak bisa mengalir membawa muatan."
+    ],
+    "gambar": {
+      "src": "./assets/img/larutan-elektrolit-nonelektrolit-11/fenomena.webp",
+      "alt": "Dua gelas kimia berisi larutan berbeda yang masing-masing dilengkapi sepasang elektroda dan bola lampu uji; lampu kiri menyala kuning terang dan lampu kanan padam.",
+      "caption": "Perbandingan uji daya hantar listrik: larutan elektrolit menyalakan lampu terang (kiri), sedangkan larutan nonelektrolit membuat lampu padam (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "el-hs-bulb-on",
+          "x": 19,
+          "y": 23,
+          "label": "Lampu Menyala Terang (Elektrolit Kuat)",
+          "penjelasan": "Aliran arus listrik menempuh rangkaian tertutup melalui pergerakan bebas kation ke katoda dan anion ke anoda."
+        },
+        {
+          "id": "el-hs-sol-el",
+          "x": 14,
+          "y": 62,
+          "label": "Larutan Elektrolit (Ion Bergerak Bebas)",
+          "penjelasan": "Zat terlarut terdisosiasi menjadi ion-ion terhidrasi (misalnya Na⁺ dan Cl⁻). Pada elektrolit kuat, hampir 100% zat terurai menjadi ion."
+        },
+        {
+          "id": "el-hs-bulb-off",
+          "x": 81,
+          "y": 23,
+          "label": "Lampu Padam (Nonelektrolit)",
+          "penjelasan": "Tidak ada pembawa muatan bebas di dalam larutan sehingga rangkaian listrik tetap terputus."
+        },
+        {
+          "id": "el-hs-sol-non",
+          "x": 86,
+          "y": 62,
+          "label": "Larutan Nonelektrolit (Molekul Netral)",
+          "penjelasan": "Molekul seperti glukosa atau urea larut secara molekuler (dikelilingi air melalui ikatan hidrogen) tanpa terurai menjadi ion."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mekanisme Hantaran Listrik dalam Larutan",
+      "layout": "split",
+      "paragraf": [
+        "Pada kabel logam, arus listrik dibawa oleh lautan elektron bebas. Sebaliknya, di dalam larutan berair, ==arus listrik dibawa oleh pergerakan ion-ion bermuatan== (kation bermuatan positif bergerak menuju elektroda negatif/katoda, dan anion bermuatan negatif menuju elektroda positif/anoda).",
+        "Apabila suatu zat larut dalam air tetapi tetap berupa molekul netral tanpa membentuk ion (misalnya glukosa C₆H₁₂O₆, sukrosa C₁₂H₂₂O₁₁, urea CO(NH₂)₂, dan etanol C₂H₅OH), maka ==tidak ada pembawa muatan listrik== sehingga larutan bersifat ==nonelektrolit==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Daya Hantar Tiga Golongan Larutan",
+          "kolom": ["Golongan", "Derajat Disosiasi (α)", "Spesi Terbanyak", "Nyala Lampu & Gelembung", "Contoh Zat"],
+          "baris": [
+            ["Elektrolit Kuat", "α = 1 (100%)", "Ion bebas (kation & anion)", "Terang + banyak gelembung", "NaCl, HCl, H₂SO₄, NaOH, KNO₃"],
+            ["Elektrolit Lemah", "0 < α < 1 (misal 1–5%)", "Molekul utuh + sedikit ion", "Redup / padam + sedikit gelembung", "CH₃COOH, NH₃(aq), HF, H₂CO₃"],
+            ["Nonelektrolit", "α = 0 (0%)", "Molekul netral saja", "Padam + tanpa gelembung", "Glukosa, sukrosa, urea, etanol"]
+          ],
+          "catatan": "Pada elektrolit lemah sangat encer atau berdaya hantar rendah, lampu uji biasa terkadang tampak padam, namun masih terbentuk sedikit gelembung gas pada elektroda."
+        }
+      ],
+      "visual": {
+        "tipe": "acidBaseDissociationSim",
+        "config": { "pair": "acid", "defaultConc": 0.1 },
+        "caption": "Bandingkan disosiasi sempurna HCl (lampu menyala terang, penuh ion bebas) vs disosiasi sebagian CH₃COOH (lampu redup, didominasi molekul utuh)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Derajat Disosiasi (α) & Kekuatan Elektrolit",
+      "layout": "split",
+      "paragraf": [
+        "Kekuatan suatu larutan elektrolit diukur secara kuantitatif melalui ==derajat disosiasi atau derajat ionisasi (α)==, yaitu perbandingan jumlah mol zat yang terurai menjadi ion terhadap jumlah mol zat mula-mula yang dilarutkan.",
+        "Pengenceran larutan elektrolit lemah akan ==memperbesar nilai α== (hukum pengenceran Ostwald), namun ==menurunkan konsentrasi ion total per liter== karena volume larutan bertambah lebih cepat."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Derajat Disosiasi (α) dan Konsentrasi Ion",
+          "syarat": "Berlaku pada suhu konstan; nilai α selalu berada di antara 0 dan 1 (0 ≤ α ≤ 1)",
+          "rumus": "α = [[n(zat terurai)|n(zat mula-mula)]] || % Ionisasi = α × 100%",
+          "kapanDipakai": "Menentukan kekuatan elektrolit dan banyaknya ion terbentuk",
+          "keterangan": [
+            { "simbol": "α", "arti": "derajat disosiasi/ionisasi", "satuan": "tanpa satuan" },
+            { "simbol": "n(terurai)", "arti": "jumlah mol zat yang berubah menjadi ion", "satuan": "mol" },
+            { "simbol": "n(mula-mula)", "arti": "jumlah mol zat awal yang dilarutkan", "satuan": "mol" }
+          ],
+          "catatan": "Jangan terkecoh oleh lampu redup pada elektrolit lemah yang pekat vs terang pada elektrolit kuat encer: konduktivitas total bergantung pada konsentrasi ion bebas ([ion] = valensi × α × M), bukan sekadar besarnya M awal."
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Jika 0,5 mol asam lemah HA dilarutkan dalam air dan hanya 0,02 mol yang terionisasi menjadi H⁺ dan A⁻, berapakah nilai α dan persen ionisasinya?",
+          "petunjuk": "Bagi 0,02 dengan 0,5 lalu kalikan 100%."
+        }
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "dilution-electrolyte" },
+        "caption": "Simulasikan pengenceran larutan elektrolit (M₁·V₁ = M₂·V₂): jumlah mol zat terlarut tetap, tetapi konsentrasi molar M₂ menurun saat volume air ditambah."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Pengaruh Jenis Ikatan Kimia dan Wujud Zat (s, l, aq)",
+      "layout": "wide",
+      "paragraf": [
+        "Tidak semua zat yang mengandung ion dapat menghantarkan listrik dalam setiap wujud. ==Padatan kristal ionik seperti NaCl(s) atau KBr(s) bersifat isolator (tidak menghantarkan listrik)== karena kation Na⁺ dan anion Cl⁻ terikat kuat oleh gaya elektrostatis pada posisi tetap dalam kisi kristal.",
+        "Ketika kristal ionik dipanaskan hingga meleleh menjadi ==NaCl(l)== atau dilarutkan dalam air menjadi ==NaCl(aq)==, gaya tarik kisi teratasi sehingga ion-ion bebas bergerak dan arus listrik mengalir lancar. Sebaliknya, ==senyawa kovalen polar== seperti HCl(g/l) murni tidak memiliki ion sehingga hanya menghantarkan listrik setelah bereaksi dengan air membentuk H₃O⁺ dan Cl⁻ (==HCl(aq)==)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Daya Hantar Berdasarkan Jenis Ikatan dan Wujud Zat",
+          "kolom": ["Jenis Senyawa", "Wujud Padat (s)", "Wujud Lelehan (l)", "Wujud Larutan Air (aq)", "Alasan Mikroskopis"],
+          "baris": [
+            ["Ionik (NaCl, CaCl₂, KBr)", "Tidak menghantarkan", "Menghantarkan", "Menghantarkan", "Padatan: ion terkunci di kisi. Lelehan & larutan: ion bebas bergerak."],
+            ["Kovalen Polar (HCl, CH₃COOH)", "Tidak menghantarkan", "Tidak menghantarkan", "Menghantarkan", "Murni berupa molekul netral; terionisasi hanya saat bereaksi dengan air."],
+            ["Kovalen Nonpolar (C₆H₁₂O₆, CH₄, I₂)", "Tidak menghantarkan", "Tidak menghantarkan", "Tidak menghantarkan (nonelektrolit)", "Tidak terionisasi di wujud mana pun; selalu berupa molekul netral."]
+          ]
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Langkah Memprediksi Daya Hantar Listrik Suatu Sampel",
+          "langkah": [
+            "Identifikasi jenis ikatan zat: ionik (logam + nonlogam), kovalen polar mudah terionisasi (asam/basa), atau kovalen molekuler netral (gula, urea, alkohol).",
+            "Periksa wujud zatnya: bila berbentuk padatan ionik kering (s) atau lelehan kovalen murni (l), zat tidak menghantarkan listrik.",
+            "Pada larutan berair (aq), bedakan apakah terionisasi sempurna (elektrolit kuat) atau sebagian (elektrolit lemah)."
+          ],
+          "kesimpulan": "Hantaran listrik larutan = ada ion + ion bergerak bebas."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi & Peran Elektrolit dalam Kehidupan",
+      "layout": "wide",
+      "paragraf": [
+        "Banyak kesalahan konsep muncul karena menyamakan kelarutan dengan daya hantar listrik atau mengira air murni sangat konduktif. Kenyataannya, air ledeng atau air banjir menghantarkan listrik justru karena garam dan mineral terlarut di dalamnya."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Umum tentang Elektrolit",
+          "item": [
+            {
+              "salah": "Garam dapur padat NaCl(s) menghantarkan listrik karena sudah tersusun dari ion Na⁺ dan Cl⁻.",
+              "benar": "Kristal NaCl(s) TIDAK menghantarkan listrik.",
+              "alasan": "Ion-ion pada padatan ionik terkunci kaku dalam kisi kristal sehingga tidak bisa berpindah membawa muatan. Hantaran baru terjadi pada lelehan NaCl(l) atau larutan NaCl(aq)."
+            },
+            {
+              "salah": "Semua zat yang sangat mudah larut dalam air pasti merupakan larutan elektrolit.",
+              "benar": "Kelarutan tinggi tidak otomatis berarti elektrolit.",
+              "alasan": "Gula pasir (sukrosa) dan etanol sangat mudah larut dalam air lewat ikatan hidrogen, tetapi tetap berupa molekul netral (α = 0) sehingga nonelektrolit."
+            },
+            {
+              "salah": "Di dalam larutan elektrolit, yang mengalir dari satu elektroda ke elektroda lain adalah elektron bebas.",
+              "benar": "Pembawa muatan di dalam larutan adalah ion (kation dan anion), bukan elektron bebas.",
+              "alasan": "Elektron hanya mengalir melalui kawat penghantar logam; di antarmuka elektroda–larutan terjadi reaksi redoks yang dipasok oleh pergerakan ion."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Larutan Elektrolit",
+          "item": [
+            {
+              "tag": "Kesehatan",
+              "konteks": "Larutan Oralit & Elektrolit Tubuh",
+              "penjelasan": "Mengandung NaCl, KCl, dan glukosa dalam air untuk menggantikan ion Na⁺, K⁺, dan Cl⁻ yang hilang saat dehidrasi agar impuls saraf dan keseimbangan cairan pulih."
+            },
+            {
+              "tag": "Otomotif",
+              "konteks": "Elektrolit Aki Asam Sulfat (H₂SO₄)",
+              "penjelasan": "H₂SO₄ berperan sebagai elektrolit kuat yang memasok ion H⁺ dan SO₄²⁻ agar arus listrik sel volta aki mengalir stabil saat menyalakan mesin."
+            },
+            {
+              "tag": "Keselamatan",
+              "konteks": "Bahaya Listrik di Air Banjir/Keran",
+              "penjelasan": "Air murni hampir isolator, tetapi air keran dan air hujan di tanah melarutkan ion Ca²⁺, Mg²⁺, Na⁺, dan Cl⁻ sehingga menjadi penghantar listrik berbahaya."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Analisis Daya Hantar Listrik Berdasarkan Wujud dan Jenis Ikatan",
+      "soal": "Sebuah wadah berisi kristal murni KCl(s), wadah kedua berisi lelehan KCl(l), dan wadah ketiga berisi lelehan HCl(l) murni. Wadah manakah yang dapat menyalakan lampu uji daya hantar listrik?",
+      "diketahui": [
+        "Wadah 1: KCl(s) — senyawa ionik berwujud padat",
+        "Wadah 2: KCl(l) — senyawa ionik berwujud lelehan",
+        "Wadah 3: HCl(l) — senyawa kovalen polar berwujud cairan murni tanpa air"
+      ],
+      "strategi": "Periksa keberadaan ion bebas bergerak pada masing-masing kombinasi ikatan dan wujud zat.",
+      "langkahPenyelesaian": [
+        "Pada KCl(s), ion K⁺ dan Cl⁻ terikat kaku di dalam kisi kristal sehingga tidak dapat bergerak bebas → tidak menghantarkan listrik.",
+        "Pada KCl(l), energi kalor meleburkan kisi kristal sehingga ion K⁺ dan Cl⁻ bebas bergerak menuju elektroda → menghantarkan listrik.",
+        "Pada HCl(l) murni tanpa pelarut air, HCl tetap berupa molekul kovalen netral dan belum terionisasi → tidak menghantarkan listrik."
+      ],
+      "jawabanAkhir": "Hanya wadah 2 (lelehan KCl(l)) yang dapat menyalakan lampu uji."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Derajat Disosiasi (α) Asam Lemah",
+      "soal": "Sebanyak 0,4 mol asam lemah HF dilarutkan ke dalam air hingga volume 1 liter. Jika saat setimbang ternyata terdapat 0,032 mol ion H⁺ dan 0,032 mol ion F⁻, hitunglah derajat disosiasi (α) dan persen ionisasi HF tersebut.",
+      "diketahui": [
+        "n(HF mula-mula) = 0,4 mol",
+        "Reaksi ionisasi: HF(aq) ⇌ H⁺(aq) + F⁻(aq)",
+        "n(HF terurai) = n(H⁺ terbentuk) = 0,032 mol"
+      ],
+      "strategi": "Gunakan definisi α = n(terurai) / n(mula-mula) dengan koefisien 1 : 1.",
+      "langkahPenyelesaian": [
+        "α = 0,032 mol / 0,4 mol = 0,08.",
+        "Persen ionisasi = 0,08 × 100% = 8%.",
+        "Karena 0 < α < 1, HF tergolong elektrolit lemah."
+      ],
+      "jawabanAkhir": "α = 0,08 (atau persen ionisasi 8%)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Jumlah Mol Ion Total dalam Elektrolit Kuat",
+      "soal": "Sebanyak 11,1 g padatan CaCl₂ (Mr = 111 g/mol) dilarutkan ke dalam air hingga membentuk 500 mL larutan sempurna (α = 1). Berapakah jumlah mol total ion yang bergerak bebas di dalam larutan tersebut?",
+      "diketahui": [
+        "m CaCl₂ = 11,1 g; Mr = 111 g/mol",
+        "CaCl₂ tergolong garam mudah larut / elektrolit kuat (α = 1)",
+        "Reaksi: CaCl₂(s) → Ca²⁺(aq) + 2 Cl⁻(aq)"
+      ],
+      "strategi": "Cari mol CaCl₂ terlebih dahulu, lalu kalikan dengan total koefisien ion (1 + 2 = 3).",
+      "langkahPenyelesaian": [
+        "n(CaCl₂) = 11,1 g / 111 g/mol = 0,10 mol.",
+        "Setiap 1 mol CaCl₂ menghasilkan 1 mol Ca²⁺ dan 2 mol Cl⁻ (total 3 mol ion).",
+        "n(Ca²⁺) = 0,10 mol dan n(Cl⁻) = 2 × 0,10 = 0,20 mol.",
+        "Total mol ion = 0,10 + 0,20 = 0,30 mol ion."
+      ],
+      "jawabanAkhir": "0,30 mol ion total (0,10 mol Ca²⁺ dan 0,20 mol Cl⁻)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Menafsirkan Data Tabel Uji Daya Hantar 4 Larutan",
+      "soal": "Data pengamatan uji elektrolit menunjukkan: Larutan P (lampu menyala terang, banyak gelembung), Larutan Q (lampu padam, sedikit gelembung), Larutan R (lampu padam, tidak ada gelembung), Larutan S (lampu redup, sedikit gelembung). Kelompokkan P, Q, R, S beserta contoh zat yang paling sesuai.",
+      "diketahui": [
+        "P: terang + banyak gelembung",
+        "Q: padam + sedikit gelembung",
+        "R: padam + tanpa gelembung",
+        "S: redup + sedikit gelembung"
+      ],
+      "strategi": "Gunakan indikator gelembung gas sebagai penentu ada tidaknya ion walaupun arus kecil gagal menyalakan filamen lampu.",
+      "langkahPenyelesaian": [
+        "P memiliki nyala terang dan banyak gelembung → elektrolit kuat (contoh: HCl atau NaCl).",
+        "Q dan S tetap menghasilkan sedikit gelembung gas yang menandakan masih ada sedikit ion terdisosiasi meski lampu Q padam dan S redup → keduanya elektrolit lemah (contoh: CH₃COOH atau NH₃).",
+        "R tidak menyalakan lampu dan tidak menghasilkan gelembung gas sama sekali → nonelektrolit (contoh: larutan glukosa atau urea)."
+      ],
+      "jawabanAkhir": "P = elektrolit kuat; Q dan S = elektrolit lemah; R = nonelektrolit."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Derajat Disosiasi",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 0,25 mol asam asetat (CH₃COOH) dilarutkan dalam air hingga volume 500 mL. Jika pada keadaan setimbang hanya 0,005 mol CH₃COOH yang terionisasi, hitunglah derajat disosiasi (α) dan konsentrasi ion H⁺ dalam larutan!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Konsentrasi Ion",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 17,1 g Ba(OH)₂ (Mr = 171 g/mol) dilarutkan sempurna (α = 1) dalam air hingga volume 250 mL. Hitunglah konsentrasi molar ion OH⁻ dan jumlah mol total ion yang terbentuk!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Wujud & Ikatan",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa kristal padat NaCl(s) tidak dapat menghantarkan arus listrik, padahal di dalamnya sudah terdapat ion Na⁺ dan Cl⁻, sedangkan lelehan NaCl(l) dan larutan NaCl(aq) dapat menghantarkan listrik dengan baik!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Kovalen Polar vs Nonpolar",
+      "tipe": "konsep",
+      "soal": "Gas HCl dan padatan glukosa (C₆H₁₂O₆) sama-sama merupakan senyawa kovalen yang sangat larut dalam air. Mengapa larutan HCl(aq) bersifat elektrolit kuat sedangkan larutan glukosa bersifat nonelektrolit?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Interpretasi Uji Lampu",
+      "tipe": "konsep",
+      "soal": "Pada suatu praktikum, larutan CH₃COOH 0,1 M membuat lampu uji padam, namun terlihat gelembung gas halus pada elektroda. Mengapa larutan tersebut tetap digolongkan elektrolit lemah dan bukan nonelektrolit?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Syarat utama suatu larutan dapat menghantarkan arus listrik adalah keberadaan ....",
+      "options": [
+        "Ion-ion bermuatan yang bergerak bebas di dalam pelarut",
+        "Elektron bebas yang mengalir menembus molekul air",
+        "Molekul zat terlarut yang berukuran sangat besar",
+        "Ikatan hidrogen yang kuat antarmolekul pelarut",
+        "Padatan kristal yang mengendap di dasar gelas kimia"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pernyataan yang PALING TEPAT mengenai padatan kristal garam dapur NaCl(s) saat diuji daya hantar listriknya adalah ....",
+      "options": [
+        "Menghantarkan listrik sangat baik karena mengandung ion Na⁺ dan Cl⁻",
+        "Tidak menghantarkan listrik karena ion-ionnya terkunci kaku dalam kisi kristal",
+        "Menghantarkan listrik lemah karena sebagian elektron valensi terlepas",
+        "Berubah menjadi senyawa kovalen nonpolar saat berwujud padat",
+        "Menghasilkan gelembung gas Cl₂ secara spontan saat disentuh elektroda"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Di antara pasangan larutan dengan konsentrasi 0,1 M berikut ini, yang semuanya tergolong elektrolit kuat (α ≈ 1) adalah ....",
+      "options": [
+        "CH₃COOH, HCl, dan glukosa",
+        "NH₃(aq), NaOH, dan urea",
+        "H₂SO₄, NaOH, dan KCl",
+        "Etanol, sukrosa, dan NaCl",
+        "HF, HCN, dan CH₃COOH"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 0,5 mol suatu asam lemah HX dilarutkan dalam air dan menghasilkan 0,025 mol ion H⁺ saat setimbang. Nilai derajat disosiasi (α) asam tersebut adalah ....",
+      "options": [
+        "0,005",
+        "0,025",
+        "0,50",
+        "0,05",
+        "0,80"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Senyawa kovalen polar murni HCl(l) tidak dapat menghantarkan arus listrik, tetapi larutan HCl(aq) menyalakan lampu uji dengan terang karena ....",
+      "options": [
+        "Air memecah inti atom hidrogen menjadi elektron bebas",
+        "HCl dalam air mengalami pengendapan membentuk kristal garam",
+        "Air menurunkan titik didih HCl hingga menguap sempurna",
+        "HCl bersifat nonpolar di dalam pelarut air",
+        "Molekul HCl bereaksi dengan air menghasilkan ion H₃O⁺ dan Cl⁻ yang bebas bergerak"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Sebanyak 0,2 mol Al₂(SO₄)₃ (α = 1) dilarutkan sempurna dalam air. Jumlah mol total ion (kation dan anion) yang terbentuk di dalam larutan adalah ....",
+      "options": [
+        "0,4 mol",
+        "0,6 mol",
+        "1,0 mol",
+        "0,8 mol",
+        "0,2 mol"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Data uji elektrolit terhadap lima larutan menunjukkan hasil berikut: Larutan (1) lampu terang, banyak gelembung; Larutan (2) lampu redup, sedikit gelembung; Larutan (3) lampu padam, tanpa gelembung; Larutan (4) lampu padam, sedikit gelembung; Larutan (5) lampu terang, banyak gelembung. Pasangan yang merupakan elektrolit lemah adalah ....",
+      "options": [
+        "(1) dan (5)",
+        "(1) dan (3)",
+        "(2) dan (3)",
+        "(3) dan (4)",
+        "(2) dan (4)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Larutan glukosa (C₆H₁₂O₆) 1,0 M tidak menghantarkan listrik sama sekali (α = 0) meskipun larut sempurna dalam air, karena ....",
+      "options": [
+        "Glukosa mengendap kembali di antara elektroda",
+        "Glukosa terdispersi sebagai molekul netral tanpa membentuk ion",
+        "Ion glukosa terlalu berat untuk bergerak di dalam air",
+        "Glukosa bereaksi dengan air membentuk gas oksigen",
+        "Glukosa menurunkan pH air hingga di bawah 1"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika 100 mL larutan H₂SO₄ 0,2 M (α = 1) diuji daya hantarnya, konsentrasi ion H⁺ efektif di dalam larutan tersebut adalah ....",
+      "options": [
+        "0,1 M",
+        "0,2 M",
+        "0,3 M",
+        "0,4 M",
+        "0,6 M"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pernyataan yang BENAR mengenai pengaruh pengenceran terhadap larutan asam lemah CH₃COOH adalah ....",
+      "options": [
+        "Derajat disosiasi (α) meningkat, tetapi konsentrasi molar ion [H⁺] tetap menurun",
+        "Derajat disosiasi (α) menurun menjadi nol saat ditambah air",
+        "CH₃COOH berubah menjadi senyawa nonelektrolit",
+        "Konsentrasi [H⁺] meningkat seiring bertambahnya volume air",
+        "Jumlah mol CH₃COOH total berkurang karena menguap"
+      ],
+      "answer": 0
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Miskonsepsi apa mengenai daya hantar padatan garam NaCl(s) atau kelarutan gula yang berhasil kamu luruskan setelah mempelajari materi ini?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa memahami perbedaan air murni dengan air yang mengandung ion terlarut penting bagi keselamatan listrik di kehidupan sehari-hari?"
+    }
+  ]
+}

@@ -3,14 +3,15 @@
   "id": "teori-asam-basa-ph-11",
   "meta": {
     "judul": "Teori Asam-Basa (Arrhenius, Brønsted-Lowry, Lewis) dan Perhitungan pH Larutan",
-    "subjudul": "Perbandingan evolusi teori asam-basa, kesetimbangan autoprotolisis air (Kw), dan perhitungan pH asam-basa kuat maupun lemah.",
+    "subjudul": "Memahami evolusi tiga teori asam-basa, kesetimbangan autoprotolisis air (Kw), skala logaritmik pH, serta perhitungan pH asam-basa kuat, lemah, dan larutan sangat encer untuk Kelas XI Fase F.",
     "kelas": "11",
     "fase": "F",
-    "topik": "Bab 6: Asam Basa & Kesetimbangan Ion dalam Air",
-    "estimasiMenit": 45,
+    "semester": "2",
+    "topik": "Bab 5: Larutan Asam Basa & Titrasi",
+    "estimasiMenit": 60,
     "prasyarat": [
-      "Kesetimbangan kimia dan tetapan kesetimbangan",
-      "Konsep molaritas (M = n / V)",
+      "Kesetimbangan kimia dan tetapan kesetimbangan (Kc)",
+      "Larutan elektrolit kuat, lemah, dan derajat disosiasi (α)",
       "Logaritma basis 10 sederhana"
     ],
     "kataKunci": [
@@ -18,329 +19,493 @@
       "Brønsted-Lowry",
       "Lewis",
       "pasangan konjugasi",
-      "autoprotolisis air",
+      "amfiprotik",
+      "autoprotolisis Kw",
       "skala pH",
       "Ka dan Kb"
+    ],
+    "tujuanPembelajaran": [
+      "Membandingkan cakupan definisi asam dan basa menurut teori Arrhenius, Brønsted-Lowry (transfer proton & pasangan konjugasi), dan Lewis (pasangan elektron bebas).",
+      "Menjelaskan kesetimbangan autoprotolisis air (Kw = [H⁺][OH⁻] = 10⁻¹⁴ pada 25 °C) dan hubungan skala logaritmik pH serta pOH.",
+      "Menghitung pH larutan asam kuat, basa kuat, asam lemah, basa lemah, dan campuran encer dengan memperhitungkan kontribusi ionisasi air pada konsentrasi ekstrem."
     ]
   },
+  "ayatOfTheDay": {
+    "arab": "وَهُوَ الَّذِي أَرْسَلَ الرِّيَاحَ بُشْرًا بَيْنَ يَدَيْ رَحْمَتِهِ ۚ وَأَنزَلْنَا مِنَ السَّمَاءِ مَاءً طَهُورًا",
+    "arti": "Dan Dialah yang meniupkan angin (sebagai) pembawa kabar gembira sebelum kedatangan rahmat-Nya (hujan); dan Kami turunkan dari langit air yang sangat bersih (mensucikan).",
+    "sumber": "QS. Al-Furqan (25): 48",
+    "tadabbur": "Air murni berada pada titik netral sempurna (pH = 7,0 pada 25 °C) dengan keseimbangan tepat antara ion H₃O⁺ dan OH⁻ dari autoprotolisisnya. Dari titik netral air inilah para ilmuwan menimbang sifat keasaman hujan, tanah, hingga cairan tubuh makhluk hidup."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Evolusi Teori Asam-Basa & Skala pH",
+    "deskripsi": "Klik setiap simpul untuk meninjau inti konsepnya lalu tekan Pelajari untuk melompat ke sub-materi.",
+    "nodes": [
+      {
+        "id": "ab-teori",
+        "label": "Tiga Teori Asam-Basa",
+        "ringkasan": "Arrhenius (H⁺/OH⁻ di air), Brønsted-Lowry (donor/akseptor H⁺), dan Lewis (akseptor/donor PEB).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ab-kw",
+        "label": "Autoprotolisis Air & Skala pH",
+        "ringkasan": "Kw = [H⁺][OH⁻] = 10⁻¹⁴ (25 °C); pH = −log[H⁺] dan pH + pOH = 14.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ab-kuat-lemah",
+        "label": "pH Kuat vs Lemah (Ka & Kb)",
+        "ringkasan": "Kuat (α = 1): [H⁺] = a·Mₐ. Lemah (α < 1): [H⁺] = √(Ka·Mₐ) = α·Mₐ.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ab-miskonsepsi",
+        "label": "Kasus Encer 10⁻⁸ M & Aplikasi",
+        "ringkasan": "HCl 10⁻⁸ M tetap asam (pH ≈ 6,98, bukan 8) karena sumbangan ionisasi air; indikator alami & antasida.",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Autoprotolisis Air & Skala pH (25 °C)",
+      "rumus": "Kw = [H⁺]·[OH⁻] = 1,0 × 10⁻¹⁴ || pH = −log[H⁺] || pOH = −log[OH⁻] || pH + pOH = 14",
+      "keterangan": "Asam: pH < 7; Netral: pH = 7; Basa: pH > 7 pada 25 °C."
+    },
+    {
+      "label": "Asam Kuat & Basa Kuat (α = 1)",
+      "rumus": "[H⁺] = a × Mₐ || [OH⁻] = b × Mᵦ",
+      "keterangan": "a = valensi H⁺ (misal H₂SO₄ → a = 2); b = valensi OH⁻ (misal Ba(OH)₂ → b = 2)."
+    },
+    {
+      "label": "Asam Lemah & Basa Lemah (0 < α < 1)",
+      "rumus": "[H⁺] = √(Ka × Mₐ) = α × Mₐ || [OH⁻] = √(Kb × Mᵦ) = α × Mᵦ",
+      "keterangan": "Hubungan Ka dengan derajat ionisasi: α = √([[Ka|Mₐ]])."
+    },
+    {
+      "label": "Asam Kuat Sangat Encer (M ≤ 10⁻⁶ M)",
+      "rumus": "[H⁺]² − Cₐ·[H⁺] − Kw = 0",
+      "keterangan": "Wajib memasukkan ionisasi air (10⁻⁷ M) agar pH asam tidak pernah melampaui 7."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Kw (25 °C)", "nilai": "1,0 × 10⁻¹⁴", "catatan": "pKw = 14,00 (netral pH = 7,00)" },
+    { "simbol": "Ka CH₃COOH", "nilai": "1,8 × 10⁻⁵", "catatan": "Asam lemah monoprotik (pKa = 4,74)" },
+    { "simbol": "Kb NH₃", "nilai": "1,8 × 10⁻⁵", "catatan": "Basa lemah (pKb = 4,74)" },
+    { "simbol": "log 2 & log 3", "nilai": "0,301 & 0,477", "catatan": "log 5 ≈ 0,699; √1,8 ≈ 1,34" }
+  ],
   "fenomena": {
-    "pertanyaanPemantik": "Gas amonia (NH₃) tidak memiliki ion OH⁻, namun membirukan lakmus merah. Mengapa pula cuka, air jeruk, dan tablet antasida menghasilkan spektrum warna berbeda pada indikator kubis ungu?",
+    "pertanyaanPemantik": "Gas amonia (NH₃) tidak memiliki gugus OH⁻, namun dapat membirukan kertas lakmus merah. Mengapa pula cuka, air murni, dan tablet antasida menghasilkan spektrum warna berbeda pada ekstrak kubis ungu?",
     "narasi": [
-      "Ekstrak kubis ungu mengandung pigmen antosianin yang struktur molekulnya berubah bergantung pada konsentrasi ion H⁺ di dalam larutan—dari merah pada larutan asam kuat, ungu pada kondisi netral, hingga biru-hijau dan kuning pada larutan basa.",
-      "Evolusi teori asam-basa lahir karena keterbatasan definisi sebelumnya: teori Arrhenius gagal menjelaskan kebasaan NH₃ tanpa air/OH⁻, lalu diperluas oleh Brønsted-Lowry (transfer proton H⁺) dan Lewis (pasangan elektron bebas)."
+      "Ekstrak kubis ungu mengandung pigmen antosianin yang struktur molekulnya berubah bergantung pada ==konsentrasi ion H⁺ di dalam larutan==—merah pada lingkungan asam kuat, ungu pada kondisi netral, hingga biru, hijau kebiruan, dan kuning pada lingkungan basa.",
+      "Sementara itu, keterbatasan definisi awal Arrhenius (yang mensyaratkan pelarut air dan ion OH⁻ langsung) mendorong lahirnya ==teori Brønsted-Lowry (transfer proton H⁺)== dan ==teori Lewis (serah-terima pasangan elektron bebas)== untuk menjelaskan kebasaan NH₃ maupun reaksi asam-basa tanpa air."
     ],
     "gambar": {
       "src": "./assets/img/teori-asam-basa-ph-11/fenomena.webp",
       "alt": "Deret tujuh gelas kimia berisi gradasi warna indikator kubis ungu dari merah, merah muda, ungu, biru, hijau toska, hingga kuning, diapit cuka dengan jeruk nipis di kiri dan soda kue serta tablet antasida di kanan.",
-      "caption": "Gradasi warna indikator alami kubis ungu (antosianin) dari lingkungan asam kuat (kiri) ke netral (tengah) hingga basa kuat (kanan).",
+      "caption": "Spektrum warna indikator alami kubis ungu (antosianin) dari larutan asam kuat (kiri) melewati netral (tengah) hingga basa kuat (kanan).",
       "credit": "Ilustrasi editorial PortalKimia",
       "hotspots": [
         {
-          "id": "hs-acid-src",
-          "x": 9,
-          "y": 54,
+          "id": "ab-hs-acid-src",
+          "x": 7,
+          "y": 50,
           "label": "Sumber Asam Harian (Cuka & Jeruk Nipis)",
-          "penjelasan": "Cuka mengandung CH₃COOH dan jeruk nipis mengandung asam sitrat. Keduanya melepas ion H⁺ sehingga pH < 7."
+          "penjelasan": "Mengandung asam asetat (CH₃COOH) dan asam sitrat yang melepas ion H⁺ sehingga pH < 7."
         },
         {
-          "id": "hs-red",
-          "x": 19,
-          "y": 53,
+          "id": "ab-hs-red",
+          "x": 18,
+          "y": 35,
           "label": "Indikator Merah (Asam Kuat, pH ≈ 1–2)",
-          "penjelasan": "Konsentrasi [H⁺] tinggi mengubah bentuk protonasi pigmen antosianin sehingga menyerap cahaya hijau-biru dan tampak merah."
+          "penjelasan": "Konsentrasi [H⁺] tinggi memprotonasi pigmen antosianin menjadi kation flavilium berwarna merah menyala."
         },
         {
-          "id": "hs-purple",
+          "id": "ab-hs-purple",
           "x": 50,
-          "y": 53,
+          "y": 35,
           "label": "Indikator Ungu (Netral, pH ≈ 7)",
-          "penjelasan": "Pada air murni 25 °C, autoprotolisis menghasilkan [H⁺] = [OH⁻] = 10⁻⁷ M sehingga sifat larutan netral."
+          "penjelasan": "Pada air murni 25 °C, autoprotolisis menghasilkan [H⁺] = [OH⁻] = 10⁻⁷ M sehingga larutan bersifat netral."
         },
         {
-          "id": "hs-base-src",
-          "x": 91,
-          "y": 60,
+          "id": "ab-hs-yellow",
+          "x": 81,
+          "y": 35,
+          "label": "Indikator Kuning Kehijauan (Basa Kuat, pH ≈ 12–13)",
+          "penjelasan": "Dominasi ion OH⁻ mengubah struktur pigmen antosianin menjadi bentuk anion kalkon berwarna hijau-kuning."
+        },
+        {
+          "id": "ab-hs-base-src",
+          "x": 94,
+          "y": 52,
           "label": "Soda Kue & Tablet Antasida (Basa)",
-          "penjelasan": "NaHCO₃ dan antasida (Mg(OH)₂ / Al(OH)₃) menetralkan kelebihan ion H⁺ sehingga menggeser warna indikator ke arah biru-hijau atau kuning."
+          "penjelasan": "NaHCO₃ dan antasida (Mg(OH)₂/Al(OH)₃) menerima proton H⁺ untuk menetralkan keasaman berlebih."
         }
       ]
-    },
-    "integrasiIslam": {
-      "arab": "وَهُوَ الَّذِي أَرْسَلَ الرِّيَاحَ بُشْرًا بَيْنَ يَدَيْ رَحْمَتِهِ ۚ وَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً طَهُورًا",
-      "arti": "Dan Dialah yang meniupkan angin (sebagai) pembawa kabar gembira sebelum kedatangan rahmat-Nya (hujan); dan Kami turunkan dari langit air yang sangat bersih (mensucikan).",
-      "sumber": "QS. Al-Furqan (25): 48"
     }
   },
   "langkahKonsep": [
     {
       "id": "k1",
-      "judul": "Evolusi Tiga Teori Asam-Basa",
+      "judul": "Evolusi Tiga Teori Asam-Basa: Arrhenius, Brønsted-Lowry, & Lewis",
+      "layout": "wide",
       "paragraf": [
-        "Svante Arrhenius (1884) mendefinisikan asam sebagai zat yang melepas ion H⁺ (membentuk H₃O⁺) dan basa sebagai zat yang melepas ion OH⁻ dalam pelarut air.",
-        "Brønsted dan Lowry (1923) memperluas definisi berbasis transfer proton: asam adalah donor H⁺ dan basa adalah akseptor H⁺, melahirkan pasangan asam-basa konjugasi. Pada tahun yang sama, G. N. Lewis merumuskan definisi paling luas: asam = akseptor pasangan elektron bebas (PEB), basa = donor PEB."
+        "==Svante Arrhenius (1884)== mendefinisikan asam sebagai zat yang melepas ion H⁺ (membentuk H₃O⁺) dan basa sebagai zat yang melepas ion OH⁻ ==khusus dalam pelarut air==. Namun, definisi ini gagal menjelaskan mengapa gas NH₃ dan gas HCl dapat bereaksi langsung membentuk NH₄Cl tanpa air.",
+        "==Brønsted dan Lowry (1923)== memperluas definisi berbasis transfer proton: ==asam adalah donor proton (H⁺)== dan ==basa adalah akseptor proton (H⁺)==, yang melahirkan pasangan asam-basa konjugasi (berselisih tepat satu H⁺). Pada tahun yang sama, ==G. N. Lewis== merumuskan definisi paling luas: ==asam adalah akseptor pasangan elektron bebas (PEB)==, sedangkan ==basa adalah donor PEB==."
       ],
-      "poinKunci": [
-        "Arrhenius: khusus pelarut air (H⁺ / OH⁻)",
-        "Brønsted-Lowry: donor/akseptor proton (pasangan konjugasi selisih 1 H⁺)",
-        "Lewis: akseptor/donor PEB (contoh: BF₃ + :NH₃ → F₃B←NH₃)"
-      ],
-      "cekPaham": {
-        "pertanyaan": "Pada reaksi NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, spesi manakah yang bertindak sebagai basa Brønsted-Lowry?",
-        "petunjuk": "Cari spesi yang menerima satu proton H⁺ dari molekul air."
-      },
-      "visual": {
-        "tipe": "acidBaseDissociationSim",
-        "config": {
-          "pair": "acid",
-          "defaultConc": 0.1
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Cakupan Tiga Teori Asam-Basa",
+          "kolom": ["Teori", "Definisi Asam", "Definisi Basa", "Syarat Pelarut", "Contoh Khas"],
+          "baris": [
+            ["Arrhenius", "Pelepas ion H⁺ / H₃O⁺", "Pelepas ion OH⁻", "Wajib pelarut air (aq)", "HCl → H⁺ + Cl⁻; NaOH → Na⁺ + OH⁻"],
+            ["Brønsted-Lowry", "Donor proton (H⁺)", "Akseptor proton (H⁺)", "Bebas (air, gas, pelarut lain)", "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻"],
+            ["Lewis", "Akseptor pasangan elektron (PEB)", "Donor pasangan elektron (PEB)", "Tidak memerlukan H⁺ maupun air", "BF₃ + :NH₃ → F₃B←NH₃"]
+          ],
+          "catatan": "Semua asam-basa Arrhenius juga merupakan asam-basa Brønsted-Lowry, dan semua asam-basa Brønsted-Lowry juga merupakan asam-basa Lewis, namun tidak sebaliknya."
         },
-        "caption": "Bandingkan ionisasi 100% asam/basa kuat (lampu terang, banyak ion bebas) dengan ionisasi sebagian asam/basa lemah (lampu redup, didominasi molekul utuh)."
-      }
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Dalam reaksi HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻, spesi manakah yang bertindak sebagai asam Brønsted-Lowry dan apa basa konjugasinya?",
+          "petunjuk": "Amati spesi mana yang melepaskan satu proton H⁺ ke HCO₃⁻."
+        }
+      ]
     },
     {
       "id": "k2",
-      "judul": "Autoprotolisis Air (Kw) & Skala Logaritmik pH",
+      "judul": "Autoprotolisis Air (Kw) dan Skala Logaritmik pH",
+      "layout": "split",
       "paragraf": [
-        "Air bersifat amfiprotik dan mengalami autoprotolisis lemah: 2H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq). Pada suhu 25 °C, tetapan hasil kali ion air adalah Kw = [H⁺][OH⁻] = 1,0 × 10⁻¹⁴.",
-        "Skala pH menyederhanakan rentang konsentrasi yang sangat lebar: pH = −log[H⁺] dan pOH = −log[OH⁻], sehingga pada 25 °C berlaku pH + pOH = 14. Larutan netral memiliki pH = 7, asam pH < 7, dan basa pH > 7."
+        "Air bersifat ==amfiprotik== (dapat mendonorkan maupun menerima proton) sehingga mengalami autoprotolisis ringan: 2 H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq). Pada suhu 25 °C, tetapan hasil kali ion air bernilai ==Kw = [H⁺][OH⁻] = 1,0 × 10⁻¹⁴==.",
+        "Untuk menyederhanakan penulisan konsentrasi ion yang rentangnya sangat lebar, Sorensen memperkenalkan ==skala pH = −log[H⁺]== dan ==pOH = −log[OH⁻]==. Setiap ==penurunan 1 satuan pH berarti konsentrasi [H⁺] meningkat 10 kali lipat==."
       ],
-      "poinKunci": [
-        "Kw = [H⁺][OH⁻] = 10⁻¹⁴ (pada 25 °C)",
-        "pH = −log[H⁺]; pOH = −log[OH⁻]; pH + pOH = 14",
-        "Turun 1 satuan pH berarti [H⁺] naik 10 kali lipat"
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Kesetimbangan Air (Kw) dan Skala pH",
+          "syarat": "Nilai Kw = 10⁻¹⁴ dan pH + pOH = 14 berlaku pada suhu standar 25 °C",
+          "rumus": "Kw = [H⁺] · [OH⁻] = 10⁻¹⁴ || pH = −log[H⁺]  |  pOH = −log[OH⁻] || pH + pOH = 14",
+          "kapanDipakai": "Mengubah [H⁺] atau [OH⁻] menjadi pH dan menentukan sifat asam/netral/basa",
+          "keterangan": [
+            { "simbol": "Kw", "arti": "tetapan kesetimbangan ionisasi air (25 °C)", "satuan": "10⁻¹⁴" },
+            { "simbol": "[H⁺]", "arti": "konsentrasi ion hidronium (H₃O⁺)", "satuan": "mol/L (M)" },
+            { "simbol": "[OH⁻]", "arti": "konsentrasi ion hidroksida", "satuan": "mol/L (M)" }
+          ],
+          "catatan": "Untuk konsentrasi berbentuk a × 10⁻ⁿ M, gunakan trik cepat: pH = n − log a. Misalnya [H⁺] = 2 × 10⁻³ M → pH = 3 − log 2 ≈ 2,70."
+        }
       ],
       "visual": {
         "tipe": "phTitrationPlot",
-        "config": {
-          "defaultPh": 7,
-          "defaultIndicator": "universal"
-        },
-        "caption": "Uji berbagai indikator (Universal, Kubis Ungu, Fenolftalein, Lakmus) serta bandingkan batang logaritmik [H⁺] dan [OH⁻] pada skala pH 0–14."
+        "config": { "defaultPh": 7, "defaultIndicator": "universal" },
+        "caption": "Geser slider pH dan ganti jenis indikator (Universal, Kubis Ungu, Fenolftalein, Lakmus) untuk mengamati perubahan warna dan skala logaritmik [H⁺]/[OH⁻]."
       }
     },
     {
       "id": "k3",
-      "judul": "Perhitungan pH Asam-Basa Kuat vs Lemah",
+      "judul": "Perhitungan pH Asam-Basa Kuat vs Asam-Basa Lemah",
+      "layout": "split",
       "paragraf": [
-        "Asam dan basa kuat terionisasi sempurna (α = 1): [H⁺] = a × Mₐ dan [OH⁻] = b × Mᵦ (a dan b adalah valensi ion H⁺ atau OH⁻). Contohnya, H₂SO₄ 0,005 M (a = 2) memiliki [H⁺] = 0,01 M sehingga pH = 2,0.",
-        "Asam dan basa lemah hanya terionisasi sebagian (0 < α < 1), sehingga kesetimbangannya ditentukan tetapan Ka atau Kb: [H⁺] = √(Ka × Mₐ) = α × Mₐ dan [OH⁻] = √(Kb × Mᵦ) = α × Mᵦ."
+        "==Asam dan basa kuat== terionisasi sempurna (α = 1), sehingga konsentrasi ion langsung dikalikan valensinya: [H⁺] = a·Mₐ (contoh: HCl dengan a = 1, H₂SO₄ dengan a = 2) dan [OH⁻] = b·Mᵦ (contoh: NaOH dengan b = 1, Ba(OH)₂ dengan b = 2).",
+        "Sebaliknya, ==asam dan basa lemah== hanya terionisasi sebagian (0 < α < 1) membentuk kesetimbangan yang dikendalikan tetapan ==Ka== atau ==Kb==. Pada pendekatan standar (α ≪ 1), berlaku [H⁺] = √(Ka·Mₐ) dan [OH⁻] = √(Kb·Mᵦ)."
       ],
-      "poinKunci": [
-        "Kuat (α = 1): [H⁺] = a·Mₐ | [OH⁻] = b·Mᵦ",
-        "Lemah (α < 1): [H⁺] = √(Ka·Mₐ) | [OH⁻] = √(Kb·Mᵦ)",
-        "Untuk basa, selalu ubah [OH⁻] → pOH → pH = 14 − pOH"
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · pH Asam-Basa Kuat dan Lemah",
+          "syarat": "Asam/basa kuat: α = 1. Asam/basa lemah: gunakan √(Ka·M) selama α < 5% (M > 10⁻⁴ M)",
+          "rumus": "Kuat: [H⁺] = a · Mₐ  |  [OH⁻] = b · Mᵦ || Lemah: [H⁺] = √(Ka · Mₐ) = α · Mₐ || Lemah: [OH⁻] = √(Kb · Mᵦ) = α · Mᵦ",
+          "kapanDipakai": "Menghitung pH larutan asam atau basa berdasarkan kekuatannya",
+          "keterangan": [
+            { "simbol": "a, b", "arti": "valensi ion H⁺ pada asam / OH⁻ pada basa", "satuan": "tanpa satuan" },
+            { "simbol": "Ka, Kb", "arti": "tetapan ionisasi asam lemah / basa lemah", "satuan": "tanpa satuan" },
+            { "simbol": "α", "arti": "derajat ionisasi = √(Ka/Mₐ) atau √(Kb/Mᵦ)", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Untuk larutan BASA, langkah wajib adalah mencari [OH⁻] → hitung pOH = −log[OH⁻] → ubah ke pH = 14 − pOH. Jangan langsung menuliskan −log[OH⁻] sebagai pH!"
+        }
       ],
-      "miskonsepsi": {
-        "salah": "Titik ekuivalen setiap titrasi asam-basa selalu berada tepat pada pH = 7,0.",
-        "benar": "pH titik ekuivalen = 7 hanya berlaku untuk titrasi asam kuat + basa kuat. Untuk asam lemah + basa kuat (misal CH₃COOH + NaOH), titik ekuivalen bersifat basa (pH > 7, sekitar 8,7).",
-        "alasan": "Pada titik ekuivalen titrasi CH₃COOH + NaOH terbentuk garam CH₃COONa yang anionnya (CH₃COO⁻) terhidrolisis menghasilkan ion OH⁻, sehingga indikator yang sesuai adalah fenolftalein (PP)."
-      },
       "visual": {
-        "tipe": "phTitrationPlot",
-        "config": {
-          "defaultPh": 3,
-          "defaultIndicator": "kubis"
-        },
-        "caption": "Gunakan tombol cepat untuk membandingkan pH asam kuat (HCl 0,1 M → pH 1) dan asam lemah (CH₃COOH 0,1 M → pH 3) dengan indikator kubis ungu."
+        "tipe": "acidBaseDissociationSim",
+        "config": { "pair": "acid", "defaultConc": 0.1 },
+        "caption": "Ganti mode Asam vs Basa dan geser konsentrasi M untuk melihat perbedaan pH serta persentase ionisasi (α) elektrolit kuat vs lemah."
       }
     },
     {
       "id": "k4",
-      "judul": "Konteks Biologis, Industri & Penentuan pH",
+      "judul": "Kasus Kritis Larutan Sangat Encer (10⁻⁸ M HCl) & Aplikasi pH",
+      "layout": "wide",
       "paragraf": [
-        "Darah manusia bekerja optimal pada pH sempit 7,35–7,45 berkat sistem penyangga H₂CO₃/HCO₃⁻. Sementara itu, lambung mengandung HCl pekat (pH 1,5–2,0) sehingga memerlukan basa lemah antasida saat asam lambung berlebih.",
-        "Pemahaman Ka, Kb, dan derajat ionisasi juga penting dalam pengendalian pH koagulasi lateks karet menggunakan asam semut (HCOOH) serta pengolahan air sungai dengan tawas Al₂(SO₄)₃."
+        "Bagaimana jika larutan asam kuat HCl diencerkan hingga sangat encer, misalnya ==1,0 × 10⁻⁸ M==? Jika kita langsung memakai pH = −log(10⁻⁸) = 8, hasilnya berarti larutan asam berubah menjadi basa! Itu mustahil secara kimia.",
+        "Mengapa rumus naif gagal? Karena pada konsentrasi ≤ 10⁻⁶ M, ==sumbangan ion H⁺ dari autoprotolisis air (10⁻⁷ M) tidak boleh diabaikan==. Dengan neraca muatan [H⁺] = Cₐ + [OH⁻] = Cₐ + Kw/[H⁺], diperoleh persamaan kuadrat [H⁺]² − 10⁻⁸[H⁺] − 10⁻¹⁴ = 0, yang memberikan ==[H⁺] ≈ 1,05 × 10⁻⁷ M atau pH ≈ 6,98== (sedikit asam, tetap < 7)."
       ],
-      "poinKunci": [
-        "pH lambung normal ≈ 1,5–2,0 (dinetralkan antasida Mg(OH)₂/Al(OH)₃)",
-        "pH darah dijaga ketat 7,35–7,45",
-        "Indikator dipilih berdasarkan trayek perubahan warna yang mencakup titik ekuivalen"
-      ],
-      "visual": {
-        "tipe": "phTitrationPlot",
-        "config": {
-          "defaultPh": 8.5,
-          "defaultIndicator": "pp"
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Populer tentang pH",
+          "item": [
+            {
+              "salah": "pH larutan HCl 10⁻⁸ M adalah −log(10⁻⁸) = 8,0.",
+              "benar": "pH larutan HCl 10⁻⁸ M pada 25 °C adalah sekitar 6,98 (tetap bersifat asam < 7).",
+              "alasan": "Autoprotolisis air menyumbang ion H⁺ sekitar 10⁻⁷ M. Menambah asam ke air murni tidak mungkin menaikkan pH di atas 7."
+            },
+            {
+              "salah": "Larutan dengan konsentrasi molar (M) lebih besar selalu memiliki pH lebih rendah daripada asam ber-M lebih kecil.",
+              "benar": "Kekuatan asam (α dan Ka) menentukan jumlah [H⁺], bukan hanya M awal.",
+              "alasan": "HCl 0,01 M (pH = 2,0) jauh lebih asam daripada CH₃COOH 0,1 M (pH ≈ 2,87) walaupun molaritas HCl sepuluh kali lebih kecil."
+            },
+            {
+              "salah": "Air hujan murni maupun air suling terbuka selalu memiliki pH tepat 7,00.",
+              "benar": "Air hujan alami sedikit asam (pH ≈ 5,6) karena melarutkan gas CO₂ atmosfer.",
+              "alasan": "CO₂ + H₂O ⇌ H₂CO₃ melepaskan sedikit ion H⁺. Hujan disebut hujan asam bila pH < 5,6 akibat SO₂/NOₓ."
+            }
+          ]
         },
-        "caption": "Area pH 8,3–10,0 adalah trayek perubahan warna fenolftalein (PP) dari tak berwarna menjadi merah muda."
-      }
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Skala pH dalam Biologi dan Kesehatan",
+          "item": [
+            {
+              "tag": "Fisiologi",
+              "konteks": "pH Lambung (1,5–2,0) & Antasida",
+              "penjelasan": "Lambung mensekresikan HCl untuk mencerna protein dan membunuh patogen. Kelebihan HCl dinetralkan basa lemah antasida Mg(OH)₂ atau Al(OH)₃."
+            },
+            {
+              "tag": "Darah",
+              "konteks": "Rentang pH Darah Ketat (7,35–7,45)",
+              "penjelasan": "Enzim dan hemoglobin hanya berfungsi normal di rentang ini; penyimpangan di bawah 7,35 memicu asidosis dan di atas 7,45 memicu alkalosis."
+            },
+            {
+              "tag": "Lingkungan",
+              "konteks": "Pengapuran Tanah Gambut dengan CaCO₃",
+              "penjelasan": "Tanah gambut ber-pH rendah (3,5–4,5) dinetralkan menggunakan kapur pertanian CaCO₃ agar unsur hara dapat diserap akar tanaman."
+            }
+          ]
+        }
+      ]
     }
   ],
   "contohSoal": [
     {
-      "id": "c1",
-      "judul": "Pasangan Asam-Basa Konjugasi Brønsted-Lowry",
-      "soal": "Tentukan pasangan asam-basa konjugasi pada reaksi kesetimbangan: CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq)!",
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Identifikasi Pasangan Konjugasi Brønsted-Lowry & Asam-Basa Lewis",
+      "soal": "(a) Tentukan pasangan asam-basa konjugasi pada reaksi: H₂PO₄⁻(aq) + NH₃(aq) ⇌ HPO₄²⁻(aq) + NH₄⁺(aq). (b) Tentukan asam Lewis dan basa Lewis pada pembentukan ion kompleks Cu²⁺ + 4 :NH₃ → [Cu(NH₃)₄]²⁺.",
       "diketahui": [
-        "Persamaan: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺"
+        "(a) H₂PO₄⁻ berubah menjadi HPO₄²⁻ (melepas 1 H⁺); NH₃ menjadi NH₄⁺ (menerima 1 H⁺)",
+        "(b) Ion Cu²⁺ memiliki orbital kosong; molekul :NH₃ memiliki pasangan elektron bebas (PEB) pada N"
       ],
-      "strategi": "Lacak spesi yang kehilangan satu proton H⁺ (asam) dan spesi yang menerima satu proton H⁺ (basa), lalu pasangkan spesi yang berselisih satu H⁺.",
+      "strategi": "Untuk Brønsted-Lowry, pasangkan spesi yang berselisih 1 H⁺. Untuk Lewis, lacak donor dan akseptor PEB.",
       "langkahPenyelesaian": [
-        "CH₃COOH mendonorkan H⁺ ke H₂O sehingga berubah menjadi CH₃COO⁻.",
-        "H₂O menerima H⁺ sehingga berubah menjadi H₃O⁺.",
-        "Pasangan konjugasi 1: CH₃COOH (asam) dan CH₃COO⁻ (basa konjugasi).",
-        "Pasangan konjugasi 2: H₂O (basa) dan H₃O⁺ (asam konjugasi)."
+        "(a) H₂PO₄⁻ mendonorkan H⁺ ke NH₃ sehingga H₂PO₄⁻ = asam dan HPO₄²⁻ = basa konjugasi.",
+        "(a) NH₃ menerima H⁺ sehingga NH₃ = basa dan NH₄⁺ = asam konjugasi.",
+        "(b) Cu²⁺ menerima 4 pasang elektron bebas dari ligan amonia → Cu²⁺ = asam Lewis, sedangkan NH₃ mendonorkan PEB → NH₃ = basa Lewis."
       ],
-      "jawabanAkhir": "(CH₃COOH / CH₃COO⁻) dan (H₃O⁺ / H₂O)"
+      "jawabanAkhir": "(a) Pasangan konjugasi: (H₂PO₄⁻ / HPO₄²⁻) dan (NH₄⁺ / NH₃) | (b) Asam Lewis: Cu²⁺, Basa Lewis: NH₃."
     },
     {
-      "id": "c2",
-      "judul": "Perbandingan pH Asam Kuat Poliprotik vs Asam Lemah",
-      "soal": "Bandingkan nilai pH antara: (a) larutan H₂SO₄ 0,005 M (terionisasi sempurna), dan (b) larutan CH₃COOH 0,1 M (Ka = 1,0 × 10⁻⁵)!",
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Perhitungan pH Basa Kuat Polivalensi & Asam Kuat",
+      "soal": "Hitunglah nilai pH dari: (a) larutan H₂SO₄ 0,005 M (α = 1), dan (b) larutan Ba(OH)₂ 0,005 M (α = 1) pada suhu 25 °C!",
       "diketahui": [
-        "(a) H₂SO₄ 0,005 M; valensi asam a = 2",
-        "(b) CH₃COOH 0,1 M; Ka = 1,0 × 10⁻⁵"
+        "(a) Mₐ = 0,005 M; valensi asam a = 2",
+        "(b) Mᵦ = 0,005 M; valensi basa b = 2"
       ],
-      "strategi": "Gunakan rumus asam kuat untuk H₂SO₄ dan rumus akar Ka·Mₐ untuk asam lemah CH₃COOH.",
+      "strategi": "Kalikan molaritas dengan valensi masing-masing. Untuk basa, hitung pOH dahulu sebelum pH.",
       "langkahPenyelesaian": [
-        "(a) [H⁺] = a × Mₐ = 2 × 0,005 M = 0,01 M = 10⁻² M → pH = −log(10⁻²) = 2,0.",
-        "(b) [H⁺] = √(Ka × Mₐ) = √(10⁻⁵ × 10⁻¹) = √10⁻⁶ = 10⁻³ M → pH = −log(10⁻³) = 3,0."
+        "(a) [H⁺] = 2 × 0,005 = 0,01 M = 10⁻² M → pH = −log(10⁻²) = 2,00.",
+        "(b) [OH⁻] = 2 × 0,005 = 0,01 M = 10⁻² M → pOH = −log(10⁻²) = 2,00 → pH = 14,00 − 2,00 = 12,00."
       ],
-      "jawabanAkhir": "(a) pH H₂SO₄ = 2,0 | (b) pH CH₃COOH = 3,0"
+      "jawabanAkhir": "(a) pH H₂SO₄ = 2,00 | (b) pH Ba(OH)₂ = 12,00."
     },
     {
-      "id": "c3",
-      "judul": "Perhitungan Derajat Ionisasi (α) dan pH Basa Lemah",
-      "soal": "Hitunglah derajat ionisasi (α) dan pH larutan NH₃ 0,04 M jika diketahui Kb NH₃ = 1,0 × 10⁻⁵!",
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "pH dan Derajat Ionisasi (α) Asam/Basa Lemah",
+      "soal": "Suatu larutan basa lemah NH₃ 0,04 M memiliki Kb = 1,0 × 10⁻⁵ (25 °C). Tentukan derajat ionisasi (α) dan pH larutan tersebut (diketahui log 2 = 0,30).",
       "diketahui": [
         "Mᵦ = 0,04 M = 4,0 × 10⁻² M",
         "Kb = 1,0 × 10⁻⁵"
       ],
-      "strategi": "Hitung [OH⁻] dari √(Kb × Mᵦ), cari α = [OH⁻] / Mᵦ, lalu konversi ke pOH dan pH.",
+      "strategi": "Gunakan [OH⁻] = √(Kb × Mᵦ), lalu α = [OH⁻] / Mᵦ, dan ubah pOH ke pH.",
       "langkahPenyelesaian": [
-        "[OH⁻] = √(1,0 × 10⁻⁵ × 4,0 × 10⁻²) = √(4,0 × 10⁻⁷) = 6,32 × 10⁻⁴ M.",
-        "α = [OH⁻] / Mᵦ = (6,32 × 10⁻⁴) / 0,04 = 0,0158 = 1,58%.",
-        "pOH = −log(6,32 × 10⁻⁴) = 4 − log 6,32 = 3,20.",
+        "[OH⁻] = √(1,0 × 10⁻⁵ × 4,0 × 10⁻²) = √(4,0 × 10⁻⁷) = √(40 × 10⁻⁸) ≈ 6,32 × 10⁻⁴ M (atau dengan √(4×10⁻⁶) bila 0,4 M; tepat untuk 0,04 M adalah 6,32 × 10⁻⁴ M).",
+        "α = (6,32 × 10⁻⁴) / 0,04 = 0,0158 = 1,58%.",
+        "pOH = 4 − log 6,32 = 4 − 0,80 = 3,20.",
         "pH = 14,00 − 3,20 = 10,80."
       ],
-      "jawabanAkhir": "α = 1,58% dan pH = 10,80"
+      "jawabanAkhir": "α = 1,58% dan pH ≈ 10,80."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Menghitung pH Larutan Asam Kuat Sangat Encer (HCl 10⁻⁸ M)",
+      "soal": "Sebanyak 1 mL larutan HCl 10⁻⁵ M diencerkan dengan air murni hingga volume 1.000 mL (menghasilkan HCl 10⁻⁸ M) pada 25 °C. Berapakah pH sebenarnya larutan encer tersebut?",
+      "diketahui": [
+        "Cₐ (HCl) = 1,0 × 10⁻⁸ M",
+        "Kw = 1,0 × 10⁻¹⁴ pada 25 °C"
+      ],
+      "strategi": "Sertakan kesetimbangan autoprotolisis air melalui neraca muatan [H⁺] = Cₐ + [OH⁻] = Cₐ + Kw/[H⁺].",
+      "langkahPenyelesaian": [
+        "Persamaan kuadrat: [H⁺]² − 10⁻⁸[H⁺] − 10⁻¹⁴ = 0.",
+        "Dengan rumus abc: [H⁺] = (10⁻⁸ + √(10⁻¹⁶ + 4×10⁻¹⁴)) / 2 ≈ (0,1×10⁻⁷ + 2,002×10⁻⁷) / 2 = 1,051 × 10⁻⁷ M.",
+        "pH = −log(1,051 × 10⁻⁷) = 7 − log(1,051) ≈ 7 − 0,022 = 6,98."
+      ],
+      "jawabanAkhir": "pH ≈ 6,98 (sedikit di bawah 7, tetap bersifat asam)."
     }
   ],
-  "praktikum": {
-    "labFile": "Lab_Titrasi_Asam_Basa_DeepDive.html",
-    "judulLab": "Lab Virtual Titrasi Asam-Basa",
-    "petunjuk": "Buka Laboratorium Virtual Titrasi Asam-Basa. Uji pH awal dan kekuatan asam/basa beberapa larutan menggunakan pH meter digital dan indikator. Catat hasil pengamatanmu pada tabel kosong berikut.",
-    "tabelLkpd": {
-      "kolom": [
-        "Larutan Uji",
-        "Tipe Asam/Basa",
-        "Konsentrasi [M]",
-        "[H⁺] Efektif",
-        "Nilai pH Terukur"
-      ],
-      "baris": [
-        { "label": "HCl(aq)", "jumlahInput": 4 },
-        { "label": "CH₃COOH(aq) (Ka = 1,8 × 10⁻⁵)", "jumlahInput": 4 },
-        { "label": "H₂O(l) (Akuades Murni)", "jumlahInput": 4 },
-        { "label": "NH₃(aq) (Kb = 1,8 × 10⁻⁵)", "jumlahInput": 4 },
-        { "label": "NaOH(aq)", "jumlahInput": 4 }
-      ]
-    },
-    "esaiAnalisis": [
-      {
-        "id": "essay-1",
-        "pertanyaan": "Mengapa larutan HCl 0,1 M memiliki pH = 1,0 sedangkan larutan CH₃COOH 0,1 M (Ka = 1,8 × 10⁻⁵) memiliki pH ≈ 2,87 pada konsentrasi yang sama?",
-        "placeholder": "Jelaskan perbedaan derajat ionisasi kedua asam..."
-      },
-      {
-        "id": "essay-2",
-        "pertanyaan": "Identifikasi spesi yang bertindak sebagai asam Lewis dan basa Lewis pada reaksi pembentukan ion kompleks Cu²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄]²⁺!",
-        "placeholder": "Jelaskan transfer pasangan elektron bebasnya..."
-      }
-    ]
-  },
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
       "kategori": "pH Basa Kuat",
-      "soal": "Berapakah pH larutan Ca(OH)₂ 0,005 M jika diasumsikan terionisasi sempurna di dalam air pada suhu 25 °C?"
+      "tipe": "hitungan",
+      "soal": "Hitunglah pH larutan Ca(OH)₂ 0,002 M pada suhu 25 °C jika dianggap terionisasi sempurna (log 4 = 0,60)!"
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Asam-Basa Lewis",
-      "soal": "Pada reaksi pembentukan ikatan kovalen koordinasi H₃N: + BF₃ → H₃N→BF₃, tentukan manakah asam Lewis dan basa Lewis beserta alasan elektronnya!"
+      "kategori": "pH Asam Lemah & Ka",
+      "tipe": "hitungan",
+      "soal": "Suatu larutan asam lemah HA 0,1 M terionisasi sebanyak 1% (α = 0,01). Tentukan tetapan ionisasi asam (Ka) dan nilai pH larutan tersebut!"
     },
     {
       "id": "latihan-mandiri-3",
-      "kategori": "Pemilihan Indikator Titrasi",
-      "soal": "Mengapa pada titrasi 25 mL asam asetat CH₃COOH 0,1 M dengan NaOH 0,1 M kita harus memilih indikator fenolftalein (trayek pH 8,3–10,0) dan bukan metil merah (trayek pH 4,2–6,3)?"
+      "kategori": "Pengenceran Asam Kuat",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 10 mL larutan HCl dengan pH = 2 diencerkan dengan akuades hingga volumenya tepat 1.000 mL. Hitunglah pH larutan setelah pengenceran!"
     },
     {
       "id": "latihan-mandiri-4",
-      "kategori": "Spesi Amfiprotik",
-      "soal": "Jelaskan mengapa larutan soda kue (NaHCO₃) bersifat basa lemah (pH ≈ 8,3) meskipun ion bikarbonat HCO₃⁻ masih memiliki atom H yang dapat terionisasi!"
+      "kategori": "Teori Lewis & Brønsted-Lowry",
+      "tipe": "konsep",
+      "soal": "Pada reaksi NH₃(g) + HCl(g) → NH₄Cl(s) yang berlangsung tanpa pelarut air, jelaskan mengapa reaksi ini tidak dapat dijelaskan dengan teori Arrhenius, namun dapat dijelaskan oleh Brønsted-Lowry maupun Lewis!"
     },
     {
       "id": "latihan-mandiri-5",
-      "kategori": "Campuran Asam-Basa (HOTS)",
-      "soal": "Sebanyak 100 mL larutan NH₃ 0,2 M (Kb = 1,0 × 10⁻⁵) dicampurkan dengan 100 mL larutan HCl 0,1 M. Tentukan pH campuran yang terbentuk!"
-    },
-    {
-      "id": "latihan-mandiri-6",
-      "kategori": "Pengenceran & pH (HOTS)",
-      "soal": "Sebanyak 10 mL larutan HCl dengan pH = 2 diencerkan dengan akuades hingga volumenya tepat 1.000 mL (1 L). Hitunglah pH larutan setelah pengenceran!"
+      "kategori": "Larutan Sangat Encer",
+      "tipe": "konsep",
+      "soal": "Mengapa seorang siswa yang menghitung pH HCl 10⁻⁸ M menghasilkan nilai pH = 8 melakukan kesalahan fatal, dan faktor kimia apa yang terlupakan dalam perhitungannya?"
     }
   ],
   "evaluasi": [
     {
-      "q": "Menurut teori asam-basa Brønsted-Lowry, pasangan asam-basa konjugasi dari reaksi: HSO₄⁻ + H₂O ⇌ H₃O⁺ + SO₄²⁻ adalah...",
+      "q": "Menurut teori Brønsted-Lowry, pasangan asam-basa konjugasi pada reaksi kesetimbangan HSO₄⁻(aq) + H₂O(l) ⇌ SO₄²⁻(aq) + H₃O⁺(aq) adalah ....",
       "options": [
-        "HSO₄⁻ dan H₂O",
         "HSO₄⁻ dan SO₄²⁻",
+        "HSO₄⁻ dan H₂O",
+        "H₂O dan SO₄²⁻",
         "H₃O⁺ dan SO₄²⁻",
-        "H₂O dan SO₄²⁻"
+        "HSO₄⁻ dan H₃O⁺"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pada reaksi pembentukan ikatan kovalen koordinasi BF₃ + :NH₃ → F₃B←NH₃, molekul BF₃ bertindak sebagai ....",
+      "options": [
+        "Basa Arrhenius karena melepas OH⁻",
+        "Asam Lewis karena menerima pasangan elektron bebas dari atom N pada NH₃",
+        "Basa Lewis karena mendonorkan elektron ke NH₃",
+        "Asam Brønsted-Lowry karena mendonorkan proton H⁺",
+        "Spesi amfiprotik yang netral"
       ],
       "answer": 1
     },
     {
-      "q": "Nilai pH dari larutan asam sulfat H₂SO₄ 0,005 M adalah...",
+      "q": "Nilai pH dari larutan asam sulfat H₂SO₄ 0,005 M (terionisasi sempurna pada 25 °C) adalah ....",
       "options": [
         "1,0",
-        "2,0",
         "2,3",
-        "3,0"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Nilai pH larutan asam asetat CH₃COOH 0,1 M dengan tetapan Ka = 1,0 × 10⁻⁵ adalah...",
-      "options": [
-        "1,0",
         "2,0",
         "3,0",
-        "5,0"
+        "4,0"
       ],
       "answer": 2
     },
     {
-      "q": "Suatu larutan basa lemah BOH 0,05 M memiliki tetapan Kb = 2,0 × 10⁻⁵. Nilai pH larutan tersebut adalah...",
+      "q": "Suatu larutan basa lemah BOH 0,05 M memiliki Kb = 2,0 × 10⁻⁵ (25 °C). Nilai pH larutan basa tersebut adalah ....",
       "options": [
         "3,0",
         "8,0",
+        "10,0",
         "11,0",
         "12,0"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Perkiraan pH yang PALING TEPAT untuk larutan HCl sangat encer dengan konsentrasi 1,0 × 10⁻⁸ M pada suhu 25 °C adalah ....",
+      "options": [
+        "8,00",
+        "7,50",
+        "7,00",
+        "6,00",
+        "6,98"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Diketahui larutan asam asetat CH₃COOH 0,1 M memiliki Ka = 1,0 × 10⁻⁵. Nilai derajat ionisasi (α) dan pH-nya berturut-turut adalah ....",
+      "options": [
+        "1% dan pH = 3,0",
+        "10% dan pH = 2,0",
+        "0,1% dan pH = 4,0",
+        "1% dan pH = 4,0",
+        "5% dan pH = 3,0"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika 100 mL larutan HCl 0,1 M ditambah akuades hingga volumenya menjadi 1.000 mL (10 kali lebih encer), maka nilai pH larutan berubah dari ....",
+      "options": [
+        "1,0 menjadi 0,1",
+        "1,0 menjadi 2,0",
+        "1,0 menjadi 3,0",
+        "2,0 menjadi 1,0",
+        "1,0 menjadi 7,0"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Urutan konsentrasi ion H⁺ yang benar ketika pH suatu larutan turun dari pH = 5 menjadi pH = 3 adalah ....",
+      "options": [
+        "[H⁺] berkurang 2 kali lipat",
+        "[H⁺] bertambah 2 kali lipat",
+        "[H⁺] berkurang 100 kali lipat",
+        "[H⁺] bertambah 100 kali lipat",
+        "[H⁺] tetap tidak berubah"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Ion bikarbonat HCO₃⁻ disebut bersifat amfiprotik karena ....",
+      "options": [
+        "Selalu menghasilkan pH tepat 7,0 dalam air",
+        "Tidak dapat bereaksi dengan asam kuat maupun basa kuat",
+        "Dapat bertindak sebagai donor H⁺ (membentuk CO₃²⁻) maupun akseptor H⁺ (membentuk H₂CO₃)",
+        "Mengandung tiga atom oksigen yang sama kuat",
+        "Hanya larut dalam pelarut organik nonpolar"
       ],
       "answer": 2
     },
     {
-      "q": "Reaksi antara gas BF₃ dengan gas NH₃ membentuk BF₃:NH₃ adalah contoh reaksi asam-basa menurut Lewis karena...",
+      "q": "Larutan Ba(OH)₂ 0,0005 M (α = 1, 25 °C) memiliki nilai pOH dan pH berturut-turut sebesar ....",
       "options": [
-        "Terjadi perpindahan proton H⁺ dari BF₃ ke NH₃",
-        "Atom boron pada BF₃ bertindak sebagai akseptor pasangan elektron bebas dari nitrogen pada NH₃",
-        "Menghasilkan gas hidrogen dan endapan garam",
-        "Reaksi berlangsung dalam pelarut air menghasilkan ion H⁺"
+        "pOH = 3,0 dan pH = 11,0",
+        "pOH = 4,0 dan pH = 10,0",
+        "pOH = 3,3 dan pH = 10,7",
+        "pOH = 11,0 dan pH = 3,0",
+        "pOH = 3,0 dan pH = 3,0"
       ],
-      "answer": 1
+      "answer": 0
     }
   ],
   "refleksi": [
     {
-      "id": "ref-1",
-      "pertanyaan": "Bagian mana dari evolusi teori asam-basa (Arrhenius → Brønsted-Lowry → Lewis) yang paling membantumu memahami mengapa NH₃ bersifat basa?"
+      "id": "refleksi-1",
+      "pertanyaan": "Bagian mana dari evolusi teori Arrhenius → Brønsted-Lowry → Lewis yang paling membantumu menjelaskan sifat basa zat tanpa gugus OH⁻?"
     },
     {
-      "id": "ref-2",
-      "pertanyaan": "Apa hikmah yang kamu peroleh dari keseimbangan air murni (pH = 7) dan sistem penyangga darah manusia?"
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa memperhitungkan kontribusi autoprotolisis air pada HCl 10⁻⁸ M melatihmu agar tidak sekadar menghafal rumus tanpa nalar kimia?"
     }
   ]
 }

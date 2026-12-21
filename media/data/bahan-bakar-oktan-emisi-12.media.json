@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "id": "bahan-bakar-oktan-emisi-12",
+  "meta": {
+    "judul": "Bahan Bakar, Bilangan Oktan (RON), Zat Aditif, dan Emisi Gas Buang",
+    "subjudul": "Menganalisis ketahanan bahan bakar terhadap ketukan mesin (knocking), skala bilangan oktan (isooktana vs n-heptana), evolusi aditif TEL ke oksigenat ramah lingkungan, kimia emisi, dan catalytic converter untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 3: Hidrokarbon & Minyak Bumi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Tata nama dan isomer alkana rantai lurus vs rantai bercabang",
+      "Reaksi pembakaran sempurna dan tidak sempurna hidrokarbon",
+      "Fraksi bensin dan proses reforming di kilang minyak"
+    ],
+    "kataKunci": [
+      "bilangan oktan",
+      "RON",
+      "knocking",
+      "isooktana",
+      "n-heptana",
+      "MTBE dan etanol",
+      "emisi gas buang",
+      "catalytic converter"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan konsep bilangan oktan (RON) sebagai ukuran ketahanan bahan bakar terhadap ketukan mesin (knocking), bukan besarnya energi kalor.",
+      "Menghubungkan struktur molekul hidrokarbon (rantai lurus, bercabang, siklik, aromatik) dengan nilai bilangan oktan dan menghitung RON campuran.",
+      "Mengevaluasi pergeseran aditif anti-ketukan dari TEL bertimbal menuju senyawa oksigenat (MTBE dan bioetanol) serta dampaknya terhadap lingkungan.",
+      "Menganalisis dampak polutan emisi pembakaran (CO, CO₂, SO₂, NOₓ, partikulat) dan mekanisme kerja catalytic converter tiga jalur."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُم بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ",
+    "arti": "Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia; Allah menghendaki agar mereka merasakan sebagian dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang benar).",
+    "sumber": "QS. Ar-Rum (30): 41",
+    "tadabbur": "Penggunaan bahan bakar fosil dan aditif beracun seperti timbal di masa lalu menghasilkan pencemaran udara, hujan asam, serta pemanasan global. Ilmu kimia membekali kita tanggung jawab untuk beralih ke bahan bakar beremisi rendah, konverter katalitik, dan energi terbarukan demi memelihara kelestarian bumi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Mutu Bahan Bakar & Emisi Gas Buang",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasannya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "bb-ron",
+        "label": "Bilangan Oktan (RON) & Knocking",
+        "ringkasan": "Skala ketahanan bensin terhadap pembakaran prematur: n-heptana = 0 dan isooktana (2,2,4-trimetilpentana) = 100.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "bb-struktur",
+        "label": "Struktur Molekul & Rasio Kompresi",
+        "ringkasan": "Rantai bercabang padat lebih tahan detonasi dibanding rantai lurus panjang; mesin berkompresi tinggi butuh RON lebih tinggi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "bb-aditif",
+        "label": "Evolusi Zat Aditif Anti-Knocking",
+        "ringkasan": "TEL bertimbal dilarang karena racun saraf dan meracuni katalis; digantikan oksigenat seperti etanol dan MTBE.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "bb-emisi",
+        "label": "Kimia Emisi & Catalytic Converter",
+        "ringkasan": "Polutan CO, HC tak terbakar, NOₓ, SO₂, dan CO₂; konverter Pt/Pd/Rh mereduksi NOₓ menjadi N₂ dan mengoksidasi CO menjadi CO₂.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "bb-app",
+        "label": "Anti-Miskonsepsi & Transisi Energi",
+        "ringkasan": "Meluruskan mitos RON sebagai ukuran energi, penerapan standar Euro 4, serta biosolar B35 dan bioetanol.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Bilangan Oktan Campuran Acuan (RON)",
+      "rumus": "RON = [[V(isooktana)|V(isooktana) + V(n-heptana)]] × 100",
+      "keterangan": "Bensin RON 92 memiliki ketahanan ketukan setara campuran 92% volume isooktana dan 8% volume n-heptana."
+    },
+    {
+      "label": "Estimasi RON Pencampuran Dua Bahan Bakar",
+      "rumus": "RON(campuran) = [[V₁ · RON₁ + V₂ · RON₂|V₁ + V₂]]",
+      "keterangan": "Pendekatan linear fraksi volume untuk dua komponen bensin sejenis."
+    },
+    {
+      "label": "Reaksi Utama Catalytic Converter Tiga Jalur",
+      "rumus": "2 NOₓ → x O₂ + N₂  ||  2 CO + O₂ → 2 CO₂  ||  CₓHᵧ + O₂ → CO₂ + H₂O",
+      "keterangan": "Katalis Rh membantu reduksi NOₓ menjadi N₂; katalis Pt/Pd membantu oksidasi CO dan sisa hidrokarbon."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Acuan RON 100",
+      "nilai": "Isooktana (2,2,4-trimetilpentana)",
+      "catatan": "Hidrokarbon bercabang padat tahan kompresi tinggi tanpa detonasi dini"
+    },
+    {
+      "simbol": "Acuan RON 0",
+      "nilai": "n-Heptana (CH₃–(CH₂)₅–CH₃)",
+      "catatan": "Rantai lurus C₇ sangat mudah terbakar spontan saat dikompresi (memicu knocking)"
+    },
+    {
+      "simbol": "RON Etanol Murni",
+      "nilai": "≈ 108–110",
+      "catatan": "Aditif oksigenat nabati (E5–E10) sekaligus menaikkan oktan dan menyuplai atom O pembakaran"
+    },
+    {
+      "simbol": "Batas Afinitas CO vs O₂",
+      "nilai": "±200–250× lebih kuat",
+      "catatan": "Ikatan CO terhadap hemoglobin (membentuk COHb) jauh lebih kuat daripada O₂"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa mesin mobil modern yang diisi bensin beroktan rendah terdengar berbunyi 'ngelitik' keras (knocking) dan kehilangan tenaga, padahal energi kalor per liter semua bensin hampir sama?",
+    "narasi": [
+      "Bunyi ngelitik tersebut adalah ==ketukan mesin (engine knocking)== yang terjadi ketika campuran udara dan bensin terbakar spontan akibat tekanan kompresi ==sebelum busi memercikkan api==. Ledakan prematur ini mendorong piston berlawanan arah geraknya, membuang energi sebagai panas dan getaran, serta berisiko merusak kepala piston.",
+      "Ketahanan bensin terhadap penyalaan prematur diukur menggunakan ==bilangan oktan (RON)== dengan pembanding utama ==isooktana (2,2,4-trimetilpentana, RON 100)== yang memiliki rangka molekul bercabang rapat dan stabil terhadap radikal bebas, berlawanan dengan n-heptana rantai lurus (RON 0) yang sangat mudah mengalami detonasi."
+    ],
+    "gambar": {
+      "src": "./assets/img/bahan-bakar-oktan-emisi-12/fenomena.webp",
+      "alt": "Ilustrasi silinder mesin dengan piston dan percikan busi di sebelah kiri, serta struktur molekul bercabang isooktana di atas labu erlenmeyer berisi sampel bensin di sebelah kanan.",
+      "caption": "Hubungan kerja piston silinder mesin (kiri) dengan ketahanan struktur molekul bercabang isooktana terhadap kompresi (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "bb-hs-spark",
+          "x": 25,
+          "y": 30,
+          "label": "Percikan Busi & Ruang Bakar",
+          "penjelasan": "Pada pembakaran normal, campuran bahan bakar–udara baru menyala tepat saat busi memercikkan api dekat titik mati atas sehingga dorongan piston mulus."
+        },
+        {
+          "id": "bb-hs-piston",
+          "x": 25,
+          "y": 62,
+          "label": "Piston Kompresi & Fenomena Knocking",
+          "penjelasan": "Ketika rasio kompresi mesin tinggi tetapi bensin beroktan rendah, bahan bakar meledak duluan sebelum busi menyala—menimbulkan gelombang kejut bunyi ngelitik."
+        },
+        {
+          "id": "bb-hs-isooctane",
+          "x": 64,
+          "y": 40,
+          "label": "Struktur Bercabang Isooktana (RON 100)",
+          "penjelasan": "2,2,4-trimetilpentana memiliki lima karbon induk dan tiga cabang metil. Struktur kompak ini lebih lambat membentuk radikal peroksida pemicu detonasi dini."
+        },
+        {
+          "id": "bb-hs-fuel",
+          "x": 75,
+          "y": 72,
+          "label": "Sampel Bensin & Campuran Aditif",
+          "penjelasan": "Bensin komersial merupakan campuran fraksi C₅–C₁₀ hasil distilasi, reforming, dan tambahan aditif oksigenat seperti etanol agar sesuai kebutuhan RON mesin."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Konsep Bilangan Oktan (RON) & Fenomena Knocking Mesin",
+      "layout": "split",
+      "paragraf": [
+        "==Research Octane Number (RON)== adalah angka yang menyatakan ketahanan suatu bahan bakar bensin terhadap penyalaan dini (ketukan/knocking) saat dikompresi di dalam silinder mesin. Skala ini ditetapkan memakai dua senyawa standar: ==n-heptana diberi nilai RON 0== (sangat mudah mengetuk) dan ==isooktana (2,2,4-trimetilpentana) diberi nilai RON 100== (sangat tahan ketukan).",
+        "Bensin berlabel RON 92 berarti memiliki ==sifat anti-ketukan yang setara dengan campuran 92% volume isooktana dan 8% volume n-heptana== pada mesin uji standar. Mesin dengan rasio kompresi tinggi wajib memakai RON sesuai spesifikasi agar tidak mengalami detonasi prematur."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Perhitungan Bilangan Oktan (RON) Campuran",
+          "syarat": "Berdasarkan fraksi volume campuran acuan isooktana–n-heptana atau estimasi pencampuran linear dua jenis bensin",
+          "rumus": "RON = [[V(isooktana)|V(total)]] × 100  ||  RON(camp) = [[V₁ · RON₁ + V₂ · RON₂|V₁ + V₂]]",
+          "kapanDipakai": "Menentukan nilai RON campuran standar maupun pencampuran dua jenis bensin",
+          "keterangan": [
+            { "simbol": "V(isooktana)", "arti": "volume komponen isooktana (RON 100)", "satuan": "L atau %" },
+            { "simbol": "RON₁, RON₂", "arti": "bilangan oktan masing-masing bensin pencampur", "satuan": "skala RON" }
+          ],
+          "catatan": "Kandungan energi kalor (nilai pembakaran per kg) bensin RON 88, 90, dan 92 hampir sama. Kenaikan efisiensi pada mesin berkompresi tinggi terjadi karena pembakaran berlangsung tepat waktu tanpa knocking."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "hydrocarbon-isomer" },
+        "caption": "Bandingkan jumlah atom C pada deret alkana: komponen bensin umumnya berada pada kisaran C₅ hingga C₈ (seperti heptana dan oktana)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Pengaruh Struktur Molekul Hidrokarbon terhadap Nilai Oktan",
+      "layout": "split",
+      "paragraf": [
+        "Pada jumlah atom karbon yang sama, ==alkana rantai lurus paling mudah memicu knocking== karena rantai panjangnya mudah terputus membentuk radikal bebas pada suhu dan tekanan kompresi sedang. Sebaliknya, ==percabangan rantai karbon, cincin siklik, ikatan rangkap, dan cincin aromatik menaikkan bilangan oktan secara signifikan==.",
+        "Oleh karena itu, kilang minyak tidak cukup mengandalkan distilasi bertingkat saja, melainkan menerapkan unit ==reforming katalitik== dan ==isomerisasi== untuk mengubah n-heksana atau n-heptana menjadi isomer bercabang dan benzena/toluena agar bilangan oktan bensin meningkat tanpa penambahan logam berat."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tren Bilangan Oktan (RON) Berdasarkan Struktur Molekul",
+          "kolom": ["Jenis Struktur Hidrokarbon", "Contoh Senyawa", "Nilai RON Perkiraan", "Ketahanan Kompresi"],
+          "baris": [
+            ["Alkana rantai lurus panjang", "n-heptana (C₇H₁₆)", "0", "Sangat rendah (mudah knocking)"],
+            ["Alkana rantai lurus sedang", "n-heksana (C₆H₁₄)", "25", "Rendah"],
+            ["Alkana rantai bercabang padat", "2,2,4-trimetilpentana (isooktana)", "100", "Tinggi (stabil)"],
+            ["Alkena / Sikloalkana", "1-heksena / sikloheksana", "76 – 83", "Sedang–tinggi"],
+            ["Hidrokarbon aromatik", "Toluena (C₇H₈)", "120", "Sangat tinggi (dibatasi kadarnya karena toksik)"]
+          ],
+          "catatan": "Urutan umum ketahanan oktan pada jumlah C sebanding: alkana lurus < alkana bercabang ≈ sikloalkana < alkena < aromatik."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "tetrahedral" },
+        "caption": "Setiap karbon jenuh pada isooktana membentuk geometri tetrahedral 109,5° sehingga cabang-cabang metilnya tersusun kompak dan lebih tahan detonasi."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Evolusi Zat Aditif Anti-Knocking: Dari TEL ke Oksigenat",
+      "layout": "split",
+      "paragraf": [
+        "Pada abad ke-20, industri pernah menambahkan ==TEL (tetraetil timbal, Pb(C₂H₅)₄)== dalam jumlah kecil untuk mendongkrak bilangan oktan secara murah. Namun pembakaran TEL melepaskan partikel oksida timbal (PbO/PbBr₂ dengan pemulung 1,2-dibromoetana) ke udara yang ==bersifat neurotoksik (merusak sistem saraf, ginjal, dan kecerdasan anak)== serta meracuni konverter katalitik modern.",
+        "Setelah bensin bertimbal dilarang di hampir seluruh dunia, kilang beralih memakai ==zat aditif oksigenat (mengandung atom O)== seperti ==etanol (C₂H₅OH)==, ==MTBE (metil tersier-butil eter)==, atau ETBE. Kehadiran atom oksigen yang bersifat elektronegatif dalam molekul aditif membantu menaikkan RON sekaligus menyempurnakan pembakaran sehingga emisi karbon monoksida berkurang."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Mengapa TEL Dilarang & Perbandingan MTBE vs Bioetanol?",
+          "isi": "Timbal dari TEL bersifat akumulatif dan melumpuhkan katalis platina pada knalpot. Penggantinya, MTBE (RON ±118), efisien menaikkan oktan namun mudah mencemari air tanah jika tangki SPBU bocor. Karena itu, banyak negara kini memprioritaskan ==bioetanol (E10)== yang dapat diperbarui dari biomassa tebu/singkong dan terurai secara alami."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": { "mode": "bond-type" },
+        "caption": "Bandingkan ikatan nonpolar murni hidrokarbon dengan ikatan polar (seperti ikatan C–O dan O–H pada aditif oksigenat etanol/MTBE)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Kimia Emisi Gas Buang dan Cara Kerja Catalytic Converter",
+      "layout": "split",
+      "paragraf": [
+        "Pembakaran sempurna menghasilkan ==CO₂ (gas rumah kaca pemicu pemanasan global)== dan uap air. Jika suplai oksigen kurang, terjadi pembakaran tidak sempurna yang menghasilkan ==gas CO (sangat beracun karena mengikat hemoglobin membentuk COHb)== serta jelaga karbon (C/PM₂,₅). Selain itu, suhu ruang bakar yang sangat tinggi memicu reaksi N₂ dan O₂ udara membentuk ==NOₓ==, dan pengotor sulfur bahan bakar teroksidasi menjadi ==SO₂==—keduanya penyebab utama hujan asam dan kabut asap fotokimia.",
+        "Untuk menekan polusi, kendaraan modern dilengkapi ==catalytic converter tiga jalur (three-way catalytic converter)== berbahan logam mulia ==Pt, Pd, dan Rh==. Bagian reduksi (Rh) memecah NOₓ kembali menjadi gas N₂ tak berbahaya, sedangkan bagian oksidasi (Pt/Pd) mengubah CO dan sisa hidrokarbon tak terbakar menjadi CO₂ dan H₂O."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Reaksi Pembentukan Polutan & Pemurnian Catalytic Converter",
+          "syarat": "Bensin wajib bebas timbal (unleaded) agar katalis Pt/Pd/Rh pada sarang lebah knalpot tidak teracuni",
+          "rumus": "Tak Sempurna: 2 C₈H₁₈ + 17 O₂ → 16 CO + 18 H₂O || Reduksi Katalitik: 2 NO → N₂ + O₂ || Oksidasi Katalitik: 2 CO + O₂ → 2 CO₂",
+          "kapanDipakai": "Menganalisis asal polutan knalpot dan cara kerja pembersihan emisi pada kendaraan Euro 4+",
+          "keterangan": [
+            { "simbol": "NOₓ", "arti": "campuran NO dan NO₂ penyebab kabut asap fotokimia dan hujan asam HNO₃", "satuan": "gas polutan" },
+            { "simbol": "Pt / Pd / Rh", "arti": "katalis heterogen logam mulia berbentuk sarang lebah (luas permukaan besar)", "satuan": "katalis padat" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "reactions" },
+        "caption": "Reaksi kimia di permukaan katalis mempercepat konversi gas beracun CO dan NOₓ menjadi gas atmosfer yang jauh lebih aman."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Bahan Bakar Ramah Lingkungan Masa Depan",
+      "layout": "wide",
+      "paragraf": [
+        "Memahami perbedaan antara ketahanan detonasi (RON), efisiensi mesin, dan sifat kimia polutan menjaga kita dari mitos umum seputar pemilihan bahan bakar kendaraan."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Bahan Bakar & Oktan",
+          "item": [
+            {
+              "salah": "Bensin beroktan tinggi (misal RON 98) mengandung energi kalor per liter jauh lebih besar dibanding RON 90.",
+              "benar": "RON mengukur ketahanan terhadap knocking (penyalaan dini), BUKAN besarnya energi kalor pembakaran.",
+              "alasan": "Energi pembakaran semua jenis bensin berkisar ±44 MJ/kg. RON lebih tinggi hanya bermanfaat jika rasio kompresi mesin memang menuntutnya."
+            },
+            {
+              "salah": "Catalytic converter mengubah gas rumah kaca CO₂ menjadi gas oksigen bersih.",
+              "benar": "Catalytic converter justru mengoksidasi CO dan sisa hidrokarbon menjadi CO₂ dan H₂O serta mereduksi NOₓ menjadi N₂.",
+              "alasan": "CO₂ bukan target penghilangan konverter katalitik; penurunan CO₂ hanya dicapai lewat efisiensi mesin, bahan bakar nabati netral-karbon, atau elektrifikasi."
+            },
+            {
+              "salah": "Mesin diesel juga dinilai menggunakan bilangan oktan (RON) setinggi-tingginya.",
+              "benar": "Mesin diesel dinilai dengan Bilangan Setana (Cetane Number), yang prinsipnya berkebalikan dengan RON.",
+              "alasan": "Mesin diesel bekerja dengan penyalaan kompresi tanpa busi sehingga membutuhkan bahan bakar rantai lurus yang mudah menyala spontan (setana tinggi)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Inovasi Bahan Bakar & Pengendalian Emisi",
+          "item": [
+            {
+              "tag": "Standar Emisi",
+              "konteks": "Bahan Bakar Standar Euro 4",
+              "penjelasan": "Membatasi kadar belerang maksimal 50 ppm agar emisi SO₂ sangat rendah dan catalytic converter bertahan awet."
+            },
+            {
+              "tag": "Biodiesel",
+              "konteks": "Program Biosolar B35 di Indonesia",
+              "penjelasan": "Campuran 35% FAME (Fatty Acid Methyl Ester) dari minyak sawit dan 65% solar fosil untuk menekan emisi bersih karbon dan impor minyak."
+            },
+            {
+              "tag": "Bioetanol",
+              "konteks": "Campuran Gasohol E5–E10",
+              "penjelasan": "Pencampuran 5–10% bioetanol nabati menaikkan bilangan oktan sekaligus menurunkan emisi CO dan jelaga pada mesin bensin."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Bilangan Oktan Campuran Acuan dan Pencampuran Bensin",
+      "soal": "Sebanyak 15 liter bensin A (RON 90) dicampur homogen dengan 5 liter bensin B (RON 98). Perkirakan bilangan oktan (RON) campuran tersebut serta tentukan komposisi ekivalen isooktana dan n-heptananya.",
+      "diketahui": [
+        "V₁ = 15 L, RON₁ = 90",
+        "V₂ = 5 L, RON₂ = 98",
+        "V total = 20 L"
+      ],
+      "strategi": "Gunakan rata-rata tertimbang berdasarkan fraksi volume untuk mengestimasi RON campuran.",
+      "langkahPenyelesaian": [
+        "RON(campuran) = (15 × 90 + 5 × 98) / (15 + 5).",
+        "RON(campuran) = (1.350 + 490) / 20 = 1.840 / 20 = 92.",
+        "RON 92 setara dengan 92% volume isooktana dan 8% volume n-heptana."
+      ],
+      "jawabanAkhir": "RON campuran ≈ 92 (setara 92% isooktana dan 8% n-heptana)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Membandingkan Kecenderungan Knocking Berdasarkan Struktur",
+      "soal": "Diberikan tiga senyawa hidrokarbon berjumlah karbon tujuh (C₇): n-heptana, 2,2,3-trimetilbutana, dan toluena. Urutkan ketiganya dari yang paling mudah mengalami knocking hingga yang paling tahan knocking.",
+      "diketahui": [
+        "n-heptana: alkana rantai lurus",
+        "2,2,3-trimetilbutana: alkana sangat bercabang",
+        "toluena: hidrokarbon aromatik bercincin benzena"
+      ],
+      "strategi": "Ingat tren RON: alkana lurus < alkana bercabang padat < aromatik.",
+      "langkahPenyelesaian": [
+        "n-heptana berantai lurus panjang memiliki RON = 0 → paling mudah knocking.",
+        "2,2,3-trimetilbutana memiliki tiga cabang metil pada 4 karbon induk (RON > 100) → jauh lebih tahan.",
+        "Toluena memiliki cincin aromatik stabil beresonansi (RON ≈ 120) → paling tahan terhadap ketukan."
+      ],
+      "jawabanAkhir": "Dari paling mudah ke paling tahan knocking: n-heptana < 2,2,3-trimetilbutana < toluena."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Penghematan Emisi CO₂ dari Substitusi Bioetanol",
+      "soal": "Pembakaran sempurna 1 mol oktana (C₈H₁₈, Mr = 114) menghasilkan 8 mol CO₂ (Mr = 44). Hitung massa gas CO₂ yang dilepaskan jika 1,14 kg oktana murni terbakar sempurna.",
+      "diketahui": [
+        "m(C₈H₁₈) = 1,14 kg = 1.140 g",
+        "Mr(C₈H₁₈) = 114 g/mol; Mr(CO₂) = 44 g/mol",
+        "Reaksi: C₈H₁₈ + 12,5 O₂ → 8 CO₂ + 9 H₂O"
+      ],
+      "strategi": "Hitung mol oktana, kalikan perbandingan koefisien 8 untuk memperoleh mol CO₂, lalu konversi ke massa.",
+      "langkahPenyelesaian": [
+        "n(C₈H₁₈) = 1.140 g / 114 g/mol = 10 mol.",
+        "n(CO₂) = 8 × 10 mol = 80 mol.",
+        "m(CO₂) = 80 mol × 44 g/mol = 3.520 g = 3,52 kg."
+      ],
+      "jawabanAkhir": "Massa gas CO₂ yang dilepaskan adalah 3,52 kg."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Bahaya Pembakaran Tidak Sempurna di Ruang Tertutup",
+      "soal": "Mengapa menyalakan mesin mobil di dalam garasi yang tertutup rapat sangat berisiko menyebabkan keracunan fatal dalam hitungan menit?",
+      "diketahui": [
+        "Suplai oksigen di ruang tertutup terbatas",
+        "Terjadi pembakaran tidak sempurna menghasilkan gas CO"
+      ],
+      "strategi": "Jelaskan kondisi reaksi pembakaran kurang oksigen dan mekanisme toksisitas CO terhadap darah.",
+      "langkahPenyelesaian": [
+        "Terbatasnya O₂ memicu pembakaran tidak sempurna menghasilkan gas karbon monoksida (CO) yang tidak berwarna dan tidak berbau.",
+        "CO terhirup ke paru-paru dan mengikat hemoglobin 200–250 kali lebih kuat daripada O₂ membentuk karboksihemoglobin (COHb), sehingga jaringan otak kekurangan oksigen (hipoksia)."
+      ],
+      "jawabanAkhir": "Pembakaran kurang O₂ menghasilkan gas CO tak berbau yang memblokir pengikatan oksigen oleh hemoglobin."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Perhitungan Bilangan Oktan",
+      "tipe": "hitungan",
+      "soal": "Suatu sampel bensin uji memiliki sifat ketukan yang setara dengan campuran 26,4 liter isooktana dan 3,6 liter n-heptana. Hitung bilangan oktan (RON) sampel bensin tersebut."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Stoikiometri Emisi Pembakaran",
+      "tipe": "hitungan",
+      "soal": "Pembakaran tidak sempurna 2 mol heptana (C₇H₁₆) menghasilkan 10 mol CO₂, sejumlah mol gas CO, dan uap air H₂O sebagai satu-satunya produk. Setarakan reaksi tersebut dan hitung massa gas beracun CO (Mr = 28) yang terbentuk."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Struktur Molekul & Knocking",
+      "tipe": "konsep",
+      "soal": "Mengapa 2,2,4-trimetilpentana memiliki nilai RON 100 sedangkan isomernya n-oktana (sama-sama C₈H₁₈) memiliki nilai RON negatif (sangat mudah mengetuk)?"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Evolusi Aditif Anti-Knocking",
+      "tipe": "konsep",
+      "soal": "Jelaskan dua alasan utama mengapa aditif tetraetil timbal (TEL) dilarang digunakan pada bensin modern dan sebutkan dua contoh aditif penggantinya yang lebih aman."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Catalytic Converter & Emisi",
+      "tipe": "konsep",
+      "soal": "Uraikan fungsi masing-masing logam katalis Rhodium (Rh) dan Platina/Paladium (Pt/Pd) di dalam catalytic converter tiga jalur dalam mengubah gas buang NOₓ, CO, dan sisa hidrokarbon."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Dua senyawa standar yang digunakan untuk menetapkan skala bilangan oktan (RON = 0 dan RON = 100) secara berurutan adalah ....",
+      "options": [
+        "n-heptana dan 2,2,4-trimetilpentana",
+        "n-oktana dan n-heptana",
+        "metana dan benzena",
+        "2,2,4-trimetilpentana dan n-heksana",
+        "etanol dan MTBE"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Bensin dengan label RON 90 memiliki ketahanan terhadap ketukan mesin yang setara dengan campuran ....",
+      "options": [
+        "90% n-heptana dan 10% isooktana",
+        "90% isooktana dan 10% n-heptana",
+        "90% etanol dan 10% n-oktana",
+        "90% bensin dan 10% solar",
+        "90% benzena dan 10% metana"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Fenomena ketukan mesin (knocking) terjadi apabila di dalam silinder mesin ....",
+      "options": [
+        "Bensin membeku sebelum disemprotkan ke injektor",
+        "Gas buang CO₂ kembali masuk ke tangki bahan bakar",
+        "Campuran bensin–udara terbakar prematur akibat kompresi sebelum busi memercik",
+        "Oli pelumas ikut terbakar sempurna menjadi uap air",
+        "Katalis platina di knalpot menyumbat aliran gas buang"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Di antara senyawa hidrokarbon berikut, yang cenderung memiliki bilangan oktan PALING TINGGI adalah ....",
+      "options": [
+        "n-oktana",
+        "n-heptana",
+        "n-heksana",
+        "2,2,4-trimetilpentana",
+        "n-pentana"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Penggunaan tetraetil timbal (TEL) sebagai aditif penambah oktan telah dilarang secara global karena ....",
+      "options": [
+        "Menurunkan titik didih bensin hingga di bawah 0 °C",
+        "Membuat warna bensin menjadi keruh dan sulit terbakar",
+        "Menghasilkan gas oksigen berlebih yang memicu korosi",
+        "Mengubah alkana bercabang menjadi alkana lurus",
+        "Melepaskan partikulat timbal beracun saraf dan merusak catalytic converter"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Senyawa oksigenat terbarukan yang banyak dicampurkan pada bensin (misal program E5/E10) untuk menaikkan bilangan oktan sekaligus menekan emisi CO adalah ....",
+      "options": [
+        "Etanol (C₂H₅OH)",
+        "Tetraetil timbal (Pb(C₂H₅)₄)",
+        "Kalsium karbida (CaC₂)",
+        "Karbon tetraklorida (CCl₄)",
+        "Asam sulfat (H₂SO₄)"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Gas polutan hasil pembakaran tidak sempurna yang sangat berbahaya karena mampu mengikat hemoglobin darah jauh lebih kuat daripada oksigen adalah ....",
+      "options": [
+        "CO₂",
+        "CO",
+        "N₂",
+        "H₂O",
+        "CH₄"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika 12 liter bensin RON 90 dicampurkan dengan 8 liter bensin RON 95, perkiraan bilangan oktan campuran tersebut adalah ....",
+      "options": [
+        "90,5",
+        "91,0",
+        "92,0",
+        "93,5",
+        "94,0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Peran utama catalytic converter pada knalpot kendaraan bermotor modern terhadap emisi gas buang adalah ....",
+      "options": [
+        "Menangkap gas CO₂ dan mengubahnya menjadi glukosa",
+        "Menambahkan oksigen murni dari elektrolisis air radiator",
+        "Menaikkan bilangan oktan bensin di dalam tangki",
+        "Mereduksi NOₓ menjadi N₂ serta mengoksidasi CO dan sisa HC menjadi CO₂ dan H₂O",
+        "Mengendapkan gas SO₂ menjadi belerang padat murni"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pernyataan yang TEPAT mengenai hubungan bilangan oktan dengan energi bahan bakar dan emisi adalah ....",
+      "options": [
+        "Bensin RON 98 memiliki energi kalor per kilogram dua kali lipat lebih besar dari RON 90",
+        "Semua mesin diesel wajib diisi bensin RON tertinggi agar bertenaga",
+        "Pembakaran sempurna bahan bakar fosil tidak menghasilkan CO₂ sama sekali",
+        "Gas NOₓ dihasilkan murni dari penguapan air pendingin radiator",
+        "RON mengukur ketahanan terhadap detonasi dini; penggunaan bensin tanpa timbal standar Euro 4 menekan emisi SO₂ dan menjaga kinerja konverter katalitik"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Setelah mempelajari konsep RON, bagaimana cara menjelaskan kepada pengguna kendaraan bahwa memilih bensin harus mengikuti rasio kompresi mesin, bukan sekadar anggapan bensin termahal pasti lebih panas?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Upaya nyata apa yang dapat dilakukan masyarakat dan industri transportasi untuk menekan polutan CO, NOₓ, SO₂, dan gas rumah kaca CO₂?"
+    }
+  ]
+}

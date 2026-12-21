@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "radioaktivitas-waktu-paruh-12",
+  "meta": {
+    "judul": "Radioaktivitas, Persamaan Reaksi Inti, dan Perhitungan Waktu Paruh",
+    "subjudul": "Menelaah pita kestabilan inti, jenis sinar radioaktif, hukum kekekalan nomor massa dan nomor atom pada reaksi inti, serta kinetika peluruhan waktu paruh dan penanggalan karbon-14 untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 7: Kimia Inti & Analisis Kuantitatif",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Notasi atom ᴬ_Z X (nomor massa A, nomor atom Z, dan jumlah neutron)",
+      "Konsep isotop, isobar, dan isoton",
+      "Operasi eksponen dan logaritma dasar"
+    ],
+    "kataKunci": [
+      "radioaktivitas",
+      "pita kestabilan",
+      "sinar alfa beta gamma",
+      "persamaan reaksi inti",
+      "waktu paruh",
+      "tetapan peluruhan",
+      "karbon-14",
+      "radioisotop"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan kestabilan inti atom berdasarkan rasio neutron terhadap proton (n/p) serta memprediksi jenis peluruhan inti tak stabil.",
+      "Menyetarakan persamaan reaksi peluruhan radioaktif dan transmutasi inti menggunakan hukum kekekalan nomor massa (A) dan nomor atom (Z).",
+      "Menghitung massa/aktivitas zat tersisa, zat meluruh, umur fosil (C-14), dan waktu paruh (t₁/₂) dari peluruhan radioaktif orde satu."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَمَا يَعْزُبُ عَن رَّبِّكَ مِن مِّثْقَالِ ذَرَّةٍ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَلَا أَصْغَرَ مِن ذَٰلِكَ وَلَا أَكْبَرَ إِلَّا فِي كِتَابٍ مُّبِينٍ",
+    "arti": "Tidak luput dari pengetahuan Tuhanmu biarpun sebesar zarrah (atom) di bumi maupun di langit. Tidak ada yang lebih kecil dan tidak (pula) yang lebih besar dari itu, melainkan (semua tercatat) dalam kitab yang nyata (Lauh Mahfuz).",
+    "sumber": "QS. Yunus (10): 61",
+    "tadabbur": "Al-Qur'an bahkan menyinggung partikel yang 'lebih kecil daripada zarrah (atom)'. Di skala subatomik itulah nukleon dalam inti atom meluruh dengan waktu paruh yang tetap dan terukur eksak—menjadi jam alam semesta yang memungkinkan ilmuwan menaksir umur fosil hingga usia batuan bumi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Radioaktivitas & Kinetika Peluruhan",
+    "deskripsi": "Klik setiap simpul untuk menelusuri alur pemahaman kimia inti, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "rad-band",
+        "label": "Pita Kestabilan Inti",
+        "ringkasan": "Kestabilan bergantung pada rasio neutron/proton (n/p ≈ 1 untuk Z ≤ 20; naik menuju 1,5 hingga Z = 83).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "rad-eq",
+        "label": "Sinar & Reaksi Inti",
+        "ringkasan": "Radiasi α (⁴₂He), β⁻ (⁰₋₁e), β⁺ (⁰₊₁e), dan γ (⁰₀γ); penyetaraan wajib menjaga ΣA dan ΣZ tetap sama.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "rad-halflife",
+        "label": "Kinetika Waktu Paruh (t₁/₂)",
+        "ringkasan": "Peluruhan orde satu: N(t) = N₀ · (1/2)^(t/t₁/₂) dan hubungan t₁/₂ = ln 2 / λ ≈ 0,693 / λ.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "rad-app",
+        "label": "Penanggalan ¹⁴C & Radioisotop",
+        "ringkasan": "Karbon-14 (t₁/₂ = 5.730 tahun) mengukur umur fosil organik; Tc-99m, I-131, dan Co-60 untuk medis serta industri.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "rad-safety",
+        "label": "Anti-Miskonsepsi & Proteksi",
+        "ringkasan": "Setelah 2 t₁/₂ tersisa 25% (bukan habis); suhu tak memengaruhi laju peluruhan; proteksi daya tembus α, β, γ.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Kekekalan Persamaan Reaksi Inti",
+      "rumus": "Σ A(reaktan) = Σ A(produk) || Σ Z(reaktan) = Σ Z(produk)",
+      "keterangan": "A = nomor massa (proton + neutron); Z = nomor atom (muatan inti)."
+    },
+    {
+      "label": "Persamaan Peluruhan Waktu Paruh",
+      "rumus": "N(t) = N₀ · ([[1|2]])ⁿ || n = [[t|t₁/₂]]",
+      "keterangan": "N₀ dan N(t) dapat berupa massa (g), jumlah mol, cacah inti, maupun aktivitas radiasi (Bq/Ci)."
+    },
+    {
+      "label": "Zat Meluruh & Persentase Sisa",
+      "rumus": "N(meluruh) = N₀ − N(t) || % Sisa = ([[1|2]])ⁿ × 100%",
+      "keterangan": "Waspadai pertanyaan soal yang menanyakan zat TERSISA vs zat yang TELAH MELURUH."
+    },
+    {
+      "label": "Tetapan Peluruhan (λ) & Waktu Paruh",
+      "rumus": "t₁/₂ = [[ln 2|λ]] ≈ [[0,693|λ]] || A = λ · N",
+      "keterangan": "Satuan λ adalah waktu⁻¹ (s⁻¹, menit⁻¹, atau tahun⁻¹), kebalikan satuan t₁/₂."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Partikel Alfa (α)", "nilai": "⁴₂He (A=4, Z=+2)", "catatan": "Tertahan selembar kertas/kulit" },
+    { "simbol": "Beta Minus (β⁻)", "nilai": "⁰₋₁e (A=0, Z=−1)", "catatan": "Tertahan pelat aluminium tipis" },
+    { "simbol": "Positron (β⁺)", "nilai": "⁰₊₁e (A=0, Z=+1)", "catatan": "Antipartikel elektron dari kelebihan proton" },
+    { "simbol": "Sinar Gamma (γ)", "nilai": "⁰₀γ (A=0, Z=0)", "catatan": "Foton energi tinggi; butuh pelindung timbal (Pb)" },
+    { "simbol": "t₁/₂ Karbon-14", "nilai": "5.730 tahun", "catatan": "Penanggalan fosil organik (< 50.000 tahun)" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana arkeolog mengetahui usia mumi atau fosil kayu yang sudah terkubur ribuan tahun dengan presisi hanya dari sejumput sampel karbon, padahal tak ada saksi sejarah yang mencatatnya?",
+    "narasi": [
+      "Setiap makhluk hidup selama masih bernapas terus menyerap karbon dari atmosfer, termasuk jejak kecil isotop radioaktif ==Karbon-14 (¹⁴C)==. Begitu organisme mati, asupan berhenti dan ¹⁴C mulai meluruh spontan menjadi nitrogen-14 dengan ==waktu paruh tetap 5.730 tahun==.",
+      "Peluruhan inti atom terjadi secara eksponensial tanpa pernah terpengaruh panas, tekanan, atau reaksi kimia—menjadikannya ==jam atomik alami yang sangat akurat==."
+    ],
+    "gambar": {
+      "src": "./assets/img/radioaktivitas-waktu-paruh-12/fenomena.webp",
+      "alt": "Grafik kurva peluruhan eksponensial yang melandai di sisi kiri dan model inti atom yang memancarkan berkas radiasi putus-putus di sisi kanan.",
+      "caption": "Keterpaduan kimia inti: inti atom tak stabil memancarkan radiasi (kanan) mengikuti kurva peluruhan eksponensial berperiode waktu paruh tetap (kiri).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "rad-hs-n0",
+          "x": 10,
+          "y": 28,
+          "label": "Titik Awal Peluruhan (N₀ pada t = 0)",
+          "penjelasan": "Pada t = 0, jumlah inti radioaktif masih 100% (N₀). Setelah tepat 1 waktu paruh (t₁/₂), tepat setengahnya (50%) meluruh menjadi inti baru."
+        },
+        {
+          "id": "rad-hs-curve",
+          "x": 52,
+          "y": 84,
+          "label": "Sifat Eksponensial Asimtotik",
+          "penjelasan": "Kurva peluruhan tidak pernah menyentuh nol secara mendadak: setiap kelipatan t₁/₂ mengurangi sisa zat menjadi 50%, 25%, 12,5%, 6,25%, dan seterusnya."
+        },
+        {
+          "id": "rad-hs-nuc",
+          "x": 63,
+          "y": 52,
+          "label": "Inti Atom Tak Stabil (Ketidakseimbangan n/p)",
+          "penjelasan": "Inti di luar pita kestabilan (kelebihan neutron, kelebihan proton, atau Z > 83) bersifat radioaktif dan mencari konfigurasi inti lebih stabil."
+        },
+        {
+          "id": "rad-hs-ray",
+          "x": 90,
+          "y": 31,
+          "label": "Pancaran Radiasi Pengion (α, β, γ)",
+          "penjelasan": "Energi berlebih dan partikel dilepaskan sebagai sinar alfa (⁴₂He), beta (⁰₋₁e / ⁰₊₁e), atau foton gamma (⁰₀γ) hingga tercapai inti stabil."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Kestabilan Inti Atom & Pita Kestabilan (Rasio Neutron/Proton)",
+      "layout": "split",
+      "paragraf": [
+        "Inti atom tersusun atas proton (bermuatan +1) dan neutron (netral). Agar proton-proton tidak saling tolak-menolak hingga memecah inti, dibutuhkan ==gaya nuklir kuat yang diperankan oleh interaksi antar-nukleon==.",
+        "Untuk inti ringan (==Z ≤ 20==), inti stabil berada pada rasio ==n / p ≈ 1== (seperti ¹²₆C dan ¹⁶₈O). Untuk inti sedang hingga berat (==20 < Z ≤ 83==), tolakan antarproton meningkat sehingga rasio n / p stabil naik bertahap hingga ==~1,5== (contoh ²⁰⁶₈₂Pb). Seluruh inti dengan ==Z > 83== tidak stabil (radioaktif)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Memprediksi Jenis Peluruhan dari Posisi di Pita Kestabilan",
+          "langkah": [
+            "Di atas pita kestabilan (kelebihan neutron, n/p terlalu besar): inti memancarkan sinar beta minus (⁰₋₁e) sehingga 1 neutron berubah menjadi 1 proton (¹₀n → ¹₁p + ⁰₋₁e), menurunkan rasio n/p.",
+            "Di bawah pita kestabilan (kelebihan proton, n/p terlalu kecil): inti memancarkan positron (⁰₊₁e) atau melakukan tangkapan elektron sehingga 1 proton berubah menjadi 1 neutron (¹₁p → ¹₀n + ⁰₊₁e).",
+            "Di atas Z = 83 (inti sangat berat): inti memancarkan partikel alfa (⁴₂He) untuk menurunkan nomor massa sebesar 4 dan nomor atom sebesar 2 secara efisien."
+          ],
+          "kesimpulan": "Setiap peluruhan spontan menggeser inti mendekati pita kestabilan."
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "isotopes" },
+        "caption": "Geser slider proton (Z) dan neutron (n) untuk merakit notasi inti serta membandingkan isotop ¹⁴C, isobar ¹⁴N, dan isoton ¹⁶O."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Jenis Sinar Radioaktif & Penyetaraan Persamaan Reaksi Inti",
+      "layout": "wide",
+      "paragraf": [
+        "Berbeda dengan reaksi kimia biasa yang hanya menata ulang elektron valensi, ==reaksi inti mengubah susunan proton dan neutron di dalam inti sehingga menghasilkan unsur baru (transmutasi)==.",
+        "Dalam menyetarakan persamaan reaksi inti, berlaku dua hukum kekekalan mutlak: ==jumlah nomor massa (A) di ruas kiri sama dengan ruas kanan==, dan ==jumlah nomor atom/muatan (Z) di ruas kiri sama dengan ruas kanan==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Karakteristik Partikel & Radiasi Utama dalam Reaksi Inti",
+          "kolom": ["Radiasi / Partikel", "Notasi Inti", "Perubahan A & Z saat Emisi", "Daya Ionisasi", "Daya Tembus & Pelindung"],
+          "baris": [
+            ["Alfa (α)", "⁴₂He (atau ⁴₂α)", "A turun 4; Z turun 2", "Sangat kuat", "Paling lemah (tertahan selembar kertas/kulit)"],
+            ["Beta Minus (β⁻)", "⁰₋₁e (atau ⁰₋₁β)", "A tetap; Z naik 1", "Sedang", "Sedang (tertahan pelat aluminium tipis)"],
+            ["Positron (β⁺)", "⁰₊₁e (atau ⁰₊₁β)", "A tetap; Z turun 1", "Sedang", "Cepat musnah bertemu elektron menghasilkan 2 foton γ"],
+            ["Gamma (γ)", "⁰₀γ", "A tetap; Z tetap", "Lemah (tak langsung)", "Sangat kuat (butuh timbal Pb atau beton tebal)"],
+            ["Neutron (n)", "¹₀n", "Umumnya penembak inti (fisi)", "Tak bermuatan", "Sangat tinggi (butuh air/parafin/beton)"]
+          ]
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Hukum Kekekalan Penyetaraan Persamaan Inti",
+          "syarat": "Berlaku untuk peluruhan spontan maupun reaksi penembakan inti (transmutasi)",
+          "rumus": "Σ A(kiri) = Σ A(kanan) || Σ Z(kiri) = Σ Z(kanan)",
+          "kapanDipakai": "Menentukan partikel atau inti hasil/penembak yang belum diketahui",
+          "keterangan": [
+            { "simbol": "A", "arti": "angka superskrip kiri (jumlah proton + neutron)", "satuan": "nukleon" },
+            { "simbol": "Z", "arti": "angka subskrip kiri (muatan / nomor atom)", "satuan": "muatan" }
+          ],
+          "catatan": "Contoh terverifikasi: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e (A: 14 = 14 + 0; Z: 6 = 7 + (−1)) dan ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He (A: 238 = 234 + 4; Z: 92 = 90 + 2)."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Kinetika Peluruhan Orde Satu & Perhitungan Waktu Paruh (t₁/₂)",
+      "layout": "split",
+      "paragraf": [
+        "Peluruhan radioaktif bersifat acak pada tingkat tiap inti, tetapi untuk sekumpulan besar inti selalu mengikuti ==kinetika reaksi orde satu==. Waktu paruh (==t₁/₂==) didefinisikan sebagai waktu yang dibutuhkan agar jumlah inti, massa, atau aktivitas radioisotop berkurang menjadi ==tepat setengah dari nilai awalnya==.",
+        "Nilai waktu paruh merupakan ciri khas mutlak setiap radioisotop—mulai dari sepersekian detik hingga miliaran tahun—dan ==sama sekali tidak dipengaruhi suhu, tekanan, katalis, ataupun bentuk senyawanya==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus Peluruhan Radioaktif & Tetapan Peluruhan",
+          "syarat": "Satuan t dan t₁/₂ harus sama; peluruhan murni orde satu",
+          "rumus": "N(t) = N₀ · ([[1|2]])ⁿ  dengan  n = [[t|t₁/₂]] || t₁/₂ = [[ln 2|λ]] ≈ [[0,693|λ]]",
+          "kapanDipakai": "Menghitung zat tersisa, zat meluruh, waktu paruh, atau konstanta peluruhan",
+          "keterangan": [
+            { "simbol": "N₀", "arti": "massa, mol, atau aktivitas awal (saat t = 0)", "satuan": "g / mol / Bq" },
+            { "simbol": "N(t)", "arti": "massa, mol, atau aktivitas TERSISA pada waktu t", "satuan": "g / mol / Bq" },
+            { "simbol": "n", "arti": "jumlah selang waktu paruh yang telah dilalui", "satuan": "tanpa satuan" },
+            { "simbol": "λ", "arti": "tetapan peluruhan radioaktif", "satuan": "waktu⁻¹" }
+          ],
+          "catatan": "Teliti membaca pertanyaan! Jika soal memberi 'meluruh 75%', artinya yang TERSISA adalah 100% − 75% = 25% = 1/4 = (1/2)², sehingga n = 2."
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "decay-half-life" },
+        "caption": "Geser slider jumlah waktu paruh (n = t / t₁/₂) untuk mengamati penurunan persentase zat tersisa vs kenaikan persentase zat yang meluruh."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Penanggalan Radiokarbon (¹⁴C) & Aplikasi Radioisotop",
+      "layout": "wide",
+      "paragraf": [
+        "Di atmosfer atas, sinar kosmik memicu neutron menumbuk gas nitrogen menurut reaksi ==¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁H==. Karbon-14 masuk ke rantai makanan dalam kadar tetap, lalu meluruh (¹⁴₆C → ¹⁴₇N + ⁰₋₁e) dengan t₁/₂ = 5.730 tahun begitu makhluk hidup mati. Perbandingan aktivitas ¹⁴C fosil terhadap sampel hidup menentukan usia fosil hingga ~50.000 tahun."
+      ],
+      "blok": [
+        {
+          "tipe": "applicationCards",
+          "judul": "Pemanfaatan Strategis Radioisotop di Berbagai Bidang",
+          "item": [
+            {
+              "tag": "Kedokteran Nuklir",
+              "konteks": "Tc-99m, I-131, dan Co-60",
+              "penjelasan": "Teknesium-99m (t₁/₂ ≈ 6 jam) untuk pemindaian organ; Iodin-131 (t₁/₂ ≈ 8 hari) untuk diagnosis dan terapi tiroid; Kobalt-60 pemancar γ untuk radioterapi sel kanker."
+            },
+            {
+              "tag": "Pertanian & Industri",
+              "konteks": "P-32, Sterilisasi γ, dan Ketebalan Pelat",
+              "penjelasan": "Fosforus-32 sebagai perunut efisiensi penyerapan pupuk tanaman; radiasi γ Co-60 mensterilkan alat bedah plastik tanpa pemanasan tinggi serta mengukur ketebalan kertas/baja."
+            },
+            {
+              "tag": "Arkeologi & Geologi",
+              "konteks": "C-14 dan Deret U-238 → Pb-206",
+              "penjelasan": "Karbon-14 menaksir usia kayu, tulang, dan naskah kuno (< 50.000 tahun), sedangkan peluruhan Uranium-238 (t₁/₂ = 4,5 × 10⁹ tahun) menjadi Timbal-206 menaksir usia batuan bumi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Radioaktivitas & Keselamatan Radiasi",
+      "layout": "wide",
+      "paragraf": [
+        "Istilah 'radioaktif' sering disalahpahami di masyarakat akibat ketakutan terhadap paparan radiasi. Pemahaman ilmiah membedakan secara tegas antara ==radiasi yang melewati suatu benda== dan ==kontaminasi zat radioaktif itu sendiri==."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Radioaktivitas & Waktu Paruh",
+          "item": [
+            {
+              "salah": "Jika waktu paruh suatu zat adalah 10 hari, maka dalam 20 hari seluruh zat sudah habis meluruh (0%).",
+              "benar": "Setelah 20 hari (2 × t₁/₂), zat masih TERSISA (1/2)² = 1/4 = 25% dari jumlah awal (meluruh 75%).",
+              "alasan": "Setiap kelipatan t₁/₂ hanya mengurangi separuh dari sisa yang ada saat itu, bukan separuh dari jumlah awal secara linear."
+            },
+            {
+              "salah": "Laju peluruhan zat radioaktif dapat dipercepat atau diperlambat dengan memanaskan atau mereaksikannya dengan asam.",
+              "benar": "Laju peluruhan dan t₁/₂ hanya bergantung pada struktur inti atom—tidak terpengaruh suhu, tekanan, atau ikatan kimia.",
+              "alasan": "Energi reaksi kimia (kJ/mol) jutaan kali lebih kecil dibandingkan energi ikat inti atom (MeV)."
+            },
+            {
+              "salah": "Makanan atau alat medis yang disterilkan dengan sinar gamma (Co-60) otomatis menjadi bahan radioaktif.",
+              "benar": "Iradiasi sinar γ membasmi mikroba dengan merusak DNA-nya tanpa membuat produk menjadi radioaktif.",
+              "alasan": "Foton gamma dari Co-60 tidak mengubah inti atom unsur di dalam makanan atau alat medis."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Penyetaraan Peluruhan Berantai (Alfa & Beta Minus)",
+      "soal": "Suatu inti uranium ²³⁸₉₂U mengalami peluruhan bertahap dengan memancarkan 2 partikel alfa (⁴₂He) dan 2 partikel beta minus (⁰₋₁e). Tentukan nomor massa, nomor atom, dan lambang inti hasil akhirnya (diketahui unsur Z=90 adalah Th, Z=91 adalah Pa, Z=92 adalah U)!",
+      "diketahui": [
+        "Inti awal: A = 238, Z = 92",
+        "Emisi: 2 × (⁴₂He) dan 2 × (⁰₋₁e)"
+      ],
+      "strategi": "Susun persamaan inti setara dan terapkan kekekalan nomor massa ΣA serta nomor atom ΣZ.",
+      "langkahPenyelesaian": [
+        "Persamaan reaksi inti: ²³⁸₉₂U → ᴬ_Z X + 2 ⁴₂He + 2 ⁰₋₁e.",
+        "Kekekalan A: 238 = A + 2(4) + 2(0) → A = 238 − 8 = 230.",
+        "Kekekalan Z: 92 = Z + 2(2) + 2(−1) → 92 = Z + 4 − 2 → Z = 92 − 2 = 90.",
+        "Unsur dengan Z = 90 adalah Torium (Th)."
+      ],
+      "jawabanAkhir": "Inti hasil akhir adalah ²³⁰₉₀Th (A = 230, Z = 90)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Massa Tersisa dan Massa Meluruh",
+      "soal": "Sebuah sampel radioisotop Iodin-131 (t₁/₂ = 8 hari) mula-mula bermassa 64 gram. Berapakah massa ¹³¹I yang TERSISA dan massa yang telah MELURUH setelah disimpan selama 32 hari?",
+      "diketahui": [
+        "N₀ = 64 gram",
+        "t = 32 hari; t₁/₂ = 8 hari"
+      ],
+      "strategi": "Hitung n = t / t₁/₂, cari massa tersisa N(t) = N₀ · (1/2)ⁿ, lalu kurangkan dari N₀ untuk memperoleh massa yang meluruh.",
+      "langkahPenyelesaian": [
+        "n = 32 hari / 8 hari = 4.",
+        "Massa tersisa N(32) = 64 × (1/2)⁴ = 64 × (1/16) = 4 gram.",
+        "Massa yang meluruh = N₀ − N(32) = 64 − 4 = 60 gram."
+      ],
+      "jawabanAkhir": "Massa tersisa = 4 gram; massa meluruh = 60 gram."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "penerapan",
+      "judul": "Penanggalan Umur Fosil Kayu dengan Karbon-14",
+      "soal": "Sampel kayu fosil dari suatu situs purbakala menunjukkan aktivitas radiasi ¹⁴C sebesar 12,5% dibandingkan kayu segar sejenis. Jika waktu paruh ¹⁴C adalah 5.730 tahun, berapa tahun perkiraan umur fosil tersebut?",
+      "diketahui": [
+        "N(t) / N₀ = 12,5% = 1/8",
+        "t₁/₂ = 5.730 tahun"
+      ],
+      "strategi": "Nyatakan fraksi sisa 1/8 dalam bentuk (1/2)ⁿ untuk memperoleh n, lalu kalikan n dengan t₁/₂.",
+      "langkahPenyelesaian": [
+        "N(t) / N₀ = 1/8 = (1/2)³ → diperoleh n = 3.",
+        "Umur fosil t = n × t₁/₂ = 3 × 5.730 = 17.190 tahun."
+      ],
+      "jawabanAkhir": "Perkiraan umur fosil kayu tersebut adalah 17.190 tahun."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Waktu Paruh & Tetapan Peluruhan (λ) dari Persen Meluruh",
+      "soal": "Suatu unsur radioaktif meluruh sebanyak 75% dari jumlah awalnya dalam waktu 24 menit. Hitung waktu paruh (t₁/₂) serta tetapan peluruhan (λ) unsur tersebut (gunakan ln 2 = 0,693)!",
+      "diketahui": [
+        "Zat meluruh = 75% → zat tersisa = 100% − 75% = 25% = 1/4",
+        "t = 24 menit; ln 2 = 0,693"
+      ],
+      "strategi": "Ubah persentase tersisa menjadi fraksi (1/2)ⁿ untuk memperoleh t₁/₂, lalu gunakan λ = 0,693 / t₁/₂.",
+      "langkahPenyelesaian": [
+        "Fraksi tersisa = 25% = 1/4 = (1/2)² → n = 2.",
+        "t₁/₂ = t / n = 24 menit / 2 = 12 menit.",
+        "λ = 0,693 / 12 menit = 0,05775 menit⁻¹ (≈ 5,78 × 10⁻² menit⁻¹)."
+      ],
+      "jawabanAkhir": "t₁/₂ = 12 menit; λ ≈ 0,05775 menit⁻¹."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Waktu Paruh & Massa Tersisa",
+      "tipe": "hitungan",
+      "soal": "Suatu isotop natrium-24 memiliki waktu paruh 15 jam. Jika pada pukul 08.00 tersedia 80 gram ²⁴Na, berapa gram ²⁴Na yang tersisa setelah 60 jam?"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Persen Meluruh & Tetapan Peluruhan",
+      "tipe": "hitungan",
+      "soal": "Suatu sampel radioisotop berkurang dari 40 gram menjadi 5 gram dalam waktu 18 hari. Tentukan waktu paruh (t₁/₂) dan tetapan peluruhan (λ dalam hari⁻¹, pakai ln 2 = 0,693) isotop tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Penyetaraan Reaksi Inti",
+      "tipe": "hitungan",
+      "soal": "Setarakan dan tentukan partikel X (beserta nomor massa A dan nomor atom Z) pada reaksi transmutasi berikut: ²⁷₁₃Al + ⁴₂He → ³⁰₁₅P + X !"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Pita Kestabilan & Jenis Peluruhan",
+      "tipe": "konsep",
+      "soal": "Mengapa inti ¹⁴₆C (memiliki 8 neutron dan 6 proton, berada di atas pita kestabilan) cenderung memancarkan sinar beta minus (⁰₋₁e) alih-alih positron (⁰₊₁e)?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Proteksi & Miskonsepsi Radiasi",
+      "tipe": "konsep",
+      "soal": "Bandingkan bahan pelindung yang diperlukan untuk menahan sinar alfa, beta, dan gamma, serta jelaskan mengapa sterilisasi alat medis dengan sinar gamma tidak membuat alat tersebut menjadi radioaktif!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Inti atom yang berada di atas pita kestabilan karena memiliki perbandingan neutron terhadap proton (n/p) terlalu tinggi akan menstabilkan diri dengan memancarkan...",
+      "options": [
+        "Partikel alfa (⁴₂He)",
+        "Sinar beta minus (⁰₋₁e)",
+        "Positron (⁰₊₁e)",
+        "Sinar gamma saja",
+        "Proton (¹₁H)"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada persamaan reaksi transmutasi inti ¹⁴₇N + ⁴₂He → ¹⁷₈O + X, partikel X yang dihasilkan adalah...",
+      "options": [
+        "Neutron (¹₀n)",
+        "Elektron (⁰₋₁e)",
+        "Deuteron (²₁H)",
+        "Proton (¹₁H)",
+        "Partikel alfa (⁴₂He)"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Jika inti ²³⁴₉₀Th memancarkan satu partikel beta minus (⁰₋₁e), maka inti baru yang terbentuk adalah...",
+      "options": [
+        "²³⁴₉₁Pa",
+        "²³⁴₈₉Ac",
+        "²³⁰₈₈Ra",
+        "²³⁴₉₀Th",
+        "²³⁵₉₁Pa"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Urutan sinar radioaktif dari yang memiliki DAYA TEMBUS PALING LEMAH hingga PALING KUAT adalah...",
+      "options": [
+        "γ < β < α",
+        "β < α < γ",
+        "α < γ < β",
+        "γ < α < β",
+        "α < β < γ"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Suatu zat radioaktif bermassa awal 48 gram memiliki waktu paruh 6 tahun. Setelah 18 tahun, massa zat yang MASIH TERSISA adalah...",
+      "options": [
+        "24 gram",
+        "12 gram",
+        "6 gram",
+        "3 gram",
+        "1,5 gram"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 87,5% sampel radioisotop X telah meluruh dalam waktu 30 menit. Waktu paruh radioisotop X tersebut adalah...",
+      "options": [
+        "5 menit",
+        "10 menit",
+        "15 menit",
+        "20 menit",
+        "30 menit"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Suatu fosil tulang memiliki aktivitas ¹⁴C sebesar 1/16 dari aktivitas tulang segar. Jika t₁/₂ ¹⁴C = 5.730 tahun, maka umur fosil tersebut diperkirakan sebesar...",
+      "options": [
+        "11.460 tahun",
+        "17.190 tahun",
+        "22.920 tahun",
+        "28.650 tahun",
+        "45.840 tahun"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika tetapan peluruhan suatu radioisotop adalah λ = 0,0693 jam⁻¹ (ln 2 ≈ 0,693), maka waktu paruh (t₁/₂) isotop tersebut adalah...",
+      "options": [
+        "10 jam",
+        "0,1 jam",
+        "6,93 jam",
+        "14,4 jam",
+        "100 jam"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pasangan radioisotop dan kegunaannya di bidang kedokteran yang PALING TEPAT adalah...",
+      "options": [
+        "C-14 untuk mengobati kelenjar tiroid",
+        "U-238 untuk memindai aliran darah otak",
+        "P-32 untuk menentukan umur fosil purba",
+        "I-131 untuk diagnosis dan terapi kelenjar tiroid",
+        "Na-24 untuk sterilisasi makanan kaleng"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pernyataan yang BENAR mengenai sifat peluruhan radioaktif adalah...",
+      "options": [
+        "Kenaikan suhu secara drastis akan mempercepat waktu paruh menjadi lebih singkat",
+        "Penambahan katalis logam transisi dapat memperlambat pancaran sinar gamma",
+        "Setelah tepat dua kali waktu paruh, zat radioaktif habis seluruhnya",
+        "Peluruhan inti berlangsung mengikuti kinetika orde nol",
+        "Laju peluruhan tidak dipengaruhi suhu, tekanan, maupun bentuk ikatan kimia senyawanya"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Apa perbedaan mendasar antara reaksi kimia biasa yang kamu pelajari di bab sebelumnya dengan persamaan reaksi inti pada materi radioaktivitas?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Kesalahan apa yang paling perlu diwaspadai saat menyelesaikan soal cerita waktu paruh (misalnya membedakan sisa vs meluruh)?"
+    }
+  ]
+}

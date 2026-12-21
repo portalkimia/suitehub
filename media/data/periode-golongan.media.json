@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "periode-golongan",
+  "meta": {
+    "judul": "Menentukan Periode, Golongan, dan Blok Unsur dalam SPU Modern",
+    "subjudul": "Menghubungkan konfigurasi elektron subkulit (s, p, d, f) dengan letak periode, golongan utama (A), dan golongan transisi (B) termasuk golongan VIII B untuk Kelas X.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 45,
+    "prasyarat": ["Konfigurasi elektron mekanika kuantum (Aufbau)", "Bilangan kuantum utama (n)"],
+    "kataKunci": ["periode", "golongan", "blok s p d f", "golongan utama", "golongan transisi", "VIII B"],
+    "tujuanPembelajaran": [
+      "Menentukan nomor periode dari bilangan kuantum utama (n) terbesar.",
+      "Menentukan golongan utama (A) dan golongan transisi (B) berdasarkan subkulit terakhir.",
+      "Mengidentifikasi aturan khusus jumlah elektron s + d = 8, 9, atau 10 sebagai golongan VIII B, 11 = IB, dan 12 = IIB."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+    "arti": "Sungguh, Kami menciptakan segala sesuatu menurut ukuran (perhitungan dan takaran yang tepat).",
+    "sumber": "QS. Al-Qamar (54): 49",
+    "tadabbur": "Setiap unsur memiliki 'alamat' unik berupa periode, golongan, dan blok yang langsung tercermin dari susunan elektronnya."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Periode, Golongan & Blok",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "pg-per", "label": "Nomor Periode", "ringkasan": "Ditentukan oleh nilai kulit terbesar (n maks), bukan selalu subkulit paling akhir ditulis.", "targetStepIndex": 0 },
+      { "id": "pg-a", "label": "Golongan Utama (A)", "ringkasan": "Blok s (nsˣ → IA/IIA) dan blok p (nsˣ npʸ → x+y A).", "targetStepIndex": 1 },
+      { "id": "pg-b", "label": "Golongan Transisi (B)", "ringkasan": "Blok d (nsˣ (n−1)dʸ): 3–7→IIIB–VIIB, 8/9/10→VIIIB, 11→IB, 12→IIB.", "targetStepIndex": 2 },
+      { "id": "pg-f", "label": "Blok f (Lantanida/Aktinida)", "ringkasan": "Transisi dalam (subkulit 4f dan 5f) masuk golongan IIIB.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Periode", "rumus": "Periode = nilai n terbesar pada konfigurasi", "keterangan": "Pada [Ar] 4s² 3d⁶ → n terbesar = 4 → Periode 4." },
+    { "label": "Golongan Utama (Blok s & p)", "rumus": "Blok s: x A || Blok p: (x + y) A", "keterangan": "x = e⁻ di ns; y = e⁻ di np. Contoh: 3s² 3p⁵ → VIIA." },
+    { "label": "Golongan Transisi (Blok d)", "rumus": "s + d: 8,9,10 → VIIIB || 11 → IB || 12 → IIB", "keterangan": "Jumlah 3–7 masing-masing menjadi IIIB–VIIB." }
+  ],
+  "konstanta": [
+    { "simbol": "Golongan VIIIB", "nilai": "3 kolom (Fe, Co, Ni)", "catatan": "Jumlah elektron ns + (n−1)d = 8, 9, atau 10" },
+    { "simbol": "Pengecualian He", "nilai": "1s² → VIIIA (bukan IIA)", "catatan": "Gas mulia karena kulit K penuh" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana para kimiawan langsung mengetahui posisi besi (Fe, Z = 26) dan tembaga (Cu, Z = 29) di tabel periodik hanya dengan membaca konfigurasi elektronnya?",
+    "narasi": [
+      "Susunan tabel periodik modern mengikuti pola ==blok s, p, d, dan f==. Nomor ==periode== mencerminkan ==kulit terluar (n maks)==, sedangkan ==golongan== mencerminkan ==elektron valensi== yang mengatur kemiripan sifat kimia dalam satu kolom."
+    ],
+    "gambar": {
+      "src": "./assets/img/periode-golongan/fenomena.webp",
+      "alt": "Kisi balok periodik berwarna teal (golongan IA), abu-abu (tengah), dan amber (golongan VIIA/VIIIA) menyoroti satu baris periode.",
+      "caption": "Tata letak periode (baris horizontal) dan golongan (kolom vertikal) dalam sistem periodik modern.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "pg-hs-ia", "x": 18, "y": 24, "label": "Golongan IA (Blok s)", "penjelasan": "Elektron valensi ns¹ — logam alkali yang sangat reaktif." },
+        { "id": "pg-hs-p", "x": 82, "y": 24, "label": "Golongan Utama Kanan (Blok p)", "penjelasan": "Meliputi halogen (VIIA) dan gas mulia (VIIIA)." },
+        { "id": "pg-hs-per", "x": 45, "y": 54, "label": "Satu Baris Periode", "penjelasan": "Seluruh unsur sebaris memiliki nilai kulit terbesar (n maks) yang sama." },
+        { "id": "pg-hs-bot", "x": 50, "y": 82, "label": "Transisi Blok d", "penjelasan": "Jumlah ns + (n−1)d = 8, 9, atau 10 dikelompokkan dalam golongan VIIIB." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Menentukan Periode & Golongan Utama (A)",
+      "layout": "split",
+      "paragraf": [
+        "Untuk unsur ==blok s dan p==, tentukan ==periode dari angka n terbesar== dan tentukan ==golongan A dari jumlah elektron pada kulit terluar== (ns + np)."
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": { "mode": "quantum" },
+        "caption": "Amati konfigurasi elektron C, N, O, Cr, Fe, dan Cu beserta elektron valensinya."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Aturan Khusus Golongan Transisi (Blok d) & VIIIB",
+      "layout": "wide",
+      "paragraf": ["Bila elektron terakhir masuk ke subkulit ==d==, unsur termasuk ==golongan B (transisi)==. Perhatikan tabel khusus untuk jumlah elektron ==8, 9, 10, 11, dan 12==."],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Pemetaan nsˣ (n−1)dʸ → Golongan B",
+          "kolom": ["Jumlah (x + y)", "Golongan", "Contoh Unsur (Periode 4)"],
+          "baris": [
+            ["3 – 7", "IIIB – VIIB", "Sc (3→IIIB), Mn (7→VIIB)"],
+            ["8, 9, 10", "VIIIB (3 kolom!)", "Fe (8), Co (9), Ni (10)"],
+            ["11", "IB", "Cu ([Ar] 4s¹ 3d¹⁰)"],
+            ["12", "IIB", "Zn ([Ar] 4s² 3d¹⁰)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi Periode & Golongan",
+      "layout": "wide",
+      "paragraf": ["Waspadai dua jebakan klasik: periode Fe bukan 3, dan He bukan IIA!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Penentuan Letak Unsur",
+          "item": [
+            { "salah": "₂₆Fe ([Ar] 4s² 3d⁶) berada di Periode 3 karena diakhiri 3d⁶.", "benar": "Periode 4, Golongan VIIIB.", "alasan": "Nomor periode ditentukan oleh angka n TERBESAR (4), bukan subkulit terakhir yang ditulis." },
+            { "salah": "₂He (1s²) berada di Golongan IIA.", "benar": "Golongan VIIIA (gas mulia).", "alasan": "Kulit pertama (K) sudah penuh maksimum dengan 2 elektron sehingga stabil seperti gas mulia." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "teori", "judul": "Letak Klorin (₁₇Cl)", "soal": "Tentukan periode, golongan, dan blok unsur ₁₇Cl.", "diketahui": ["[Ne] 3s² 3p⁵"], "strategi": "n maks = 3; blok p → 2+5 = 7.", "langkahPenyelesaian": ["Periode 3, Golongan VIIA, blok p."], "jawabanAkhir": "Periode 3, VIIA, blok p." },
+    { "id": "cs-2", "kategori": "teori", "judul": "Letak Besi (₂₆Fe)", "soal": "Tentukan letak unsur ₂₆Fe dalam SPU.", "diketahui": ["[Ar] 4s² 3d⁶"], "strategi": "n maks = 4; blok d → 2+6 = 8.", "langkahPenyelesaian": ["Jumlah 8 → Golongan VIIIB, Periode 4."], "jawabanAkhir": "Periode 4, VIIIB, blok d." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Letak Tembaga (₂₉Cu)", "soal": "Tentukan letak unsur ₂₉Cu dalam SPU.", "diketahui": ["[Ar] 4s¹ 3d¹⁰"], "strategi": "n maks = 4; blok d → 1+10 = 11.", "langkahPenyelesaian": ["Jumlah 11 → Golongan IB."], "jawabanAkhir": "Periode 4, IB, blok d." },
+    { "id": "cs-4", "kategori": "teori", "judul": "Letak dari Konfigurasi Ion", "soal": "Ion X²⁺ memiliki konfigurasi [Ne]. Tentukan letak atom netral X.", "diketahui": ["e⁻(X) = 10 + 2 = 12"], "strategi": "Susun konfigurasi ₁₂X.", "langkahPenyelesaian": ["[Ne] 3s² → Periode 3, IIA."], "jawabanAkhir": "Periode 3, Golongan IIA." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Golongan Utama", "tipe": "hitungan", "soal": "Tentukan konfigurasi elektron, periode, golongan, dan blok untuk unsur ₁₅P dan ₂₀Ca." },
+    { "id": "latihan-mandiri-2", "kategori": "Golongan Transisi", "tipe": "hitungan", "soal": "Tentukan konfigurasi elektron, periode, dan golongan untuk unsur ₂₄Cr, ₂₇Co, dan ₃₀Zn." },
+    { "id": "latihan-mandiri-3", "kategori": "Dari Ion ke Atom", "tipe": "hitungan", "soal": "Suatu ion Y⁻ memiliki 18 elektron (konfigurasi [Ar]). Tentukan nomor atom, periode, dan golongan atom netral Y." },
+    { "id": "latihan-mandiri-4", "kategori": "Aturan Golongan VIIIB", "tipe": "konsep", "soal": "Jelaskan mengapa Fe, Co, dan Ni semuanya dikelompokkan dalam satu golongan yaitu VIIIB." },
+    { "id": "latihan-mandiri-5", "kategori": "Pengecualian Helium", "tipe": "konsep", "soal": "Mengapa unsur ₂He (1s²) ditempatkan pada golongan VIIIA dan bukan IIA?" }
+  ],
+  "evaluasi": [
+    { "q": "Unsur dengan konfigurasi [Ne] 3s² 3p⁴ terletak pada ....", "options": ["Periode 3, IVA", "Periode 3, VIA", "Periode 4, VIA", "Periode 2, VIA", "Periode 3, VIB"], "answer": 1 },
+    { "q": "Nomor periode unsur ditentukan oleh ....", "options": ["Jumlah elektron terakhir", "Bilangan kuantum utama (n) terbesar", "Jumlah neutron", "Nomor atom dibagi 2", "Subkulit paling akhir"], "answer": 1 },
+    { "q": "Unsur ₂₆Fe ([Ar] 4s² 3d⁶) berada pada golongan dan periode ....", "options": ["IIIB, Periode 3", "VIB, Periode 4", "VIIIB, Periode 4", "VIIIB, Periode 3", "IIA, Periode 4"], "answer": 2 },
+    { "q": "Unsur dengan konfigurasi [Ar] 4s¹ 3d¹⁰ (₂₉Cu) berada pada golongan ....", "options": ["IA", "IB", "IIB", "VIIIB", "XB"], "answer": 1 },
+    { "q": "Unsur ₃₀Zn ([Ar] 4s² 3d¹⁰) berada pada golongan ....", "options": ["IIA", "IB", "IIB", "VIIB", "VIIIB"], "answer": 2 },
+    { "q": "Jumlah kolom yang termasuk dalam golongan VIIIB adalah ....", "options": ["1 kolom", "2 kolom", "3 kolom", "4 kolom", "5 kolom"], "answer": 2 },
+    { "q": "Ion X³⁺ memiliki konfigurasi 1s² 2s² 2p⁶. Letak atom netral X adalah ....", "options": ["Periode 2, VIIIA", "Periode 3, IIIA", "Periode 3, VA", "Periode 2, IIIA", "Periode 3, IA"], "answer": 1 },
+    { "q": "Unsur ₂He (1s²) dikelompokkan dalam golongan ....", "options": ["IA", "IIA", "IIB", "VIIA", "VIIIA"], "answer": 4 },
+    { "q": "Unsur transisi dalam (lantanida dan aktinida) menempati blok ....", "options": ["s", "p", "d", "f", "g"], "answer": 3 },
+    { "q": "Suatu unsur berada di Periode 4, Golongan VIIA. Konfigurasi elektron terluarnya adalah ....", "options": ["4s² 3d⁵", "4s² 4p⁵", "3s² 3p⁵", "4s¹ 4p⁶", "4s² 4p³"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana cara cepatmu membedakan unsur golongan A dan golongan B dari konfigurasi elektron?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa sifat kimia unsur-unsur dalam satu golongan cenderung mirip?" }
+  ]
+}

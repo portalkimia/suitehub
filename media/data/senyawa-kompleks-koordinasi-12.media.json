@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "senyawa-kompleks-koordinasi-12",
+  "meta": {
+    "judul": "Senyawa Kompleks dan Kimia Koordinasi: Ligan, Bilangan Koordinasi, dan Tata Nama IUPAC",
+    "subjudul": "Menguraikan struktur atom pusat dan ligan, ikatan kovalen koordinasi, bilangan koordinasi, tata nama IUPAC, geometri kompleks, serta perannya dari hemoglobin hingga kemoterapi untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Kimia Unsur & Koordinasi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Ikatan kovalen koordinasi (asam–basa Lewis)",
+      "Konfigurasi elektron dan ion unsur transisi Periode 4",
+      "Bentuk geometri molekul dasar (linear, tetrahedral, oktahedral)"
+    ],
+    "kataKunci": [
+      "senyawa kompleks",
+      "atom pusat",
+      "ligan",
+      "bilangan koordinasi",
+      "tata nama IUPAC",
+      "kompleks oktahedral",
+      "kelat",
+      "deret spektrokimia"
+    ],
+    "tujuanPembelajaran": [
+      "Mengidentifikasi komponen senyawa kompleks: atom pusat, ligan (monodentat, bidentat, polidentat), ion kompleks, dan counter ion.",
+      "Menentukan bilangan oksidasi atom pusat, muatan ion kompleks, serta bilangan koordinasi dari rumus kimia maupun data percobaan Werner.",
+      "Menuliskan nama IUPAC senyawa kompleks kationik, netral, dan anionik secara tepat beserta prediksi geometri koordinasinya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
+    "arti": "Dan Kami turunkan besi yang padanya terdapat kekuatan yang hebat dan berbagai manfaat bagi manusia.",
+    "sumber": "QS. Al-Hadid (57): 25",
+    "tadabbur": "Manfaat besi tidak berhenti pada baja konstruksi; di dalam setiap sel darah merah kita, ion besi Fe²⁺ berdiri sebagai atom pusat senyawa kompleks hemoglobin yang mengikat oksigen secara reversibel untuk menghidupkan seluruh jaringan tubuh."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Senyawa Kompleks & Koordinasi",
+    "deskripsi": "Klik setiap simpul untuk meninjau bagian struktur, perhitungan, tata nama, dan geometri kompleks, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "skk-anatomy",
+        "label": "Atom Pusat & Ligan",
+        "ringkasan": "Atom pusat sebagai asam Lewis penerima pasangan elektron bebas dari ligan monodentat, bidentat, atau polidentat.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "skk-calc",
+        "label": "Biloks & Bilangan Koordinasi",
+        "ringkasan": "Muatan kompleks = biloks pusat + Σ(muatan ligan); bilangan koordinasi dihitung dari cacah atom donor.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "skk-iupac",
+        "label": "Tata Nama IUPAC Kompleks",
+        "ringkasan": "Kation → anion; di dalam [...]: awalan jumlah + nama ligan urut abjad + pusat (akhiran -at jika anion) + biloks Romawi.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "skk-geom",
+        "label": "Geometri & Deret Spektrokimia",
+        "ringkasan": "BK=2 linear, BK=4 tetrahedral/segiempat planar, BK=6 oktahedral; ligan kuat vs lemah memengaruhi spin.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "skk-bio",
+        "label": "Kompleks Hayati & Miskonsepsi",
+        "ringkasan": "Hemoglobin (Fe²⁺), klorofil (Mg²⁺), cisplatin, terapi kelat EDTA, dan pelurusan miskonsepsi ionisasi.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Muatan Ion Kompleks & Biloks Atom Pusat",
+      "rumus": "Muatan Kompleks = Biloks Pusat + Σ(Jumlah Ligan × Muatan Ligan)",
+      "keterangan": "Ligan netral (H₂O, NH₃, CO, en) bermuatan 0; ligan anionik (Cl⁻, CN⁻, OH⁻) bermuatan −1; C₂O₄²⁻ bermuatan −2."
+    },
+    {
+      "label": "Bilangan Koordinasi (BK)",
+      "rumus": "BK = Σ(Jumlah Ligan × Dentisitas Ligan)",
+      "keterangan": "Monodentat = 1 atom donor; bidentat (en, C₂O₄²⁻) = 2; heksadentat (EDTA⁴⁻) = 6."
+    },
+    {
+      "label": "Urutan Tata Nama Ion Kompleks",
+      "rumus": "[Awalan + Ligan (urut abjad)] + Atom Pusat(-at jika anion) + (Biloks Romawi)",
+      "keterangan": "Kation selalu ditulis lebih dahulu daripada anion; awalan pengali di-, tri-, bis-, tris- diabaikan saat mengurutkan abjad ligan."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Ligan Netral (0)", "nilai": "H₂O (akua), NH₃ (amina), CO (karbonil), en", "catatan": "en = etilenadiamina (bidentat)" },
+    { "simbol": "Ligan Anion (−1)", "nilai": "F⁻, Cl⁻, Br⁻, CN⁻ (siano), OH⁻ (hidrokso)", "catatan": "Akhiran nama ligan menjadi -o" },
+    { "simbol": "Ligan Polidentat", "nilai": "C₂O₄²⁻ (oksalato, 2); EDTA⁴⁻ (6)", "catatan": "Membentuk kompleks kelat sangat stabil" },
+    { "simbol": "Deret Spektrokimia", "nilai": "I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO", "catatan": "Kekuatan medan ligan meningkat ke kanan" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa darah manusia berwarna merah karena ikatan kompleks Fe²⁺, sedangkan larutan garam K₃[Fe(CN)₆] tidak menghasilkan endapan ion sianida bebas saat diuji dengan perak nitrat?",
+    "narasi": [
+      "Di dalam larutan K₃[Fe(CN)₆], ion sianida (CN⁻) terikat kuat langsung ke atom pusat besi melalui ==ikatan kovalen koordinasi== sehingga membentuk satu kesatuan ion kompleks [Fe(CN)₆]³⁻ yang stabil. Hanya ion kalium (K⁺) di luar tanda kurung siku yang terionisasi bebas.",
+      "Susunan enam ligan simetris mengelilingi atom pusat membentuk ==geometri oktahedral berbilangan koordinasi 6==—arsitektur paling umum dalam kimia koordinasi modern maupun biokimia."
+    ],
+    "gambar": {
+      "src": "./assets/img/senyawa-kompleks-koordinasi-12/fenomena.webp",
+      "alt": "Model molekul oktahedral dengan satu bola pusat besar berwarna jingga dikelilingi enam bola ligan hijau-toska di posisi atas, bawah, kiri, kanan, depan, dan belakang.",
+      "caption": "Struktur geometri oktahedral ion kompleks [ML₆]: atom pusat logam transisi (jingga) menerima pasangan elektron bebas dari enam ligan (hijau-toska) secara simetris.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "skk-hs-top",
+          "x": 50,
+          "y": 10,
+          "label": "Ligan Aksial Atas (Donor Pasangan Elektron)",
+          "penjelasan": "Ligan bertindak sebagai basa Lewis dengan menyumbangkan pasangan elektron bebas ke orbital kosong atom pusat melalui ikatan kovalen koordinasi."
+        },
+        {
+          "id": "skk-hs-left",
+          "x": 22,
+          "y": 50,
+          "label": "Bidang Ekuatorial & Sudut 90°",
+          "penjelasan": "Keempat ligan ekuatorial membentuk bidang bujur sangkar mengelilingi atom pusat dengan sudut antar-ikatan 90°."
+        },
+        {
+          "id": "skk-hs-right",
+          "x": 78,
+          "y": 50,
+          "label": "Bilangan Koordinasi 6 (Geometri Oktahedral)",
+          "penjelasan": "Enam atom donor yang terikat langsung ke atom pusat menghasilkan bilangan koordinasi 6 dengan bentuk oktahedral simetris (contoh [Fe(CN)₆]³⁻ dan [Co(NH₃)₆]³⁺)."
+        },
+        {
+          "id": "skk-hs-center",
+          "x": 50,
+          "y": 90,
+          "label": "Atom Pusat Logam Transisi (Asam Lewis)",
+          "penjelasan": "Kation logam transisi menyediakan orbital d, s, dan p kosong sebagai akseptor pasangan elektron; muatannya menentukan biloks pada nama IUPAC."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Anatomi Senyawa Kompleks: Atom Pusat, Ligan & Klasifikasi Dentisitas",
+      "layout": "split",
+      "paragraf": [
+        "Senyawa kompleks (senyawa koordinasi) tersusun atas ==atom atau ion pusat (umumnya logam transisi, berperan sebagai asam Lewis)== yang dikelilingi sejumlah ==ligan (molekul netral atau anion penyumbang pasangan elektron bebas, basa Lewis)==. Kedua komponen ini terikat oleh ==ikatan kovalen koordinasi== dan dituliskan di dalam kurung siku [...].",
+        "Spesies ionik yang berada di luar kurung siku disebut ==ion penyeimbang (counter ion)==. Saat dilarutkan dalam air, counter ion terdisosiasi bebas, sedangkan ligan di dalam kurung siku tetap terikat pada atom pusat."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Daftar Ligan Penting Berdasarkan Dentisitas (Jumlah Atom Donor)",
+          "kolom": ["Rumus Ligan", "Nama IUPAC Ligan", "Muatan", "Dentisitas", "Keterangan"],
+          "baris": [
+            ["H₂O", "akua", "0", "Monodentat (1)", "Donor lewat atom O"],
+            ["NH₃", "amina (amin)", "0", "Monodentat (1)", "Donor lewat atom N"],
+            ["CO", "karbonil", "0", "Monodentat (1)", "Donor lewat atom C"],
+            ["F⁻, Cl⁻, Br⁻, I⁻", "fluoro, kloro, bromo, iodo", "−1", "Monodentat (1)", "Akhiran -o untuk ligan anionik"],
+            ["CN⁻, OH⁻", "siano, hidrokso", "−1", "Monodentat (1)", "CN⁻ merupakan ligan medan kuat"],
+            ["en (H₂NCH₂CH₂NH₂)", "etilenadiamina", "0", "Bidentat (2)", "Menyumbang 2 atom N sekaligus"],
+            ["C₂O₄²⁻", "oksalato", "−2", "Bidentat (2)", "Menyumbang 2 atom O sekaligus"],
+            ["EDTA⁴⁻", "etilenadiaminatetraasetato", "−4", "Heksadentat (6)", "Pengelat (chelate) dengan 6 atom donor"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "phenomenonFigure",
+        "config": {
+          "src": "./assets/img/senyawa-kompleks-koordinasi-12/fenomena.webp",
+          "alt": "Struktur oktahedral kompleks logam dengan enam ligan",
+          "credit": "Ilustrasi editorial PortalKimia",
+          "hotspots": [
+            { "id": "k1-hs-1", "x": 50, "y": 10, "label": "Ligan Aksial", "penjelasan": "Ligan menyumbang pasangan elektron bebas membentuk ikatan koordinasi." },
+            { "id": "k1-hs-2", "x": 22, "y": 50, "label": "Ikatan Koordinasi", "penjelasan": "Pasangan elektron ikatan berasal seluruhnya dari atom donor ligan." }
+          ]
+        },
+        "caption": "Klik titik pada diagram kompleks oktahedral untuk meninjau peran atom pusat dan ligan donor."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Menghitung Biloks Pusat, Bilangan Koordinasi & Uji Ionisasi Werner",
+      "layout": "wide",
+      "paragraf": [
+        "Dua besaran utama yang selalu dicari dari rumus senyawa kompleks adalah ==bilangan oksidasi atom pusat== dan ==bilangan koordinasi (BK)==. Hati-hati: bilangan koordinasi adalah ==jumlah ikatan koordinasi (atom donor) yang menempel ke pusat==, sehingga 1 ligan bidentat (`en`) menyumbang 2 koordinasi!"
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus Penentu Biloks Pusat & Bilangan Koordinasi",
+          "syarat": "Pisahkan dahulu ion kompleks dari counter ion untuk melihat muatan ion kompleksnya",
+          "rumus": "Biloks Pusat = Muatan Kompleks − Σ(Jumlah Ligan × Muatan Ligan) || BK = Σ(Jumlah Ligan × Dentisitas)",
+          "kapanDipakai": "Menentukan biloks Romawi dan prediksi geometri kompleks",
+          "keterangan": [
+            { "simbol": "Muatan Kompleks", "arti": "muatan total spesies di dalam tanda [...]", "satuan": "muatan" },
+            { "simbol": "BK", "arti": "bilangan koordinasi (jumlah atom donor terikat)", "satuan": "bilangan bulat" }
+          ],
+          "catatan": "Contoh: pada [Co(en)₂Cl₂]Cl, terion menjadi [Co(en)₂Cl₂]⁺ + Cl⁻. Biloks Co + 2(0) + 2(−1) = +1 → Co = +3. Bilangan koordinasi = 2(2) + 2(1) = 6 (bukan 4!)."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Percobaan Ionisasi Alfred Werner (Penambahan AgNO₃ Berlebih)",
+          "kolom": ["Rumus Empiris", "Rumus Koordinasi Benar", "Ion yang Terbentuk di Air", "Mol Endapan AgCl per 1 Mol Kompleks"],
+          "baris": [
+            ["CoCl₃·6NH₃", "[Co(NH₃)₆]Cl₃", "[Co(NH₃)₆]³⁺ + 3 Cl⁻ (4 ion)", "3 mol AgCl"],
+            ["CoCl₃·5NH₃", "[Co(NH₃)₅Cl]Cl₂", "[Co(NH₃)₅Cl]²⁺ + 2 Cl⁻ (3 ion)", "2 mol AgCl"],
+            ["CoCl₃·4NH₃", "[Co(NH₃)₄Cl₂]Cl", "[Co(NH₃)₄Cl₂]⁺ + Cl⁻ (2 ion)", "1 mol AgCl"],
+            ["CoCl₃·3NH₃", "[Co(NH₃)₃Cl₃]", "Molekul netral (tidak mengion)", "0 mol AgCl"]
+          ],
+          "catatan": "Hanya ion Cl⁻ di luar kurung siku yang mengendap sebagai AgCl putih saat direaksikan dengan AgNO₃."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Aturan Tata Nama IUPAC Senyawa Kompleks",
+      "layout": "split",
+      "paragraf": [
+        "Penamaan IUPAC senyawa kompleks mengikuti kaidah sistematis: ==nama kation selalu disebut sebelum anion==. Di dalam ion kompleks, ligan disebutkan terlebih dahulu sebelum atom pusat tanpa spasi pemisah antara ligan dan pusat."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "4 Langkah Menamai Senyawa Kompleks (IUPAC Bahasa Indonesia)",
+          "langkah": [
+            "Pisahkan kation dan anion; sebut nama kation dahulu, baru anion (jika ion kompleks berdiri sendiri, tambahkan kata 'ion' di depan).",
+            "Urutkan ligan berdasarkan ABJAD NAMA DASAR LIGAN (abaikan awalan pengali di-, tri-, tetra-, bis-, tris-). Misalnya: 'akua' (a) disebut sebelum 'kloro' (k), 'amina' (a) sebelum 'bromo' (b).",
+            "Beri awalan jumlah: di- (2), tri- (3), tetra- (4), penta- (5), heksa- (6) untuk ligan sederhana; gunakan bis- (2), tris- (3), tetrakis- (4) untuk ligan polidentat atau yang mengandung awalan seperti etilenadiamina (en).",
+            "Tulis nama atom pusat diikuti bilangan oksidasinya dalam angka Romawi di dalam kurung. Jika kompleks bermuatan POSITIF/NETRAL gunakan nama unsur Indonesia (besi, tembaga, kobalt, kromium, perak); jika bermuatan NEGATIF (anion) gunakan nama Latin berakhiran -at (ferat, kuprat, kobaltat, kromat, argentat, aurat, nikelat, zinkat)."
+          ],
+          "kesimpulan": "Contoh: [Cr(H₂O)₄Cl₂]Cl = tetraakuadiklorokromium(III) klorida; K₃[Fe(CN)₆] = kalium heksasianoferat(III)."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Daftar Nama Pusat Kompleks Positif/Netral vs Anionik (−at)",
+          "kolom": ["Unsur", "Kompleks Kation / Netral", "Kompleks Anion (−)", "Contoh Senyawa & Nama IUPAC"],
+          "baris": [
+            ["Fe", "besi", "ferat", "K₄[Fe(CN)₆]: kalium heksasianoferat(II)"],
+            ["Cu", "tembaga", "kuprat", "[Cu(NH₃)₄]SO₄: tetraamintembaga(II) sulfat"],
+            ["Co", "kobalt", "kobaltat", "[Co(en)₂Cl₂]Cl: bis(etilenadiamina)diklorokobalt(III) klorida"],
+            ["Ag", "perak", "argentat", "[Ag(NH₃)₂]Cl: diaminperak(I) klorida"],
+            ["Zn", "seng", "zinkat", "Na₂[Zn(OH)₄]: natrium tetrahidroksozinkat(II)"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": { "defaultShape": "tetrahedral" },
+        "caption": "Bandingkan bentuk ruang dasar koordinasi: linear (BK=2, seperti [Ag(NH₃)₂]⁺) dan tetrahedral (BK=4, seperti [Zn(NH₃)₄]²⁺ atau [Ni(CO)₄])."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Geometri, Hibridisasi & Pengaruh Kekuatan Ligan (Deret Spektrokimia)",
+      "layout": "wide",
+      "paragraf": [
+        "Bentuk ruang senyawa kompleks ditentukan oleh ==bilangan koordinasi dan tipe hibridisasi orbital atom pusat==. Pada bilangan koordinasi 4, terdapat dua geometri bersaing—**tetrahedral (sp³)** dan **segiempat planar (dsp²)**—yang bergantung pada konfigurasi d dan kekuatan ligannya.",
+        "Berdasarkan kemampuannya membelah energi orbital d (Δ₀), ligan disusun dalam ==deret spektrokimia== dari medan lemah ke medan kuat: **I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CN⁻ ≈ CO**."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Korelasi Bilangan Koordinasi, Hibridisasi, dan Geometri Kompleks",
+          "kolom": ["Bilangan Koordinasi", "Hibridisasi", "Geometri", "Contoh Kompleks & Sifat Magnetik"],
+          "baris": [
+            ["2", "sp", "Linear (180°)", "[Ag(NH₃)₂]⁺, [Cu(CN)₂]⁻"],
+            ["4", "sp³", "Tetrahedral (109,5°)", "[Zn(NH₃)₄]²⁺, [Ni(CO)₄] (diamagnetik), [FeCl₄]⁻"],
+            ["4", "dsp²", "Segiempat Planar (90°)", "[Ni(CN)₄]²⁻ (diamagnetik), cis-[Pt(NH₃)₂Cl₂]"],
+            ["6", "d²sp³ (orbital dalam)", "Oktahedral (90°)", "[Fe(CN)₆]⁴⁻ (ligan kuat CN⁻, spin rendah, diamagnetik)"],
+            ["6", "sp³d² (orbital luar)", "Oktahedral (90°)", "[FeF₆]³⁻ (ligan lemah F⁻, spin tinggi, 5 e⁻ tunggal)"]
+          ],
+          "catatan": "Ligan medan kuat (CN⁻, CO) mendorong elektron d berpasangan di orbital dalam (spin rendah), sedangkan ligan medan lemah (F⁻, Cl⁻) membiarkan elektron tersebar sesuai aturan Hund (spin tinggi)."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Aplikasi Biologis–Medis Senyawa Kompleks & Anti-Miskonsepsi",
+      "layout": "wide",
+      "paragraf": [
+        "Senyawa koordinasi menjadi kunci berjalannya reaksi biokimia vital serta berbagai terobosan medis modern, mulai dari transportasi oksigen di darah hingga terapi antikanker."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Senyawa Kompleks",
+          "item": [
+            {
+              "salah": "Bilangan koordinasi selalu sama dengan banyaknya angka indeks ligan di dalam rumus.",
+              "benar": "Bilangan koordinasi adalah jumlah total ATOM DONOR yang terikat pada atom pusat.",
+              "alasan": "Pada [Ca(EDTA)]²⁻ hanya terdapat 1 molekul ligan EDTA⁴⁻, tetapi karena EDTA⁴⁻ heksadentat (6 atom donor), bilangan koordinasinya adalah 6."
+            },
+            {
+              "salah": "Seluruh atom klorin di dalam senyawa [Co(NH₃)₄Cl₂]Cl akan mengendap saat ditambah AgNO₃.",
+              "benar": "Hanya 1 ion Cl⁻ di luar kurung siku (counter ion) yang mengendap menjadi AgCl.",
+              "alasan": "Dua ligan Cl⁻ di dalam kurung siku terikat kovalen koordinasi pada kobalt sehingga tidak terionisasi di air."
+            },
+            {
+              "salah": "Pada tata nama IUPAC, 'bis' dan 'di-' diurutkan berdasarkan huruf 'b' dan 'd'.",
+              "benar": "Urutan abjad ligan hanya melihat NAMA DASAR ligan; awalan jumlah diabaikan.",
+              "alasan": "Pada [Co(en)₂Cl₂]⁺, 'etilenadiamina' (huruf e) tetap ditulis sebelum 'kloro' (huruf k) menjadi bis(etilenadiamina)diklorokobalt(III)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Peran Penting Senyawa Kompleks di Alam & Medis",
+          "item": [
+            {
+              "tag": "Biokimia",
+              "konteks": "Hemoglobin (Fe²⁺) & Klorofil (Mg²⁺)",
+              "penjelasan": "Keduanya memakai ligan cincin porfirin tetradentat. Hemoglobin mengikat O₂ di paru-paru dan melepaskannya ke sel; klorofil menangkap energi foton untuk fotosintesis."
+            },
+            {
+              "tag": "Onkologi",
+              "konteks": "Cisplatin: cis-[Pt(NH₃)₂Cl₂]",
+              "penjelasan": "Kompleks segiempat planar beratom pusat platina(II) yang mengikat DNA sel kanker untuk menghambat pembelahan sel ganas (isomer trans-nya tidak aktif)."
+            },
+            {
+              "tag": "Toksikologi",
+              "konteks": "Terapi Kelat EDTA⁴⁻",
+              "penjelasan": "Ligan heksadentat EDTA⁴⁻ mengikat ion logam berat beracun seperti Pb²⁺ atau Hg²⁺ menjadi kompleks larut air agar mudah dikeluarkan melalui ginjal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Biloks Atom Pusat, Bilangan Koordinasi, dan Jumlah Ion",
+      "soal": "Untuk senyawa kompleks [Co(en)₂Cl₂]Cl dan K₄[Fe(CN)₆], tentukan: (a) muatan ion kompleks, (b) bilangan oksidasi atom pusat, (c) bilangan koordinasi, dan (d) jumlah total ion per satuan rumus dalam air!",
+      "diketahui": [
+        "en = etilenadiamina (netral, muatan 0, bidentat = 2 atom donor)",
+        "Cl⁻ dan CN⁻ bermuatan −1 (monodentat = 1 atom donor)",
+        "K⁺ bermuatan +1"
+      ],
+      "strategi": "Ionisasikan masing-masing garam kompleks untuk mengetahui muatan kurung siku [...], lalu hitung biloks pusat dan jumlah atom donor.",
+      "langkahPenyelesaian": [
+        "[Co(en)₂Cl₂]Cl(aq) → [Co(en)₂Cl₂]⁺ + Cl⁻ → total 2 ion. Muatan kompleks = +1. Biloks Co + 2(0) + 2(−1) = +1 → Co = +3. BK = 2(2) + 2(1) = 6.",
+        "K₄[Fe(CN)₆](aq) → 4 K⁺ + [Fe(CN)₆]⁴⁻ → total 5 ion. Muatan kompleks = −4. Biloks Fe + 6(−1) = −4 → Fe = +2. BK = 6(1) = 6."
+      ],
+      "jawabanAkhir": "[Co(en)₂Cl₂]Cl: kompleks +1, Co(+3), BK=6, 2 ion; K₄[Fe(CN)₆]: kompleks −4, Fe(+2), BK=6, 5 ion."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Menulis Nama IUPAC Senyawa Kompleks Kationik dan Anionik",
+      "soal": "Tuliskan nama IUPAC yang benar dalam bahasa Indonesia untuk senyawa kompleks berikut: (a) [Cr(H₂O)₄Cl₂]Cl dan (b) Na₂[Zn(OH)₄]!",
+      "diketahui": [
+        "H₂O = akua (0), Cl⁻ = kloro (−1), OH⁻ = hidrokso (−1)",
+        "Pada (b), ion kompleks bermuatan negatif (−2) sehingga Zn memakai akhiran -at (zinkat)"
+      ],
+      "strategi": "Tentukan biloks atom pusat terlebih dahulu, urutkan ligan berdasarkan abjad nama dasarnya, lalu bedakan akhiran pusat untuk kation vs anion.",
+      "langkahPenyelesaian": [
+        "(a) [Cr(H₂O)₄Cl₂]⁺ + Cl⁻ → Cr + 4(0) + 2(−1) = +1 → Cr = +3. Urut abjad: akua sebelum kloro → kation: tetraakuadiklorokromium(III); anion: klorida.",
+        "(b) 2 Na⁺ + [Zn(OH)₄]²⁻ → Zn + 4(−1) = −2 → Zn = +2. Kation disebut dahulu: natrium; anion kompleks: tetrahidroksozinkat(II)."
+      ],
+      "jawabanAkhir": "(a) tetraakuadiklorokromium(III) klorida; (b) natrium tetrahidroksozinkat(II)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Menyusun Rumus Kimia dari Nama IUPAC Kompleks",
+      "soal": "Tuliskan rumus kimia senyawa kompleks berikut: (a) kalium heksasianoferat(III) dan (b) tetraamindiklorokobalt(III) nitrat!",
+      "diketahui": [
+        "siano = CN⁻ (−1), amina = NH₃ (0), kloro = Cl⁻ (−1), nitrat = NO₃⁻ (−1)"
+      ],
+      "strategi": "Hitung muatan ion kompleks dari biloks atom pusat ditambah muatan seluruh ligan, lalu setarakan dengan jumlah counter ion.",
+      "langkahPenyelesaian": [
+        "(a) Ion kompleks heksasianoferat(III): Fe(+3) + 6 CN⁻(−1) = [Fe(CN)₆]³⁻. Agar netral dengan K⁺, butuh 3 ion K⁺ → K₃[Fe(CN)₆].",
+        "(b) Ion kompleks tetraamindiklorokobalt(III): Co(+3) + 4 NH₃(0) + 2 Cl⁻(−1) = [Co(NH₃)₄Cl₂]⁺. Untuk mengimbangi muatan +1, butuh 1 ion nitrat NO₃⁻ → [Co(NH₃)₄Cl₂]NO₃."
+      ],
+      "jawabanAkhir": "(a) K₃[Fe(CN)₆]; (b) [Co(NH₃)₄Cl₂]NO₃."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Rumus Koordinasi dari Data Percobaan Werner",
+      "soal": "Sebanyak 0,1 mol garam kompleks dengan rumus empiris CrCl₃·5H₂O direaksikan dengan larutan AgNO₃ berlebih menghasilkan 0,2 mol endapan putih AgCl. Tuliskan rumus koordinasi dan nama IUPAC senyawa tersebut (bilangan koordinasi Cr = 6)!",
+      "diketahui": [
+        "0,1 mol kompleks menghasilkan 0,2 mol AgCl → 2 ion Cl⁻ berada di luar kurung siku",
+        "Total Cl = 3, sehingga 1 ion Cl⁻ berada sebagai ligan di dalam kurung siku bersama 5 H₂O (BK = 6)"
+      ],
+      "strategi": "Gunakan rasio mol AgCl / mol kompleks untuk menentukan jumlah Cl⁻ counter ion, sisanya masuk ke dalam lingkup koordinasi.",
+      "langkahPenyelesaian": [
+        "Rasio Cl⁻ bebas = 0,2 / 0,1 = 2 ion Cl⁻ di luar kurung siku.",
+        "Sisa 1 Cl⁻ dan 5 molekul H₂O menjadi ligan (total BK = 5 + 1 = 6) → [Cr(H₂O)₅Cl]Cl₂.",
+        "Biloks Cr = +3 (karena [Cr(H₂O)₅Cl]²⁺); urut abjad: akua sebelum kloro → pentaakuaklorokromium(III) klorida."
+      ],
+      "jawabanAkhir": "[Cr(H₂O)₅Cl]Cl₂ (pentaakuaklorokromium(III) klorida)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Biloks & Bilangan Koordinasi",
+      "tipe": "hitungan",
+      "soal": "Tentukan muatan ion kompleks, bilangan oksidasi atom pusat, dan bilangan koordinasi pada senyawa [Ni(NH₃)₆]Cl₂ dan Na[AuCl₄]!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Uji Ionisasi Werner",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 0,05 mol senyawa kompleks berumus empiris PtCl₄·4NH₃ menghasilkan 0,10 mol endapan AgCl saat ditetesi AgNO₃ berlebih. Tentukan rumus koordinasi senyawa tersebut dan bilangan oksidasi atom pusat Pt!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Tata Nama IUPAC",
+      "tipe": "konsep",
+      "soal": "Tuliskan nama IUPAC dalam bahasa Indonesia untuk senyawa kompleks berikut: (a) [Ag(NH₃)₂]Cl dan (b) K₂[PtCl₆]!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Rumus Kimia dari Nama",
+      "tipe": "konsep",
+      "soal": "Tuliskan rumus kimia senyawa kompleks dari nama berikut: (a) diamindikloroplatina(II) dan (b) natrium heksanitritokobaltat(III)!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Kompleks Kelat & Geometri",
+      "tipe": "konsep",
+      "soal": "Mengapa 1 molekul etilenadiamina (en) menyumbang 2 ke bilangan koordinasi dan apa keuntungan ligan kelat seperti EDTA⁴⁻ dalam pengobatan keracunan logam berat?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Pada ion kompleks [Fe(CN)₆]⁴⁻, yang bertindak sebagai atom pusat, ligan, dan bilangan oksidasi besi berturut-turut adalah...",
+      "options": [
+        "Fe²⁺, CN⁻, dan +2",
+        "CN⁻, Fe²⁺, dan +4",
+        "Fe³⁺, CN⁻, dan +3",
+        "Fe²⁺, CN⁻, dan −4",
+        "Fe⁰, CN⁻, dan +6"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Bilangan koordinasi atom pusat kobalt dalam ion kompleks [Co(en)₂(H₂O)Cl]²⁺ (dengan en = etilenadiamina bidentat) adalah...",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Nama IUPAC yang paling tepat untuk senyawa kompleks K₃[Fe(CN)₆] adalah...",
+      "options": [
+        "Trikalium heksasianoferat(II)",
+        "Kalium heksasianoferat(III)",
+        "Kalium heksasianobesi(III)",
+        "Kalium heksasianoferat(II)",
+        "Kalium sianobesi(VI)"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nama IUPAC untuk senyawa kompleks kationik [Cu(NH₃)₄]SO₄ adalah...",
+      "options": [
+        "Tetraaminkuprat(II) sulfat",
+        "Tembaga(II) tetraamina sulfat",
+        "Tetraamintembaga(IV) sulfat",
+        "Sulfatotetraamintembaga(II)",
+        "Tetraamintembaga(II) sulfat"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Rumus kimia yang tepat untuk senyawa kompleks pentaaminaklorokobalt(III) klorida adalah...",
+      "options": [
+        "[Co(NH₃)₅Cl]Cl",
+        "[Co(NH₃)₅Cl]Cl₃",
+        "[Co(NH₃)₅Cl]Cl₂",
+        "[Co(NH₃)₅]Cl₃",
+        "[Co(NH₃)₄Cl₂]Cl"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika 1 mol senyawa kompleks [Co(NH₃)₄Cl₂]Cl dilarutkan sempurna dalam air lalu ditambahkan AgNO₃ berlebih, jumlah mol endapan AgCl yang terbentuk adalah...",
+      "options": [
+        "0 mol",
+        "1 mol",
+        "2 mol",
+        "3 mol",
+        "4 mol"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Geometri molekul yang dimiliki oleh ion kompleks [Ag(NH₃)₂]⁺ (bilangan koordinasi 2) dan [Fe(CN)₆]³⁻ (bilangan koordinasi 6) berturut-turut adalah...",
+      "options": [
+        "Linear dan oktahedral",
+        "Tetrahedral dan oktahedral",
+        "Linear dan segiempat planar",
+        "Trigonal planar dan oktahedral",
+        "Segiempat planar dan tetrahedral"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Di antara ligan berikut yang termasuk ligan MEDAN KUAT sehingga cenderung membentuk kompleks spin rendah (low-spin) adalah...",
+      "options": [
+        "I⁻",
+        "Br⁻",
+        "F⁻",
+        "CN⁻",
+        "H₂O"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pasangan yang tepat antara senyawa kompleks hayati/medis dan atom pusatnya adalah...",
+      "options": [
+        "Hemoglobin beratom pusat Mg²⁺",
+        "Klorofil beratom pusat Fe²⁺",
+        "Cisplatin beratom pusat Co³⁺",
+        "Hemoglobin beratom pusat Cu²⁺",
+        "Klorofil beratom pusat Mg²⁺"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Dalam tata nama senyawa kompleks [Cr(H₂O)₄Br₂]NO₃, urutan penyebutan ligan yang benar sesuai abjad nama dasar ligan adalah...",
+      "options": [
+        "dibromotetraakua",
+        "tetraakuadibromo",
+        "bromoakua tanpa awalan",
+        "nitratodibromoakua",
+        "dibromoakuanitrat"
+      ],
+      "answer": 1
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara cepat memastikan perbedaan antara jumlah ligan dengan bilangan koordinasi ketika terdapat ligan bidentat atau polidentat?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Aturan apa yang harus kamu ingat agar tidak tertukar saat menamai atom pusat kompleks kationik dengan kompleks anionik?"
+    }
+  ]
+}

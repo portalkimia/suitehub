@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "id": "partikel-atom-isotop-10",
+  "meta": {
+    "judul": "Partikel Penyusun Atom, Notasi Unsur, Isotop, Isobar, & Isoton",
+    "subjudul": "Menelusuri penemuan proton, elektron, dan neutron, membaca notasi atom netral serta ion bermuatan, membedakan isotop–isobar–isoton–isoelektronik, hingga menghitung massa atom relatif (Ar) dari kelimpahan isotop.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Konsep dasar unsur sebagai penyusun materi",
+      "Operasi bilangan bulat positif dan negatif sederhana",
+      "Perhitungan persentase dan rata-rata tertimbang"
+    ],
+    "kataKunci": [
+      "proton neutron elektron",
+      "nomor atom Z",
+      "nomor massa A",
+      "notasi atom dan ion",
+      "isotop",
+      "isobar",
+      "isoton",
+      "massa atom relatif Ar"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan muatan, massa relatif, dan sejarah penemuan partikel dasar penyusun atom (elektron, proton, neutron).",
+      "Menentukan jumlah proton (p), elektron (e), dan neutron (n) dari notasi atom netral maupun ion (kation dan anion).",
+      "Mengklasifikasikan pasangan nuklida ke dalam isotop, isobar, isoton, atau isoelektronik secara tepat.",
+      "Menghitung massa atom relatif (Ar) rata-rata suatu unsur berdasarkan data kelimpahan isotopnya di alam."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ وَلَا أَصْغَرُ مِنْ ذَٰلِكَ وَلَا أَكْبَرُ إِلَّا فِي كِتَابٍ مُبِينٍ",
+    "arti": "Tidak ada yang tersembunyi bagi-Nya sekalipun seberat zarrah, baik yang di langit maupun yang di bumi, dan tidak ada (pula) yang lebih kecil dari itu atau yang lebih besar, melainkan semuanya tercatat dalam Kitab yang nyata (Lauh Mahfuzh).",
+    "sumber": "QS. Saba' (34): 3",
+    "tadabbur": "Ungkapan 'tidak ada yang lebih kecil dari zarrah (atom)' menggugah nalar ilmiah bahwa partikel terkecil yang dulu dianggap tak terbagi ternyata memiliki struktur penyusun yang lebih kecil lagi—yakni inti atom berisi proton dan neutron serta awan elektron yang bergerak dengan keteraturan luar biasa."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Partikel Dasar Atom & Hubungan Nuklida",
+    "deskripsi": "Klik setiap simpul untuk membaca inti konsepnya, lalu tekan Pelajari untuk melompat ke sub-materi.",
+    "nodes": [
+      {
+        "id": "pa-partikel",
+        "label": "Partikel Dasar Atom",
+        "ringkasan": "Elektron (Thomson, −1), proton (Goldstein, +1), dan neutron (Chadwick, 0) dalam model inti atom.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "pa-notasi",
+        "label": "Notasi Atom Netral & Ion",
+        "ringkasan": "Nomor atom Z = p⁺, nomor massa A = p⁺ + n⁰, dan jumlah elektron ion e⁻ = Z − muatan.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "pa-iii",
+        "label": "Isotop, Isobar & Isoton",
+        "ringkasan": "Isotop (Z sama), isobar (A sama), isoton (n⁰ sama), dan spesi isoelektronik (e⁻ sama).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "pa-ar",
+        "label": "Massa Atom Relatif (Ar)",
+        "ringkasan": "Menghitung Ar rata-rata dari persentase kelimpahan isotop alami menggunakan rata-rata tertimbang.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "pa-miskonsepsi",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Meluruskan makna muatan ion (melepas/menangkap e⁻, bukan mengubah proton) & aplikasi isotop C-14/I-131.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Jumlah Partikel Subatom pada Atom Netral & Ion",
+      "rumus": "p⁺ = Z || n⁰ = A − Z || e⁻ = Z − q",
+      "keterangan": "Z = nomor atom; A = nomor massa; q = muatan ion (atom netral q = 0; kation +q melepas e⁻; anion −q menerima e⁻)."
+    },
+    {
+      "label": "Massa Atom Relatif (Ar) dari Kelimpahan Isotop",
+      "rumus": "Ar(X) = [[(%₁ · m₁) + (%₂ · m₂) + ...|100%]]",
+      "keterangan": "mᵢ = massa tiap isotop (sma); %ᵢ = persentase kelimpahan alami isotop tersebut (total = 100%)."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Proton (p⁺)",
+      "nilai": "Muatan +1 · Massa ≈ 1,0073 sma",
+      "catatan": "Berada di inti atom; menentukan identitas unsur (Z)"
+    },
+    {
+      "simbol": "Neutron (n⁰)",
+      "nilai": "Muatan 0 · Massa ≈ 1,0087 sma",
+      "catatan": "Berada di inti atom bersama proton (nukleon)"
+    },
+    {
+      "simbol": "Elektron (e⁻)",
+      "nilai": "Muatan −1 · Massa ≈ 0,00055 sma",
+      "catatan": "Massa ~1/1836 proton; bergerak di luar inti"
+    },
+    {
+      "simbol": "1 sma (amu)",
+      "nilai": "1,6605 × 10⁻²⁴ g",
+      "catatan": "Seperdua belas massa satu atom ¹²C"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana para arkeolog dapat menentukan umur fosil purba hingga ribuan tahun lalu hanya dari rasio atom karbon-14 (¹⁴C) dan karbon-12 (¹²C) yang sifat kimianya identik?",
+    "narasi": [
+      "Meskipun atom berukuran sekitar sepersepuluh nanometer, di dalamnya terdapat ==inti atom sangat kecil namun bermassa padat== yang berisi proton bermuatan positif dan neutron netral, dikelilingi oleh ==elektron bermuatan negatif== di ruang sekitarnya.",
+      "Uniknya, atom dari unsur yang sama selalu memiliki ==jumlah proton (Z) yang identik==, tetapi jumlah neutronnya dapat berbeda sehingga melahirkan variasi massa yang dikenal sebagai ==isotop==—seperti ¹²C yang stabil dan ¹⁴C yang dimanfaatkan dalam penanggalan radiokarbon."
+    ],
+    "gambar": {
+      "src": "./assets/img/partikel-atom-isotop-10/fenomena.webp",
+      "alt": "Diagram struktur atom dua lintasan dengan inti pusat terdiri atas dua bola oranye (proton) dan dua bola abu-abu tua (neutron), dikelilingi empat elektron hijau kebiruan pada dua kulit melingkar.",
+      "caption": "Model partikel penyusun atom: inti atom (nukleus) menyumbang hampir seluruh massa atom, sedangkan elektron menempati lintasan luar yang menentukan ukuran dan sifat kimia atom.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "pa-hs-top",
+          "x": 50,
+          "y": 17,
+          "label": "Elektron di Kulit Terluar",
+          "penjelasan": "Elektron bermuatan −1 dengan massa sangat ringan (~1/1836 massa proton); berperan langsung dalam pembentukan ikatan dan muatan ion."
+        },
+        {
+          "id": "pa-hs-left",
+          "x": 38,
+          "y": 50,
+          "label": "Identitas Unsur (Nomor Atom Z)",
+          "penjelasan": "Pada atom netral, jumlah elektron sama persis dengan jumlah proton di inti atom sehingga muatan total atom adalah nol."
+        },
+        {
+          "id": "pa-hs-right",
+          "x": 62,
+          "y": 50,
+          "label": "Ruang Kosong & Lintasan Elektron",
+          "penjelasan": "Sebagian besar volume atom berupa ruang tempat elektron bergerak, sedangkan inti atom (proton dan neutron) terkonsentrasi sangat padat di pusat."
+        },
+        {
+          "id": "pa-hs-bottom",
+          "x": 50,
+          "y": 83,
+          "label": "Inti Atom & Variasi Isotop (Nomor Massa A)",
+          "penjelasan": "Jumlah proton + neutron menentukan nomor massa A. Jika jumlah neutron berbeda pada unsur ber-Z sama, terbentuklah pasangan isotop."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Tiga Partikel Dasar Penyusun Atom & Penemuannya",
+      "layout": "wide",
+      "paragraf": [
+        "Teori atom Dalton yang menyatakan atom tidak dapat dibagi lagi gugur setelah ditemukan tiga partikel subatomik utama: ==elektron (e⁻)== oleh J.J. Thomson melalui tabung sinar katode, ==proton (p⁺)== oleh Eugen Goldstein lewat sinar kanal/anode, serta ==inti atom== yang dibuktikan Ernest Rutherford melalui eksperimen hamburan partikel alfa pada lempeng emas tipis.",
+        "Selanjutnya, ==James Chadwick (1932)== menemukan ==neutron (n⁰)== yang tidak bermuatan di dalam inti atom, sehingga teka-teki mengapa massa atom jauh lebih besar daripada total massa protonnya akhirnya terjawab."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Karakteristik Tiga Partikel Subatomik Utama",
+          "kolom": [
+            "Partikel",
+            "Lambang",
+            "Muatan Relatif",
+            "Massa Relatif (sma)",
+            "Letak & Penemu"
+          ],
+          "baris": [
+            [
+              "Elektron",
+              "e⁻ (⁰₋₁e)",
+              "−1",
+              "≈ 0 (1/1836)",
+              "Di luar inti · J.J. Thomson (1897)"
+            ],
+            [
+              "Proton",
+              "p⁺ (¹₁p)",
+              "+1",
+              "≈ 1 (1,0073)",
+              "Di inti atom · E. Goldstein (1886)"
+            ],
+            [
+              "Neutron",
+              "n⁰ (¹₀n)",
+              "0 (netral)",
+              "≈ 1 (1,0087)",
+              "Di inti atom · J. Chadwick (1932)"
+            ]
+          ],
+          "catatan": "Karena massa elektron ~1.836 kali lebih kecil dari proton atau neutron, hampir seluruh massa atom (99,9%) terpusat di inti atom."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Notasi Unsur, Nomor Atom (Z), Nomor Massa (A), & Ion Bermuatan",
+      "layout": "wide",
+      "paragraf": [
+        "Susunan inti suatu atom dituliskan dengan notasi nuklida ᴬ_Z X, dengan X = lambang unsur, ==Z = nomor atom (jumlah proton)==, dan ==A = nomor massa (jumlah proton + neutron)==. Nomor atom Z bersifat unik seperti 'nomor KTP' unsur: jika jumlah proton berubah, jenis unsurnya pun berubah.",
+        "Pada atom netral, jumlah elektron sama dengan proton (e⁻ = Z). Namun dalam reaksi kimia, atom dapat melepas elektron membentuk ==ion positif (kation)== atau menangkap elektron membentuk ==ion negatif (anion)== tanpa pernah mengubah isi inti atomnya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Menghitung Proton, Neutron, & Elektron Atom/Ion",
+          "syarat": "Notasi Xᴬ_Z^(q) dengan A = nomor massa, Z = nomor atom, dan q = muatan ion (0 untuk netral)",
+          "rumus": "p⁺ = Z || n⁰ = A − Z || e⁻ = Z − q",
+          "kapanDipakai": "Menentukan komposisi partikel atom netral maupun ion (+q atau −q)",
+          "keterangan": [
+            {
+              "simbol": "p⁺",
+              "arti": "jumlah proton di inti",
+              "satuan": "partikel"
+            },
+            {
+              "simbol": "n⁰",
+              "arti": "jumlah neutron di inti",
+              "satuan": "partikel"
+            },
+            {
+              "simbol": "e⁻",
+              "arti": "jumlah elektron di kulit",
+              "satuan": "partikel"
+            },
+            {
+              "simbol": "q",
+              "arti": "muatan ion (misal +2 untuk Mg²⁺, −1 untuk Cl⁻)",
+              "satuan": "muatan elementer"
+            }
+          ],
+          "catatan": "Contoh: Ion ²⁴₁₂Mg²⁺ memiliki p⁺ = 12, n⁰ = 24 − 12 = 12, dan e⁻ = 12 − (+2) = 10 elektron. Sedangkan ion ³⁵₁₇Cl⁻ memiliki p⁺ = 17, n⁰ = 35 − 17 = 18, dan e⁻ = 17 − (−1) = 18 elektron."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Isotop, Isobar, Isoton, & Isoelektronik",
+      "layout": "split",
+      "paragraf": [
+        "Dua atau lebih nuklida dapat dibandingkan berdasarkan kesamaan jumlah proton, nomor massa, neutron, atau elektronnya. Ingat jembatan keledai huruf belakangnya: ==IsotoP (Proton/Z sama)==, ==Isobar (nomor massa A/bobot sama)==, ==IsotoN (Neutron sama)==, dan ==Isoelektronik (jumlah Elektron sama)==.",
+        "Pasangan ==isotop== berasal dari unsur yang sama sehingga memiliki ==sifat kimia yang hampir identik== (karena jumlah elektron valensinya sama), namun sifat fisikanya (seperti massa jenis atau kestabilan radioaktif) berbeda."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Perbandingan Isotop, Isobar, Isoton, dan Isoelektronik",
+          "kolom": [
+            "Istilah",
+            "Yang Sama",
+            "Yang Berbeda",
+            "Contoh Pasangan"
+          ],
+          "baris": [
+            [
+              "Isotop",
+              "Jumlah proton (Z sama, unsur sama)",
+              "Nomor massa A & jumlah neutron",
+              "¹²₆C (n=6) dan ¹⁴₆C (n=8)"
+            ],
+            [
+              "Isobar",
+              "Nomor massa (A sama)",
+              "Nomor atom Z & unsur berbeda",
+              "¹⁴₆C dan ¹⁴₇N (keduanya A = 14)"
+            ],
+            [
+              "Isoton",
+              "Jumlah neutron (n⁰ = A − Z sama)",
+              "Nomor atom Z & nomor massa A",
+              "¹⁴₆C (n=8) dan ¹⁶₈O (n=8)"
+            ],
+            [
+              "Isoelektronik",
+              "Jumlah total elektron (e⁻ sama)",
+              "Nomor atom Z / jenis spesi",
+              "₁₁Na⁺ (10 e⁻) dan ₉F⁻ (10 e⁻)"
+            ]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "periodicTrendsSim",
+        "config": {
+          "mode": "isotopes"
+        },
+        "caption": "Geser jumlah proton (Z) dan neutron (n) atau klik tombol preset untuk membandingkan status isotop, isobar, dan isoton terhadap ¹⁴C."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Menghitung Massa Atom Relatif (Ar) dari Kelimpahan Isotop",
+      "layout": "wide",
+      "paragraf": [
+        "Mengapa massa atom relatif (Ar) pada tabel periodik sering berupa bilangan desimal—misalnya ==Ar Cl = 35,5==? Bukan karena sebuah atom memiliki setengah neutron, melainkan karena di alam unsur tersebut terdiri atas ==campuran beberapa isotop== dengan persentase kelimpahan tertentu.",
+        "Nilai Ar yang tercantum di SPU merupakan ==rata-rata tertimbang== dari massa tiap isotop dikalikan persen kelimpahannya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Massa Atom Relatif (Ar) Rata-rata Isotop",
+          "syarat": "Jumlah seluruh persentase kelimpahan isotop unsur X di alam sama dengan 100%",
+          "rumus": "Ar(X) = [[(%₁ · m₁) + (%₂ · m₂) + ...|100%]]",
+          "kapanDipakai": "Menghitung Ar unsur dari data spektrum massa atau mencari % kelimpahan dua isotop jika Ar diketahui",
+          "keterangan": [
+            {
+              "simbol": "Ar(X)",
+              "arti": "massa atom relatif rata-rata unsur X",
+              "satuan": "sma (tanpa satuan)"
+            },
+            {
+              "simbol": "%ᵢ",
+              "arti": "persentase kelimpahan isotop ke-i di alam",
+              "satuan": "%"
+            },
+            {
+              "simbol": "mᵢ",
+              "arti": "massa isotop ke-i (atau nomor massa pendekatan)",
+              "satuan": "sma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Partikel Ion & Pemanfaatan Isotop",
+      "layout": "wide",
+      "paragraf": [
+        "Salah satu kekeliruan paling sering terjadi adalah menyangka ion positif (+2) berarti 'bertambah 2 proton atau bertambah 2 elektron'. Padahal ==inti atom tidak ikut berubah saat ionisasi kimia biasa==; muatan +2 muncul karena atom ==kehilangan 2 elektron bermuatan negatif==.",
+        "Di luar kelas, perbedaan jumlah neutron pada isotop dimanfaatkan secara luas dalam arkeologi, kedokteran nuklir, hingga industri pertanian."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum tentang Ion, Isotop, dan Isobar",
+          "item": [
+            {
+              "salah": "Ion Ca²⁺ (Z = 20) memiliki 22 proton atau 22 elektron karena bermuatan +2.",
+              "benar": "Ca²⁺ tetap memiliki 20 proton dan hanya 18 elektron (20 − 2 = 18).",
+              "alasan": "Jumlah proton tidak berubah pada pembentukan ion; tanda +2 berarti atom netral melepas 2 elektron negatifnya."
+            },
+            {
+              "salah": "Isobar ¹⁴₆C dan ¹⁴₇N memiliki sifat kimia yang sama karena nomor massanya sama (14).",
+              "benar": "Keduanya adalah unsur berbeda dengan sifat kimia yang sangat berbeda.",
+              "alasan": "Sifat kimia ditentukan oleh jumlah proton (Z) dan konfigurasi elektron, bukan oleh nomor massa A."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Isotop Radioaktif dalam Sains & Medis",
+          "item": [
+            {
+              "tag": "Arkeologi",
+              "konteks": "Karbon-14 (¹⁴C) untuk Penanggalan Fosil",
+              "penjelasan": "Mengukur sisa peluruhan isotop ¹⁴C terhadap ¹²C pada tulang atau kayu kuno untuk menaksir usia hingga ~50.000 tahun."
+            },
+            {
+              "tag": "Kedokteran",
+              "konteks": "Iodin-131 (¹³¹I) & Teknesium-99m",
+              "penjelasan": "Dipakai sebagai perunut medis untuk mendeteksi kelainan kelenjar tiroid dan pencitraan organ dalam tanpa bedah."
+            },
+            {
+              "tag": "Pertanian",
+              "konteks": "Fosfor-32 (³²P) Pelacak Penyerapan Pupuk",
+              "penjelasan": "Membantu peneliti melacak seberapa efisien akar tanaman menyerap pupuk fosfat dari tanah."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Proton, Elektron, dan Neutron pada Atom Netral & Ion",
+      "soal": "Tentukan jumlah proton, neutron, dan elektron untuk masing-masing spesi berikut: (a) ⁵⁶₂₆Fe, (b) ²⁷₁₃Al³⁺, dan (c) ³²₁₆S²⁻.",
+      "diketahui": [
+        "⁵⁶₂₆Fe: A = 56, Z = 26, q = 0.",
+        "²⁷₁₃Al³⁺: A = 27, Z = 13, q = +3.",
+        "³²₁₆S²⁻: A = 32, Z = 16, q = −2."
+      ],
+      "strategi": "Gunakan p⁺ = Z, n⁰ = A − Z, dan e⁻ = Z − q untuk tiap spesi.",
+      "langkahPenyelesaian": [
+        "(a) ⁵⁶₂₆Fe (netral): p⁺ = 26; n⁰ = 56 − 26 = 30; e⁻ = 26 − 0 = 26.",
+        "(b) ²⁷₁₃Al³⁺ (kation +3): p⁺ = 13; n⁰ = 27 − 13 = 14; e⁻ = 13 − (+3) = 10.",
+        "(c) ³²₁₆S²⁻ (anion −2): p⁺ = 16; n⁰ = 32 − 16 = 16; e⁻ = 16 − (−2) = 18."
+      ],
+      "jawabanAkhir": "(a) p=26, n=30, e=26; (b) p=13, n=14, e=10; (c) p=16, n=16, e=18."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Mengelompokkan Pasangan Isotop, Isobar, Isoton, dan Isoelektronik",
+      "soal": "Diberikan nuklida-nuklida berikut: ²³₁₁Na, ²⁴₁₁Na, ²⁴₁₂Mg, ²³₁₂Mg, ²⁰₁₀Ne, dan ion ¹⁹₉F⁻. Tentukan pasangan yang termasuk isotop, isobar, isoton, dan isoelektronik.",
+      "diketahui": [
+        "²³₁₁Na (p=11, n=12, e=11); ²⁴₁₁Na (p=11, n=13, e=11).",
+        "²⁴₁₂Mg (p=12, n=12, e=12); ²³₁₂Mg (p=12, n=11, e=12).",
+        "²⁰₁₀Ne (p=10, n=10, e=10); ¹⁹₉F⁻ (p=9, n=10, e=10)."
+      ],
+      "strategi": "Bandingkan nilai p (Z), A, n, dan e antar pasangan nuklida.",
+      "langkahPenyelesaian": [
+        "Isotop (Z sama): ²³₁₁Na dengan ²⁴₁₁Na (Z=11); juga ²³₁₂Mg dengan ²⁴₁₂Mg (Z=12).",
+        "Isobar (A sama): ²⁴₁₁Na dengan ²⁴₁₂Mg (A=24); juga ²³₁₁Na dengan ²³₁₂Mg (A=23).",
+        "Isoton (n sama): ²³₁₁Na dengan ²⁴₁₂Mg (keduanya n = 12); juga ²⁰₁₀Ne dengan ¹⁹₉F⁻ (keduanya n = 10).",
+        "Isoelektronik (e sama): ²⁰₁₀Ne dengan ¹⁹₉F⁻ (keduanya memiliki 10 elektron)."
+      ],
+      "jawabanAkhir": "Isotop: Na-23/24 & Mg-23/24; Isobar: Na-24/Mg-24 & Na-23/Mg-23; Isoton: Na-23/Mg-24 (n=12); Isoelektronik: Ne/F⁻ (e=10)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Ar Klorin dari Dua Isotop Alaminya",
+      "soal": "Di alam, unsur klorin terdiri atas 75% isotop ³⁵Cl (massa 35,0 sma) dan 25% isotop ³⁷Cl (massa 37,0 sma). Hitung massa atom relatif (Ar) unsur klorin.",
+      "diketahui": [
+        "Isotop 1: %₁ = 75%, m₁ = 35,0 sma.",
+        "Isotop 2: %₂ = 25%, m₂ = 37,0 sma."
+      ],
+      "strategi": "Hitung rata-rata tertimbang Ar = ((%₁·m₁) + (%₂·m₂)) / 100%.",
+      "langkahPenyelesaian": [
+        "Ar(Cl) = ((75 × 35,0) + (25 × 37,0)) / 100",
+        "Ar(Cl) = (2.625 + 925) / 100 = 3.550 / 100 = 35,5."
+      ],
+      "jawabanAkhir": "Ar(Cl) = 35,5."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Persentase Kelimpahan Isotop Tembaga dari Nilai Ar",
+      "soal": "Tembaga (Cu) di alam tersusun atas isotop ⁶³Cu dan ⁶⁵Cu. Jika massa atom relatif Cu adalah 63,5, tentukan persentase kelimpahan masing-masing isotop tersebut.",
+      "diketahui": [
+        "m₁ = 63, m₂ = 65, dan Ar(Cu) = 63,5.",
+        "Misalkan kelimpahan ⁶³Cu = x%, maka kelimpahan ⁶⁵Cu = (100 − x)%."
+      ],
+      "strategi": "Substitusikan pemisalan x% dan (100 − x)% ke dalam rumus rata-rata tertimbang Ar.",
+      "langkahPenyelesaian": [
+        "63,5 = (63·x + 65·(100 − x)) / 100",
+        "6.350 = 63x + 6.500 − 65x",
+        "2x = 6.500 − 6.350 = 150 → x = 75%.",
+        "Kelimpahan ⁶⁵Cu = 100% − 75% = 25%."
+      ],
+      "jawabanAkhir": "⁶³Cu = 75% dan ⁶⁵Cu = 25%."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Partikel Atom & Ion",
+      "tipe": "hitungan",
+      "soal": "Hitung jumlah proton, neutron, dan elektron dari spesi atom netral ⁴⁰₂₀Ca serta ion ³¹₁₅P³⁻ dan ion ⁵⁶₂₆Fe³⁺."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Massa Atom Relatif (Ar)",
+      "tipe": "hitungan",
+      "soal": "Unsur galium di alam terdiri atas 60% isotop ⁶⁹Ga (massa 69,0 sma) dan 40% isotop ⁷¹Ga (massa 71,0 sma). Hitung nilai massa atom relatif (Ar) galium."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Kelimpahan Isotop Boron",
+      "tipe": "hitungan",
+      "soal": "Unsur boron memiliki dua isotop stabil: ¹⁰B dan ¹¹B. Jika massa atom relatif boron adalah 10,8, tentukan persentase kelimpahan masing-masing isotop tersebut."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Isotop, Isobar, & Isoton",
+      "tipe": "konsep",
+      "soal": "Dari kelima nuklida ¹⁴₆C, ¹⁴₇N, ¹⁶₈O, ³¹₁₅P, dan ³²₁₆S, tentukan pasangan mana saja yang merupakan isoton dan pasangan mana yang merupakan isobar, disertai perhitungan jumlah partikel buktinya."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Konsep Ion & Identitas Unsur",
+      "tipe": "konsep",
+      "soal": "Mengapa ketika atom ₁₁Na melepaskan 1 elektron membentuk ion Na⁺ ia tidak berubah menjadi unsur neon (₁₀Ne), meskipun jumlah elektronnya sama-sama 10?"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Partikel subatomik yang tidak bermuatan listrik dan ditemukan oleh James Chadwick di dalam inti atom adalah ....",
+      "options": [
+        "Elektron",
+        "Proton",
+        "Neutron",
+        "Positron",
+        "Foton"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Atom netral natrium dilambangkan dengan ²³₁₁Na. Jumlah proton, neutron, dan elektronnya berturut-turut adalah ....",
+      "options": [
+        "11, 12, dan 11",
+        "11, 23, dan 11",
+        "12, 11, dan 12",
+        "11, 12, dan 23",
+        "23, 11, dan 12"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Ion oksida ¹⁶₈O²⁻ (dengan A = 16, Z = 8, muatan −2) memiliki jumlah proton dan elektron sebanyak ....",
+      "options": [
+        "8 proton dan 6 elektron",
+        "6 proton dan 8 elektron",
+        "10 proton dan 8 elektron",
+        "8 proton dan 8 elektron",
+        "8 proton dan 10 elektron"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pasangan nuklida berikut yang merupakan isotop adalah ....",
+      "options": [
+        "¹⁴₆C dan ¹⁴₇N",
+        "³⁵₁₇Cl dan ³⁷₁₇Cl",
+        "²³₁₁Na dan ²⁴₁₂Mg",
+        "¹⁶₈O dan ¹⁴₆C",
+        "⁴⁰₁₈Ar dan ⁴⁰₂₀Ca"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nuklida ³¹₁₅P dan ³²₁₆S tergolong pasangan ....",
+      "options": [
+        "Isotop",
+        "Isobar",
+        "Isoelektronik",
+        "Isoton",
+        "Alotrop"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Spesi berikut yang isoelektronik (memiliki jumlah elektron sama) dengan atom neon (₁₀Ne) adalah ....",
+      "options": [
+        "₁₇Cl⁻",
+        "₁₂Mg²⁺",
+        "₁₉K⁺",
+        "₁₆S²⁻",
+        "₂₀Ca²⁺"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Unsur bromin di alam terdiri atas 50% isotop ⁷⁹Br dan 50% isotop ⁸¹Br. Massa atom relatif (Ar) bromin adalah ....",
+      "options": [
+        "79,0",
+        "79,5",
+        "80,0",
+        "80,5",
+        "81,0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Ion Fe³⁺ (Z = 26, A = 56) terbentuk dari atom besi netral melalui proses ....",
+      "options": [
+        "Melepaskan 3 elektron sehingga tersisa 23 elektron",
+        "Menangkap 3 elektron sehingga menjadi 29 elektron",
+        "Menambah 3 proton ke dalam inti atom",
+        "Melepaskan 3 neutron dari inti atom",
+        "Menangkap 3 proton dan 3 elektron sekaligus"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika massa atom relatif unsur X adalah 20,2 dengan dua isotop utama ²⁰X dan ²²X, maka persentase kelimpahan isotop ²⁰X adalah ....",
+      "options": [
+        "10%",
+        "20%",
+        "50%",
+        "80%",
+        "90%"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Dalam sebuah eksperimen hamburan partikel alfa terhadap lempeng emas tipis, hampir seluruh partikel alfa diteruskan lurus dan hanya sedikit sekali yang dipantulkan balik. Kesimpulan Rutherford adalah ....",
+      "options": [
+        "Atom berupa bola pejal padat tanpa ruang kosong",
+        "Elektron terletak diam di dalam inti atom",
+        "Proton tersebar merata memenuhi seluruh volume atom seperti roti kismis",
+        "Sebagian besar volume atom berupa ruang hampa dengan inti kecil padat bermuatan positif di pusat",
+        "Neutron bermuatan negatif dan mengelilingi inti atom"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa perubahan jumlah elektron pada ion tidak mengubah jenis unsurnya, sedangkan perubahan jumlah proton mengubah identitas unsur?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana cara kamu mengingat perbedaan cepat antara isotop, isobar, isoton, dan isoelektronik?"
+    }
+  ]
+}

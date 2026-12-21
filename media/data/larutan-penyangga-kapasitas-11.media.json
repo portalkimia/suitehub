@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "larutan-penyangga-kapasitas-11",
+  "meta": {
+    "judul": "Larutan Penyangga (Buffer), Kapasitas Buffer, dan Peran Fisiologis",
+    "subjudul": "Menghitung pH buffer asam/basa dengan persamaan Henderson–Hasselbalch, syarat pembentukan buffer, dan sistem buffer darah untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Buffer, Hidrolisis & Kelarutan (Ksp)",
+    "estimasiMenit": 55,
+    "prasyarat": ["Teori asam-basa Brønsted–Lowry (pasangan konjugasi)", "Perhitungan pH, pOH, Ka, dan Kb"],
+    "kataKunci": ["buffer", "larutan penyangga", "Henderson-Hasselbalch", "pasangan konjugasi", "buffer darah", "kapasitas buffer"],
+    "tujuanPembelajaran": [
+      "Mengidentifikasi syarat terbentuknya buffer asam maupun buffer basa (secara langsung atau dari reaksi bersisa komponen lemah).",
+      "Menghitung pH larutan penyangga menggunakan rasio mol asam lemah / basa konjugasi (Henderson–Hasselbalch).",
+      "Menjelaskan peran buffer bikarbonat (H₂CO₃ / HCO₃⁻) dalam menjaga pH darah manusia (7,35–7,45)."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَإِنْ مِنْ شَيْءٍ إِلَّا عِنْدَنَا خَزَائِنُهُ وَمَا نُنَزِّلُهُ إِلَّا بِقَدَرٍ مَعْلُومٍ",
+    "arti": "Dan tidak ada sesuatu pun melainkan pada sisi Kami-lah khazanahnya; dan Kami tidak menurunkannya melainkan dengan ukuran yang tertentu.",
+    "sumber": "QS. Al-Hijr (15): 21",
+    "tadabbur": "Kestabilan pH darah manusia pada rentang sempit 7,35–7,45 dijaga terus-menerus oleh sistem buffer alami — bukti presisi desain biokimia di dalam tubuh kita."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Larutan Penyangga (Buffer)",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "bf-def", "label": "Cara Kerja Buffer", "ringkasan": "Menahan perubahan pH drastis saat ditambah sedikit asam, basa, atau air.", "targetStepIndex": 0 },
+      { "id": "bf-syarat", "label": "Syarat Buffer", "ringkasan": "Pasangan asam lemah + basa konjugasinya (atau basa lemah + asam konjugasi).", "targetStepIndex": 1 },
+      { "id": "bf-hh", "label": "Henderson–Hasselbalch", "ringkasan": "Buffer asam: pH = pKa + log([A⁻]/[HA]). Volume saling mencoret!", "targetStepIndex": 2 },
+      { "id": "bf-kap", "label": "Kapasitas & Buffer Darah", "ringkasan": "Kapasitas maksimal saat [HA] ≈ [A⁻] (pH = pKa); buffer darah H₂CO₃/HCO₃⁻.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Buffer Asam (AL + Basa Konjugasi)", "rumus": "[H⁺] = Kₐ · [[n(AL)|n(BK)]] || pH = pKₐ + log([[n(BK)|n(AL)]])", "keterangan": "Volume V saling mencoret sehingga boleh langsung memakai rasio mol." },
+    { "label": "Buffer Basa (BL + Asam Konjugasi)", "rumus": "[OH⁻] = Kᵦ · [[n(BL)|n(AK)]] || pOH = pKᵦ + log([[n(AK)|n(BL)]])", "keterangan": "pH akhir = 14 − pOH (pada 25 °C)." }
+  ],
+  "konstanta": [
+    { "simbol": "pH Darah Normal", "nilai": "7,35–7,45", "catatan": "Dijaga buffer H₂CO₃ / HCO₃⁻ & H₂PO₄⁻ / HPO₄²⁻" },
+    { "simbol": "CH₃COOH", "nilai": "Ka = 1,8 × 10⁻⁵ (pKa ≈ 4,74)", "catatan": "Contoh buffer asam klasik" },
+    { "simbol": "NH₃(aq)", "nilai": "Kb = 1,8 × 10⁻⁵ (pKb ≈ 4,74)", "catatan": "Contoh buffer basa klasik" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa meneteskan sedikit asam kuat ke air murni membuat pH anjlok dari 7 ke 2, sedangkan meneteskan jumlah sama ke dalam darah manusia hampir tidak mengubah pH-nya?",
+    "narasi": [
+      "Air murni tidak punya mekanisme penetral. Sebaliknya, darah mengandung ==larutan penyangga (buffer)== berupa ==asam lemah (H₂CO₃) dan basa konjugasinya (HCO₃⁻)==. Ketika H⁺ masuk, ion HCO₃⁻ menangkapnya; ketika OH⁻ masuk, molekul H₂CO₃ menetralkannya — ==sehingga pH tetap terjaga sangat stabil==."
+    ],
+    "gambar": {
+      "src": "./assets/img/larutan-penyangga-kapasitas-11/fenomena.webp",
+      "alt": "Dua gelas kimia larutan buffer teal dan amber dengan kapsul pasangan asam-basa konjugasi di tengah.",
+      "caption": "Pasangan asam lemah dan basa konjugasi bekerja berdampingan menetralkan sedikit H⁺ maupun OH⁻ yang masuk.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "bf-hs-acid", "x": 19, "y": 30, "label": "Buffer Asam (pH < 7)", "penjelasan": "Tersusun dari asam lemah (HA) dan garam basa konjugasinya (A⁻)." },
+        { "id": "bf-hs-pair", "x": 50, "y": 42, "label": "Pasangan Konjugasi", "penjelasan": "A⁻ menangkap H⁺ masuk; HA menangkap OH⁻ masuk." },
+        { "id": "bf-hs-base", "x": 81, "y": 30, "label": "Buffer Basa (pH > 7)", "penjelasan": "Tersusun dari basa lemah (B) dan garam asam konjugasinya (BH⁺)." },
+        { "id": "bf-hs-cap", "x": 50, "y": 67, "label": "Batas Kapasitas Buffer", "penjelasan": "Paling efektif pada rentang pH = pKa ± 1." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Uji Ketahanan pH Buffer vs Air Murni",
+      "layout": "split",
+      "paragraf": [
+        "==Buffer bekerja optimal bila kedua komponen memiliki jumlah mol sebanding== (rentang pH efektif ==pKa ± 1==). Penambahan ==pengenceran air murni== praktis tidak mengubah pH buffer karena rasio ==[A⁻]/[HA]== tidak berubah!"
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "buffer" },
+        "caption": "Tambahkan sedikit asam atau basa kuat lalu bandingkan kestabilan pH buffer terhadap air murni."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Dua Cara Membuat Larutan Penyangga",
+      "layout": "wide",
+      "paragraf": ["Cara 1 (langsung): campurkan ==asam lemah + garamnya== (misal CH₃COOH + CH₃COONa). Cara 2 (reaksi): campurkan ==asam lemah berlebih + basa kuat== sehingga di akhir reaksi tersisa asam lemah dan terbentuk basa konjugasinya."],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Henderson–Hasselbalch (Buffer Asam)",
+          "syarat": "Berlaku saat pasangan HA dan A⁻ sama-sama hadir dalam jumlah berarti",
+          "rumus": "pH = pKₐ + log([[ n(basa konjugasi) | n(asam lemah) ]])",
+          "kapanDipakai": "Menghitung pH buffer asam atau merancang rasio buffer target",
+          "keterangan": [
+            { "simbol": "pKₐ", "arti": "−log Kₐ", "satuan": "skala pH" },
+            { "simbol": "n(BK), n(AL)", "arti": "mol basa konjugasi & mol asam lemah", "satuan": "mol" }
+          ],
+          "catatan": "Untuk garam bervalensi 2 seperti (NH₄)₂SO₄, ingat 1 mol garam mengandung 2 mol ion asam konjugasi NH₄⁺!"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Anti-Miskonsepsi Buffer & Buffer Darah",
+      "layout": "wide",
+      "paragraf": ["Selalu periksa siapa yang BERSISA ketika mereaksikan asam dan basa!"],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum Buffer",
+          "item": [
+            { "salah": "Campuran HCl + NaCl dapat membentuk larutan penyangga.", "benar": "Bukan buffer (HCl adalah asam KUAT).", "alasan": "Ion Cl⁻ bukan basa konjugasi yang mampu menangkap H⁺." },
+            { "salah": "Bila mol CH₃COOH = mol NaOH maka terbentuk buffer.", "benar": "Membentuk larutan HIDROLISIS garam (CH₃COONa saja).", "alasan": "Buffer baru terbentuk bila komponen LEMAH bersisa." },
+            { "salah": "Menambahkan sedikit air mengubah pH buffer menjadi 7.", "benar": "pH buffer praktis tetap.", "alasan": "Volume V saling mencoret dalam rasio mol n(A⁻)/n(HA)." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Buffer di Tubuh & Industri",
+          "item": [
+            { "tag": "Fisiologi", "konteks": "Buffer Darah (H₂CO₃ / HCO₃⁻)", "penjelasan": "Menjaga pH darah 7,35–7,45; gangguan menyebabkan asidosis (< 7,35) atau alkalosis (> 7,45)." },
+            { "tag": "Farmasi", "konteks": "Tetes Mata & Obat Suntik", "penjelasan": "Diformulasikan dengan buffer fosfat agar nyaman dan tidak mengiritasi jaringan tubuh." },
+            { "tag": "Pangan", "konteks": "Minuman & Fermentasi", "penjelasan": "Menjaga kestabilan rasa dan aktivitas enzim/ragi." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Buffer Asam Langsung", "soal": "0,1 mol CH₃COOH (Ka = 10⁻⁵) dicampur 0,1 mol CH₃COONa. Hitung pH.", "diketahui": ["n(AL) = n(BK) = 0,1 mol → rasio = 1"], "strategi": "[H⁺] = Ka × 1.", "langkahPenyelesaian": ["[H⁺] = 10⁻⁵ M → pH = 5."], "jawabanAkhir": "pH = 5." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Buffer dari Reaksi Tidak Langsung", "soal": "100 mL CH₃COOH 0,2 M (Ka = 10⁻⁵) + 50 mL NaOH 0,2 M. Hitung pH.", "diketahui": ["n(AL) awal = 20 mmol; n(NaOH) = 10 mmol"], "strategi": "Buat M–B–S → sisa AL = 10 mmol, terbentuk garam = 10 mmol.", "langkahPenyelesaian": ["[H⁺] = 10⁻⁵ × (10/10) = 10⁻⁵ M → pH = 5."], "jawabanAkhir": "pH = 5." },
+    { "id": "cs-3", "kategori": "perhitungan", "judul": "Buffer Basa dengan Garam Valensi 2", "soal": "0,2 mol NH₃ (Kb = 10⁻⁵) + 0,1 mol (NH₄)₂SO₄. Hitung pH.", "diketahui": ["n(NH₄⁺) = 2 × 0,1 = 0,2 mol"], "strategi": "Ingat koefisien ion NH₄⁺ = 2!", "langkahPenyelesaian": ["[OH⁻] = 10⁻⁵ × (0,2/0,2) = 10⁻⁵ → pOH = 5 → pH = 9."], "jawabanAkhir": "pH = 9." },
+    { "id": "cs-4", "kategori": "penerapan", "judul": "Kapasitas Buffer Maksimum", "soal": "Pada rasio [A⁻]/[HA] berapakah kapasitas buffer mencapai nilai maksimum?", "diketahui": ["Rentang efektif pKa ± 1"], "strategi": "Keseimbangan daya tahan terhadap H⁺ maupun OH⁻.", "langkahPenyelesaian": ["Saat [A⁻] = [HA] (rasio 1 : 1), sehingga pH = pKa."], "jawabanAkhir": "Saat [A⁻] = [HA] (pH = pKa)." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Buffer Asam", "tipe": "hitungan", "soal": "Hitung pH campuran 0,2 mol CH₃COOH (Ka = 10⁻⁵) dan 0,02 mol CH₃COONa dalam 1 L larutan." },
+    { "id": "latihan-mandiri-2", "kategori": "Buffer Basa Tidak Langsung", "tipe": "hitungan", "soal": "Sebanyak 100 mL NH₃ 0,3 M (Kb = 10⁻⁵) dicampur dengan 100 mL HCl 0,1 M. Hitung pH campuran." },
+    { "id": "latihan-mandiri-3", "kategori": "Garam Bervalensi Dua", "tipe": "hitungan", "soal": "Campuran 0,4 mol NH₃ (Kb = 10⁻⁵) dan 0,02 mol (NH₄)₂SO₄ membentuk larutan buffer basa. Hitung pOH dan pH-nya." },
+    { "id": "latihan-mandiri-4", "kategori": "Buffer Darah", "tipe": "konsep", "soal": "Jelaskan bagaimana sistem buffer H₂CO₃ / HCO₃⁻ menetralkan kelebihan ion H⁺ maupun OH⁻ yang masuk ke darah." },
+    { "id": "latihan-mandiri-5", "kategori": "Syarat Pasangan Buffer", "tipe": "konsep", "soal": "Mengapa campuran 100 mL CH₃COOH 0,1 M dan 100 mL NaOH 0,1 M TIDAK menghasilkan larutan penyangga?" }
+  ],
+  "evaluasi": [
+    { "q": "Pasangan zat berikut yang dapat membentuk larutan penyangga (buffer) adalah ....", "options": ["HCl dan NaCl", "NaOH dan NaCl", "CH₃COOH dan CH₃COONa", "HNO₃ dan KNO₃", "H₂SO₄ dan Na₂SO₄"], "answer": 2 },
+    { "q": "Campuran 0,1 mol CH₃COOH (Ka = 10⁻⁵) dengan 0,1 mol CH₃COONa memiliki pH sebesar ....", "options": ["3", "4", "5", "6", "9"], "answer": 2 },
+    { "q": "Jika 0,2 mol NH₃ (Kb = 10⁻⁵) dicampur 0,2 mol NH₄Cl, maka pH larutannya adalah ....", "options": ["5", "7", "9", "10", "11"], "answer": 2 },
+    { "q": "Kapasitas buffer paling maksimum terjadi saat nilai pH larutan sama dengan ....", "options": ["0", "7", "pKa", "14", "2 × pKa"], "answer": 2 },
+    { "q": "Sistem penyangga utama yang menjaga pH darah manusia pada rentang 7,35–7,45 adalah ....", "options": ["HCl / Cl⁻", "H₂CO₃ / HCO₃⁻", "NaOH / Na⁺", "NH₃ / H₂O", "H₂SO₄ / SO₄²⁻"], "answer": 1 },
+    { "q": "Jika sedikit air murni ditambahkan ke larutan penyangga, maka pH larutan buffer akan ....", "options": ["Berubah drastis ke 7", "Turun menjadi 1", "Naik menjadi 13", "Praktis tetap tidak berubah", "Menjadi 0"], "answer": 3 },
+    { "q": "Dalam 100 mL asam asetat 0,2 M + 50 mL NaOH 0,2 M, zat yang tersisa membentuk buffer adalah ....", "options": ["NaOH dan CH₃COONa", "CH₃COOH dan CH₃COONa", "HCl dan NaCl", "Hanya CH₃COONa", "Hanya air"], "answer": 1 },
+    { "q": "Pada campuran 0,1 mol NH₃ dan 0,05 mol (NH₄)₂SO₄, rasio mol NH₃ : NH₄⁺ adalah ....", "options": ["2 : 1", "1 : 1", "1 : 2", "4 : 1", "1 : 4"], "answer": 1 },
+    { "q": "Kondisi pH darah manusia di bawah 7,35 disebut ....", "options": ["Alkalosis", "Asidosis", "Osmosis", "Krenasi", "Hidrolisis"], "answer": 1 },
+    { "q": "Campuran 0,1 mol CH₃COOH (Ka = 10⁻⁵) dengan 1,0 mol CH₃COONa memiliki pH sebesar ....", "options": ["4", "5", "6", "7", "8"], "answer": 2 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana membedakan dengan cepat apakah suatu reaksi asam–basa menghasilkan buffer atau hidrolisis garam?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa kestabilan pH tubuh tidak mungkin tercapai tanpa sistem penyangga?" }
+  ]
+}

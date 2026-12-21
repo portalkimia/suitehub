@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "id": "gaya-antarmolekul-sifat-11",
+  "meta": {
+    "judul": "Gaya Antarmolekul dan Pengaruhnya terhadap Sifat Fisis Zat",
+    "subjudul": "Membandingkan gaya dispersi London, gaya dipol–dipol, gaya ion–dipol, dan ikatan hidrogen serta dampaknya terhadap titik didih, viskositas, dan kelarutan zat Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 1: Ikatan Kimia & Bentuk Molekul",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Keelektronegatifan dan kepolaran ikatan kovalen",
+      "Bentuk molekul (VSEPR) untuk menentukan momen dipol total",
+      "Perbedaan perubahan fisika (menguap/meleleh) dan reaksi kimia"
+    ],
+    "kataKunci": [
+      "gaya antarmolekul",
+      "gaya van der Waals",
+      "gaya dispersi London",
+      "dipol-dipol",
+      "ikatan hidrogen",
+      "titik didih",
+      "anomali air"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan ikatan kimia intramolekul (ionik/kovalen) dengan gaya tarik antarmolekul.",
+      "Mengidentifikasi jenis gaya antarmolekul (London, dipol–dipol, ikatan hidrogen, dan ion–dipol) berdasarkan kepolaran dan struktur molekul.",
+      "Memprediksi perbedaan titik didih, wujud zat, viskositas, dan kelarutan zat dari kekuatan gaya antarmolekulnya."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَاللَّهُ خَلَقَ كُلَّ دَابَّةٍ مِنْ مَاءٍ ۖ فَمِنْهُمْ مَنْ يَمْشِي عَلَىٰ بَطْنِهِ وَمِنْهُمْ مَنْ يَمْشِي عَلَىٰ رِجْلَيْنِ وَمِنْهُمْ مَنْ يَمْشِي عَلَىٰ أَرْبَعٍ",
+    "arti": "Dan Allah menciptakan semua jenis hewan dari air, maka sebagian ada yang berjalan di atas perutnya dan sebagian berjalan dengan dua kaki, sedang sebagian (yang lain) berjalan dengan empat kaki.",
+    "sumber": "QS. An-Nur (24): 45",
+    "tadabbur": "Sifat unik air yang menjadi sumber kehidupan seluruh makhluk berasal dari jaringan ikatan hidrogen antarmolekulnya. Tanpa ikatan hidrogen, air yang bermassa molekul kecil (Mr = 18) mestinya mendidih sekitar −80 °C berupa gas sehingga tidak akan ada lautan maupun cairan sel di muka bumi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Gaya Antarmolekul & Sifat Fisis Zat",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "imf-intro",
+        "label": "Intramolekul vs Antarmolekul",
+        "ringkasan": "Perubahan wujud (menguap/melebur) memutus gaya antarmolekul, bukan ikatan kovalen di dalam molekul.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "imf-london",
+        "label": "Gaya Dispersi London",
+        "ringkasan": "Terjadi pada semua molekul akibat dipol sesaat; menguat seiring kenaikan Mr dan luas permukaan.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "imf-dipole",
+        "label": "Gaya Dipol–Dipol & Ion–Dipol",
+        "ringkasan": "Tarik-menarik elektrostatik antar-molekul polar permanen atau antara ion garam dengan pelarut polar.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "imf-hbond",
+        "label": "Ikatan Hidrogen & Anomali Air",
+        "ringkasan": "Interaksi khusus H (pada F, O, N) dengan PEB F, O, N tetangga yang melonjakkan titik didih H₂O.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "imf-app",
+        "label": "Anti-Miskonsepsi & Sifat Fisis",
+        "ringkasan": "Prediksi titik didih isomer, viskositas cairan, kelarutan like dissolves like, dan struktur terbuka es.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Hierarki Kekuatan Gaya Antarmolekul (Mr sebanding)",
+      "rumus": "Dispersi London < Dipol–Dipol < Ikatan Hidrogen < Ion–Dipol",
+      "keterangan": "Semua interaksi ini jauh lebih lemah (1–50 kJ/mol) dibanding ikatan kovalen intramolekul (150–900 kJ/mol)."
+    },
+    {
+      "label": "Kriteria Pembentukan Ikatan Hidrogen",
+      "rumus": "(F, O, atau N)–H  ···  :(F, O, atau N)",
+      "keterangan": "Atom H harus terikat langsung secara kovalen pada F, O, atau N agar bermuatan δ⁺ kuat dan tertarik ke PEB F, O, atau N lain."
+    },
+    {
+      "label": "Tren Kekuatan Gaya Dispersi London",
+      "rumus": "Mr ↑ → Polarisabilitas ↑ → Gaya London ↑ || Rantai Lurus > Rantai Bercabang",
+      "keterangan": "Pada isomer bermassa sama, bentuk memanjang memberi bidang kontak antarmolekul yang lebih luas."
+    },
+    {
+      "label": "Prinsip Kelarutan (Like Dissolves Like)",
+      "rumus": "Polar / Ionik ↔ Pelarut Polar || Nonpolar ↔ Pelarut Nonpolar",
+      "keterangan": "Zat terlarut larut jika gaya tarik baru (pelarut–terlarut) sebanding atau lebih kuat daripada gaya tarik asal."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Td H₂O vs H₂S",
+      "nilai": "100 °C vs −60 °C",
+      "catatan": "Lonjakan titik didih air akibat ikatan hidrogen"
+    },
+    {
+      "simbol": "Td HF vs HCl",
+      "nilai": "19,5 °C vs −85 °C",
+      "catatan": "HF membentuk ikatan hidrogen; HCl hanya dipol–dipol"
+    },
+    {
+      "simbol": "Td NH₃ vs PH₃",
+      "nilai": "−33,3 °C vs −87,7 °C",
+      "catatan": "NH₃ membentuk ikatan hidrogen antar-molekul"
+    },
+    {
+      "simbol": "Td n-pentana vs neopentana",
+      "nilai": "36,1 °C vs 9,5 °C",
+      "catatan": "Sama-sama C₅H₁₂ (Mr = 72); rantai lurus lebih tinggi"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Air (Mr = 18) mendidih pada 100 °C, sedangkan metana (Mr = 16) mendidih pada −161 °C dan H₂S (Mr = 34) berwujud gas berbau telur busuk pada suhu ruang. Mengapa molekul air yang ringan justru begitu sulit dipisahkan menjadi uap?",
+    "narasi": [
+      "Walaupun massa molekul air hampir sama dengan metana, ==air berwujud cair pada suhu ruang karena antar-molekul H₂O terhubung oleh jaringan ikatan hidrogen== yang sangat kuat. Sebaliknya, metana yang nonpolar hanya memiliki gaya dispersi London yang lemah sehingga mudah terlepas sebagai gas.",
+      "Kekuatan ==gaya antarmolekul== menentukan seberapa banyak energi kalor yang diperlukan untuk memisahkan molekul dari fasa padat ke cair hingga gas. Memahami interaksi ini menjelaskan bukan hanya titik didih, tetapi juga mengapa minyak tidak bercampur dengan air dan mengapa es mengapung di permukaan danau."
+    ],
+    "gambar": {
+      "src": "./assets/img/gaya-antarmolekul-sifat-11/fenomena.webp",
+      "alt": "Tiga molekul air (oksigen merah dengan dua hidrogen putih) yang saling dihubungkan oleh garis putus-putus hijau sebagai simbol ikatan hidrogen antarmolekul.",
+      "caption": "Jaringan ikatan hidrogen (garis putus-putus) antara atom H bermuatan parsial positif (δ⁺) pada satu molekul air dengan atom O bermuatan parsial negatif (δ⁻) pada molekul air tetangga.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "imf-hs-h-pos",
+          "x": 15,
+          "y": 36,
+          "label": "Atom Hidrogen Bermuatan Parsial Positif (δ⁺)",
+          "penjelasan": "Karena oksigen jauh lebih elektronegatif daripada hidrogen, elektron ikatan O–H tertarik ke arah O sehingga atom H kekurangan kerapatan elektron (δ⁺)."
+        },
+        {
+          "id": "imf-hs-covalent",
+          "x": 15,
+          "y": 64,
+          "label": "Ikatan Kovalen Polar O–H (Intramolekul)",
+          "penjelasan": "Ikatan di dalam satu molekul H₂O bernilai ~463 kJ/mol dan tetap utuh ketika air direbus atau didinginkan."
+        },
+        {
+          "id": "imf-hs-hbond",
+          "x": 56,
+          "y": 33,
+          "label": "Ikatan Hidrogen Antarmolekul",
+          "penjelasan": "Gaya tarik elektrostatik kuat (~20 kJ/mol) antara H(δ⁺) dan pasangan elektron bebas pada atom O(δ⁻) molekul tetangga yang terputus saat air mendidih."
+        },
+        {
+          "id": "imf-hs-network",
+          "x": 84,
+          "y": 38,
+          "label": "Perpanjangan Rantai Molekul Air",
+          "penjelasan": "Setiap satu molekul H₂O dapat membentuk hingga empat ikatan hidrogen dengan tetangganya dalam ruang 3D, menghasilkan titik didih tinggi dan struktur kristal es berongga."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Ikatan Intramolekul vs Gaya Antarmolekul",
+      "layout": "wide",
+      "paragraf": [
+        "Sebelum membandingkan sifat zat, kita wajib membedakan dua skala interaksi. ==Ikatan intramolekul== (seperti ikatan kovalen O–H atau C–H) berada di dalam molekul dan menentukan sifat kimia zat, sedangkan ==gaya antarmolekul== bekerja di antara satu molekul dengan molekul tetangganya dan menentukan sifat fisis (titik leleh, titik didih, viskositas, dan kelarutan).",
+        "Ketika air dipanaskan hingga mendidih pada 100 °C, ==yang terputus adalah gaya tarik antarmolekulnya, bukan ikatan kovalen O–H==. Jika ikatan kovalen yang putus, uap air tidak lagi berupa H₂O, melainkan berubah menjadi gas H₂ dan O₂."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Skala Energi Ikatan Intramolekul dan Gaya Antarmolekul",
+          "kolom": ["Jenis Interaksi", "Skala Kerja", "Energi Khas (kJ/mol)", "Dampak jika Putus"],
+          "baris": [
+            ["Ikatan Kovalen (misal O–H)", "Di dalam molekul (intramolekul)", "150 – 900", "Reaksi kimia (zat baru terbentuk)"],
+            ["Ikatan Hidrogen", "Antar-molekul (H–F/O/N)", "10 – 40", "Perubahan wujud (menguap/meleleh)"],
+            ["Gaya Dipol–Dipol", "Antar-molekul polar", "5 – 25", "Perubahan wujud fisis"],
+            ["Gaya Dispersi London", "Semua molekul (terutama nonpolar)", "0,5 – 20", "Perubahan wujud fisis"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Gaya Dispersi London (Dipol Sesaat – Dipol Terimbas)",
+      "layout": "wide",
+      "paragraf": [
+        "Mengapa gas nonpolar seperti N₂, O₂, atau I₂ dapat mencair dan memadat jika didinginkan? Fritz London menjelaskan bahwa awan elektron di dalam molekul selalu bergerak konstan. Pada suatu saat tertentu, distribusi elektron dapat menumpuk sesaat di satu sisi molekul sehingga terbentuk ==dipol sesaat== yang mengimbas molekul tetangga menjadi ==dipol terimbas==.",
+        "Gaya dispersi London hadir pada ==semua molekul== (baik polar maupun nonpolar). Kekuatannya bergantung pada ==polarisabilitas== (kemudahan awan elektron terdistorsi): semakin besar Mr (jumlah elektron bertambah), semakin kuat gaya London; dan untuk Mr yang sama, ==molekul rantai lurus memiliki gaya London lebih besar daripada molekul bercabang/bulat==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Aturan · Faktor Penentu Kekuatan Gaya Dispersi London",
+          "syarat": "Digunakan terutama saat membandingkan molekul nonpolar atau halogen/alkana",
+          "rumus": "Mr ↑ (jumlah e⁻ ↑) → Polarisabilitas ↑ → Td ↑ || Luas Kontak Lurus > Bercabang → Td Lurus > Bercabang",
+          "kapanDipakai": "Menjelaskan tren titik didih halogen (F₂ hingga I₂), gas mulia, atau isomer alkana",
+          "keterangan": [
+            { "simbol": "Mr", "arti": "massa molekul relatif (sebanding dengan jumlah elektron total)", "satuan": "g/mol" },
+            { "simbol": "Td", "arti": "titik didih normal zat pada 1 atm", "satuan": "°C atau K" }
+          ],
+          "catatan": "Pada suhu kamar (25 °C), F₂ (Mr 38) dan Cl₂ (Mr 71) berwujud gas, Br₂ (Mr 160) cair, sedangkan I₂ (Mr 254) berwujud padat murni karena kenaikan kekuatan gaya London."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Kepolaran Molekul, Gaya Dipol–Dipol, dan Gaya Ion–Dipol",
+      "layout": "split",
+      "paragraf": [
+        "Molekul polar memiliki distribusi muatan tak simetris sehingga membentuk ==dipol permanen== (satu kutub selalu δ⁺ dan kutub lain δ⁻). Gaya tarik elektrostatik antara kutub δ⁺ satu molekul dengan kutub δ⁻ molekul tetangga disebut ==gaya dipol–dipol==.",
+        "Jika senyawa ionik seperti NaCl dilarutkan dalam pelarut polar seperti air, terjadi ==gaya ion–dipol== yang lebih kuat: kation Na⁺ dikelilingi kutub δ⁻ (oksigen) air dan anion Cl⁻ dikelilingi kutub δ⁺ (hidrogen) air. Interaksi inilah yang memungkinkan garam larut dalam air."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Langkah Memeriksa Keberadaan Gaya Dipol–Dipol",
+          "langkah": [
+            "Tentukan selisih keelektronegatifan (ΔEN) setiap ikatan apakah ikatan bersifat polar.",
+            "Periksa geometri molekul (VSEPR): molekul simetris tanpa PEB (seperti CO₂, CCl₄, BF₃) vektor dipolnya saling meniadakan → ==nonpolar== (hanya London).",
+            "Molekul tak simetris dengan momen dipol netto ≠ 0 (seperti HCl, CHCl₃, aseton) → ==polar== (memiliki gaya dipol–dipol + London)."
+          ],
+          "kesimpulan": "Ikatan polar tidak otomatis membuat molekul polar; bentuk geometri molekul wajib diperhatikan."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": { "mode": "bond-type" },
+        "caption": "Tinjau skala ΔEN untuk melihat bagaimana perbedaan keelektronegatifan melahirkan ikatan polar yang memicu gaya dipol–dipol."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Ikatan Hidrogen & Anomali Titik Didih Air",
+      "layout": "split",
+      "paragraf": [
+        "==Ikatan hidrogen== adalah kasus istimewa gaya dipol–dipol yang sangat kuat. Syarat mutlaknya adalah: ==atom H harus terikat langsung secara kovalen pada atom sangat elektronegatif berukuran kecil (hanya F, O, atau N)==, lalu tertarik ke pasangan elektron bebas (PEB) pada atom F, O, atau N di molekul tetangganya.",
+        "Karena atom H hanya memiliki 1 elektron dan tidak punya kulit dalam, tarikan kuat dari F, O, atau N membuat H nyaris telanjang bermuatan positif pekat dan bisa mendekat sangat rapat ke PEB tetangga. Dampaknya terlihat jelas pada grafik hidrida golongan VIA: titik didih naik teratur dari H₂S (−60 °C) ke H₂Te (−2 °C), tetapi ==H₂O melonjak ke 100 °C akibat ikatan hidrogen==."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Syarat Wajib Ikatan Hidrogen: H Terikat Langsung ke F, O, atau N",
+          "isi": "Senyawa dimetil eter (CH₃–O–CH₃) memiliki atom O, tetapi semua atom H-nya terikat pada karbon (C–H), bukan pada O. Akibatnya dimetil eter TIDAK dapat membentuk ikatan hidrogen antar-molekul sejenis (Td −24 °C), berbeda jauh dengan isomernya etanol CH₃–CH₂–O–H (Td 78 °C)."
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": { "mode": "imf-boiling" },
+        "caption": "Amati lonjakan anomali titik didih H₂O (100 °C) dibandingkan H₂S, H₂Se, dan H₂Te pada Golongan VIA."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Dampak pada Sifat Fisis Zat",
+      "layout": "wide",
+      "paragraf": [
+        "Selain titik didih dan titik leleh, kekuatan gaya antarmolekul juga mengatur kekentalan cairan (viskositas), tegangan permukaan, dan struktur kristal es."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum tentang Gaya Antarmolekul",
+          "item": [
+            {
+              "salah": "Molekul dengan ikatan hidrogen selalu memiliki titik didih lebih tinggi daripada molekul yang hanya memiliki gaya London, berapapun Mr-nya.",
+              "benar": "==Gaya London pada molekul raksasa (Mr sangat besar) bisa mengalahkan ikatan hidrogen molekul kecil==.",
+              "alasan": "Lilin parafin (C₂₅H₅₂) yang nonpolar hanya memiliki gaya London tetapi berwujud padat pada suhu ruang karena total titik kontak antar-rantainya sangat banyak."
+            },
+            {
+              "salah": "HCl memiliki ikatan hidrogen karena mengandung atom H dan atom elektronegatif Cl.",
+              "benar": "==HCl tidak membentuk ikatan hidrogen== (hanya dipol–dipol); ikatan hidrogen terbatas pada F, O, dan N.",
+              "alasan": "Jari-jari atom Cl terlalu besar sehingga kerapatan muatan negatifnya kurang pekat dibandingkan F, O, dan N."
+            },
+            {
+              "salah": "Saat air mendidih, ikatan kovalen O–H putus menghasilkan atom H dan O bebas.",
+              "benar": "==Perebusan hanya memutus ikatan hidrogen antarmolekul H₂O==.",
+              "alasan": "Uap air tetap tersusun atas molekul utuh H₂O(g)."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Pengaruh Gaya Antarmolekul dalam Fenomena Nyata",
+          "item": [
+            {
+              "tag": "Anomali Es",
+              "konteks": "Es Mengapung di Atas Air",
+              "penjelasan": "Saat membeku, ikatan hidrogen mengunci molekul H₂O dalam kisi heksagonal berongga sehingga volume membesar dan massa jenis es lebih kecil daripada air cair."
+            },
+            {
+              "tag": "Viskositas",
+              "konteks": "Kekentalan Gliserol & Madu",
+              "penjelasan": "Gliserol memiliki tiga gugus –OH per molekul sehingga membentuk jaringan ikatan hidrogen rapat yang menahan aliran cairan."
+            },
+            {
+              "tag": "Biologi",
+              "konteks": "Pasangan Basa Rantai Ganda DNA",
+              "penjelasan": "Dua untai DNA disatukan oleh ikatan hidrogen (A=T dua ikatan H; G≡C tiga ikatan H) yang cukup stabil menjaga genetik namun cukup mudah dibuka saat replikasi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Membandingkan Titik Didih Senyawa Bermassa Molekul Sama",
+      "soal": "Senyawa n-butana (CH₃CH₂CH₂CH₃, Mr = 58) memiliki titik didih −0,5 °C, sedangkan aseton (CH₃COCH₃, Mr = 58) memiliki titik didih 56 °C. Jelaskan penyebab perbedaan tersebut!",
+      "diketahui": [
+        "Mr n-butana = 58 (nonpolar)",
+        "Mr aseton = 58 (polar, memiliki gugus karbonil C=O)"
+      ],
+      "strategi": "Bandingkan jenis gaya antarmolekul pada kedua zat yang memiliki Mr sama.",
+      "langkahPenyelesaian": [
+        "Karena Mr keduanya sama (58), kekuatan gaya dispersi London pada kedua molekul hampir sebanding.",
+        "n-Butana bersifat nonpolar sehingga hanya mengandalkan gaya dispersi London.",
+        "Aseton memiliki gugus C=O yang polar sehingga selain gaya London, bekerja gaya dipol–dipol permanen yang lebih kuat dan membutuhkan lebih banyak kalor untuk memisahkan molekulnya."
+      ],
+      "jawabanAkhir": "Aseton memiliki gaya dipol–dipol permanen selain gaya London (Mr sama), sehingga titik didihnya jauh lebih tinggi daripada n-butana yang nonpolar."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Analisis Kuantitatif Tren Titik Didih Hidrida Golongan VIA",
+      "soal": "Diketahui titik didih hidrida golongan VIA pada tekanan 1 atm: H₂O = 100 °C, H₂S = −60 °C, H₂Se = −41 °C, dan H₂Te = −2 °C. Hitung selisih kenaikan titik didih dari H₂S ke H₂Te, serta jelaskan mengapa H₂O menyimpang sebesar +160 °C di atas H₂S!",
+      "diketahui": [
+        "Td H₂S = −60 °C, H₂Se = −41 °C, H₂Te = −2 °C, H₂O = 100 °C"
+      ],
+      "strategi": "Hitung selisih suhu antarsenyawa lalu hubungkan tren H₂S → H₂Te dengan gaya London (Mr), serta lonjakan H₂O dengan ikatan hidrogen.",
+      "langkahPenyelesaian": [
+        "Kenaikan titik didih dari H₂S ke H₂Te = (−2) − (−60) = +58 °C.",
+        "Tren naik dari H₂S → H₂Se → H₂Te terjadi karena bertambahnya Mr (34 → 81 → 130) memperbesar awan elektron dan gaya dispersi London.",
+        "Selisih H₂O terhadap H₂S = 100 − (−60) = +160 °C; lonjakan ekstrem ini terjadi karena H₂O membentuk ikatan hidrogen antarmolekul yang sangat kuat."
+      ],
+      "jawabanAkhir": "Kenaikan H₂S→H₂Te sebesar 58 °C akibat kenaikan Mr (gaya London), sedangkan anomali H₂O (+160 °C di atas H₂S) disebabkan oleh ikatan hidrogen."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Pengaruh Bentuk Molekul Isomer terhadap Titik Didih",
+      "soal": "Mengapa n-pentana (rantai lurus, Td = 36,1 °C) mendidih pada suhu lebih tinggi daripada isomernya neopentana / 2,2-dimetilpropana (bercabang bulat, Td = 9,5 °C), padahal keduanya nonpolar dan memiliki rumus C₅H₁₂?",
+      "diketahui": [
+        "Keduanya isomer C₅H₁₂ (Mr = 72) dan bersifat nonpolar"
+      ],
+      "strategi": "Hubungkan geometri rantai karbon dengan luas permukaan kontak antar-molekul pada gaya dispersi London.",
+      "langkahPenyelesaian": [
+        "Molekul n-pentana berbentuk memanjang seperti silinder sehingga molekul bertetangga dapat saling menempel pada bidang kontak yang luas.",
+        "Molekul neopentana bercabang rapat menyerupai bola sehingga titik sentuh antar-molekul menjadi sempit.",
+        "Akibatnya gaya dispersi London pada n-pentana lebih kuat dan membutuhkan suhu lebih tinggi untuk menguap."
+      ],
+      "jawabanAkhir": "n-Pentana berantai lurus memiliki luas permukaan kontak lebih besar sehingga gaya dispersi London-nya lebih kuat."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Kelarutan Etanol vs Heksana dalam Air",
+      "soal": "Mengapa etanol (CH₃CH₂OH) bercampur sempurna dengan air dalam berbagai perbandingan, sedangkan heksana (C₆H₁₄) terpisah membentuk dua lapisan?",
+      "diketahui": [
+        "Air bersifat polar dengan ikatan hidrogen",
+        "Etanol memiliki gugus –OH; heksana adalah hidrokarbon nonpolar"
+      ],
+      "strategi": "Terapkan prinsip like dissolves like dengan membandingkan kemampuan membentuk ikatan hidrogen atau dipol dengan molekul air.",
+      "langkahPenyelesaian": [
+        "Etanol memiliki gugus hidroksil (–OH) yang mampu membentuk ikatan hidrogen baru dengan molekul air, sehingga bercampur homogen.",
+        "Heksana bersifat nonpolar (hanya memiliki gaya London) sehingga tidak dapat menggantikan ikatan hidrogen kuat antar-molekul air; molekul air tetap berkelompok dan mendorong heksana terpisah."
+      ],
+      "jawabanAkhir": "Etanol membentuk ikatan hidrogen dengan air (larut), sedangkan heksana nonpolar gagal menembus jaringan ikatan hidrogen air (tak larut)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Identifikasi Gaya Antarmolekul",
+      "tipe": "konsep",
+      "soal": "Tentukan jenis gaya antarmolekul dominan yang bekerja pada masing-masing sistem berikut: (a) gas metana (CH₄), (b) cairan HCl, (c) amonia cair (NH₃), dan (d) larutan NaCl dalam air!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Tren Titik Didih Halogen",
+      "tipe": "hitungan",
+      "soal": "Diketahui data titik didih unsur halogen: F₂ (Mr = 38, Td = −188 °C), Cl₂ (Mr = 71, Td = −34 °C), Br₂ (Mr = 160, Td = 59 °C), dan I₂ (Mr = 254, Td = 184 °C). Hitung rentang kenaikan titik didih dari F₂ ke I₂ dan jelaskan mengapa wujudnya berubah dari gas, cair, hingga padat pada suhu 25 °C!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Urutan Titik Didih Senyawa Organik",
+      "tipe": "konsep",
+      "soal": "Urutkan senyawa berikut dari titik didih paling rendah ke paling tinggi beserta alasan gaya antarmolekulnya: propana (CH₃CH₂CH₃, Mr = 44), dimetil eter (CH₃OCH₃, Mr = 46), dan etanol (CH₃CH₂OH, Mr = 46)!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Viskositas & Gugus –OH",
+      "tipe": "konsep",
+      "soal": "Etilen glikol (HO–CH₂–CH₂–OH, bahan pendingin radiator) jauh lebih kental dan mendidih jauh lebih tinggi (197 °C) dibandingkan etanol (CH₃–CH₂–OH, 78 °C). Jelaskan alasannya dari segi jumlah ikatan hidrogen!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Perbedaan Skala Gaya",
+      "tipe": "konsep",
+      "soal": "Ketika es mencair menjadi air lalu menguap menjadi uap air pada 100 °C, interaksi apakah yang melemah dan terputus—ikatan kovalen O–H atau ikatan hidrogen antarmolekul? Jelaskan buktinya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Gaya antarmolekul yang bekerja pada seluruh jenis molekul, termasuk molekul nonpolar seperti N₂ dan CH₄, adalah ....",
+      "options": [
+        "Gaya dispersi London",
+        "Ikatan hidrogen",
+        "Gaya dipol–dipol permanen",
+        "Gaya ion–dipol",
+        "Ikatan kovalen koordinasi"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Di antara senyawa berikut yang TIDAK dapat membentuk ikatan hidrogen antar-molekul sejenis adalah ....",
+      "options": [
+        "NH₃",
+        "HCl",
+        "HF",
+        "H₂O",
+        "CH₃OH"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada suhu ruang (25 °C), F₂ dan Cl₂ berwujud gas, Br₂ cair, sedangkan I₂ berwujud padat karena ....",
+      "options": [
+        "I₂ memiliki ikatan hidrogen antar-molekul",
+        "keelektronegatifan I₂ paling tinggi di antara halogen",
+        "Mr dan ukuran awan elektron I₂ paling besar sehingga gaya dispersi London-nya paling kuat",
+        "I₂ merupakan molekul polar permanen",
+        "ikatan kovalen I–I jauh lebih kuat daripada F–F"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pasangan senyawa bermassa molekul sebanding berikut yang memiliki perbedaan titik didih paling mencolok akibat ikatan hidrogen pada salah satunya adalah ....",
+      "options": [
+        "CH₄ dan C₂H₆",
+        "HCl dan HBr",
+        "CO₂ dan CS₂",
+        "CH₃CH₂OH dan CH₃OCH₃",
+        "F₂ dan Cl₂"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Titik didih n-pentana (36,1 °C) lebih tinggi daripada isomernya 2,2-dimetilpropana (9,5 °C) meskipun Mr keduanya sama karena n-pentana ....",
+      "options": [
+        "membentuk ikatan hidrogen antar-rantai",
+        "bersifat sangat polar dibandingkan neopentana",
+        "memiliki massa atom karbon yang lebih berat",
+        "memiliki ikatan ionik pada ujung rantainya",
+        "berbentuk memanjang dengan luas permukaan kontak antarmolekul lebih besar"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Ketika air cair dipanaskan hingga mendidih menjadi uap air pada suhu 100 °C, interaksi yang terputus adalah ....",
+      "options": [
+        "ikatan hidrogen antarmolekul H₂O",
+        "ikatan kovalen polar O–H di dalam molekul H₂O",
+        "ikatan ionik antara ion H⁺ dan O²⁻",
+        "ikatan logam antar-atom oksigen",
+        "ikatan pi di dalam inti atom hidrogen"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jenis gaya antarmolekul utama yang membuat kristal garam dapur (NaCl) mudah larut dalam air adalah ....",
+      "options": [
+        "gaya dispersi London",
+        "gaya ion–dipol",
+        "ikatan kovalen nonpolar",
+        "gaya dipol terimbas",
+        "ikatan logam"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Urutan kekuatan gaya antarmolekul dari yang PALING LEMAH ke PALING KUAT untuk molekul bermassa sebanding adalah ....",
+      "options": [
+        "Ikatan hidrogen < Dipol–dipol < Dispersi London",
+        "Dipol–dipol < Dispersi London < Ikatan hidrogen",
+        "Dispersi London < Dipol–dipol < Ikatan hidrogen",
+        "Dipol–dipol < Ikatan hidrogen < Dispersi London",
+        "Dispersi London < Ikatan hidrogen < Dipol–dipol"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Alasan es (H₂O padat) memiliki massa jenis lebih rendah daripada air cair sehingga dapat mengapung adalah ....",
+      "options": [
+        "molekul H₂O kehilangan elektron valensi saat membeku",
+        "ikatan kovalen O–H memendek drastis pada suhu 0 °C",
+        "gaya London mendorong kristal es ke permukaan air",
+        "ikatan hidrogen pada es mengunci molekul dalam kisi heksagonal terbuka yang berongga",
+        "es selalu mengikat gas oksigen dari udara saat membeku"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Berdasarkan prinsip kelarutan like dissolves like, pelarut heksana (C₆H₁₄) yang nonpolar paling efektif digunakan untuk melarutkan ....",
+      "options": [
+        "natrium klorida (NaCl)",
+        "glukosa (C₆H₁₂O₆)",
+        "amonia (NH₃)",
+        "asam asetat (CH₃COOH)",
+        "lilin parafin atau minyak nabati nonpolar"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa syarat atom H harus terikat pada F, O, atau N penting diperiksa sebelum menyimpulkan adanya ikatan hidrogen?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Sebutkan satu fenomena di rumah atau alam sekitar yang kini dapat kamu jelaskan menggunakan konsep gaya antarmolekul!"
+    }
+  ]
+}

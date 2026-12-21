@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "faktor-laju-reaksi-11",
+  "meta": {
+    "judul": "Faktor-Faktor Laju Reaksi dan Teori Tumbukan Arrhenius",
+    "subjudul": "Menjelaskan energi aktivasi (Ea), orientasi tumbukan efektif, kurva Maxwell–Boltzmann, dan 4 faktor laju reaksi untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 3: Kinetika & Laju Reaksi",
+    "estimasiMenit": 50,
+    "prasyarat": ["Konsep mol dan konsentrasi molar (M)", "Reaksi eksoterm dan endoterm"],
+    "kataKunci": ["laju reaksi", "teori tumbukan", "energi aktivasi", "katalis", "Arrhenius", "luas permukaan"],
+    "tujuanPembelajaran": [
+      "Menjelaskan syarat tumbukan efektif (energi ≥ Ea dan orientasi tepat).",
+      "Menganalisis pengaruh konsentrasi, luas permukaan, suhu, dan katalis terhadap laju reaksi.",
+      "Menafsirkan persamaan Arrhenius secara kualitatif dan kuantitatif sederhana."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "خُلِقَ الْإِنْسَانُ مِنْ عَجَلٍ",
+    "arti": "Manusia diciptakan (bersifat) tergesa-gesa.",
+    "sumber": "QS. Al-Anbiya' (21): 37",
+    "tadabbur": "Tidak semua proses baik berlangsung instan; dalam kimia, laju reaksi ditentukan oleh keteraturan tumbukan, kecukupan energi aktivasi, dan jalur katalis yang tepat."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Kinetika & Teori Tumbukan",
+    "deskripsi": "Klik simpul lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "fl-laju", "label": "Definisi Laju Reaksi", "ringkasan": "v = −Δ[R]/Δt = +Δ[P]/Δt (satuan M/s).", "targetStepIndex": 0 },
+      { "id": "fl-tumb", "label": "Teori Tumbukan & Ea", "ringkasan": "Tumbukan efektif wajib punya E ≥ Ea dan orientasi molekul tepat.", "targetStepIndex": 1 },
+      { "id": "fl-fak", "label": "4 Faktor Laju", "ringkasan": "Konsentrasi, luas permukaan, suhu (kurva Boltzmann), dan katalis (turunkan Ea).", "targetStepIndex": 2 },
+      { "id": "fl-arr", "label": "Arrhenius & Aplikasi", "ringkasan": "k = A·e^(−Ea/RT); lemari es memperlambat pembusukan, enzim mempercepat metabolisme.", "targetStepIndex": 3 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Definisi Laju Reaksi", "rumus": "v = −[[Δ[R]|Δt]] = +[[Δ[P]|Δt]]", "keterangan": "Tanda minus pada reaktan agar laju selalu bernilai positif (M/s)." },
+    { "label": "Persamaan Arrhenius", "rumus": "k = A · e^(−Ea / (R·T))", "keterangan": "Ea (J/mol), R = 8,314 J/(mol·K), T dalam kelvin (K)." },
+    { "label": "Aturan Praktis Kenaikan Suhu", "rumus": "v₂ = v₁ · n^(ΔT / a)", "keterangan": "Jika laju naik n kali setiap kenaikan suhu a °C." }
+  ],
+  "konstanta": [
+    { "simbol": "R", "nilai": "8,314 J/(mol·K)", "catatan": "Tetapan gas untuk persamaan Arrhenius" },
+    { "simbol": "Satuan v", "nilai": "M/s (mol·L⁻¹·s⁻¹)", "catatan": "Laju perubahan molaritas per waktu" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa obat sakit maag yang dikunyah bekerja jauh lebih cepat daripada tablet yang ditelan utuh, dan mengapa makanan awet lebih lama di dalam kulkas?",
+    "narasi": [
+      "Mengunyah tablet memperkecil ukuran partikel sehingga ==luas permukaan sentuh meningkat drastis== — frekuensi tumbukan pun melonjak. Sebaliknya, kulkas ==menurunkan suhu sehingga fraksi molekul berenergi ≥ Ea turun tajam== dan reaksi pembusukan melambat."
+    ],
+    "gambar": {
+      "src": "./assets/img/faktor-laju-reaksi-11/fenomena.webp",
+      "alt": "Kurva distribusi energi tumbukan Maxwell-Boltzmann dengan garis energi aktivasi di kiri dan partikel bereaksi di kanan.",
+      "caption": "Distribusi energi kinetik molekul (kiri) dan tumbukan efektif antarpartikel (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "fl-hs-curve", "x": 20, "y": 28, "label": "Kurva Maxwell–Boltzmann", "penjelasan": "Menunjukkan sebaran energi kinetik molekul; suhu lebih tinggi menggeser puncak kurva ke kanan." },
+        { "id": "fl-hs-ea", "x": 31, "y": 22, "label": "Garis Energi Aktivasi (Ea)", "penjelasan": "Hanya molekul di kanan garis Ea yang memiliki cukup energi untuk bereaksi." },
+        { "id": "fl-hs-part1", "x": 58, "y": 32, "label": "Tumbukan Efektif", "penjelasan": "Terjadi bila energi tumbukan ≥ Ea dan arah orientasi ikatan tepat." },
+        { "id": "fl-hs-part2", "x": 86, "y": 36, "label": "Konsentrasi & Luas Permukaan", "penjelasan": "Semakin rapat atau halus partikel, semakin sering tumbukan berlangsung tiap detik." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Teori Tumbukan & Energi Aktivasi (Ea)",
+      "layout": "split",
+      "paragraf": [
+        "Reaksi kimia terjadi hanya melalui ==tumbukan efektif== yang memenuhi dua syarat: ==energi kinetik ≥ energi aktivasi (Ea)== dan ==orientasi geometri yang tepat==. Energi aktivasi adalah penghalang energi minimum agar ikatan lama dapat putus dan ikatan baru terbentuk."
+      ],
+      "visual": {
+        "tipe": "kineticsRateSim",
+        "config": { "mode": "collision-arrhenius" },
+        "caption": "Geser suhu dan aktifkan katalis untuk mengamati lonjakan fraksi tumbukan efektif (E ≥ Ea)."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Empat Faktor yang Mengatur Laju Reaksi",
+      "layout": "wide",
+      "paragraf": ["Keempat faktor bekerja melalui dua mekanisme: memperbanyak frekuensi tumbukan atau memperbesar fraksi molekul yang sanggup melampaui Ea."],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Mekanisme Mikroskopis 4 Faktor Laju Reaksi",
+          "kolom": ["Faktor", "Perubahan", "Mekanisme Tumbukan", "Dampak pada Ea"],
+          "baris": [
+            ["Konsentrasi / Tekanan gas", "Dinaikkan", "Jumlah partikel per volume naik → tumbukan lebih sering", "Ea tetap"],
+            ["Luas permukaan sentuh", "Diperhalus (serbuk)", "Bidang kontak padat–cair/gas melebar → tumbukan naik", "Ea tetap"],
+            ["Suhu (T)", "Dinaikkan", "Energi kinetik naik → fraksi molekul ≥ Ea melonjak tajam", "Ea tetap"],
+            ["Katalis", "Ditambahkan", "Membuka jalur reaksi alternatif berpenghalang rendah", "Ea TURUN"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Katalis & Persamaan Arrhenius",
+      "layout": "split",
+      "paragraf": [
+        "==Katalis menurunkan energi aktivasi (Ea)== dengan menyediakan mekanisme reaksi alternatif, ==tanpa mengubah nilai ΔH maupun ikut habis bereaksi==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Laju Akibat Kenaikan Suhu",
+          "syarat": "Bila diketahui laju naik n kali setiap kenaikan suhu a °C",
+          "rumus": "v₂ = v₁ · n^(ΔT / a) || t₂ = t₁ · ([[1|n]])^(ΔT / a)",
+          "kapanDipakai": "Menghitung laju atau waktu reaksi pada suhu baru",
+          "keterangan": [
+            { "simbol": "v₁, v₂", "arti": "laju awal dan laju akhir", "satuan": "M/s" },
+            { "simbol": "t₁, t₂", "arti": "waktu reaksi awal dan akhir", "satuan": "s" },
+            { "simbol": "ΔT", "arti": "T₂ − T₁ (selisih suhu)", "satuan": "°C atau K" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": { "deltaH": -57.2, "ea": 80, "eaCatalyst": 45 },
+        "caption": "Katalis hanya menurunkan puncak penghalang Ea, bukan mengubah ΔH antara reaktan dan produk."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Anti-Miskonsepsi & Penerapan",
+      "layout": "wide",
+      "paragraf": ["Pastikan tidak keliru antara pengaruh katalis pada Ea vs ΔH, serta antara laju (v) vs waktu reaksi (t)."],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Faktor Laju",
+          "item": [
+            { "salah": "Menaikkan suhu akan menurunkan energi aktivasi (Ea) reaksi.", "benar": "Ea tetap; yang naik adalah fraksi molekul yang memiliki E ≥ Ea.", "alasan": "Hanya katalis yang menurunkan penghalang Ea." },
+            { "salah": "Katalis mengubah entalpi reaksi (ΔH) sehingga lebih eksoterm.", "benar": "ΔH tidak berubah sama sekali.", "alasan": "Energi awal reaktan dan energi akhir produk tidak diubah katalis." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    { "id": "cs-1", "kategori": "perhitungan", "judul": "Pengaruh Kenaikan Suhu terhadap Laju", "soal": "Suatu reaksi menjadi 2× lebih cepat tiap kenaikan 10 °C. Jika pada 20 °C lajunya 0,05 M/s, berapa lajunya pada 50 °C?", "diketahui": ["n = 2, a = 10 °C, ΔT = 30 °C"], "strategi": "v₂ = v₁ · 2^(30/10).", "langkahPenyelesaian": ["v₂ = 0,05 × 2³ = 0,05 × 8 = 0,40 M/s."], "jawabanAkhir": "v₂ = 0,40 M/s." },
+    { "id": "cs-2", "kategori": "perhitungan", "judul": "Menghitung Waktu Reaksi pada Suhu Baru", "soal": "Jika reaksi naik 2× tiap +10 °C dan berlangsung 64 detik pada 30 °C, berapa lama waktu pada 50 °C?", "diketahui": ["ΔT = 20 °C → n^(20/10) = 4× lebih cepat"], "strategi": "t₂ = t₁ / 4.", "langkahPenyelesaian": ["t₂ = 64 / 4 = 16 detik."], "jawabanAkhir": "16 detik." },
+    { "id": "cs-3", "kategori": "teori", "judul": "Peran Luas Permukaan", "soal": "Mana yang lebih cepat bereaksi dengan HCl 1 M: 2 g serbuk CaCO₃ atau 2 g kepingan CaCO₃?", "diketahui": ["Massa & konsentrasi sama"], "strategi": "Bandingkan luas permukaan sentuh.", "langkahPenyelesaian": ["Serbuk memiliki luas permukaan jauh lebih besar → tumbukan lebih sering."], "jawabanAkhir": "Serbuk CaCO₃ lebih cepat." },
+    { "id": "cs-4", "kategori": "penerapan", "judul": "Fungsi Lemari Es", "soal": "Mengapa makanan membusuk lebih lambat di dalam lemari pendingin?", "diketahui": ["Suhu kulkas ~4 °C < suhu ruang ~28 °C"], "strategi": "Kaitkan suhu rendah dengan kurva Maxwell–Boltzmann.", "langkahPenyelesaian": ["Pada suhu rendah, energi kinetik molekul turun sehingga tumbukan efektif bakteri pembusuk menurun drastis."], "jawabanAkhir": "Fraksi molekul berenergi ≥ Ea turun tajam." }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Kenaikan Suhu", "tipe": "hitungan", "soal": "Setiap kenaikan suhu 10 °C laju reaksi meningkat 3× lipat. Bila pada 25 °C lajunya 0,02 M/s, hitung laju pada 55 °C." },
+    { "id": "latihan-mandiri-2", "kategori": "Waktu Reaksi", "tipe": "hitungan", "soal": "Reaksi berlangsung 108 detik pada 20 °C. Jika setiap kenaikan 15 °C lajunya naik 3×, hitung waktu reaksi pada 65 °C." },
+    { "id": "latihan-mandiri-3", "kategori": "Perbandingan Laju Stoikiometri", "tipe": "hitungan", "soal": "Pada reaksi N₂ + 3 H₂ → 2 NH₃, laju berkurangnya N₂ adalah 0,2 M/s. Hitung laju berkurangnya H₂ dan terbentuknya NH₃." },
+    { "id": "latihan-mandiri-4", "kategori": "Suhu vs Katalis", "tipe": "konsep", "soal": "Jelaskan perbedaan cara kerja kenaikan suhu dan penambahan katalis dalam mempercepat reaksi kimia." },
+    { "id": "latihan-mandiri-5", "kategori": "Tumbukan Efektif", "tipe": "konsep", "soal": "Mengapa tidak semua tumbukan antarmolekul reaktan menghasilkan produk reaksi?" }
+  ],
+  "evaluasi": [
+    { "q": "Dua syarat agar tumbukan antarpartikel menjadi tumbukan efektif adalah ....", "options": ["Massa besar dan suhu rendah", "Energi ≥ Ea dan orientasi tepat", "Volume besar dan katalis", "Tekanan nol dan warna terang", "Konsentrasi 1 M dan ΔH = 0"], "answer": 1 },
+    { "q": "Faktor yang bekerja mempercepat reaksi dengan cara menurunkan energi aktivasi (Ea) adalah ....", "options": ["Konsentrasi", "Luas permukaan", "Suhu", "Katalis", "Tekanan"], "answer": 3 },
+    { "q": "Bila setiap kenaikan 10 °C laju reaksi menjadi 2× lebih cepat, maka kenaikan dari 20 °C ke 60 °C mempercepat laju sebanyak ....", "options": ["4×", "8×", "12×", "16×", "32×"], "answer": 3 },
+    { "q": "Kayu serutan terbakar lebih cepat daripada balok kayu utuh karena perbedaan ....", "options": ["Massa jenis", "Luas permukaan sentuh", "Energi aktivasi", "Nilai ΔH", "Tetapan gas R"], "answer": 1 },
+    { "q": "Saat katalis ditambahkan pada suatu reaksi, besaran yang TIDAK berubah adalah ....", "options": ["Energi aktivasi (Ea)", "Laju reaksi (v)", "Tetapan laju (k)", "Perubahan entalpi (ΔH)", "Jalur mekanisme reaksi"], "answer": 3 },
+    { "q": "Reaksi berlangsung 80 detik pada 25 °C dan 2× lebih cepat tiap +10 °C. Waktu pada 45 °C adalah ....", "options": ["10 s", "20 s", "40 s", "160 s", "320 s"], "answer": 1 },
+    { "q": "Peningkatan suhu mempercepat reaksi terutama karena ....", "options": ["Menurunkan Ea", "Meningkatkan fraksi molekul yang berenergi ≥ Ea", "Mengubah ΔH jadi negatif", "Menambah massa reaktan", "Menghilangkan produk samping"], "answer": 1 },
+    { "q": "Pada reaksi 2 A → B, bila laju pengurangan A adalah 0,6 M/s, maka laju pembentukan B adalah ....", "options": ["0,15 M/s", "0,30 M/s", "0,60 M/s", "1,20 M/s", "1,80 M/s"], "answer": 1 },
+    { "q": "Satuan umum laju reaksi kimia adalah ....", "options": ["mol", "g/L", "mol·L⁻¹·s⁻¹ (M/s)", "J/mol", "atm/K"], "answer": 2 },
+    { "q": "Menaikkan konsentrasi larutan reaktan mempercepat laju karena ....", "options": ["Menurunkan energi aktivasi", "Meningkatkan frekuensi tumbukan per satuan waktu", "Memperbesar ukuran molekul", "Mengubah orde reaksi", "Menaikkan ΔH"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Berikan satu contoh nyata pengendalian laju reaksi di dapur atau dunia medis yang baru kamu pahami alasannya." },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa perbedaan antara menurunkan Ea dan meningkatkan fraksi energi molekul sangat penting?" }
+  ]
+}

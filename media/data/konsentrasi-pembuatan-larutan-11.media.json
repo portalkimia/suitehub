@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "id": "konsentrasi-pembuatan-larutan-11",
+  "meta": {
+    "judul": "Konsentrasi Larutan, Pengenceran, dan Teknik Pembuatan Larutan Standar",
+    "subjudul": "Menguasai satuan konsentrasi molaritas (M), molalitas (m), fraksi mol (X), persen kadar (% b/b, % b/v), bpj/ppm, konversi dari massa jenis, serta prinsip pengenceran dan pencampuran larutan untuk Kelas XI Fase F.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 5: Larutan Asam Basa & Titrasi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Konsep mol dan massa molar (n = m / Mr)",
+      "Satuan massa (g, kg, mg) dan volume (mL, L)",
+      "Operasi aljabar perbandingan dan persentase"
+    ],
+    "kataKunci": [
+      "molaritas",
+      "molalitas",
+      "fraksi mol",
+      "persen massa",
+      "bpj (ppm)",
+      "pengenceran",
+      "labu ukur",
+      "larutan standar"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan makna dan perbedaan satuan konsentrasi larutan: molaritas (M), molalitas (m), fraksi mol (X), persen kadar (% b/b, % b/v), dan bagian per juta (bpj/ppm).",
+      "Mengonversi kadar persen massa dan massa jenis (ρ) larutan pekat laboratorium menjadi molaritas menggunakan hubungan M = (% × ρ × 10) / Mr.",
+      "Menerapkan hukum kekekalan mol pada pengenceran (M₁·V₁ = M₂·V₂) serta pencampuran dua larutan sejenis dengan konsentrasi berbeda.",
+      "Merancang prosedur pembuatan larutan standar yang akurat dari padatan murni maupun dari pengenceran larutan induk memakai labu ukur dan pipet gondok."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَالْأَرْضَ مَدَدْنَاهَا وَأَلْقَيْنَا فِيهَا رَوَاسِيَ وَأَنبَتْنَا فِيهَا مِن كُلِّ شَيْءٍ مَّوْزُونٍ",
+    "arti": "Dan Kami telah menghamparkan bumi dan menjadikan padanya gunung-gunung dan Kami tumbuhkan padanya segala sesuatu menurut ukuran.",
+    "sumber": "QS. Al-Hijr (15): 19",
+    "tadabbur": "Setiap unsur hara di tanah dan mineral di air hujan ditakar dengan ukuran yang seimbang (mauzun) agar kehidupan tumbuh subur tanpa berlebih atau kekurangan. Di laboratorium kimia, ketelitian menimbang zat di neraca analitik dan menepatkan miniskus pada tanda batas labu ukur adalah cermin amanah atas prinsip keterukuran tersebut."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Satuan Konsentrasi & Pembuatan Larutan",
+    "deskripsi": "Klik setiap simpul untuk meninjau ringkasan rumusnya, lalu tekan Pelajari untuk melompat ke sub-materi.",
+    "nodes": [
+      {
+        "id": "kn-satuan",
+        "label": "Molaritas, Molalitas & Fraksi Mol",
+        "ringkasan": "M = n/V(L) bergantung suhu; m = n/p(kg) dan X = n(t)/n(total) tidak bergantung suhu.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "kn-kadar",
+        "label": "Persen Kadar, ppm & Konversi ρ",
+        "ringkasan": "Kadar laboratorium (% massa & massa jenis ρ) dikonversi cepat ke molaritas lewat M = (% × ρ × 10) / Mr.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "kn-encer",
+        "label": "Pengenceran & Pencampuran",
+        "ringkasan": "Menambah pelarut menjaga mol terlarut tetap (M₁·V₁ = M₂·V₂); pencampuran menjumlahkan mol total.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "kn-lab",
+        "label": "Prosedur Labu Ukur & Keselamatan",
+        "ringkasan": "Pembacaan miniskus cekung sejajar mata pada labu ukur serta aturan wajib menuang asam pekat ke air.",
+        "targetStepIndex": 3
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Molaritas (M)",
+      "rumus": "M = [[n|V(L)]] = [[g|Mr]] × [[1.000|V(mL)]]",
+      "keterangan": "Satuan mol/L (M). Volume V adalah volume TOTAL larutan, bukan volume air semata."
+    },
+    {
+      "label": "Molalitas (m) & Fraksi Mol (X)",
+      "rumus": "m = [[g|Mr]] × [[1.000|p(g)]] || X(t) = [[n(t)|n(t) + n(p)]]",
+      "keterangan": "p = massa pelarut (gram); X(t) + X(p) = 1. Tidak berubah terhadap suhu."
+    },
+    {
+      "label": "Konversi Kadar (%) & Massa Jenis (ρ) ke Molaritas",
+      "rumus": "M = [[% × ρ × 10|Mr]]",
+      "keterangan": "% dalam angka persen (misal 37% ditulis 37); ρ = massa jenis larutan dalam g/mL."
+    },
+    {
+      "label": "Kadar Bagian Per Juta (bpj / ppm)",
+      "rumus": "bpj = [[m(terlarut) dalam mg|m(larutan) dalam kg]] ≈ [[m(terlarut) dalam mg|V(larutan) dalam L]]",
+      "keterangan": "Untuk larutan berair sangat encer (ρ ≈ 1 g/mL), 1 ppm ≈ 1 mg/L."
+    },
+    {
+      "label": "Pengenceran & Pencampuran Sejenis",
+      "rumus": "M₁ · V₁ = M₂ · V₂ || M(camp) = [[M₁·V₁ + M₂·V₂|V₁ + V₂]]",
+      "keterangan": "Volume pelarut ditambahkan saat pengenceran = V₂ − V₁ (asumsi volume aditif)."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "ρ air (25 °C)", "nilai": "1,00 g/mL", "catatan": "1 L air ≈ 1.000 g = 1 kg" },
+    { "simbol": "1 ppm (bpj)", "nilai": "1 mg/kg ≈ 1 mg/L", "catatan": "1 bagian zat dalam 10⁶ bagian larutan" },
+    { "simbol": "HCl pekat", "nilai": "37% b/b; ρ = 1,19 g/mL", "catatan": "Mr = 36,5 → M ≈ 12,1 M" },
+    { "simbol": "H₂SO₄ pekat", "nilai": "98% b/b; ρ = 1,84 g/mL", "catatan": "Mr = 98 → M ≈ 18,4 M" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Saat guru membuat larutan CuSO₄ 0,2 M dari larutan induk 1,0 M di labu ukur, warna biru tampak memudar saat air ditambahkan hingga tanda batas. Mengapa jumlah mol CuSO₄ di dalam labu tidak ikut berkurang?",
+    "narasi": [
+      "Konsentrasi menyatakan ==perbandingan jumlah partikel zat terlarut terhadap jumlah pelarut atau total larutan==. Ketika pelarut (akuades) ditambahkan ke dalam larutan awal (labu kiri) untuk mencapai volume total yang lebih besar (labu kanan), jumlah partikel zat terlarut tetap sama tetapi tersebar dalam ruang lebih luas sehingga kepekatannya turun.",
+      "Pemahaman satuan konsentrasi yang tepat—mulai dari ==molaritas untuk stoikiometri reaksi==, ==molalitas untuk sifat koligatif==, hingga ==ppm untuk batas aman cemaran air minum==—merupakan fondasi semua analisis kimia kuantitatif."
+    ],
+    "gambar": {
+      "src": "./assets/img/konsentrasi-pembuatan-larutan-11/fenomena.webp",
+      "alt": "Dua labu ukur berleher panjang yang dihubungkan tanda panah; labu kiri berukuran lebih kecil berisi larutan biru pekat kehijauan dan labu kanan berukuran lebih besar berisi larutan biru lebih terang.",
+      "caption": "Proses pengenceran di labu ukur: volume total membesar dari V₁ ke V₂ dan konsentrasi turun dari M₁ ke M₂, sementara jumlah mol zat terlarut tetap konstan (n₁ = n₂).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "kn-hs-mark1",
+          "x": 26,
+          "y": 41,
+          "label": "Tanda Batas Labu Induk (V₁)",
+          "penjelasan": "Garis melingkar pada leher labu ukur menandai volume terkalibrasi tepat ketika bagian bawah miniskus cekung menyentuhnya."
+        },
+        {
+          "id": "kn-hs-sol1",
+          "x": 18,
+          "y": 76,
+          "label": "Larutan Awal Lebih Pekat (M₁, V₁)",
+          "penjelasan": "Memuat jumlah mol zat terlarut n₁ = M₁ × V₁ sebelum pelarut ditambahkan."
+        },
+        {
+          "id": "kn-hs-arrow",
+          "x": 48,
+          "y": 52,
+          "label": "Penambahan Pelarut (Pengenceran)",
+          "penjelasan": "Penambahan akuades menaikkan volume total (V₂ > V₁) tanpa mengubah jumlah mol terlarut (n₁ = n₂)."
+        },
+        {
+          "id": "kn-hs-sol2",
+          "x": 82,
+          "y": 75,
+          "label": "Larutan Encer Baru (M₂, V₂)",
+          "penjelasan": "Konsentrasi akhir M₂ = (M₁ × V₁) / V₂ lebih kecil, namun mol terlarut tepat sama."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Molaritas (M), Molalitas (m), dan Fraksi Mol (X)",
+      "layout": "wide",
+      "paragraf": [
+        "==Molaritas (M)== menyatakan banyaknya mol zat terlarut dalam ==1 liter (1.000 mL) larutan total==. Karena volume cairan sedikit memuai saat dipanaskan, nilai molaritas sedikit bergantung pada suhu.",
+        "Sebaliknya, ==molalitas (m)== (mol zat terlarut per 1 kg pelarut murni) dan ==fraksi mol (X)== (rasio mol satu komponen terhadap mol seluruh komponen) hanya memakai perbandingan massa dan mol, sehingga ==nilainya tetap konstan pada berbagai suhu==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Tiga Satuan Konsentrasi Berbasis Mol",
+          "syarat": "V pada M adalah volume TOTAL larutan (L); p pada m adalah massa PELARUT murni (kg atau g)",
+          "rumus": "M = [[n(t)|V(larutan, L)]] = [[g|Mr]] × [[1.000|V(mL)]] || m = [[n(t)|p(pelarut, kg)]] = [[g|Mr]] × [[1.000|p(g)]] || X(t) = [[n(t)|n(t) + n(p)]]",
+          "kapanDipakai": "Memilih satuan konsentrasi sesuai reaksi stoikiometri atau sifat fisis",
+          "keterangan": [
+            { "simbol": "M", "arti": "molaritas (kemolaran)", "satuan": "mol/L (M)" },
+            { "simbol": "m", "arti": "molalitas (kemolalan)", "satuan": "mol/kg (m)" },
+            { "simbol": "X(t)", "arti": "fraksi mol zat terlarut (0 ≤ X ≤ 1)", "satuan": "tanpa satuan" },
+            { "simbol": "p", "arti": "massa pelarut murni (bukan massa total larutan)", "satuan": "g atau kg" }
+          ],
+          "catatan": "Pada setiap larutan biner selalu berlaku X(terlarut) + X(pelarut) = 1. Hati-hati: V larutan TIDAK sama dengan V pelarut saat padatan larut dalam jumlah besar."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Persen Kadar (% b/b, % b/v), bpj (ppm), dan Konversi Massa Jenis (ρ)",
+      "layout": "wide",
+      "paragraf": [
+        "Pereaksi kimia komersial di botol laboratorium umumnya mencantumkan ==kadar persen massa (% b/b)== dan ==massa jenis (ρ, g/mL)==, misalnya botol HCl pekat 37% dengan ρ = 1,19 g/mL. Untuk keperluan titrasi atau pembuatan larutan standar, kadar tersebut dikonversi menjadi molaritas.",
+        "Sementara itu, untuk konsentrasi sangat kecil seperti kadar timbal dalam air sungai atau residu pestisida, digunakan satuan ==bagian per juta (bpj) atau parts per million (ppm)== yang menyatakan miligram zat terlarut per kilogram larutan (atau mg/L untuk larutan encer)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Persen Kadar, bpj (ppm), dan Jembatan Massa Jenis",
+          "syarat": "Pada rumus M = (% × ρ × 10) / Mr, nilai % dimasukkan sebagai bilangan persen (misal 37%, tulis 37)",
+          "rumus": "% b/b = [[m(terlarut)|m(larutan)]] × 100% || bpj (ppm) = [[m(terlarut, mg)|m(larutan, kg)]] || M = [[% × ρ × 10|Mr]]",
+          "kapanDipakai": "Menghitung kadar botol pereaksi pekat atau cemaran skala mikro",
+          "keterangan": [
+            { "simbol": "ρ", "arti": "massa jenis (rapatan) larutan", "satuan": "g/mL" },
+            { "simbol": "10", "arti": "faktor konversi (1.000 mL/L × %/100)", "satuan": "mL·%/L" },
+            { "simbol": "bpj", "arti": "bagian per juta (parts per million / ppm)", "satuan": "mg/kg atau mg/L" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Hukum Pengenceran dan Pencampuran Larutan Sejenis",
+      "layout": "split",
+      "paragraf": [
+        "Saat melakukan ==pengenceran== dengan menambahkan akuades ke dalam larutan pekat, tidak ada zat terlarut yang ditambahkan atau dibuang. Oleh karena itu, ==jumlah mol zat terlarut sebelum dan sesudah pengenceran adalah tepat sama (n₁ = n₂)==.",
+        "Ketika ==dua larutan zat yang sama dengan konsentrasi berbeda dicampurkan==, jumlah mol akhir adalah penjumlahan mol kedua larutan, sedangkan volume akhirnya adalah jumlah kedua volume."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 3 · Pengenceran & Pencampuran Sejenis",
+          "syarat": "Berlaku untuk pengenceran atau pencampuran zat terlarut yang IDENTIK tanpa reaksi kimia",
+          "rumus": "M₁ · V₁ = M₂ · V₂ || M(campuran) = [[M₁·V₁ + M₂·V₂|V₁ + V₂]]",
+          "kapanDipakai": "Menghitung volume larutan induk yang harus dipipet atau konsentrasi campuran",
+          "keterangan": [
+            { "simbol": "M₁, V₁", "arti": "molaritas dan volume larutan awal/induk", "satuan": "M, mL atau L" },
+            { "simbol": "M₂, V₂", "arti": "molaritas dan volume total larutan akhir", "satuan": "M, mL atau L" },
+            { "simbol": "V(air)", "arti": "volume pelarut ditambahkan = V₂ − V₁", "satuan": "mL atau L" }
+          ],
+          "catatan": "V₂ adalah volume TOTAL larutan akhir, bukan volume air yang ditambahkan! Bila soal meminta 'berapa mL air yang harus ditambahkan', hitung ΔV = V₂ − V₁."
+        }
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "dilution-electrolyte" },
+        "caption": "Geser slider M₁, V₁, dan V₂ untuk melihat bagaimana mol zat terlarut selalu konstan sementara konsentrasi akhir M₂ dan volume air tambahan berubah."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Prosedur Pembuatan Larutan Standar di Laboratorium & Keselamatan",
+      "layout": "wide",
+      "paragraf": [
+        "Larutan standar dengan konsentrasi presisi tidak dibuat di gelas kimia (beaker), melainkan di dalam ==labu ukur (volumetric flask)== yang memiliki satu tanda batas volume terkalibrasi akurat. Sebelum dituang ke labu ukur, padatan dilarutkan lebih dahulu di gelas kimia dengan sedikit akuades, dituang lewat corong, lalu gelas dibilas berkali-kali.",
+        "Untuk mengencerkan ==asam pekat (terutama H₂SO₄ pekat)==, berlaku aturan keselamatan mutlak: ==tuangkan asam pekat perlahan-lahan ke dalam air dingin melalui dinding wadah sambil diaduk==—JANGAN pernah menuangkan air ke dalam asam pekat karena reaksi hidrasi yang sangat eksotermik dapat memercikkan asam panas."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Prosedur Baku Membuat 250 mL Larutan Na₂CO₃ 0,1 M dari Padatan",
+          "langkah": [
+            "Hitung massa Na₂CO₃ (Mr = 106): n = 0,1 × 0,25 = 0,025 mol → m = 0,025 × 106 = 2,65 g.",
+            "Timbang tepat 2,65 g padatan Na₂CO₃ dengan neraca analitik pada kaca arloji atau gelas kimia kecil.",
+            "Larutkan padatan dengan ±80 mL akuades di gelas kimia sampai larut sempurna, lalu pindahkan ke labu ukur 250 mL secara kuantitatif (bilas gelas & pengaduk 3× dengan akuades dan masukkan air bilasan ke labu ukur).",
+            "Tambahkan akuades hingga mendekati garis batas, lalu teteskan dengan pipet tetes hingga dasar miniskus cekung tepat menyinggung tanda batas sejajar pandangan mata.",
+            "Tutup labu ukur, lalu bolak-balikkan sebanyak ±10 kali hingga homogen."
+          ],
+          "kesimpulan": "Labu ukur = alat presisi volume akhir; gelas kimia hanya untuk melarutkan awal."
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Praktik Pembuatan Larutan",
+          "item": [
+            {
+              "salah": "Untuk membuat 100 mL larutan NaCl 1 M, larutkan 5,85 g NaCl ke dalam tepat 100 mL air di gelas ukur.",
+              "benar": "Total volume larutan harus tepat 100 mL, bukan volume airnya 100 mL.",
+              "alasan": "Partikel terlarut juga menempati ruang volume sehingga 5,85 g NaCl + 100 mL air akan menghasilkan volume akhir > 100 mL dan molaritas < 1 M."
+            },
+            {
+              "salah": "Pembacaan tanda batas labu ukur boleh dari sudut agak atas atau bawah asal miniskus menyentuh garis.",
+              "benar": "Mata harus sejajar horizontal dengan tanda batas untuk menghindari kesalahan paralaks.",
+              "alasan": "Melihat dari atas membuat volume terbaca terlalu kecil; melihat dari bawah membuat volume terlalu besar."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Molaritas dari Massa Padatan dalam Volume Tertentu",
+      "soal": "Sebanyak 4,0 g kristal NaOH (Mr = 40 g/mol) dilarutkan dalam akuades di dalam labu ukur hingga volume total larutan tepat 250 mL. Hitunglah molaritas larutan NaOH yang terbentuk!",
+      "diketahui": [
+        "m NaOH = 4,0 g; Mr = 40 g/mol",
+        "V larutan = 250 mL = 0,25 L"
+      ],
+      "strategi": "Konversi massa ke mol terlebih dahulu, lalu bagi dengan volume total dalam satuan liter.",
+      "langkahPenyelesaian": [
+        "n(NaOH) = 4,0 g / 40 g/mol = 0,10 mol.",
+        "M = n / V(L) = 0,10 mol / 0,25 L = 0,40 M."
+      ],
+      "jawabanAkhir": "Molaritas larutan NaOH = 0,40 M."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Konversi Kadar Persen Massa & Massa Jenis ke Molaritas",
+      "soal": "Sebuah botol asam sulfat pekat berlabel H₂SO₄ 98% b/b dengan massa jenis ρ = 1,84 g/mL (Mr H₂SO₄ = 98 g/mol). Tentukan kemolaran larutan H₂SO₄ pekat tersebut!",
+      "diketahui": [
+        "Kadar = 98% b/b",
+        "ρ = 1,84 g/mL",
+        "Mr = 98 g/mol"
+      ],
+      "strategi": "Gunakan rumus konversi M = (% × ρ × 10) / Mr.",
+      "langkahPenyelesaian": [
+        "M = (98 × 1,84 × 10) / 98.",
+        "M = 1,84 × 10 = 18,4 M."
+      ],
+      "jawabanAkhir": "M = 18,4 M."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Pengenceran Larutan Induk & Volume Air yang Ditambahkan",
+      "soal": "Seorang siswa ingin membuat 500 mL larutan HCl 0,2 M dari larutan induk HCl 2,0 M. Berapa mL larutan induk yang harus dipipet dan berapa mL akuades yang perlu ditambahkan?",
+      "diketahui": [
+        "M₁ = 2,0 M; V₁ = ?",
+        "M₂ = 0,2 M; V₂ = 500 mL"
+      ],
+      "strategi": "Terapkan kekekalan mol M₁·V₁ = M₂·V₂ lalu hitung selisih volume pelarut V₂ − V₁.",
+      "langkahPenyelesaian": [
+        "2,0 × V₁ = 0,2 × 500 → V₁ = 100 / 2,0 = 50 mL larutan induk HCl 2,0 M.",
+        "Volume akuades yang ditambahkan = V₂ − V₁ = 500 − 50 = 450 mL."
+      ],
+      "jawabanAkhir": "Pipet 50 mL larutan induk HCl 2,0 M, lalu tambahkan akuades (450 mL) hingga volume tepat 500 mL."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Molalitas, Fraksi Mol, dan Pencampuran Dua Larutan Sejenis",
+      "soal": "Sebanyak 100 mL larutan NaCl 0,5 M dicampurkan dengan 400 mL larutan NaCl 1,0 M. Hitunglah molaritas akhir campuran tersebut!",
+      "diketahui": [
+        "Larutan 1: V₁ = 100 mL, M₁ = 0,5 M",
+        "Larutan 2: V₂ = 400 mL, M₂ = 1,0 M"
+      ],
+      "strategi": "Jumlahkan mol terlarut kedua larutan lalu bagi dengan volume total campuran.",
+      "langkahPenyelesaian": [
+        "n₁ = 0,5 M × 100 mL = 50 mmol; n₂ = 1,0 M × 400 mL = 400 mmol.",
+        "n(total) = 50 + 400 = 450 mmol; V(total) = 100 + 400 = 500 mL.",
+        "M(campuran) = 450 mmol / 500 mL = 0,90 M."
+      ],
+      "jawabanAkhir": "M(campuran) = 0,90 M."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Molaritas Padatan",
+      "tipe": "hitungan",
+      "soal": "Berapa gram padatan K₂CO₃ (Mr = 138 g/mol) yang harus ditimbang untuk membuat 200 mL larutan K₂CO₃ 0,25 M?"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Konversi Kadar ke M",
+      "tipe": "hitungan",
+      "soal": "Suatu botol asam nitrat pekat memiliki kadar 63% b/b dan massa jenis ρ = 1,40 g/mL (Mr HNO₃ = 63 g/mol). Hitunglah kemolaran larutan HNO₃ tersebut!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Molalitas & Fraksi Mol",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 18 g glukosa (Mr = 180) dilarutkan dalam 250 g air (Mr H₂O = 18). Hitunglah molalitas (m) dan fraksi mol glukosa!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Molaritas vs Molalitas",
+      "tipe": "konsep",
+      "soal": "Mengapa nilai molaritas (M) suatu larutan sedikit berubah ketika suhu dinaikkan dari 20 °C menjadi 45 °C, sedangkan molalitas (m) dan fraksi mol (X) tetap konstan?"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Prosedur Lab & Keselamatan",
+      "tipe": "konsep",
+      "soal": "Jelaskan alasan keselamatan di balik aturan wajib 'menuangkan asam sulfat pekat ke dalam air secara perlahan, bukan menuangkan air ke dalam asam pekat' serta fungsi membilas gelas kimia saat memindahkan zat ke labu ukur!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Massa padatan urea CO(NH₂)₂ (Mr = 60) yang dibutuhkan untuk membuat 500 mL larutan urea 0,4 M adalah ....",
+      "options": [
+        "12,0 g",
+        "6,0 g",
+        "24,0 g",
+        "3,0 g",
+        "15,0 g"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Satuan konsentrasi yang nilainya TIDAK dipengaruhi oleh perubahan suhu ruangan adalah ....",
+      "options": [
+        "Molaritas (M)",
+        "Molalitas (m) dan fraksi mol (X)",
+        "Persen volume (% v/v)",
+        "Persen berat per volume (% b/v)",
+        "Normalitas berbasis liter larutan"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Sebanyak 50 mL larutan HCl 6,0 M diencerkan dengan akuades hingga volumenya tepat 300 mL. Kemolaran larutan HCl setelah pengenceran adalah ....",
+      "options": [
+        "0,5 M",
+        "1,5 M",
+        "1,0 M",
+        "2,0 M",
+        "3,0 M"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika 200 mL larutan NaOH 0,4 M dicampurkan dengan 300 mL larutan NaOH 0,9 M, maka kemolaran larutan campurannya adalah ....",
+      "options": [
+        "0,50 M",
+        "0,60 M",
+        "0,65 M",
+        "0,70 M",
+        "0,80 M"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Larutan asam asetat CH₃COOH komersial berkadar 60% b/b memiliki massa jenis ρ = 1,05 g/mL (Mr = 60). Molaritas larutan tersebut adalah ....",
+      "options": [
+        "6,0 M",
+        "8,4 M",
+        "9,5 M",
+        "12,0 M",
+        "10,5 M"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Suatu sampel air sumur seberat 2 kg mengandung 10 mg ion kalsium (Ca²⁺). Kadar ion Ca²⁺ tersebut dalam satuan bpj (ppm) adalah ....",
+      "options": [
+        "2 bpj",
+        "10 bpj",
+        "5 bpj",
+        "20 bpj",
+        "0,5 bpj"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 2 mol etanol dilarutkan bersama 8 mol air murni. Nilai fraksi mol etanol (X etanol) dalam larutan tersebut adalah ....",
+      "options": [
+        "0,10",
+        "0,25",
+        "0,40",
+        "0,80",
+        "0,20"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Untuk mengencerkan 100 mL larutan KOH 2,0 M menjadi KOH 0,5 M, volume akuades yang harus ditambahkan adalah ....",
+      "options": [
+        "400 mL",
+        "300 mL",
+        "200 mL",
+        "100 mL",
+        "500 mL"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Alat gelas laboratorium yang paling tepat digunakan untuk menepatkan volume akhir pembuatan larutan standar secara akurat adalah ....",
+      "options": [
+        "Gelas kimia (beaker glass)",
+        "Tabung reaksi",
+        "Cawan penguap",
+        "Labu ukur (volumetric flask)",
+        "Erlenmeyer"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada pengenceran larutan asam kuat pekat di laboratorium, tindakan keselamatan yang WAJIB dilakukan adalah ....",
+      "options": [
+        "Menuangkan asam pekat perlahan ke dalam air dingin lewat dinding wadah sambil diaduk",
+        "Menuangkan air sekaligus ke dalam asam pekat tanpa diaduk",
+        "Memanaskan asam pekat sebelum ditambahkan air",
+        "Menggunakan gelas plastik agar tidak pecah oleh panas",
+        "Menutup rapat labu ukur sebelum asam dan air bercampur"
+      ],
+      "answer": 0
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Kesalahan perhitungan apa yang paling sering terjadi saat membedakan volume larutan akhir (V₂) dengan volume air tambahan (ΔV), dan bagaimana cara mencegahnya?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Menurutmu, mengapa ketelitian membaca miniskus pada labu ukur sangat memengaruhi akurasi percobaan kimia berikutnya?"
+    }
+  ]
+}

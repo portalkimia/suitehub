@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "aldehida-keton-identifikasi-12",
+  "meta": {
+    "judul": "Aldehida, Keton, dan Uji Identifikasi Kimia (Tollens & Fehling)",
+    "subjudul": "Memahami struktur gugus karbonil (C=O), tata nama IUPAC & trivial alkanal dan alkanon, isomer fungsi CₙH₂ₙO, serta reaksi redoks uji Tollens dan Fehling untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Tata nama dan penomoran rantai alkana bercabang",
+      "Klasifikasi alkohol primer, sekunder, dan reaksi oksidasi alkohol",
+      "Konsep reaksi redoks dan bilangan oksidasi"
+    ],
+    "kataKunci": [
+      "gugus karbonil",
+      "aldehida",
+      "alkanal",
+      "keton",
+      "alkanon",
+      "isomer fungsi",
+      "uji Tollens",
+      "uji Fehling"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan struktur gugus karbonil pada aldehida (R–CHO) dan keton (R–CO–R′) serta menamainya sesuai aturan IUPAC dan trivial.",
+      "Menganalisis pasangan isomer fungsi antara alkanal dan alkanon berumus molekul CₙH₂ₙO serta membandingkan titik didihnya terhadap alkohol.",
+      "Menjelaskan prinsip reaksi redoks pada uji Tollens (cermin perak Ag) dan uji Fehling (endapan merah bata Cu₂O) untuk membedakan aldehida dari keton."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "فِي سِدْرٍ مَّخْضُودٍ ۝ وَطَلْحٍ مَّنضُودٍ",
+    "arti": "(Mereka) berada di antara pohon bidara yang tidak berduri, dan pohon pisang yang bersusun-susun (buahnya).",
+    "sumber": "QS. Al-Waqi'ah (56): 28–29",
+    "tadabbur": "Aroma harum alami pada buah pisang, kayu manis (sinamaldehida), dan vanila (vanilin) lahir dari senyawa organik bergugus karbonil. Kilau cermin perak pada uji Tollens juga memantulkan keserasian hukum redoks yang Allah tetapkan di alam."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Aldehida, Keton, dan Uji Identifikasi",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ak-karbonil",
+        "label": "Gugus Karbonil (C=O)",
+        "ringkasan": "Aldehida (R–CHO) punya atom H pada C karbonil (ujung); keton (R–CO–R′) mengapit C karbonil di antara dua alkil.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ak-tatanama",
+        "label": "Tata Nama & Isomer CₙH₂ₙO",
+        "ringkasan": "Alkanal berakhiran -al (C-1 selalu –CHO); alkanon berakhiran -on (minimal 3 atom C, propanon).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ak-tollens",
+        "label": "Uji Tollens (Cermin Perak)",
+        "ringkasan": "Aldehida mereduksi [Ag(NH₃)₂]⁺ menjadi cermin perak Ag(s) dengan rasio 1 mol aldehida : 2 mol Ag.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ak-fehling",
+        "label": "Uji Fehling & Reduksi",
+        "ringkasan": "Aldehida mereduksi Cu²⁺ basa menjadi endapan merah bata Cu₂O(s); reduksi H₂ menghasilkan alkohol 1°/2°.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ak-qc",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Ketiadaan ikatan H sesama molekul, batasan uji keton sederhana, formalin, aseton, dan vanilin.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Rumus Umum & Isomer Fungsi",
+      "rumus": "CₙH₂ₙO  (aldehida: n ≥ 1 || keton: n ≥ 3)",
+      "keterangan": "Aldehida dan keton berjumlah karbon sama (n ≥ 3) membentuk pasangan isomer fungsi."
+    },
+    {
+      "label": "Reaksi Uji Tollens (Aldehida)",
+      "rumus": "R–CHO + 2 [Ag(NH₃)₂]⁺ + 3 OH⁻ → R–COO⁻ + 2 Ag(s)↓ + 4 NH₃ + 2 H₂O",
+      "keterangan": "Terbentuk cermin perak Ag; 1 mol aldehida menghasilkan 2 mol logam Ag."
+    },
+    {
+      "label": "Reaksi Uji Fehling / Benedict",
+      "rumus": "R–CHO + 2 Cu²⁺ + 5 OH⁻ → R–COO⁻ + Cu₂O(s)↓ + 3 H₂O",
+      "keterangan": "Terbentuk endapan merah bata Cu₂O; 1 mol aldehida menghasilkan 1 mol Cu₂O."
+    },
+    {
+      "label": "Stoikiometri Penentuan Aldehida",
+      "rumus": "n(R–CHO) = [[n(Ag)|2]] = [[m(Ag)|2 · Ar(Ag)]] || n(R–CHO) = n(Cu₂O) = [[m(Cu₂O)|Mr(Cu₂O)]]",
+      "keterangan": "Digunakan untuk menghitung mol atau Mr aldehida dari massa endapan Ag atau Cu₂O."
+    },
+    {
+      "label": "Reduksi (Hidrogenasi Katalitik)",
+      "rumus": "R–CHO + H₂ → R–CH₂OH (alkohol 1°) || R–CO–R′ + H₂ → R–CH(OH)–R′ (alkohol 2°)",
+      "keterangan": "Katalis Ni atau Pt membedakan produk alkohol primer (dari aldehida) dan sekunder (dari keton)."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Gugus Aldehida",
+      "nilai": "–CHO (terminal, C-1)",
+      "catatan": "Akhiran IUPAC: -al (alkanal)"
+    },
+    {
+      "simbol": "Gugus Keton",
+      "nilai": "–CO– (internal, C ≥ 2)",
+      "catatan": "Akhiran IUPAC: -on (alkanon)"
+    },
+    {
+      "simbol": "Ar Ag (Tollens)",
+      "nilai": "108 g/mol",
+      "catatan": "Biloks Ag turun +1 → 0 (cermin perak)"
+    },
+    {
+      "simbol": "Mr Cu₂O (Fehling)",
+      "nilai": "143 g/mol (Ar Cu = 63,5)",
+      "catatan": "Biloks Cu turun +2 → +1 (merah bata)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa larutan bening pereaksi Tollens langsung membentuk lapisan cermin perak berkilau saat dipanaskan bersama etanal, tetapi tetap bening tak bereaksi ketika dicampur aseton?",
+    "narasi": [
+      "Baik etanal maupun aseton sama-sama memiliki ==gugus karbonil (C=O)== yang polar. Namun, etanal tergolong ==aldehida (alkanal)== yang masih mengikat satu atom hidrogen langsung pada karbon karbonilnya (–CHO), sehingga sangat mudah dioksidasi menjadi ion karboksilat.",
+      "Sebaliknya, aseton adalah ==keton (alkanon)== yang karbon karbonilnya diapit dua gugus alkil tanpa atom hidrogen karbonil. Perbedaan struktur mikroskopis inilah yang memisahkan hasil ==uji Tollens (cermin perak Ag)== dan ==uji Fehling (endapan merah bata Cu₂O)==."
+    ],
+    "gambar": {
+      "src": "./assets/img/aldehida-keton-identifikasi-12/fenomena.webp",
+      "alt": "Perbandingan dua tabung reaksi uji identifikasi gugus karbonil: tabung kiri berisi aldehida membentuk cermin perak Tollens dan endapan merah bata Fehling, sedangkan tabung kanan berisi keton tetap jernih dan biru.",
+      "caption": "Diferensiasi visual aldehida vs keton: aldehida mereduksi pereaksi Tollens dan Fehling, sedangkan keton sederhana negatif terhadap kedua pereaksi.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "ak-hs-aldehida",
+          "x": 12,
+          "y": 24,
+          "label": "Struktur Aldehida (R–CHO)",
+          "penjelasan": "Atom karbon karbonil (C=O) berada di ujung rantai dan mengikat satu atom H reaktif sehingga mudah teroksidasi."
+        },
+        {
+          "id": "ak-hs-tollens",
+          "x": 14,
+          "y": 78,
+          "label": "Uji Tollens: Cermin Perak Ag(s)",
+          "penjelasan": "Ion kompleks [Ag(NH₃)₂]⁺ tereduksi oleh aldehida menjadi endapan tipis logam perak mengkilap pada dinding kaca."
+        },
+        {
+          "id": "ak-hs-keton",
+          "x": 86,
+          "y": 22,
+          "label": "Struktur Keton (R–CO–R′)",
+          "penjelasan": "Gugus karbonil diapit dua gugus alkil (tanpa ikatan C–H pada karbonil) sehingga tahan terhadap oksidator lemah Tollens dan Fehling."
+        },
+        {
+          "id": "ak-hs-fehling",
+          "x": 88,
+          "y": 76,
+          "label": "Uji Fehling: Endapan Merah Bata Cu₂O",
+          "penjelasan": "Aldehida mereduksi Cu²⁺ biru menjadi tembaga(I) oksida Cu₂O berwarna merah bata, sedangkan keton tetap biru jernih."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Gugus Karbonil (C=O): Struktur, Polaritas, & Sifat Fisis",
+      "layout": "split",
+      "paragraf": [
+        "==Gugus karbonil (C=O)== terdiri atas atom karbon berhibridisasi sp² yang berikatan rangkap dengan oksigen elektronegatif, menghasilkan dipol permanen (Cδ⁺=Oδ⁻). Pada ==aldehida (R–CHO)== gugus karbonil terletak di ujung rantai sehingga masih mengikat satu atom H, sedangkan pada ==keton (R–CO–R′)== gugus karbonil diapit oleh dua gugus alkil.",
+        "Karena tidak memiliki atom H yang terikat langsung pada oksigen (tidak ada ikatan O–H), ==molekul aldehida dan keton tidak dapat membentuk ikatan hidrogen antarmolekul sesamanya==. Akibatnya, titik didih keduanya lebih tinggi dari alkana bermassa mirip, tetapi jauh lebih rendah daripada alkohol. Namun, atom O karbonil tetap dapat menjadi akseptor ikatan hidrogen sehingga suku rendah (metanal hingga butanal/propanon) larut baik dalam air."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Struktur & Sifat Aldehida vs Keton",
+          "kolom": ["Aspek Pembanding", "Aldehida (Alkanal)", "Keton (Alkanon)"],
+          "baris": [
+            ["Rumus Gugus Fungsi", "==R–CHO== (karbonil terminal)", "==R–CO–R′== (karbonil internal)"],
+            ["Rumus Umum", "CₙH₂ₙO (mulai n = 1)", "CₙH₂ₙO (mulai n = 3)"],
+            ["Ikatan H Sesama Molekul", "Tidak ada (hanya dipol-dipol)", "Tidak ada (hanya dipol-dipol)"],
+            ["Oksidasi Sedang / Tollens / Fehling", "==Mudah teroksidasi== (positif)", "==Tahan oksidasi ringan== (negatif)"],
+            ["Produk Reduksi (H₂/Ni)", "Alkohol primer (R–CH₂OH)", "Alkohol sekunder (R–CH(OH)–R′)"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "functional-groups" },
+        "caption": "Bandingkan respons aldehida, keton, alkohol, eter, dan asam karboksilat pada uji Tollens, Fehling, serta logam Na."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Tata Nama IUPAC, Trivial, & Isomer Fungsi CₙH₂ₙO",
+      "layout": "wide",
+      "paragraf": [
+        "Aldehida dan keton dengan jumlah atom karbon yang sama (mulai ==n ≥ 3==) merupakan pasangan ==isomer fungsi== karena sama-sama berumus molekul ==CₙH₂ₙO== tetapi berbeda letak dan jenis gugus fungsinya. Contoh paling sederhana adalah ==propanal (CH₃CH₂CHO)== dan ==propanon (CH₃COCH₃)== yang sama-sama memiliki rumus C₃H₆O.",
+        "Dalam tata nama trivial, alkanal sering dinamai mengikuti nama asam karboksilat pasangannya (misalnya HCHO = formaldehida, CH₃CHO = asetaldehida), sedangkan alkanon dinamai dengan menyebutkan kedua gugus alkil di kiri-kanan karbonil diikuti kata keton (misalnya CH₃COCH₃ = dimetil keton atau aseton; CH₃COC₂H₅ = etil metil keton)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Aturan Emas Penamaan IUPAC Alkanal dan Alkanon",
+          "langkah": [
+            "==Aldehida (Alkanal)==: pilih rantai terpanjang yang memuat gugus –CHO. Karbon pada –CHO SELALU bernomor 1 sehingga nomor posisi –CHO tidak perlu ditulis. Ganti akhiran -a alkana menjadi ==-al== (contoh: CH₃–CH(CH₃)–CH₂–CHO = 3-metilbutanal).",
+            "==Keton (Alkanon)==: pilih rantai terpanjang yang memuat gugus –CO–. Beri nomor dari ujung yang paling dekat ke gugus –CO– agar gugus karbonil memperoleh nomor sekecil mungkin. Ganti akhiran -a menjadi ==-on== (contoh: CH₃–CO–CH₂–CH₂–CH₃ = pentan-2-on).",
+            "==Urutan Cabang==: jika terdapat lebih dari satu cabang alkil, tulis secara alfabetis dengan memberi tanda hubung antara angka dan huruf (contoh: CH₃–CH(CH₃)–CO–CH₃ = 3-metilbutan-2-on)."
+          ],
+          "kesimpulan": "Keton terkecil beratom C = 3 (propanon), sedangkan aldehida terkecil beratom C = 1 (metanal)."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Uji Tollens: Reaksi Redoks & Stoikiometri Cermin Perak",
+      "layout": "split",
+      "paragraf": [
+        "==Pereaksi Tollens== dibuat dengan mencampurkan larutan perak nitrat (AgNO₃) dengan amonia (NH₃) berlebih hingga endapan Ag₂O larut membentuk ion kompleks diamminaperak(I), ==[Ag(NH₃)₂]⁺==. Dalam suasana basa dan pemanasan lembut, aldehida bertindak sebagai reduktor kuat yang mereduksi ion Ag⁺ menjadi endapan logam perak murni pada dinding kaca.",
+        "==Keton tidak bereaksi== dengan pereaksi Tollens karena tidak mempunyai atom H pada gugus karbonil untuk dioksidasi menjadi asam karboksilat. Secara kuantitatif, setiap 1 mol gugus –CHO mengendapkan tepat ==2 mol Ag(s)==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Uji Cermin Perak Tollens",
+          "syarat": "Aldehida alifatik maupun aromatik (seperti benzaldehida) dalam basa amoniakal hangat",
+          "rumus": "R–CHO + 2 [Ag(NH₃)₂]⁺ + 3 OH⁻ → R–COO⁻ + 2 Ag(s)↓ + 4 NH₃ + 2 H₂O || n(aldehida) = [[n(Ag)|2]] = [[m(Ag)|2 · Ar(Ag)]]",
+          "kapanDipakai": "Membedakan aldehida (+) dari keton (−) serta menghitung mol/Mr aldehida dari massa Ag",
+          "keterangan": [
+            { "simbol": "R–CHO", "arti": "molekul aldehida (reduktor)", "satuan": "mol" },
+            { "simbol": "[Ag(NH₃)₂]⁺", "arti": "oksidator kompleks perak(I) Tollens", "satuan": "mol" },
+            { "simbol": "Ag(s)", "arti": "endapan cermin perak (Ar = 108)", "satuan": "gram / mol" }
+          ],
+          "catatan": "Asam format (HCOOH) dan gula pereduksi tertentu yang dapat membentuk gugus aldehida dalam basa juga memberi hasil positif Tollens."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "functional-groups" },
+        "caption": "Pilih Aldehida dan Keton untuk membandingkan hasil uji Tollens secara langsung."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Uji Fehling / Benedict, Oksidasi Kuat, & Reaksi Reduksi",
+      "layout": "wide",
+      "paragraf": [
+        "==Pereaksi Fehling== terdiri atas Fehling A (larutan CuSO₄ biru) dan Fehling B (garam natrium kalium tartrat dalam NaOH basa). Ion kompleks ==Cu²⁺== berwarna biru tua akan direduksi oleh aldehida alifatik saat dipanaskan menjadi endapan ==tembaga(I) oksida (Cu₂O) berwarna merah bata==.",
+        "Selain reaksi oksidasi, gugus karbonil pada aldehida dan keton juga dapat mengalami ==reaksi reduksi (adisi H₂)== dengan katalis Ni atau Pt: ==aldehida tereduksi menjadi alkohol primer==, sedangkan ==keton tereduksi menjadi alkohol sekunder==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Uji Fehling / Benedict (Endapan Merah Bata)",
+          "syarat": "Aldehida alifatik dalam larutan basa hangat (keton sederhana & benzaldehida negatif Fehling)",
+          "rumus": "R–CHO + 2 Cu²⁺ + 5 OH⁻ → R–COO⁻ + Cu₂O(s)↓ + 3 H₂O || n(aldehida) = n(Cu₂O) = [[m(Cu₂O)|Mr(Cu₂O)]] = [[n(Cu²⁺)|2]]",
+          "kapanDipakai": "Identifikasi aldehida alifatik/gula pereduksi serta perhitungan massa endapan Cu₂O",
+          "keterangan": [
+            { "simbol": "Cu²⁺", "arti": "kompleks tembaga(II) berwarna biru (oksidator)", "satuan": "mol" },
+            { "simbol": "Cu₂O(s)", "arti": "endapan merah bata (Mr = 143)", "satuan": "gram / mol" }
+          ],
+          "catatan": "Perhatikan rasio koefisien: 1 mol R–CHO menghasilkan 2 mol Ag (Tollens), tetapi menghasilkan 1 mol Cu₂O (Fehling)."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Penerapan Senyawa Karbonil",
+      "layout": "wide",
+      "paragraf": [
+        "Pastikan konsep ikatan hidrogen, penomoran karbonil, dan batasan uji Fehling tidak tertukar sebelum mengerjakan soal evaluasi."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Umum tentang Aldehida dan Keton",
+          "item": [
+            {
+              "salah": "Aldehida dan keton memiliki ikatan hidrogen antarmolekul karena mengandung atom O.",
+              "benar": "Antarmolekul sesama aldehida atau sesama keton TIDAK terdapat ikatan hidrogen.",
+              "alasan": "Ikatan hidrogen hanya terbentuk jika atom H terikat langsung pada F, O, atau N; keduanya hanya menjadi akseptor ikatan H dari air."
+            },
+            {
+              "salah": "Penomoran gugus –CHO pada aldehida ditulis dengan angka posisi, misalnya 1-butanal.",
+              "benar": "Cukup ditulis butanal (gugus –CHO selalu menempati karbon nomor 1).",
+              "alasan": "Karena bersifat terminal dan berprioritas lebih tinggi dari alkil, angka 1 tidak perlu dicantumkan pada alkanal sederhana."
+            },
+            {
+              "salah": "Uji Fehling positif selalu berarti sampel tersebut adalah glukosa.",
+              "benar": "Uji Fehling mendeteksi sifat pereduksi (aldehida alifatik, maltosa, fruktosa melalui enediol), bukan khusus glukosa.",
+              "alasan": "Pemeriksaan glukosa darah klinis modern memakai biosensor enzimatik spesifik, bukan uji Fehling."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Senyawa Karbonil di Sekitar Kita",
+          "item": [
+            {
+              "tag": "Laboratorium",
+              "konteks": "Formalin (Larutan Metanal)",
+              "penjelasan": "Larutan metanal (HCHO) 37–40% dipakai untuk mengawetkan spesimen biologi dan disinfektan, namun beracun dan dilarang keras sebagai pengawet pangan."
+            },
+            {
+              "tag": "Pelarut Industri",
+              "konteks": "Aseton (Propanon)",
+              "penjelasan": "Keton paling sederhana yang melarutkan zat polar maupun nonpolar ringan, lazim dipakai pada pembersih cat kuku dan pelarut laboratorium."
+            },
+            {
+              "tag": "Aroma Alami",
+              "konteks": "Vanilin & Sinamaldehida",
+              "penjelasan": "Keduanya merupakan senyawa aldehida aromatik alami pemberi aroma khas vanila dan kayu manis dalam industri pangan serta parfum."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Mr dan Nama Alkanal dari Uji Tollens",
+      "soal": "Sebanyak 2,2 g suatu alkanal (R–CHO) bereaksi sempurna dengan pereaksi Tollens berlebih dan menghasilkan 10,8 g endapan cermin perak (Ar Ag = 108, C = 12, H = 1, O = 16). Tentukan Mr dan nama IUPAC alkanal tersebut.",
+      "diketahui": [
+        "m(alkanal) = 2,2 g",
+        "m(Ag) = 10,8 g",
+        "Ar Ag = 108",
+        "1 mol alkanal → 2 mol Ag"
+      ],
+      "strategi": "Hitung mol Ag, bagi 2 untuk memperoleh mol alkanal, lalu tentukan Mr = m / n dan cari nilai n pada CₙH₂ₙO.",
+      "langkahPenyelesaian": [
+        "n(Ag) = 10,8 / 108 = 0,10 mol.",
+        "n(alkanal) = n(Ag) / 2 = 0,10 / 2 = 0,05 mol.",
+        "Mr(alkanal) = 2,2 / 0,05 = 44 g/mol.",
+        "Rumus umum CₙH₂ₙO → 12n + 2n + 16 = 44 → 14n = 28 → n = 2 (CH₃CHO)."
+      ],
+      "jawabanAkhir": "Mr = 44; senyawa tersebut adalah etanal (asetaldehida)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Massa Endapan Cu₂O pada Uji Fehling",
+      "soal": "Sebanyak 0,05 mol propanal (CH₃CH₂CHO) dipanaskan dengan pereaksi Fehling berlebih hingga bereaksi sempurna. Hitung massa endapan merah bata Cu₂O yang terbentuk (Ar Cu = 63,5; O = 16).",
+      "diketahui": [
+        "n(propanal) = 0,05 mol",
+        "Mr Cu₂O = 2(63,5) + 16 = 143",
+        "1 mol R–CHO → 1 mol Cu₂O"
+      ],
+      "strategi": "Gunakan rasio koefisien 1 : 1 antara aldehida dan Cu₂O, kemudian kalikan dengan Mr Cu₂O.",
+      "langkahPenyelesaian": [
+        "n(Cu₂O) = 1 × n(propanal) = 0,05 mol.",
+        "m(Cu₂O) = 0,05 × 143 = 7,15 g."
+      ],
+      "jawabanAkhir": "Massa endapan merah bata Cu₂O = 7,15 g."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Tata Nama IUPAC & Isomer Fungsi C₅H₁₀O",
+      "soal": "Berikan nama IUPAC untuk struktur CH₃–CH(CH₃)–CH₂–CHO dan tuliskan dua nama IUPAC isomer fungsinya yang termasuk golongan keton (C₅H₁₀O).",
+      "diketahui": [
+        "Gugus fungsi –CHO berada di ujung (C-1)",
+        "Jumlah atom C total = 5 (rumus C₅H₁₀O)"
+      ],
+      "strategi": "Nomor C-1 dari gugus –CHO untuk menamai aldehida, lalu pindahkan gugus karbonil C=O ke posisi internal untuk membentuk keton.",
+      "langkahPenyelesaian": [
+        "Rantai utama terpanjang memuat –CHO ada 4 karbon (butanal), dengan cabang metil di C-3 → 3-metilbutanal.",
+        "Isomer fungsi keton berumus C₅H₁₀O antara lain pentan-2-on (CH₃–CO–CH₂–CH₂–CH₃), pentan-3-on (CH₃–CH₂–CO–CH₂–CH₃), dan 3-metilbutan-2-on."
+      ],
+      "jawabanAkhir": "Nama IUPAC: 3-metilbutanal; contoh isomer keton: pentan-2-on dan pentan-3-on."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Membedakan Dua Botol Tak Berlabel (C₃H₆O)",
+      "soal": "Di laboratorium terdapat dua botol cairan jernih tak berlabel yang diketahui masing-masing berisi propanal dan propanon. Bagaimana prosedur uji kimia untuk membedakan isi kedua botol tersebut?",
+      "diketahui": [
+        "Propanal = aldehida (CH₃CH₂CHO)",
+        "Propanon = keton (CH₃COCH₃)"
+      ],
+      "strategi": "Pilih pereaksi oksidator lemah spesifik seperti Tollens atau Fehling.",
+      "langkahPenyelesaian": [
+        "Ambil masing-masing sampel ke dalam dua tabung reaksi, lalu tambahkan pereaksi Tollens dan panaskan dalam penangas air.",
+        "Botol yang membentuk lapisan cermin perak (Ag) di dinding tabung adalah propanal; botol yang tetap jernih tanpa cermin perak adalah propanon.",
+        "Sebagai alternatif, uji Fehling akan menghasilkan endapan merah bata Cu₂O hanya pada botol berisi propanal."
+      ],
+      "jawabanAkhir": "Uji dengan pereaksi Tollens (atau Fehling): propanal positif, propanon negatif."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Stoikiometri Uji Tollens",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 2,9 g suatu alkanal (CₙH₂ₙO) bereaksi sempurna dengan pereaksi Tollens berlebih menghasilkan 10,8 g endapan perak (Ar Ag = 108; C = 12, H = 1, O = 16). Tentukan Mr dan rumus molekul alkanal tersebut."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Stoikiometri Uji Fehling",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 1,1 g etanal (Mr = 44) dipanaskan dengan pereaksi Fehling berlebih hingga seluruh etanal habis bereaksi. Hitung massa endapan Cu₂O (Mr = 143) yang terbentuk."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Tata Nama & Isomer Fungsi",
+      "tipe": "konsep",
+      "soal": "Tuliskan nama IUPAC dari senyawa CH₃–CH₂–CO–CH(CH₃)–CH₃, lalu tentukan nama IUPAC satu isomer fungsinya yang berupa aldehida berantai lurus."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Titik Didih & Ikatan Hidrogen",
+      "tipe": "konsep",
+      "soal": "Propanal (Mr = 58) mendidih pada 49 °C, sedangkan propan-1-ol (Mr = 60) mendidih pada 97 °C. Jelaskan mengapa perbedaan titik didih keduanya sangat besar meskipun massa molekul relatifnya hampir sama."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Analisis Uji Identifikasi",
+      "tipe": "konsep",
+      "soal": "Senyawa X berumus molekul C₄H₈O. Ketika diuji dengan pereaksi Fehling, larutan tetap berwarna biru jernih, dan ketika direduksi dengan gas H₂ (katalis Ni) terbentuk suatu alkohol sekunder. Identifikasilah senyawa X tersebut dan jelaskan alasannya."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Gugus fungsi khas yang dimiliki oleh golongan senyawa aldehida (alkanal) adalah ....",
+      "options": [
+        "–OH",
+        "–O–",
+        "–CHO",
+        "–CO–",
+        "–COOH"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nama IUPAC yang tepat untuk senyawa keton dengan rumus struktur CH₃–CH(CH₃)–CO–CH₃ adalah ....",
+      "options": [
+        "2-metilbutan-3-on",
+        "3-metilbutan-2-on",
+        "2-metilbutanal",
+        "3-metilbutanal",
+        "Pentanon"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pasangan senyawa berikut yang merupakan isomer fungsi adalah ....",
+      "options": [
+        "Propanal dan propanon",
+        "Etanal dan etanol",
+        "Propanon dan butanon",
+        "Metanal dan asam metanoat",
+        "Butanal dan butan-1-ol"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Suatu senyawa berumus molekul C₃H₆O tidak menghasilkan cermin perak saat diuji Tollens dan tetap biru jernih pada uji Fehling. Senyawa tersebut adalah ....",
+      "options": [
+        "Propanal",
+        "Propan-1-ol",
+        "Metoksietana",
+        "Propanon",
+        "Asam propanoat"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pengamatan yang tepat saat larutan etanal dipanaskan dengan pereaksi Fehling adalah ....",
+      "options": [
+        "Terbentuk cermin perak mengkilap pada dinding tabung",
+        "Timbul gelembung gas hidrogen secara spontan",
+        "Terbentuk endapan putih perak klorida",
+        "Larutan berubah ungu seperti uji biuret",
+        "Terbentuk endapan merah bata Cu₂O"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Reduksi butanon (CH₃–CO–CH₂–CH₃) dengan gas H₂ berkatalis Ni menghasilkan senyawa ....",
+      "options": [
+        "Butan-2-ol",
+        "Butan-1-ol",
+        "Butanal",
+        "Asam butanoat",
+        "2-metilpropan-1-ol"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Oksidasi sempurna 0,2 mol propanal menggunakan pereaksi Tollens berlebih akan menghasilkan endapan perak (Ar Ag = 108) sebanyak ....",
+      "options": [
+        "10,8 g",
+        "21,6 g",
+        "32,4 g",
+        "43,2 g",
+        "54,0 g"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pernyataan yang BENAR mengenai perbandingan sifat fisis etanal dan etanol adalah ....",
+      "options": [
+        "Etanal mendidih lebih tinggi karena memiliki ikatan hidrogen antarmolekul",
+        "Etanol mendidih lebih tinggi karena membentuk ikatan hidrogen antarmolekul",
+        "Keduanya memiliki titik didih identik karena jumlah karbon sama",
+        "Etanal tidak dapat berinteraksi dengan molekul air sama sekali",
+        "Etanal selalu berwujud padat pada suhu ruang"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nama trivial yang lazim untuk metanal (HCHO) dan propanon (CH₃COCH₃) secara berturut-turut adalah ....",
+      "options": [
+        "Asetaldehida dan metil etil keton",
+        "Butiraldehida dan dietil keton",
+        "Formaldehida dan aseton",
+        "Propionaldehida dan formaldehida",
+        "Valeraldehida dan benzofenon"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Suatu senyawa berumus molekul C₄H₈O memberikan hasil positif berupa cermin perak dengan pereaksi Tollens. Jika senyawa ini direduksi oleh H₂/Ni, produk yang mungkin terbentuk adalah ....",
+      "options": [
+        "Butan-2-ol",
+        "2-metilpropan-2-ol",
+        "Asam butanoat",
+        "Butanon",
+        "Butan-1-ol atau 2-metilpropan-1-ol"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa keberadaan satu atom H pada gugus –CHO membuat sifat kimia aldehida jauh lebih reaktif terhadap Tollens dan Fehling dibandingkan keton?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana cara cepat yang kamu gunakan agar tidak tertukar antara rasio stoikiometri Ag (uji Tollens) dan Cu₂O (uji Fehling)?"
+    }
+  ]
+}

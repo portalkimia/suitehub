@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "id": "termokimia-kalorimetri-11",
+  "meta": {
+    "judul": "Termokimia, Perubahan Entalpi (ΔH), dan Kalorimetri",
+    "subjudul": "Membedakan sistem dan lingkungan, reaksi eksoterm vs endoterm, jenis-jenis entalpi standar, serta perhitungan kalorimetri tekanan tetap dan bom untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "1",
+    "topik": "Bab 2: Termokimia",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Konsep mol (n = m / Mr dan n = M · V)",
+      "Penyetaraan persamaan reaksi kimia",
+      "Perubahan suhu ΔT = T_akhir − T_awal dan satuan energi (Joule / kJ)"
+    ],
+    "kataKunci": [
+      "termokimia",
+      "sistem dan lingkungan",
+      "eksoterm",
+      "endoterm",
+      "perubahan entalpi",
+      "kalorimetri",
+      "entalpi standar"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan sistem (terbuka, tertutup, terisolasi) dengan lingkungan serta arah aliran kalor pada reaksi eksoterm dan endoterm.",
+      "Menulis dan menyetel nilai ΔH pada persamaan termokimia sesuai koefisien reaksi serta memaknai ΔHf°, ΔHd°, dan ΔHc°.",
+      "Menghitung perubahan entalpi reaksi (ΔH) secara tepat dari data percobaan kalorimeter sederhana maupun kalorimeter bom dengan tanda aljabar yang benar."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "أَفَرَأَيْتُمُ النَّارَ الَّتِي تُورُونَ ۝ أَأَنْتُمْ أَنْشَأْتُمْ شَجَرَتَهَا أَمْ نَحْنُ الْمُنْشِئُونَ ۝ نَحْنُ جَعَلْنَاهَا تَذْكِرَةً وَمَتَاعًا لِلْمُقْوِينَ",
+    "arti": "Maka pernahkah kamu memperhatikan tentang api yang kamu nyalakan (dengan kayu)? Kamukah yang menumbuhkan kayu itu ataukah Kami yang menumbuhkannya? Kami menjadikannya (api itu) untuk peringatan dan bahan yang berguna bagi musafir.",
+    "sumber": "QS. Al-Waqi'ah (56): 71–73",
+    "tadabbur": "Energi kimia yang tersimpan di dalam serat kayu berawal dari cahaya matahari yang ditangkap melalui reaksi endotermik fotosintesis, lalu dilepaskan kembali saat kayu dibakar dalam reaksi eksotermik. Perubahan energi tidak pernah tercipta atau musnah, melainkan berpindah secara teratur menurut sunnatullah."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Termokimia & Kalorimetri",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya, lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "tk-sistem",
+        "label": "Sistem, Lingkungan & Kekekalan Energi",
+        "ringkasan": "Sistem adalah reaksi yang diamati; lingkungan adalah wadah/pelarut sekitarnya (q_sistem = −q_lingkungan).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "tk-exoendo",
+        "label": "Reaksi Eksoterm vs Endoterm",
+        "ringkasan": "Eksoterm melepas kalor ke lingkungan (ΔH < 0, suhu naik); endoterm menyerap kalor (ΔH > 0, suhu turun).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "tk-persamaan",
+        "label": "Persamaan Termokimia & ΔH°",
+        "ringkasan": "Nilai ΔH sebanding dengan mol koefisien dan tandanya berbalik jika arah reaksi dibalik.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "tk-kalori",
+        "label": "Perhitungan Kalorimetri",
+        "ringkasan": "q_larutan = m·c·ΔT; pada reaksi eksoterm q_larutan > 0 sehingga ΔH = −(q_larutan + q_kal) / n < 0.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "tk-app",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Meluruskan jebakan tanda ΔH vs ΔT serta penerapan kompres hangat, kompres dingin, dan nilai kalor pangan.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Kalor yang Diterima/Dilepas Larutan",
+      "rumus": "q_larutan = m · c · ΔT || ΔT = T_akhir − T_awal",
+      "keterangan": "Untuk larutan encer, massa m (g) diambil dari total volume (mL) × massa jenis (~1,0 g/mL)."
+    },
+    {
+      "label": "Neraca Kalor Kalorimeter (Kapasitas C_kal)",
+      "rumus": "q_reaksi = −(q_larutan + q_kalorimeter) || q_kalorimeter = C_kal · ΔT",
+      "keterangan": "Jika wadah kalorimeter bersifat isolator ideal, C_kal ≈ 0 sehingga q_reaksi = −q_larutan."
+    },
+    {
+      "label": "Perubahan Entalpi Molar Reaksi",
+      "rumus": "ΔH = [[q_reaksi|n]] = −[[m · c · ΔT + C_kal · ΔT|n]]",
+      "keterangan": "Pastikan konversi J → kJ (dibagi 1.000) agar ΔH bersatuan kJ/mol."
+    },
+    {
+      "label": "Aturan Persamaan Termokimia",
+      "rumus": "Reaksi dibalik → ΔH × (−1) || Koefisien dikali k → ΔH × k",
+      "keterangan": "Wujud zat (s, l, g, aq) wajib dituliskan karena perubahan fasa mengubah nilai ΔH."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "c air",
+      "nilai": "4,18 atau 4,2 J/(g·°C)",
+      "catatan": "Kalor jenis air / larutan encer (ikuti nilai soal)"
+    },
+    {
+      "simbol": "ρ larutan encer",
+      "nilai": "1,0 g/mL",
+      "catatan": "100 mL larutan setara 100 g"
+    },
+    {
+      "simbol": "Keadaan standar (°)",
+      "nilai": "298 K (25 °C), 1 atm",
+      "catatan": "Acuan ΔHf°, ΔHd°, dan ΔHc°"
+    },
+    {
+      "simbol": "ΔH° netralisasi kuat",
+      "nilai": "−57,2 kJ/mol H₂O",
+      "catatan": "H⁺(aq) + OH⁻(aq) → H₂O(l)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa pencampuran larutan HCl dan NaOH dalam gelas kimia membuat dinding gelas terasa hangat, sedangkan pelarutan pupuk urea atau amonium nitrat dalam air justru terasa dingin?",
+    "narasi": [
+      "Ketika HCl dan NaOH bereaksi, energi kimia reaktan lebih tinggi daripada produknya. Selisih energi tersebut dilepaskan ke pelarut air sehingga ==suhu larutan naik (ΔT > 0) dan perubahan entalpi reaksi bernilai negatif (ΔH < 0, reaksi eksoterm)==.",
+      "Sebaliknya, saat garam amonium nitrat melarut di dalam air, proses pelarutan menyerap energi dari molekul air di sekitarnya. Akibatnya ==suhu air turun (ΔT < 0) dan reaksi memiliki ΔH > 0 (endoterm)==. Alat yang mengukur aliran kalor secara terisolasi dari perubahan suhu ini disebut ==kalorimeter==."
+    ],
+    "gambar": {
+      "src": "./assets/img/termokimia-kalorimetri-11/fenomena.webp",
+      "alt": "Skema kalorimeter berdinding isolator dengan termometer merah di sisi kiri dan diagram profil energi reaksi eksoterm di sisi kanan.",
+      "caption": "Pengukuran perubahan suhu (ΔT) di dalam kalorimeter terisolasi (kiri) untuk menentukan selisih entalpi (ΔH) antara reaktan dan produk (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "tk-hs-thermo",
+          "x": 29,
+          "y": 15,
+          "label": "Termometer Pengukur ΔT",
+          "penjelasan": "Mencatat suhu awal (T_awal) dan suhu puncak atau minimum (T_akhir) larutan sebagai indikator arah aliran kalor."
+        },
+        {
+          "id": "tk-hs-wall",
+          "x": 16,
+          "y": 74,
+          "label": "Wadah Kalorimeter & Pelarut",
+          "penjelasan": "Pelarut air dan dinding kalorimeter bertindak sebagai lingkungan yang menerima atau memberi kalor pada sistem reaksi."
+        },
+        {
+          "id": "tk-hs-ea",
+          "x": 68,
+          "y": 31,
+          "label": "Energi Aktivasi (Ea) & Reaktan",
+          "penjelasan": "Puncak penghalang energi yang harus dilampaui reaktan agar tumbukan efektif menghasilkan produk."
+        },
+        {
+          "id": "tk-hs-prod",
+          "x": 84,
+          "y": 65,
+          "label": "Tingkat Entalpi Produk (Eksoterm, ΔH < 0)",
+          "penjelasan": "Produk berada di tingkat energi lebih rendah dari reaktan sehingga selisih ΔH = H_produk − H_reaktan bernilai negatif."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Sistem, Lingkungan, dan Hukum Kekekalan Energi",
+      "layout": "wide",
+      "paragraf": [
+        "Dalam termokimia, bagian reaksi kimia yang sedang menjadi pusat perhatian disebut ==sistem==, sedangkan segala sesuatu di luar sistem (termasuk pelarut air, gelas ukur, termometer, dan udara sekitar) disebut ==lingkungan==.",
+        "Berdasarkan pertukaran materi dan energi, sistem terbagi menjadi tiga: ==sistem terbuka== (materi dan energi bebas keluar-masuk, seperti gelas kimia terbuka), ==sistem tertutup== (hanya energi yang dapat keluar-masuk, seperti labu bertutup rapat), dan ==sistem terisolasi== (tidak ada pertukaran materi maupun energi, seperti kalorimeter ideal atau termos)."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "info",
+          "judul": "Hukum Pertama Termodinamika dalam Wadah Kalorimeter",
+          "isi": "Energi tidak dapat diciptakan maupun dimusnahkan. Di dalam wadah terisolasi, kalor yang dilepas sistem sama besar tetapi berlawanan tanda dengan kalor yang diserap lingkungan: ==q_sistem + q_lingkungan = 0==, atau ==q_reaksi = −q_lingkungan==."
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Reaksi Eksoterm vs Endoterm dan Diagram Entalpi",
+      "layout": "split",
+      "paragraf": [
+        "Entalpi (H) adalah kandungan kalor total suatu zat pada tekanan tetap. Karena nilai H mutlak tidak dapat diukur langsung, kita mengukur ==perubahan entalpi (ΔH = H_produk − H_reaktan)==.",
+        "Pada ==reaksi eksoterm==, sistem melepas kalor ke lingkungan sehingga H_produk < H_reaktan dan ==ΔH bernilai negatif (ΔH < 0)==, membuat termometer di lingkungan naik. Sebaliknya, pada ==reaksi endoterm==, sistem menyerap kalor dari lingkungan sehingga H_produk > H_reaktan dan ==ΔH bernilai positif (ΔH > 0)==, membuat suhu lingkungan turun."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Reaksi Eksoterm dan Reaksi Endoterm",
+          "kolom": ["Ciri-Ciri", "Reaksi Eksoterm", "Reaksi Endoterm"],
+          "baris": [
+            ["Arah aliran kalor", "Sistem → Lingkungan (melepas kalor)", "Lingkungan → Sistem (menyerap kalor)"],
+            ["Perubahan suhu lingkungan (ΔT)", "==Naik== (ΔT > 0, wadah terasa hangat)", "==Turun== (ΔT < 0, wadah terasa dingin)"],
+            ["Tanda q_larutan", "Positif (q_larutan > 0)", "Negatif (q_larutan < 0)"],
+            ["Tanda ΔH reaksi", "==Negatif (ΔH < 0)==", "==Positif (ΔH > 0)=="],
+            ["Posisi energi produk", "H_produk < H_reaktan", "H_produk > H_reaktan"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": {
+          "deltaH": -57.2,
+          "ea": 80,
+          "eaCatalyst": 45
+        },
+        "caption": "Profil reaksi eksoterm (ΔH = −57,2 kJ/mol): entalpi produk lebih rendah dari reaktan. Centang katalis untuk melihat Ea turun sementara ΔH tetap!"
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Persamaan Termokimia & Jenis Perubahan Entalpi Standar",
+      "layout": "wide",
+      "paragraf": [
+        "==Persamaan termokimia== adalah persamaan reaksi setara yang mencantumkan wujud fasa seluruh spesi serta nilai ΔH-nya. Karena entalpi merupakan ==sifat ekstensif== (bergantung pada jumlah mol zat), mengubah koefisien reaksi turut mengubah nilai ΔH secara proporsional.",
+        "Untuk menyeragamkan data antar-laboratorium, didefinisikan perubahan entalpi standar (ΔH° pada 298 K, 1 atm) yang selalu mengacu pada ==1 mol zat==: ==ΔHf°== (pembentukan 1 mol senyawa dari unsur paling stabil), ==ΔHd°== (penguraian 1 mol senyawa menjadi unsurnya), dan ==ΔHc°== (pembakaran sempurna 1 mol zat dengan O₂)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tiga Jenis Perubahan Entalpi Standar (Acuan = 1 Mol Zat)",
+          "kolom": ["Simbol", "Definisi Standar (298 K, 1 atm)", "Contoh Persamaan Termokimia"],
+          "baris": [
+            ["ΔHf° (Pembentukan)", "Membentuk ==1 mol senyawa== dari unsur-unsur bebas paling stabil", "H₂(g) + ½ O₂(g) → H₂O(l)   ΔHf° = −285,8 kJ/mol"],
+            ["ΔHd° (Penguraian)", "Menguraikan ==1 mol senyawa== menjadi unsur-unsurnya (kebalikan ΔHf°)", "H₂O(l) → H₂(g) + ½ O₂(g)   ΔHd° = +285,8 kJ/mol"],
+            ["ΔHc° (Pembakaran)", "Membakar sempurna ==1 mol zat== dengan gas O₂", "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l)   ΔHc° = −890 kJ/mol"]
+          ],
+          "catatan": "Unsur bebas paling stabil (seperti O₂(g), H₂(g), N₂(g), C(grafit)) pada 298 K dan 1 atm memiliki ΔHf° = 0 kJ/mol."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Kalorimetri Tekanan Tetap & Kalorimeter Bom",
+      "layout": "split",
+      "paragraf": [
+        "==Kalorimeter sederhana== (cangkir styrofoam) mengukur kalor pada tekanan tetap sehingga kalor reaksi sama dengan perubahan entalpi (q_p = ΔH). Sementara itu, ==kalorimeter bom== berupa bejana baja kuat terendam air untuk mengukur kalor pembakaran bahan bakar atau makanan.",
+        "Perhatikan ketelitian tanda: pada reaksi ==eksoterm==, air/larutan menerima panas sehingga suhu naik (ΔT > 0) dan ==q_larutan > 0==. Oleh karena itu, kalor sistem reaksi adalah ==q_reaksi = −(q_larutan + q_kal) < 0== sehingga ==ΔH = −q_lingkungan / n < 0==."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Perhitungan Perubahan Entalpi dari Kalorimetri",
+          "syarat": "Sistem terisolasi (kalor tidak bocor ke udara); ΔT dihitung sebagai T_akhir − T_awal",
+          "rumus": "q_lingkungan = (m · c + C_kal) · ΔT || ΔH = [[−q_lingkungan|n]]",
+          "kapanDipakai": "Menentukan ΔH reaksi atau ΔHc pembakaran dari data suhu awal, suhu akhir, dan mol pereaksi",
+          "keterangan": [
+            { "simbol": "m", "arti": "massa total larutan atau air penyerap kalor", "satuan": "gram (g)" },
+            { "simbol": "c", "arti": "kalor jenis air atau larutan (4,18 atau 4,2)", "satuan": "J/(g·°C)" },
+            { "simbol": "C_kal", "arti": "kapasitas kalor wadah/bom kalorimeter (0 jika diabaikan)", "satuan": "J/°C" },
+            { "simbol": "n", "arti": "jumlah mol zat pembatas atau produk acuan", "satuan": "mol" }
+          ],
+          "catatan": "Jangan lupa mengubah q dari satuan Joule ke kilojoule (÷ 1.000) sebelum menuliskan satuan akhir kJ/mol."
+        }
+      ],
+      "visual": {
+        "tipe": "energyProfileChart",
+        "config": {
+          "deltaH": 25.2,
+          "ea": 95,
+          "eaCatalyst": 60
+        },
+        "caption": "Bandingkan dengan profil reaksi endoterm (pelarutan NH₄NO₃, ΔH = +25,2 kJ/mol): produk berada lebih tinggi dari reaktan karena sistem menyerap kalor dari air."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Kalorimetri & Aplikasi Termokimia",
+      "layout": "wide",
+      "paragraf": [
+        "Kesalahan paling sering dalam bab termokimia adalah tertukarnya tanda suhu larutan dengan tanda ΔH reaksi serta lupa menentukan pereaksi pembatas saat mencampur dua larutan."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Termokimia & Kalorimetri",
+          "item": [
+            {
+              "salah": "Karena suhu di termometer naik (ΔT positif), maka reaksi tersebut memiliki ΔH bertanda positif.",
+              "benar": "==Jika suhu larutan naik (ΔT > 0), reaksi melepaskan kalor ke larutan sehingga ΔH bertanda NEGATIF (eksoterm)==.",
+              "alasan": "Termometer mengukur suhu lingkungan (larutan), bukan entalpi internal ikatan kimia. Kenaikan q_larutan > 0 berarti q_sistem = −q_larutan < 0."
+            },
+            {
+              "salah": "Pada pencampuran HCl dan NaOH, massa larutan m cukup dihitung dari salah satu larutan saja.",
+              "benar": "==Massa m adalah massa TOTAL campuran larutan== (V_asam + V_basa) × massa jenis.",
+              "alasan": "Seluruh volume campuran di dalam gelas kalorimeter ikut menyerap kalor reaksi dan mengalami kenaikan suhu ΔT."
+            },
+            {
+              "salah": "Menghitung ΔH pembentukan 2 mol CO₂ langsung disebut sebagai nilai ΔHf° CO₂.",
+              "benar": "==Nilai ΔHf°, ΔHd°, dan ΔHc° wajib untuk tepat 1 mol zat==.",
+              "alasan": "Jika persamaan menghasilkan 2 mol produk, nilai ΔH reaksi harus dibagi 2 untuk memperoleh ΔHf° dalam kJ/mol."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Termokimia dalam Kehidupan",
+          "item": [
+            {
+              "tag": "Kesehatan",
+              "konteks": "Kompres Dingin & Kompres Hangat Instan",
+              "penjelasan": "Kompres dingin memanfaatkan pelarutan endotermik NH₄NO₃ (ΔH > 0) untuk meredakan memar, sedangkan kompres hangat memakai oksidasi eksotermik serbuk besi."
+            },
+            {
+              "tag": "Nutrisi",
+              "konteks": "Label Kalori Pangan (Kalorimeter Bom)",
+              "penjelasan": "Kandungan energi karbohidrat, lemak, dan protein pada kemasan makanan diukur dengan membakar sampel dalam kalorimeter bom bertekanan oksigen."
+            },
+            {
+              "tag": "Energi",
+              "konteks": "Nilai Kalor Bahan Bakar",
+              "penjelasan": "Perbandingan ΔHc° gas alam (metana), elpiji (propana/butana), dan hidrogen menentukan efisiensi pembangkit listrik dan roket."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Kalorimetri Netralisasi Asam Kuat dan Basa Kuat (Eksoterm)",
+      "soal": "Sebanyak 100 mL larutan HCl 1,0 M dicampur dengan 100 mL larutan NaOH 1,0 M di dalam kalorimeter sederhana yang kapasitas kalornya diabaikan. Suhu awal kedua larutan 25,0 °C dan setelah dicampur naik menjadi 31,8 °C. Jika massa jenis larutan 1,0 g/mL dan c = 4,2 J/(g·°C), tentukan ΔH netralisasi per mol H₂O yang terbentuk!",
+      "diketahui": [
+        "V_total = 100 + 100 = 200 mL → m = 200 g",
+        "ΔT = 31,8 − 25,0 = +6,8 °C; c = 4,2 J/(g·°C)",
+        "n(HCl) = 0,1 L × 1,0 M = 0,1 mol; n(NaOH) = 0,1 mol → n(H₂O) = 0,1 mol"
+      ],
+      "strategi": "Hitung q_larutan = m·c·ΔT, balik tandanya menjadi q_reaksi = −q_larutan, lalu bagi dengan mol H₂O.",
+      "langkahPenyelesaian": [
+        "q_larutan = 200 g × 4,2 J/(g·°C) × 6,8 °C = +5.712 J = +5,712 kJ.",
+        "Karena larutan menyerap kalor dari reaksi eksoterm, q_reaksi = −q_larutan = −5,712 kJ.",
+        "ΔH netralisasi = q_reaksi / n(H₂O) = −5,712 kJ / 0,1 mol = −57,12 kJ/mol."
+      ],
+      "jawabanAkhir": "ΔH = −57,12 kJ/mol."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Kalorimeter Bom dengan Kapasitas Kalor Kalorimeter (C_kal)",
+      "soal": "Pembakaran sempurna 1,6 g gas metana (CH₄, Mr = 16) dalam kalorimeter bom berisi 1.000 g air (c = 4,2 J/(g·°C)) dengan kapasitas kalor kalorimeter C_kal = 800 J/°C menaikkan suhu dari 25,0 °C menjadi 42,8 °C. Hitung ΔHc pembakaran metana (kJ/mol)!",
+      "diketahui": [
+        "m_CH4 = 1,6 g, Mr = 16 → n(CH₄) = 1,6 / 16 = 0,1 mol",
+        "m_air = 1.000 g, c = 4,2 J/(g·°C), C_kal = 800 J/°C",
+        "ΔT = 42,8 − 25,0 = +17,8 °C"
+      ],
+      "strategi": "Jumlahkan kalor yang diserap air dan kalor yang diserap badan kalorimeter, lalu gunakan ΔH = −q_total / n.",
+      "langkahPenyelesaian": [
+        "q_air = 1.000 × 4,2 × 17,8 = 74.760 J.",
+        "q_kalorimeter = C_kal × ΔT = 800 × 17,8 = 14.240 J.",
+        "q_lingkungan = 74.760 + 14.240 = 89.000 J = +89,0 kJ → q_reaksi = −89,0 kJ.",
+        "ΔHc = −89,0 kJ / 0,1 mol = −890 kJ/mol."
+      ],
+      "jawabanAkhir": "ΔHc(CH₄) = −890 kJ/mol."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Membalik dan Menyesuaikan Koefisien Persamaan Termokimia",
+      "soal": "Diketahui persamaan termokimia pembakaran hidrogen: 2 H₂(g) + O₂(g) → 2 H₂O(l)   ΔH = −572 kJ. Tuliskan persamaan termokimia dan nilai ΔH untuk penguraian 1 mol air cair menjadi gas hidrogen dan gas oksigen!",
+      "diketahui": [
+        "2 H₂(g) + O₂(g) → 2 H₂O(l)   ΔH = −572 kJ"
+      ],
+      "strategi": "Balik arah persamaan reaksi (tanda ΔH berbalik dari negatif menjadi positif), lalu bagi seluruh koefisien dan nilai ΔH dengan 2.",
+      "langkahPenyelesaian": [
+        "Membalik persamaan reaksi: 2 H₂O(l) → 2 H₂(g) + O₂(g)   ΔH = +572 kJ.",
+        "Membagi koefisien dan ΔH dengan 2 (untuk 1 mol H₂O): H₂O(l) → H₂(g) + ½ O₂(g)   ΔH = +286 kJ."
+      ],
+      "jawabanAkhir": "H₂O(l) → H₂(g) + ½ O₂(g)   ΔH = +286 kJ (endoterm)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Pelarutan Endoterm pada Kompres Dingin Instan (NH₄NO₃)",
+      "soal": "Sebanyak 8,0 g padatan NH₄NO₃ (Mr = 80) dilarutkan ke dalam 100 g air pada suhu 26,0 °C (c larutan = 4,2 J/(g·°C)). Suhu larutan turun menjadi 20,0 °C. Tentukan apakah proses ini eksoterm atau endoterm serta hitung ΔH pelarutannya!",
+      "diketahui": [
+        "n(NH₄NO₃) = 8,0 / 80 = 0,1 mol",
+        "m_larutan ≈ 100 g (asumsi kalor jenis diterapkan pada massa pelarut/larutan 100 g sesuai data soal)",
+        "ΔT = 20,0 − 26,0 = −6,0 °C"
+      ],
+      "strategi": "Karena suhu turun (ΔT < 0), q_larutan bernilai negatif dan q_reaksi = −q_larutan bernilai positif.",
+      "langkahPenyelesaian": [
+        "q_larutan = 100 × 4,2 × (−6,0) = −2.520 J = −2,52 kJ.",
+        "q_pelarutan = −q_larutan = +2,52 kJ (sistem menyerap kalor dari air → endoterm).",
+        "ΔH pelarutan = +2,52 kJ / 0,1 mol = +25,2 kJ/mol."
+      ],
+      "jawabanAkhir": "Reaksi endoterm dengan ΔH = +25,2 kJ/mol."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Kalorimetri Sederhana",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 50 mL larutan KOH 1,0 M dicampur dengan 50 mL larutan HNO₃ 1,0 M di dalam kalorimeter sederhana (ρ = 1,0 g/mL, c = 4,2 J/(g·°C), kapasitas kalorimeter diabaikan). Suhu larutan naik dari 25,0 °C menjadi 31,5 °C. Hitung perubahan entalpi netralisasi reaksi tersebut dalam kJ/mol!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Kalorimeter Bom",
+      "tipe": "hitungan",
+      "soal": "Pembakaran 0,6 g urea (CO(NH₂)₂, Mr = 60) dalam kalorimeter bom (C_kal = 600 J/°C) yang berisi 500 g air (c = 4,2 J/(g·°C)) menaikkan suhu dari 25,00 °C menjadi 27,34 °C. Hitung perubahan entalpi pembakaran molar urea (ΔHc, dalam kJ/mol)!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Stoikiometri Persamaan Termokimia",
+      "tipe": "hitungan",
+      "soal": "Diketahui persamaan termokimia: N₂(g) + 3 H₂(g) → 2 NH₃(g)   ΔH = −92 kJ. Hitung kalor yang diserap atau dilepaskan jika 6,8 g gas amonia (Mr = 17) terurai kembali menjadi gas N₂ dan H₂!"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Tanda Aljabar Eksoterm vs Endoterm",
+      "tipe": "konsep",
+      "soal": "Ketika padatan Ba(OH)₂·8H₂O diaduk bersama NH₄Cl di dalam gelas kimia, bagian luar gelas terasa sangat dingin hingga membekukan tetesan air di bawahnya. Tentukan sistem, lingkungan, arah perpindahan kalor, tanda ΔT lingkungan, dan tanda ΔH reaksi!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Wujud Zat pada Persamaan Termokimia",
+      "tipe": "konsep",
+      "soal": "Mengapa wujud zat (s, l, g, aq) wajib dituliskan pada setiap persamaan termokimia? Bandingkan perkiraan besarnya kalor yang dilepas pada pembentukan 1 mol H₂O(l) versus 1 mol H₂O(g)!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Suatu reaksi kimia tergolong reaksi eksoterm apabila disertai dengan ....",
+      "options": [
+        "perpindahan kalor dari sistem ke lingkungan dan ΔH < 0",
+        "perpindahan kalor dari lingkungan ke sistem dan ΔH > 0",
+        "penurunan suhu larutan di sekitar reaksi",
+        "entalpi produk lebih tinggi daripada entalpi reaktan",
+        "nilai q_larutan bertanda negatif"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Proses fotosintesis tumbuhan menyerap energi radiasi matahari untuk mengubah CO₂ dan H₂O menjadi glukosa. Proses ini bersifat ....",
+      "options": [
+        "eksoterm dengan ΔH < 0",
+        "endoterm dengan ΔH > 0",
+        "isotermal dengan ΔH = 0",
+        "eksoterm dengan ΔT lingkungan naik",
+        "spontan tanpa perubahan entalpi"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pencampuran dua larutan dalam kalorimeter menyebabkan suhu larutan naik (ΔT > 0). Tanda yang benar untuk q_larutan dan ΔH reaksi adalah ....",
+      "options": [
+        "q_larutan < 0 dan ΔH > 0",
+        "q_larutan < 0 dan ΔH < 0",
+        "q_larutan > 0 dan ΔH < 0",
+        "q_larutan > 0 dan ΔH > 0",
+        "q_larutan = 0 dan ΔH < 0"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Sebanyak 100 mL HCl 1 M dicampur dengan 100 mL NaOH 1 M (ρ = 1 g/mL, c = 4,2 J/(g·°C), C_kal = 0). Jika suhu campuran naik sebesar 6,8 °C, nilai ΔH netralisasi per mol H₂O adalah ....",
+      "options": [
+        "+57,12 kJ/mol",
+        "+28,56 kJ/mol",
+        "−28,56 kJ/mol",
+        "−57,12 kJ/mol",
+        "−114,24 kJ/mol"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Diketahui persamaan termokimia: 2 SO₂(g) + O₂(g) → 2 SO₃(g)   ΔH = −198 kJ. Perubahan entalpi untuk penguraian 1 mol gas SO₃ menjadi gas SO₂ dan O₂ adalah ....",
+      "options": [
+        "−198 kJ",
+        "−99 kJ",
+        "+49,5 kJ",
+        "+198 kJ",
+        "+99 kJ"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Perubahan entalpi pembentukan standar (ΔHf°) menyatakan perubahan entalpi untuk membentuk 1 mol senyawa dari ....",
+      "options": [
+        "unsur-unsurnya dalam bentuk paling stabil pada 298 K dan 1 atm",
+        "ion-ion bebasnya di dalam larutan air",
+        "senyawa lain melalui reaksi pembakaran dengan oksigen",
+        "atom-atom gas terisolasi pada suhu 0 K",
+        "pereaksi berlebih dengan bantuan katalis"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika ke dalam suatu reaksi eksoterm ditambahkan katalis yang sesuai, maka pada diagram profil energi akan terjadi ....",
+      "options": [
+        "nilai ΔH menjadi semakin negatif",
+        "energi aktivasi (Ea) turun sedangkan nilai ΔH tetap",
+        "reaksi berubah dari eksoterm menjadi endoterm",
+        "energi produk turun lebih rendah dari sebelumnya",
+        "jumlah kalor reaksi (q) berlipat dua kali"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pelarutan padatan NH₄Cl di dalam air menyebabkan suhu air turun dari 27 °C menjadi 21 °C. Kesimpulan yang paling tepat adalah ....",
+      "options": [
+        "padatan NH₄Cl melepaskan kalor ke air",
+        "ΔH pelarutan NH₄Cl bertanda negatif",
+        "pelarutan menyerap kalor dari air (endoterm, ΔH > 0)",
+        "entalpi sistem setelah pelarutan lebih rendah daripada sebelum pelarutan",
+        "tidak terjadi pertukaran kalor antara NH₄Cl dan air"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Persamaan termokimia berikut yang tepat menggambarkan entalpi pembentukan standar (ΔHf°) kalsium karbonat CaCO₃(s) adalah ....",
+      "options": [
+        "CaO(s) + CO₂(g) → CaCO₃(s)",
+        "Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s)",
+        "2 Ca(s) + 2 C(grafit) + 3 O₂(g) → 2 CaCO₃(s)",
+        "Ca(s) + C(grafit) + 3/2 O₂(g) → CaCO₃(s)",
+        "Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Dalam kalorimeter bom dengan C_kal = 1.000 J/°C dan 1.000 g air (c = 4,2 J/(g·°C)), pembakaran 0,05 mol bahan bakar menaikkan suhu tepat 5,0 °C. Nilai ΔHc bahan bakar tersebut adalah ....",
+      "options": [
+        "+520 kJ/mol",
+        "−260 kJ/mol",
+        "−104 kJ/mol",
+        "+260 kJ/mol",
+        "−520 kJ/mol"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa tanda ΔT larutan dan tanda ΔH reaksi selalu berlawanan dalam percobaan kalorimeter?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagian mana dalam perhitungan kalorimetri (penentuan massa total, kapasitas C_kal, konversi kJ, atau pembagian mol) yang paling perlu kamu teliti kembali?"
+    }
+  ]
+}

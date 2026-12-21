@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "id": "pengendapan-selektif-ion-senama-11",
+  "meta": {
+    "judul": "Pengaruh Ion Senama, Kuosien Kelarutan (Qsp), dan Pemisahan Pengendapan Selektif",
+    "subjudul": "Menerapkan Asas Le Chatelier pada efek ion senama, kriteria pengendapan Qsp vs Ksp, pengaruh pH terhadap kelarutan, dan pemisahan ion selektif untuk Kelas XI.",
+    "kelas": "11",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 6: Buffer, Hidrolisis & Kelarutan (Ksp)",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Konsep kelarutan molar (s) dan tetapan hasil kali kelarutan (Ksp)",
+      "Asas Le Chatelier untuk pergeseran kesetimbangan konsentrasi",
+      "Stoikiometri pengenceran larutan (M₁·V₁ = M₂·V₂)"
+    ],
+    "kataKunci": [
+      "efek ion senama",
+      "kuosien kelarutan Qsp",
+      "prediksi endapan",
+      "pengendapan selektif",
+      "pengaruh pH pada kelarutan",
+      "pemisahan ion"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan dan menghitung penurunan kelarutan molar (s') akibat keberadaan ion senama tanpa mengubah nilai Ksp.",
+      "Memprediksi terbentuk tidaknya endapan saat dua larutan dicampurkan dengan membandingkan Qsp dan Ksp.",
+      "Merancang urutan pemisahan campuran dua ion logam atau halida menggunakan prinsip pengendapan selektif dan pengaturan pH."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "ثُمَّ قَسَتْ قُلُوبُكُمْ مِنْ بَعْدِ ذَٰلِكَ فَهِيَ كَالْحِجَارَةِ أَوْ أَشَدُّ قَسْوَةً",
+    "arti": "Kemudian setelah itu hatimu menjadi keras sehingga seperti batu, bahkan lebih keras lagi.",
+    "sumber": "QS. Al-Baqarah (2): 74",
+    "tadabbur": "Pembentukan batu dan endapan mineral di alam terjadi ketika konsentrasi ion melampaui ambang kesetimbangan (Qsp > Ksp). Dalam kimia analitik maupun teknologi pengolahan air, pengendalian tepat terhadap ambang jenuh dan ion senama memungkinkan pemisahan zat berharga dari pengotornya secara selektif."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Ion Senama, Qsp, dan Pengendapan Selektif",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan konsep lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "ps-senama",
+        "label": "Efek Ion Senama",
+        "ringkasan": "Penambahan ion sejenis menggeser kesetimbangan ke kiri (endapan), menurunkan kelarutan s tetapi Ksp tetap konstan.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "ps-qsp",
+        "label": "Kriteria Qsp vs Ksp",
+        "ringkasan": "Qsp < Ksp (belum jenuh), Qsp = Ksp (tepat jenuh), Qsp > Ksp (lewat jenuh dan terbentuk endapan).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "ps-selektif",
+        "label": "Pengendapan Selektif",
+        "ringkasan": "Ion yang membutuhkan konsentrasi reagen pengendap paling kecil untuk mencapai Qsp = Ksp akan mengendap lebih dulu.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "ps-ph",
+        "label": "Pengaruh pH pada Kelarutan",
+        "ringkasan": "Penambahan asam menaikkan kelarutan garam beranion basa (CO₃²⁻, OH⁻, S²⁻) karena mengikat anion menjadi asam lemah atau air.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "ps-miskon",
+        "label": "Anti-Miskonsepsi & Aplikasi",
+        "ringkasan": "Lupa menghitung pengenceran V_total saat mencampur dua larutan adalah kesalahan tersering pada soal Qsp.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Kelarutan dalam Ion Senama (Aproksimasi)",
+      "rumus": "Ksp = (x·s')ˣ · (c + y·s')ʸ ≈ (x·s')ˣ · cʸ",
+      "keterangan": "Jika c >> s', kelarutan baru s' turun drastis sementara Ksp tetap konstan pada suhu tetap."
+    },
+    {
+      "label": "Kuosien Reaksi Kelarutan (Qsp)",
+      "rumus": "Qsp = [Aʸ⁺]ᶜᵃᵐᵖᵘʳᵃⁿˣ · [Bˣ⁻]ᶜᵃᵐᵖᵘʳᵃⁿʸ",
+      "keterangan": "Konsentrasi tiap ion wajib dibagi V(total) = V₁ + V₂ setelah pencampuran."
+    },
+    {
+      "label": "Kriteria Pengendapan",
+      "rumus": "Qsp < Ksp (larut)  |  Qsp = Ksp (tepat jenuh)  |  Qsp > Ksp (mengendap)",
+      "keterangan": "Pengendapan berlangsung hingga hasil kali ion kembali menyamai Ksp."
+    },
+    {
+      "label": "Ambang Ion Pengendap Selektif",
+      "rumus": "[Ag⁺]ₘᵢₙ = [[Ksp(AgX)|[X⁻]]]",
+      "keterangan": "Garam yang memerlukan [ion pengendap]ₘᵢₙ lebih kecil akan mengendap lebih dahulu."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Ksp AgCl",
+      "nilai": "1,8 × 10⁻¹⁰ (25 °C)",
+      "catatan": "Endapan putih; larut kembali dengan NH₃ pekat membentuk [Ag(NH₃)₂]⁺"
+    },
+    {
+      "simbol": "Ksp AgI",
+      "nilai": "8,3 × 10⁻¹⁷ (25 °C)",
+      "catatan": "Endapan kuning; mengendap jauh sebelum AgCl saat ditetesi Ag⁺"
+    },
+    {
+      "simbol": "Ksp PbI₂",
+      "nilai": "1,0 × 10⁻⁸ (25 °C)",
+      "catatan": "Endapan kuning keemasan (nilai pembulatan soal)"
+    },
+    {
+      "simbol": "Ksp PbSO₄",
+      "nilai": "1,6 × 10⁻⁸ (25 °C)",
+      "catatan": "Endapan putih timbal(II) sulfat"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Jika satu gelas kimia mengandung campuran ion iodida (I⁻) dan klorida (Cl⁻) yang sama-sama bening lalu ditetesi AgNO₃ sedikit demi sedikit, mengapa endapan kuning AgI muncul lebih dulu dan baru disusul endapan putih AgCl?",
+    "narasi": [
+      "Kedua ion halida sama-sama bereaksi dengan ion Ag⁺ membentuk garam perak yang sukar larut, namun ambang hasil kali ion ==Ksp AgI (8,3 × 10⁻¹⁷)== jutaan kali lebih kecil daripada ==Ksp AgCl (1,8 × 10⁻¹⁰)==. Tetesan awal Ag⁺ langsung melampaui kuosien ==Qsp > Ksp== bagi AgI sehingga endapan kuning terbentuk lebih dahulu.",
+      "Prinsip ini disebut ==pengendapan selektif (fraksional)== dan erat kaitannya dengan ==efek ion senama==: ketika konsentrasi satu ion sejenis diperbesar, kesetimbangan bergeser membentuk lebih banyak padatan sehingga konsentrasi ion pasangannya tertekan sangat rendah."
+    ],
+    "gambar": {
+      "src": "./assets/img/pengendapan-selektif-ion-senama-11/fenomena.webp",
+      "alt": "Dua gelas kimia dihubungkan panah reaksi: gelas kiri biru berisi endapan kuning di dasar, dan gelas kanan hijau toska berisi endapan putih di dasar.",
+      "caption": "Pemisahan selektif bertahap: endapan pertama (kuning, Ksp lebih kecil) mengendap tuntas sebelum ion kedua mulai mengendap (putih) saat reagen pengendap terus ditambahkan.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "hs-first-precipitate",
+          "x": 18,
+          "y": 74,
+          "label": "Endapan Tahap 1 (Misal AgI Kuning, Ksp Lebih Kecil)",
+          "penjelasan": "Membutuhkan konsentrasi [Ag⁺] minimum jauh lebih kecil agar Qsp > Ksp sehingga mengendap pertama kali."
+        },
+        {
+          "id": "hs-common-ion-arrow",
+          "x": 50,
+          "y": 50,
+          "label": "Penambahan Reagen Pengendap / Ion Senama",
+          "penjelasan": "Penambahan ion sejenis atau reagen pengendap menaikkan Qsp secara bertahap dan menekan kelarutan ion pasangannya."
+        },
+        {
+          "id": "hs-second-precipitate",
+          "x": 82,
+          "y": 74,
+          "label": "Endapan Tahap 2 (Misal AgCl Putih, Ksp Lebih Besar)",
+          "penjelasan": "Baru mulai mengendap setelah sebagian besar ion pertama habis dan konsentrasi [Ag⁺] mencapai ambang Ksp AgCl."
+        },
+        {
+          "id": "hs-supernatant",
+          "x": 82,
+          "y": 37,
+          "label": "Larutan Supernatan & Sisa Ion Terlarut",
+          "penjelasan": "Pada kondisi tepat mulai mengendapnya garam kedua, sisa konsentrasi ion pertama dapat dihitung dari Ksp garam pertama dibagi [Ag⁺] ambang."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Efek Ion Senama: Kelarutan Turun, Ksp Tetap Konstan",
+      "layout": "split",
+      "paragraf": [
+        "Bayangkan padatan AgCl dilarutkan ke dalam larutan NaCl 0,1 M alih-alih air murni. NaCl adalah elektrolit kuat yang terurai sempurna menyumbangkan ion ==Cl⁻ sebesar 0,1 M (ion senama)== pada kesetimbangan: ==AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)==.",
+        "Menurut Asas Le Chatelier, tingginya konsentrasi ion Cl⁻ ==menggeser kesetimbangan ke kiri== ke arah pembentukan padatan AgCl. Akibatnya, ==kelarutan molar AgCl (s') turun drastis== (dari 1,34 × 10⁻⁵ M dalam air menjadi 1,8 × 10⁻⁹ M dalam NaCl 0,1 M), namun ==nilai Ksp TIDAK berubah== karena suhu konstan."
+      ],
+      "poinKunci": [
+        "Ion senama selalu memperkecil kelarutan molar (s' < s)",
+        "Nilai tetapan Ksp TIDAK pernah berubah oleh penambahan ion senama (hanya suhu yang mengubah Ksp)",
+        "Karena s' sangat kecil dibanding konsentrasi ion senama c, berlaku aproksimasi c + y·s' ≈ c"
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Kelarutan (s') dalam Larutan Ion Senama",
+          "syarat": "Konsentrasi ion senama awal c jauh lebih besar daripada kelarutan baru s' (c >> y·s'), pada suhu konstan",
+          "rumus": "Ksp = (x·s')ˣ · (c + y·s')ʸ ≈ (x·s')ˣ · cʸ || Contoh AB: s' ≈ [[Ksp|c]]",
+          "kapanDipakai": "Menghitung kelarutan molar garam sukar larut di dalam larutan elektrolit kuat yang mengandung ion sejenis",
+          "keterangan": [
+            { "simbol": "s'", "arti": "kelarutan molar baru di dalam larutan ion senama", "satuan": "mol/L (M)" },
+            { "simbol": "c", "arti": "konsentrasi molar awal ion senama dari elektrolit kuat", "satuan": "mol/L (M)" },
+            { "simbol": "Ksp", "arti": "tetapan hasil kali kelarutan garam pada suhu tersebut", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Hati-hati bila sumber ion senama bervalensi dua, misal CaCl₂ 0,1 M menyumbang [Cl⁻] awal c = 2 × 0,1 = 0,2 M."
+        }
+      ],
+      "visual": {
+        "tipe": "solutionEquilibriaSim",
+        "config": { "mode": "ksp" },
+        "caption": "Geser [Cl⁻] ke kanan (10⁻² M) untuk meniru efek penambahan ion senama NaCl pada kesetimbangan AgCl dan lihat lonjakan Qsp > Ksp yang memicu endapan."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Kuosien Kelarutan (Qsp) untuk Memprediksi Terbentuknya Endapan",
+      "layout": "wide",
+      "paragraf": [
+        "Ketika dua larutan elektrolit bening dicampurkan—misalnya Pb(NO₃)₂ dan Na₂SO₄—kita belum tentu langsung mendapatkan endapan jika konsentrasinya sangat encer. Untuk memastikannya, kita menghitung ==kuosien kelarutan (Qsp)== menggunakan konsentrasi sesaat masing-masing ion tepat setelah pencampuran.",
+        "Ingat aturan stoikiometri pencampuran: setiap konsentrasi ion ==wajib diencerkan ke dalam volume total (V_total = V₁ + V₂)== sebelum dimasukkan ke rumus Qsp."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Pengenceran Pencampuran & Perbandingan Qsp terhadap Ksp",
+          "syarat": "V_total adalah jumlah volume kedua larutan yang dicampurkan; asumsi volume aditif",
+          "rumus": "[Ion]ᶜᵃᵐᵖᵘʳᵃⁿ = [[M₁ · V₁|V₁ + V₂]] || Qsp = [Aʸ⁺]ᶜᵃᵐᵖᵘʳᵃⁿˣ · [Bˣ⁻]ᶜᵃᵐᵖᵘʳᵃⁿʸ",
+          "kapanDipakai": "Memprediksi muncul atau tidaknya endapan ketika dua larutan garam/basa dicampurkan",
+          "keterangan": [
+            { "simbol": "Qsp", "arti": "kuosien reaksi hasil kali ion pada keadaan sesaat pencampuran", "satuan": "tanpa satuan" },
+            { "simbol": "V₁ + V₂", "arti": "volume total campuran setelah pencampuran", "satuan": "mL atau L" }
+          ]
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tiga Kondisi Perbandingan Qsp dan Ksp",
+          "kolom": ["Kondisi", "Status Larutan", "Arah Pergeseran", "Pengamatan Fisis"],
+          "baris": [
+            ["==Qsp < Ksp==", "Belum jenuh", "Ke kanan (masih bisa melarut)", "Larutan tetap jernih, TIDAK ada endapan"],
+            ["==Qsp = Ksp==", "Tepat jenuh (setimbang)", "Laju larut = laju endap", "Batas kritis tepat mulai muncul endapan"],
+            ["==Qsp > Ksp==", "Lewat jenuh", "Ke kiri (pengendapan)", "TERBENTUK ENDAPAN hingga Qsp turun menjadi Ksp"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Pengendapan Selektif (Fractional Precipitation)",
+      "layout": "wide",
+      "paragraf": [
+        "==Pengendapan selektif== adalah teknik pemisahan dua atau lebih ion dalam larutan dengan menambahkan reagen pengendap secara bertahap. Ion yang membentuk garam dengan ==kebutuhan konsentrasi reagen pengendap paling kecil== akan mengendap pertama kali.",
+        "Untuk mengetahui seberapa bersih pemisahannya, kita menghitung berapa konsentrasi ion pertama yang masih tersisa tepat saat ion kedua baru mulai mencapai ambang jenuhnya (Qsp₂ = Ksp₂)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Alur Analisis Pengendapan Selektif Dua Anion (Contoh Cl⁻ dan I⁻ + Ag⁺)",
+          "langkah": [
+            "Hitung ambang minimum reagen pengendap [Ag⁺] untuk masing-masing ion: [Ag⁺]₁ = Ksp₁ / [Ion₁] dan [Ag⁺]₂ = Ksp₂ / [Ion₂].",
+            "Garam dengan nilai ambang [Ag⁺] terkecil mengendap TERLEBIH DAHULU.",
+            "Untuk mengetahui sisa Ion₁ tepat saat garam kedua mulai mengendap, substitusikan nilai [Ag⁺]₂ ke persamaan Ksp₁: [Ion₁]ₛᵢₛₐ = Ksp₁ / [Ag⁺]₂.",
+            "Hitung persentase yang sudah mengendap untuk menilai efektivitas pemisahan (umumnya > 99,9% dianggap terpisah baik)."
+          ],
+          "kesimpulan": "Jangan hanya membandingkan nilai Ksp bila stoikiometri kedua garam berbeda; selalu hitung langsung konsentrasi ambang reagen pengendapnya."
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Pengaruh pH terhadap Kelarutan Basa Sukar Larut & Garam Anion Basa",
+      "layout": "wide",
+      "paragraf": [
+        "Kelarutan zat yang tidak mengandung H⁺ atau OH⁻ sekalipun dapat dipengaruhi oleh pH apabila salah satu ionnya bersifat basa (berasal dari asam lemah).",
+        "Pada ==basa sukar larut seperti Mg(OH)₂(s) ⇌ Mg²⁺ + 2 OH⁻==, penambahan ==asam (H⁺)== menetralkan OH⁻ menjadi air sehingga kesetimbangan bergeser ke kanan dan ==kelarutan meningkat tajam==. Hal yang sama terjadi pada CaCO₃ atau CaC₂O₄: ion H⁺ mengikat CO₃²⁻ menjadi HCO₃⁻ dan H₂CO₃ (yang terurai menjadi gas CO₂). Sebaliknya, garam dengan anion asam kuat seperti ==AgCl atau BaSO₄ kelarutannya hampir tidak terpengaruh pH==."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "warn",
+          "judul": "Kenapa Air Hujan Asam Melarutkan Patung Marmer (CaCO₃)?",
+          "isi": "Marmer tersusun atas kalsium karbonat (CaCO₃, Ksp = 4,5 × 10⁻⁹). Dalam air netral kelarutannya amat kecil, namun ion H⁺ dari hujan asam bereaksi dengan ion basa CO₃²⁻ menghasilkan HCO₃⁻ dan gas CO₂, menarik kesetimbangan pelarutan terus ke kanan hingga permukaan batu terkikis."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Aplikasi Industri Pengendapan",
+      "layout": "wide",
+      "paragraf": [
+        "Pengendalian ion senama, Qsp, dan pH merupakan fondasi proses pemurnian garam industri hingga pengolahan limbah logam berat."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan 3 Miskonsepsi Efek Ion Senama & Qsp",
+          "item": [
+            {
+              "salah": "Penambahan ion senama membuat nilai Ksp ikut mengecil sehingga garam sukar larut.",
+              "benar": "Penambahan ion senama HANYA menurunkan kelarutan s', sedangkan nilai Ksp TETAP.",
+              "alasan": "Ksp adalah konstanta kesetimbangan yang hanya berubah oleh temperatur."
+            },
+            {
+              "salah": "Dalam menghitung Qsp campuran 100 mL A + 100 mL B, cukup kalikan molaritas awal M₁ × M₂.",
+              "benar": "Konsentrasi awal wajib diencerkan dulu dengan volume total (V₁ + V₂).",
+              "alasan": "Mencampur dua larutan otomatis memperbesar volume pelarut sehingga molaritas tiap ion berkurang sebelum bereaksi."
+            },
+            {
+              "salah": "Semua garam sukar larut menjadi lebih mudah larut jika diberi larutan asam kuat HCl.",
+              "benar": "Hanya basa sukar larut dan garam beranion basa lemah (OH⁻, CO₃²⁻, S²⁻, PO₄³⁻) yang larut dalam asam.",
+              "alasan": "Anion asam kuat seperti Cl⁻ (AgCl) dan SO₄²⁻ (BaSO₄) tidak berikatan dengan H⁺; bahkan HCl justru menambah ion senama Cl⁻ pada AgCl!"
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Pengendapan Terkontrol",
+          "item": [
+            {
+              "tag": "Pengolahan Limbah",
+              "konteks": "Pengendapan Logam Berat dengan OH⁻ / S²⁻",
+              "penjelasan": "pH limbah diatur bertahap dengan Ca(OH)₂ untuk mengendapkan Cr(OH)₃ dan Fe(OH)₃ secara selektif sebelum air dibuang ke sungai."
+            },
+            {
+              "tag": "Industri Pangan",
+              "konteks": "Pemurnian Garam Dapur dengan Gas HCl",
+              "penjelasan": "Gas HCl dialirkan ke larutan jenuh NaCl untuk memasok ion senama Cl⁻ dalam jumlah besar sehingga kristal NaCl murni mengendap keluar."
+            },
+            {
+              "tag": "Kedokteran Gigi",
+              "konteks": "Fluoridasi Email Gigi",
+              "penjelasan": "Ion F⁻ menggantikan OH⁻ pada hidroksiapatit menjadi fluorapatit Ca₅(PO₄)₃F yang memiliki Ksp lebih kecil dan lebih tahan terhadap asam bakteri."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Penurunan Kelarutan AgCl dalam Larutan Ion Senama NaCl",
+      "soal": "Diketahui Ksp AgCl = 1,8 × 10⁻¹⁰ pada suhu 25 °C (√1,8 ≈ 1,34). Bandingkan kelarutan molar AgCl dalam air murni dengan kelarutannya dalam larutan NaCl 0,1 M!",
+      "diketahui": [
+        "Ksp AgCl = 1,8 × 10⁻¹⁰",
+        "NaCl 0,1 M → [Cl⁻] awal = 0,1 M"
+      ],
+      "strategi": "Dalam air murni gunakan Ksp = s². Dalam NaCl 0,1 M gunakan [Ag⁺] = s' dan [Cl⁻] = 0,1 + s' ≈ 0,1 M.",
+      "langkahPenyelesaian": [
+        "Dalam air murni: s² = 1,8 × 10⁻¹⁰ → s = √(1,8 × 10⁻¹⁰) ≈ 1,34 × 10⁻⁵ M.",
+        "Dalam NaCl 0,1 M: Ksp = [Ag⁺][Cl⁻] = (s')(0,1 + s') ≈ 0,1 · s'.",
+        "1,8 × 10⁻¹⁰ = 0,1 · s' → s' = 1,8 × 10⁻⁹ M.",
+        "Kelarutan turun sekitar 7.400 kali lipat akibat ion senama Cl⁻, sedangkan nilai Ksp tetap 1,8 × 10⁻¹⁰."
+      ],
+      "jawabanAkhir": "Dalam air murni s ≈ 1,34 × 10⁻⁵ M; dalam NaCl 0,1 M turun menjadi s' = 1,8 × 10⁻⁹ M."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Kelarutan Garam AB₂ (PbI₂) dalam Larutan KI 0,1 M",
+      "soal": "Jika Ksp PbI₂ = 1,0 × 10⁻⁸, berapakah kelarutan molar PbI₂ di dalam larutan kalium iodida (KI) 0,1 M?",
+      "diketahui": [
+        "PbI₂(s) ⇌ Pb²⁺(aq) + 2 I⁻(aq); Ksp = 1,0 × 10⁻⁸",
+        "KI 0,1 M menyumbang [I⁻] awal = 0,1 M"
+      ],
+      "strategi": "Misalkan kelarutan baru = s'. Maka [Pb²⁺] = s' dan [I⁻] = 0,1 + 2s' ≈ 0,1 M. Jangan lupa kuadratkan [I⁻] dalam Ksp!",
+      "langkahPenyelesaian": [
+        "Ksp = [Pb²⁺][I⁻]² = (s')(0,1 + 2s')² ≈ s' × (0,1)²",
+        "1,0 × 10⁻⁸ = s' × 0,01 = 10⁻² · s'",
+        "s' = (1,0 × 10⁻⁸) / 10⁻² = 1,0 × 10⁻⁶ M (valid karena 2s' = 2×10⁻⁶ << 0,1)."
+      ],
+      "jawabanAkhir": "Kelarutan molar PbI₂ dalam KI 0,1 M adalah 1,0 × 10⁻⁶ M."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Memprediksi Pengendapan PbSO₄ Menggunakan Qsp",
+      "soal": "Sebanyak 100 mL larutan Pb(NO₃)₂ 2,0 × 10⁻³ M dicampurkan dengan 100 mL larutan Na₂SO₄ 2,0 × 10⁻³ M. Jika Ksp PbSO₄ = 1,6 × 10⁻⁸, apakah terbentuk endapan PbSO₄?",
+      "diketahui": [
+        "V(total) = 100 + 100 = 200 mL",
+        "Ksp PbSO₄ = 1,6 × 10⁻⁸"
+      ],
+      "strategi": "Hitung konsentrasi [Pb²⁺] dan [SO₄²⁻] setelah pengenceran ke volume total 200 mL, hitung Qsp, lalu bandingkan dengan Ksp.",
+      "langkahPenyelesaian": [
+        "[Pb²⁺] = (100 mL × 2,0 × 10⁻³ M) / 200 mL = 1,0 × 10⁻³ M.",
+        "[SO₄²⁻] = (100 mL × 2,0 × 10⁻³ M) / 200 mL = 1,0 × 10⁻³ M.",
+        "Qsp = [Pb²⁺][SO₄²⁻] = (1,0 × 10⁻³)(1,0 × 10⁻³) = 1,0 × 10⁻⁶.",
+        "Karena Qsp (1,0 × 10⁻⁶) > Ksp (1,6 × 10⁻⁸), maka larutan lewat jenuh."
+      ],
+      "jawabanAkhir": "Ya, terbentuk endapan putih PbSO₄ karena Qsp (1,0 × 10⁻⁶) > Ksp (1,6 × 10⁻⁸)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Pengendapan Selektif Campuran Ion Cl⁻ dan I⁻ oleh Ag⁺",
+      "soal": "Suatu larutan mengandung ion Cl⁻ 0,10 M dan I⁻ 0,10 M ditetesi AgNO₃ perlahan (volume dianggap tetap). Jika Ksp AgCl = 1,8 × 10⁻¹⁰ dan Ksp AgI = 8,3 × 10⁻¹⁷, ion mana yang mengendap lebih dulu dan berapa sisa [I⁻] tepat saat AgCl mulai mengendap?",
+      "diketahui": [
+        "[Cl⁻] = 0,10 M; Ksp AgCl = 1,8 × 10⁻¹⁰",
+        "[I⁻] = 0,10 M; Ksp AgI = 8,3 × 10⁻¹⁷"
+      ],
+      "strategi": "Hitung [Ag⁺] minimum untuk masing-masing garam, lalu gunakan [Ag⁺] ambang garam kedua untuk mencari sisa ion pertama.",
+      "langkahPenyelesaian": [
+        "[Ag⁺] mulai endap AgI = Ksp(AgI) / [I⁻] = 8,3 × 10⁻¹⁷ / 0,10 = 8,3 × 10⁻¹⁶ M.",
+        "[Ag⁺] mulai endap AgCl = Ksp(AgCl) / [Cl⁻] = 1,8 × 10⁻¹⁰ / 0,10 = 1,8 × 10⁻⁹ M.",
+        "Karena 8,3 × 10⁻¹⁶ << 1,8 × 10⁻⁹, maka AgI (kuning) mengendap jauh lebih dahulu.",
+        "Tepat saat AgCl mulai mengendap ([Ag⁺] = 1,8 × 10⁻⁹ M), sisa [I⁻] = Ksp(AgI) / [Ag⁺] = (8,3 × 10⁻¹⁷) / (1,8 × 10⁻⁹) ≈ 4,6 × 10⁻⁸ M."
+      ],
+      "jawabanAkhir": "AgI mengendap lebih dulu; sisa [I⁻] saat AgCl mulai mengendap hanya sekitar 4,6 × 10⁻⁸ M (terpisah sangat efektif)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Efek Ion Senama",
+      "tipe": "hitungan",
+      "soal": "Diketahui Ksp CaF₂ = 4,0 × 10⁻¹¹ pada suhu 25 °C. Hitunglah kelarutan molar CaF₂ di dalam larutan NaF 0,01 M!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Prediksi Endapan Qsp vs Ksp",
+      "tipe": "hitungan",
+      "soal": "Sebanyak 200 mL larutan BaCl₂ 4,0 × 10⁻⁴ M dicampurkan dengan 200 mL larutan Na₂SO₄ 2,0 × 10⁻⁴ M. Jika Ksp BaSO₄ = 1,1 × 10⁻¹⁰, tentukan nilai Qsp dan simpulkan apakah terbentuk endapan BaSO₄!"
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "pH Minimum Pengendapan Basa",
+      "tipe": "hitungan",
+      "soal": "Suatu larutan mengandung ion Mg²⁺ 0,01 M. Jika diketahui Ksp Mg(OH)₂ = 1,0 × 10⁻¹², pada pH berapakah endapan Mg(OH)₂ tepat mulai terbentuk ketika larutan ditetesi NaOH?"
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Efek Ion Senama vs Ksp",
+      "tipe": "konsep",
+      "soal": "Mengapa penambahan larutan NaCl ke dalam wadah berisi larutan jenuh AgCl dapat memicu munculnya endapan AgCl tambahan, padahal nilai Ksp AgCl tidak berubah? Jelaskan menggunakan konsep Qsp dan Asas Le Chatelier!"
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Pengaruh pH terhadap Kelarutan Garam",
+      "tipe": "konsep",
+      "soal": "Manakah yang kelarutannya meningkat drastis apabila ditambahkan asam nitrat (HNO₃): endapan CaCO₃ atau endapan AgCl? Jelaskan mekanisme reaksi ionnya!"
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Penambahan larutan NaCl ke dalam larutan jenuh AgCl pada suhu tetap akan menyebabkan ....",
+      "options": [
+        "Nilai Ksp AgCl meningkat dan kelarutan AgCl bertambah",
+        "Nilai Ksp AgCl menurun dan kelarutan AgCl tetap",
+        "Kelarutan AgCl meningkat karena terbentuk garam ganda",
+        "Kelarutan AgCl menurun dan nilai Ksp AgCl tetap konstan",
+        "Konsentrasi ion Ag⁺ meningkat sebanding dengan penambahan Cl⁻"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Diketahui Ksp Ag₂CrO₄ = 4,0 × 10⁻¹². Kelarutan molar Ag₂CrO₄ di dalam larutan K₂CrO₄ 0,01 M adalah ....",
+      "options": [
+        "4,0 × 10⁻¹⁰ M",
+        "1,0 × 10⁻⁵ M",
+        "2,0 × 10⁻⁵ M",
+        "1,0 × 10⁻⁶ M",
+        "2,0 × 10⁻⁶ M"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Syarat mutlak terjadinya pengendapan garam sukar larut ketika dua larutan elektrolit dicampurkan adalah ....",
+      "options": [
+        "Qsp < Ksp",
+        "Qsp = Ksp",
+        "Qsp = 0",
+        "Ksp < 0",
+        "Qsp > Ksp"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Sebanyak 50 mL larutan CaCl₂ 2 × 10⁻³ M dicampurkan dengan 50 mL larutan Na₂CO₃ 2 × 10⁻³ M (Ksp CaCO₃ = 4,5 × 10⁻⁹). Pernyataan yang TEPAT adalah ....",
+      "options": [
+        "Terbentuk endapan CaCO₃ karena Qsp (1,0 × 10⁻⁶) > Ksp",
+        "Tidak terbentuk endapan karena Qsp (1,0 × 10⁻⁶) < Ksp",
+        "Larutan tepat jenuh karena Qsp = Ksp",
+        "Terbentuk endapan NaCl karena Qsp > Ksp",
+        "Kelarutan CaCO₃ meningkat dua kali lipat akibat pengenceran"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jika Ksp Mg(OH)₂ = 1,0 × 10⁻¹¹, kelarutan molar Mg(OH)₂ dalam larutan buffer dengan pH = 12 (suhu 25 °C) adalah ....",
+      "options": [
+        "1,0 × 10⁻⁹ M",
+        "1,0 × 10⁻⁸ M",
+        "1,0 × 10⁻⁷ M",
+        "1,0 × 10⁻⁵ M",
+        "2,5 × 10⁻⁸ M"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Larutan berisi ion Br⁻ 0,01 M (Ksp AgBr = 5,0 × 10⁻¹³) dan CrO₄²⁻ 0,01 M (Ksp Ag₂CrO₄ = 1,0 × 10⁻¹²) ditetesi AgNO₃ perlahan. Garam yang mengendap lebih dulu adalah ....",
+      "options": [
+        "Ag₂CrO₄ karena Ksp-nya sama orde dengan AgBr",
+        "Ag₂CrO₄ karena ambang [Ag⁺] yang dibutuhkan 10⁻⁵ M lebih kecil",
+        "Keduanya mengendap bersamaan pada [Ag⁺] = 10⁻⁶ M",
+        "Tidak ada yang mengendap sebelum [Ag⁺] = 0,01 M",
+        "AgBr karena hanya butuh [Ag⁺] = 5,0 × 10⁻¹¹ M (jauh lebih kecil dari 1,0 × 10⁻⁵ M)"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Di antara garam-garam berikut, kelarutannya dalam air Paling Besar dipengaruhi (meningkat) oleh penambahan asam kuat HCl adalah ....",
+      "options": [
+        "AgCl",
+        "CaCO₃",
+        "BaSO₄",
+        "PbCl₂",
+        "AgBr"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Kelarutan molar PbCl₂ akan PALING KECIL apabila dilarutkan ke dalam larutan ....",
+      "options": [
+        "Air murni",
+        "NaCl 0,1 M",
+        "KNO₃ 0,2 M",
+        "CaCl₂ 0,1 M",
+        "NaNO₃ 0,5 M"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pada suhu 25 °C, suatu larutan mengandung Fe²⁺ 0,01 M dengan Ksp Fe(OH)₂ = 1,0 × 10⁻¹⁶. Nilai pH minimum tepat saat mulai terbentuk endapan Fe(OH)₂ adalah ....",
+      "options": [
+        "7,0",
+        "6,0",
+        "8,0",
+        "9,0",
+        "10,0"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Dalam pemurnian garam dapur (NaCl), mengalirkan gas HCl ke dalam larutan jenuh NaCl akan mengendapkan kristal NaCl murni karena ....",
+      "options": [
+        "Gas HCl menaikkan nilai Ksp NaCl di atas Qsp",
+        "Ion H⁺ mengikat ion Na⁺ membentuk garam kompleks",
+        "Penambahan ion senama Cl⁻ membuat Qsp NaCl > Ksp sehingga bergeser ke endapan NaCl",
+        "Asam kuat melarutkan seluruh kristal NaCl secara sempurna",
+        "Suhu larutan turun hingga di bawah 0 °C"
+      ],
+      "answer": 2
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa langkah membagi mol dengan volume total campuran (V₁ + V₂) tidak boleh dilewatkan sebelum menghitung nilai Qsp?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Bagaimana cara kamu menjelaskan secara intuitif bahwa ion senama menekan kelarutan s' tanpa mengubah nilai tetapan Ksp?"
+    }
+  ]
+}

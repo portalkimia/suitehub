@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "id": "isomer-struktur-geometri-12",
+  "meta": {
+    "judul": "Isomer Struktur dan Isomer Geometri Senyawa Karbon",
+    "subjudul": "Menganalisis isomer rangka, posisi, gugus fungsi, serta isomer geometri cis–trans dan aturan prioritas Cahn–Ingold–Prelog (CIP) untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Tata nama IUPAC hidrokarbon (alkana, alkena, alkuna) dan gugus fungsi dasar",
+      "Konsep hibridisasi karbon sp³ (tetrahedral) dan sp² (trigonal planar dengan ikatan π)",
+      "Elektronegativitas dan momen dipol molekul"
+    ],
+    "kataKunci": [
+      "isomer rangka",
+      "isomer posisi",
+      "isomer gugus fungsi",
+      "isomer geometri",
+      "cis dan trans",
+      "prioritas CIP",
+      "derajat ketidakjenuhan"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan isomer struktur (rangka, posisi, dan gugus fungsi) dari dua gambar struktur yang sebenarnya merepresentasikan molekul yang sama.",
+      "Menentukan kemungkinan terbentuknya isomer geometri cis–trans (dan E/Z) pada alkena berdasarkan hambatan rotasi ikatan C=C dan prioritas substituen.",
+      "Menghubungkan jenis isomer dengan perbedaan sifat fisis seperti titik didih, titik leleh, dan polaritas molekul."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "سُبْحَانَ الَّذِي خَلَقَ الْأَزْوَاجَ كُلَّهَا مِمَّا تُنبِتُ الْأَرْضُ وَمِنْ أَنفُسِهِمْ وَمِمَّا لَا يَعْلَمُونَ",
+    "arti": "Mahasuci (Allah) yang telah menciptakan semuanya berpasang-pasangan, baik dari apa yang ditumbuhkan oleh bumi dan dari diri mereka sendiri, maupun dari apa yang tidak mereka ketahui.",
+    "sumber": "QS. Ya-Sin (36): 36",
+    "tadabbur": "Pada tingkat molekuler, keanekaragaman senyawa berpasangan tampak nyata dalam peristiwa isomerisme: dua molekul dengan jumlah dan jenis atom yang persis sama dapat tersusun menjadi pasangan struktur atau konfigurasi ruang yang berbeda, sehingga menghasilkan aroma, titik didih, dan fungsi biologis yang berlainan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Isomer Struktur & Geometri",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan konsep lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "iso-dbe",
+        "label": "Rumus Molekul & DBE",
+        "ringkasan": "Isomer memiliki rumus molekul sama tetapi konektivitas atau susunan ruang berbeda; cek nilai DBE terlebih dahulu.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "iso-struktur",
+        "label": "Isomer Rangka & Posisi",
+        "ringkasan": "Isomer rangka mengubah panjang/cabang rantai induk; isomer posisi memindahkan letak ikatan rangkap atau gugus fungsi.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "iso-gugus",
+        "label": "Isomer Gugus Fungsi",
+        "ringkasan": "Pasangan wajib: alkohol–eter (CₙH₂ₙ₊₂O), aldehida–keton (CₙH₂ₙO), dan asam karboksilat–ester (CₙH₂ₙO₂).",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "iso-geo",
+        "label": "Isomer Geometri (Cis–Trans & CIP)",
+        "ringkasan": "Ikatan C=C kaku tidak berotasi bebas; butuh dua substituen berbeda pada masing-masing atom C ikatan rangkap.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "iso-miskon",
+        "label": "Anti-Miskonsepsi & Sifat Fisis",
+        "ringkasan": "Memutar gambar struktur di kertas bukan isomer baru; cis vs trans memengaruhi momen dipol, titik didih, dan titik leleh.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Derajat Ketidakjenuhan (DBE / IHD)",
+      "rumus": "DBE = C + 1 − [[H + X − N|2]] || O tidak memengaruhi hitungan DBE",
+      "keterangan": "Setiap DBE = 1 menyatakan adanya 1 ikatan π (rangkap) atau 1 cincin siklik; ikatan rangkap tiga menyumbang DBE = 2."
+    },
+    {
+      "label": "Deret Homolog & Pasangan Isomer Gugus Fungsi",
+      "rumus": "CₙH₂ₙ₊₂O : Alkohol ↔ Eter || CₙH₂ₙO : Aldehida ↔ Keton || CₙH₂ₙO₂ : Asam Karboksilat ↔ Ester",
+      "keterangan": "Berlaku untuk rantai alifatik jenuh pada rantai karbon; perhatikan jumlah minimum atom C (keton dan ester mulai dari n = 3 atau 2)."
+    },
+    {
+      "label": "Syarat Isomer Geometri Alkena (a)(b)C=C(d)(e)",
+      "rumus": "a ≠ b  dan  d ≠ e",
+      "keterangan": "Kedua substituen pada C₁ harus berbeda, dan kedua substituen pada C₂ juga harus berbeda."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "Prioritas CIP",
+      "nilai": "I (53) > Br (35) > Cl (17) > F (9) > O (8) > N (7) > C (6) > H (1)",
+      "catatan": "Ditentukan oleh nomor atom (Z) atom yang langsung terikat pada C=C"
+    },
+    {
+      "simbol": "cis-But-2-ena",
+      "nilai": "Td = 3,7 °C · Tl = −138,9 °C",
+      "catatan": "Polar (μ > 0), titik didih lebih tinggi"
+    },
+    {
+      "simbol": "trans-But-2-ena",
+      "nilai": "Td = 0,9 °C · Tl = −105,5 °C",
+      "catatan": "Nonpolar (μ = 0), simetris, titik leleh lebih tinggi"
+    },
+    {
+      "simbol": "Etanol vs Dimetil Eter",
+      "nilai": "78,4 °C vs −24,8 °C (C₂H₆O)",
+      "catatan": "Ikatan hidrogen antarmolekul alkohol melonjakkan titik didih"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa margarin padat yang mengandung asam lemak trans berperilaku sangat berbeda di tubuh dibandingkan minyak cair alami berkonfigurasi cis, padahal rumus molekulnya sama persis?",
+    "narasi": [
+      "Asam oleat alami pada minyak zaitun dan asam elaidat pada lemak terhidrogenasi parsial memiliki ==rumus molekul identik (C₁₈H₃₄O₂)==, tetapi berbeda geometri pada ikatan rangkap ==C=C==. Konfigurasi ==cis== menekuk rantai karbon sehingga molekul sukar tersusun rapat dan berwujud cair pada suhu ruang.",
+      "Sebaliknya, konfigurasi ==trans== membuat rantai karbon relatif lurus sehingga mudah menumpuk rapat dan menaikkan titik leleh. Prinsip yang sama berlaku pada ==isomer struktur==: perubahan konektivitas atom mengubah sifat fisis maupun reaktivitas kimia secara drastis."
+    ],
+    "gambar": {
+      "src": "./assets/img/isomer-struktur-geometri-12/fenomena.webp",
+      "alt": "Perbandingan visual rantai asam lemak cis yang menekuk membentuk minyak cair di sisi kiri dan rantai asam lemak trans yang lurus tersusun rapat menjadi lemak padat di sisi kanan.",
+      "caption": "Perbedaan geometri ruang cis (tertekuk) dan trans (lurus) pada ikatan rangkap C=C menentukan kerapatan tumpukan molekul dan wujud zatnya.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "iso-hs-cis",
+          "x": 12,
+          "y": 24,
+          "label": "Ikatan Rangkap Konfigurasi Cis",
+          "penjelasan": "Kedua cabang rantai karbon berada pada sisi yang sama dari ikatan C=C sehingga menciptakan tekukan kaku pada molekul."
+        },
+        {
+          "id": "iso-hs-trans",
+          "x": 88,
+          "y": 24,
+          "label": "Ikatan Rangkap Konfigurasi Trans",
+          "penjelasan": "Kedua cabang rantai karbon berada di sisi berseberangan sehingga bentuk rantai tetap memanjang dan simetris."
+        },
+        {
+          "id": "iso-hs-liq",
+          "x": 14,
+          "y": 80,
+          "label": "Minyak Cair (Kemasan Longgar)",
+          "penjelasan": "Tekukan cis melemahkan gaya dispersi London antarrantai sehingga titik leleh rendah dan berwujud cair di suhu ruang."
+        },
+        {
+          "id": "iso-hs-sol",
+          "x": 86,
+          "y": 80,
+          "label": "Lemak Padat (Kemasan Rapat)",
+          "penjelasan": "Rantai trans lurus dapat tersusun rapat seperti batang sehingga gaya tarik antarmolekul lebih kuat dan titik leleh meningkat."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Rumus Molekul, Derajat Ketidakjenuhan (DBE), dan Klasifikasi Isomer",
+      "layout": "split",
+      "paragraf": [
+        "Dua senyawa disebut ==isomer== apabila memiliki ==rumus molekul yang sama persis== namun berbeda struktur atau orientasi ruangnya. Sebelum menggambar isomer, hitung terlebih dahulu ==derajat ketidakjenuhan (DBE)== untuk mengetahui total jumlah ikatan rangkap atau cincin yang terkandung.",
+        "Isomer terbagi menjadi dua cabang utama: ==isomer struktur (konstitusional)== yang berbeda urutan keterikatan atomnya, dan ==stereoisomer== (termasuk isomer geometri cis–trans) yang konektivitasnya sama tetapi arah ruangnya berbeda."
+      ],
+      "poinKunci": [
+        "Langkah 1: Pastikan rumus molekul identik terlebih dahulu",
+        "Langkah 2: Hitung DBE untuk mendeteksi adanya C=C, C≡C, C=O, atau cincin",
+        "Langkah 3: Bandingkan nama IUPAC — nama IUPAC berbeda dengan rumus sama menandakan isomer"
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Derajat Ketidakjenuhan (DBE / IHD)",
+          "syarat": "Berlaku untuk molekul organik kovalen netral berunsur C, H, O, N, dan halogen (X)",
+          "rumus": "DBE = C + 1 − [[H + X − N|2]] || DBE = 0 (jenuh asiklik) | DBE = 1 (1 ikatan π atau 1 cincin)",
+          "kapanDipakai": "Memprediksi keberadaan ikatan rangkap atau cincin langsung dari rumus molekul",
+          "keterangan": [
+            { "simbol": "C", "arti": "jumlah atom karbon", "satuan": "atom" },
+            { "simbol": "H", "arti": "jumlah atom hidrogen", "satuan": "atom" },
+            { "simbol": "X", "arti": "jumlah atom halogen (F, Cl, Br, I)", "satuan": "atom" },
+            { "simbol": "N", "arti": "jumlah atom nitrogen", "satuan": "atom" }
+          ],
+          "catatan": "Atom oksigen (O) dan belerang (S) divalen diabaikan dalam perhitungan DBE."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "hydrocarbon-isomer" },
+        "caption": "Uji rumus umum alkana (DBE = 0), alkena (DBE = 1), dan alkuna (DBE = 2) berdasarkan jumlah atom karbon n."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Isomer Rangka (Rantai) dan Isomer Posisi",
+      "layout": "wide",
+      "paragraf": [
+        "==Isomer rangka (rantai)== terjadi pada senyawa dengan gugus fungsi sama tetapi ==kerangka rantai karbon induknya berbeda== (lurus vs bercabang). Contoh klasik adalah C₄H₁₀ yang memiliki dua isomer rangka: butana (rantai 4 karbon lurus) dan 2-metilpropana (rantai 3 karbon bercabang metil). Untuk C₅H₁₂ terdapat tiga isomer rangka: pentana, 2-metilbutana, dan 2,2-dimetilpropana.",
+        "==Isomer posisi== memiliki kerangka karbon dan gugus fungsi yang sama, tetapi ==letak ikatan rangkap atau gugus fungsi berpindah nomor atom karbon==. Contohnya but-1-ena vs but-2-ena (C₄H₈), serta propan-1-ol vs propan-2-ol (C₃H₈O)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbandingan Isomer Rangka vs Isomer Posisi",
+          "kolom": ["Jenis Isomer", "Yang Tetap Sama", "Yang Berubah", "Contoh Pasangan"],
+          "baris": [
+            ["Isomer Rangka", "Rumus molekul & golongan gugus fungsi", "Panjang rantai induk / letak cabang alkil", "Pentana vs 2-metilbutana (C₅H₁₂)"],
+            ["Isomer Posisi", "Rumus molekul, kerangka karbon, & gugus fungsi", "Nomor lokan ikatan rangkap atau gugus fungsi", "But-1-ena vs But-2-ena (C₄H₈)"],
+            ["Isomer Posisi (Alkohol)", "Kerangka C₃ & gugus –OH", "Posisi –OH di C1 vs C2", "Propan-1-ol vs Propan-2-ol (C₃H₈O)"]
+          ]
+        },
+        {
+          "tipe": "workedRule",
+          "judul": "Prosedur Sistematis Menggambar Semua Isomer Struktur Alkana/Alkena",
+          "langkah": [
+            "Mulai dari rantai lurus terpanjang dengan semua atom C.",
+            "Kurangi rantai induk sebanyak 1 atom C dan pasang sebagai cabang metil di posisi tengah yang mungkin (bukan di ujung C1!).",
+            "Kurangi lagi menjadi 2 cabang metil atau 1 cabang etil hanya jika rantai induk masih lebih panjang daripada cabang.",
+            "Untuk alkena/alkohol, geser posisi rangkap/gugus fungsi pada setiap kerangka lalu cek nama IUPAC agar tidak ada duplikat."
+          ],
+          "kesimpulan": "Dua gambar adalah isomer berbeda HANYA JIKA nama IUPAC-nya berbeda."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Isomer Gugus Fungsi & Perbedaan Sifat Kimia",
+      "layout": "split",
+      "paragraf": [
+        "==Isomer gugus fungsi== memiliki rumus molekul sama namun ==gugus fungsinya berlainan==, sehingga sifat fisis dan reaksi kimianya berbeda jauh. Tiga pasangan utama yang wajib dikuasai: ==alkohol–eter (CₙH₂ₙ₊₂O)==, ==aldehida–keton (CₙH₂ₙO)==, dan ==asam karboksilat–ester (CₙH₂ₙO₂)==.",
+        "Selain itu, hidrokarbon tak jenuh juga dapat berisomer fungsi dengan struktur lain pada DBE yang setara: ==alkena dengan sikloalkana (CₙH₂ₙ)== serta ==alkuna dengan alkadiena atau sikloalkena (CₙH₂ₙ₋₂)==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Pasangan Baku Isomer Gugus Fungsi",
+          "kolom": ["Rumus Umum", "Pasangan Golongan", "Contoh Pasangan", "Pembeda Uji Kimia"],
+          "baris": [
+            ["CₙH₂ₙ₊₂O", "Alkohol ↔ Eter", "Etanol ↔ Metoksimetana (C₂H₆O)", "Alkohol bereaksi dengan logam Na melepas gas H₂; eter tidak"],
+            ["CₙH₂ₙO", "Aldehida ↔ Keton", "Propanal ↔ Propanon (C₃H₆O)", "Aldehida positif uji Tollens (cermin perak) & Fehling; keton negatif"],
+            ["CₙH₂ₙO₂", "Asam Karboksilat ↔ Ester", "Asam propanoat ↔ Metil etanoat (C₃H₆O₂)", "Asam memerahkan lakmus biru & bereaksi dengan NaHCO₃; ester netral beraroma buah"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": { "mode": "functional-groups" },
+        "caption": "Bandingkan respons uji kimia pasangan isomer gugus fungsi (aldehida vs keton, alkohol vs eter)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Isomer Geometri (Cis–Trans) & Aturan Prioritas CIP (E/Z)",
+      "layout": "wide",
+      "paragraf": [
+        "Ikatan tunggal C–C (ikatan σ) dapat berotasi bebas pada suhu ruang, tetapi ==ikatan rangkap C=C memiliki ikatan π yang mengunci rotasi==. Akibatnya, gugus pada ujung karbon rangkap memiliki posisi ruang yang tetap.",
+        "Syarat mutlak alkena memiliki isomer geometri: ==masing-masing atom karbon ikatan rangkap (C₁ dan C₂) harus mengikat dua gugus yang berbeda== (a ≠ b dan d ≠ e). Bila salah satu atom C rangkap mengikat dua gugus identik (seperti CH₂= pada but-1-ena atau 2-metilpropena), maka tidak ada isomer cis–trans.",
+        "Bila keempat substituen pada C=C berbeda jenis (misalnya CHCl=C(Br)CH₃), digunakan ==aturan prioritas Cahn–Ingold–Prelog (CIP)== berdasarkan ==nomor atom tertinggi== dari atom yang terikat langsung ke C rangkap. Jika gugus prioritas tinggi di C₁ dan C₂ berada di pihak yang sama disebut ==Z (zusammen)==; jika berseberangan disebut ==E (entgegen)==."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Menghubungkan Cis–Trans dengan Sifat Fisis",
+          "isi": "Pada but-2-ena, cis-but-2-ena memiliki dua gugus –CH₃ di sisi yang sama sehingga vektor polaritasnya tidak saling meniadakan (polar, titik didih 3,7 °C). Sebaliknya, trans-but-2-ena simetris (nonpolar, titik didih lebih rendah 0,9 °C), namun bentuknya yang simetris memudahkan pengemasan kristal sehingga titik lelehnya lebih tinggi (−105,5 °C vs −138,9 °C)."
+        },
+        {
+          "tipe": "selfCheck",
+          "pertanyaan": "Apakah 1-kloropropena (CHCl=CH–CH₃) memiliki isomer cis–trans? Bagaimana dengan 2-metilbut-2-ena?",
+          "petunjuk": "Periksa substituen pada kedua karbon C=C: pada 1-kloropropena, C1 mengikat H dan Cl (berbeda), C2 mengikat H dan CH₃ (berbeda). Pada 2-metilbut-2-ena, C2 mengikat dua gugus –CH₃ yang identik."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi Menggambar & Menilai Isomer",
+      "layout": "wide",
+      "paragraf": [
+        "Kesalahan paling sering dalam soal isomer adalah tertipu oleh cara penggambaran rantai di atas kertas atau salah menomori rantai terpanjang."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "4 Miskonsepsi Klasik Isomerisasi",
+          "item": [
+            {
+              "salah": "Membelokkan ujung rantai CH₃–CH₂–CH₂–CH₃ ke bawah menghasilkan isomer baru dari butana.",
+              "benar": "Keduanya adalah senyawa yang sama persis (n-butana).",
+              "alasan": "Ikatan tunggal C–C dapat berotasi bebas; selama rantai terpanjang tetap 4 karbon tanpa cabang, konektivitasnya identik."
+            },
+            {
+              "salah": "2-etilbutana adalah isomer rantai dari heksana.",
+              "benar": "Nama 2-etilbutana keliru; rantai terpanjangnya 5 karbon (3-metilpentana).",
+              "alasan": "Cabang etil pada C2 otomatis memperpanjang rantai utama menjadi pentana."
+            },
+            {
+              "salah": "Semua alkena pasti mempunyai isomer cis dan trans.",
+              "benar": "Hanya alkena dengan dua substituen berbeda di MASING-MASING karbon C=C yang punya cis–trans.",
+              "alasan": "Etena, propena, dan but-1-ena punya gugus =CH₂ (dua H identik pada satu C), sehingga tidak punya cis–trans."
+            },
+            {
+              "salah": "Prioritas CIP ditentukan oleh massa molekul total gugus atau abjad nama gugus.",
+              "benar": "Prioritas CIP ditentukan oleh NOMOR ATOM (Z) atom pertama yang langsung terikat pada C rangkap.",
+              "alasan": "Gugus –OH (O memiliki Z = 8) lebih prioritas daripada –CH₂CH₂CH₃ (C memiliki Z = 6) meskipun massa propil lebih besar."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menghitung DBE dan Memprediksi Golongan Isomer C₃H₆O",
+      "soal": "Suatu senyawa karbon memiliki rumus molekul C₃H₆O. Hitung nilai DBE-nya dan tuliskan kemungkinan isomer gugus fungsi rantai terbuka yang paling umum!",
+      "diketahui": [
+        "Jumlah atom C = 3, H = 6, O = 1",
+        "Atom O diabaikan pada rumus DBE"
+      ],
+      "strategi": "Hitung DBE dengan rumus C + 1 − (H + X − N)/2, lalu cari gugus fungsi rantai terbuka dengan 1 ikatan π.",
+      "langkahPenyelesaian": [
+        "DBE = 3 + 1 − (6 / 2) = 4 − 3 = 1.",
+        "Nilai DBE = 1 menunjukkan adanya tepat 1 ikatan rangkap (bisa C=O atau C=C) atau 1 cincin.",
+        "Untuk gugus karbonil (C=O), dua isomer gugus fungsi utamanya adalah propanal (CH₃–CH₂–CHO, aldehida) dan propanon (CH₃–CO–CH₃, keton)."
+      ],
+      "jawabanAkhir": "DBE = 1; isomer gugus fungsi karbonilnya adalah propanal (aldehida) dan propanon (keton)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Menguji Syarat Isomer Geometri pada Deret Butena",
+      "soal": "Di antara ketiga isomer alkena C₄H₈ berikut: but-1-ena, but-2-ena, dan 2-metilpropena, manakah yang memiliki isomer geometri cis–trans? Jelaskan!",
+      "diketahui": [
+        "but-1-ena: CH₂=CH–CH₂–CH₃",
+        "but-2-ena: CH₃–CH=CH–CH₃",
+        "2-metilpropena: CH₂=C(CH₃)₂"
+      ],
+      "strategi": "Periksa gugus yang terikat pada C kiri dan C kanan ikatan rangkap C=C masing-masing molekul.",
+      "langkahPenyelesaian": [
+        "but-1-ena: C1 mengikat dua atom H yang sama → TIDAK memiliki cis–trans.",
+        "2-metilpropena: C1 mengikat dua H sama dan C2 mengikat dua –CH₃ sama → TIDAK memiliki cis–trans.",
+        "but-2-ena: C2 mengikat –H dan –CH₃ (berbeda), dan C3 mengikat –H dan –CH₃ (berbeda) → MEMILIKI cis-but-2-ena dan trans-but-2-ena."
+      ],
+      "jawabanAkhir": "Hanya but-2-ena yang memiliki isomer geometri cis–trans."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Menentukan Prioritas CIP dan Konfigurasi E/Z",
+      "soal": "Tentukan konfigurasi E atau Z untuk alkena dengan struktur pada C₁ terikat gugus –Br dan –F, sedangkan pada C₂ terikat –CH₂CH₃ dan –OH (posisi –Br dan –OH berada pada sisi yang sama di atas bidang rangkap).",
+      "diketahui": [
+        "Pada C₁: –Br (Z Br = 35) dan –F (Z F = 9)",
+        "Pada C₂: –OH (Z O = 8) dan –CH₂CH₃ (Z C = 6)"
+      ],
+      "strategi": "Bandingkan nomor atom atom pertama yang langsung terikat pada C₁ dan C₂ menurut aturan CIP, lalu lihat posisi relatif dua prioritas tertinggi.",
+      "langkahPenyelesaian": [
+        "Di C₁: nomor atom Br (35) > F (9) → prioritas utama C₁ adalah –Br.",
+        "Di C₂: nomor atom O (8) > C (6) → prioritas utama C₂ adalah –OH (bukan etil meski lebih berat!).",
+        "Karena –Br dan –OH berada di sisi yang sama (sama-sama di atas ikatan C=C), konfigurasinya adalah Z (zusammen)."
+      ],
+      "jawabanAkhir": "Konfigurasi Z (karena dua gugus berprioritas CIP tertinggi, –Br dan –OH, sepihak)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Membedakan Pasangan Isomer C₄H₁₀O di Laboratorium",
+      "soal": "Dua botol berlabel X dan Y sama-sama berisi cairan dengan rumus C₄H₁₀O. Cairan X mendidih pada 117,7 °C dan menghasilkan gelembung gas saat ditetesi logam natrium, sedangkan Y mendidih pada 34,6 °C dan tidak bereaksi dengan natrium. Identifikasi jenis isomer keduanya!",
+      "diketahui": [
+        "Rumus molekul sama: C₄H₁₀O (DBE = 0)",
+        "X: titik didih tinggi (117,7 °C), bereaksi dengan Na",
+        "Y: titik didih rendah (34,6 °C), inert terhadap Na"
+      ],
+      "strategi": "Gunakan sifat ikatan hidrogen antarmolekul dan reaksi khas gugus –OH dengan logam Na.",
+      "langkahPenyelesaian": [
+        "X memiliki gugus –OH (donor dan akseptor ikatan hidrogen) sehingga titik didihnya tinggi dan melepas gas H₂ dengan Na → golongan alkohol (misal butan-1-ol).",
+        "Y tidak memiliki –OH (hanya jembatan C–O–C) sehingga tidak berikatan hidrogen sesama molekulnya dan tidak bereaksi dengan Na → golongan eter (dietil eter / etoksietana)."
+      ],
+      "jawabanAkhir": "X (alkohol, misal butan-1-ol) dan Y (eter, misal etoksietana) adalah isomer gugus fungsi."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Enumerasi Isomer Struktur",
+      "tipe": "konsep",
+      "soal": "Tuliskan seluruh isomer struktur untuk senyawa dengan rumus molekul C₄H₈Cl₂ (atau bila disederhanakan: seluruh isomer alkena C₄H₈ saja dan beri nama IUPAC masing-masing) serta kelompokkan mana yang berisomer rangka dan mana yang berisomer posisi!"
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Isomer Gugus Fungsi C₄H₈O₂",
+      "tipe": "konsep",
+      "soal": "Tuliskan masing-masing dua contoh isomer golongan asam karboksilat dan golongan ester yang memiliki rumus molekul C₄H₈O₂ lengkap dengan nama IUPAC-nya."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Perhitungan DBE",
+      "tipe": "hitungan",
+      "soal": "Hitung nilai derajat ketidakjenuhan (DBE) untuk senyawa aspirin (C₉H₈O₄) dan kafeina (C₈H₁₀N₄O₂) menggunakan rumus DBE = C + 1 − (H + X − N)/2."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Syarat Geometri Cis–Trans",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa pent-2-ena dapat membentuk pasangan cis dan trans, sedangkan pent-1-ena tidak dapat membentuk isomer geometri."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Sifat Fisis Isomer Geometri",
+      "tipe": "konsep",
+      "soal": "Bandingkan titik didih dan titik leleh antara cis-1,2-dikloroetena dan trans-1,2-dikloroetena berdasarkan polaritas (momen dipol) dan simetri kemasan kristalnya."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Pasangan senyawa berikut yang merupakan isomer gugus fungsi adalah ....",
+      "options": [
+        "Propan-1-ol dan etoksietana",
+        "Butana dan 2-metilpropana",
+        "Propanal dan propanon",
+        "But-1-ena dan but-2-ena",
+        "Asam propanoat dan etil propanoat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Senyawa alkena berikut yang MEMILIKI isomer geometri cis–trans adalah ....",
+      "options": [
+        "Pent-2-ena",
+        "Etena",
+        "Propena",
+        "But-1-ena",
+        "2-metilbut-1-ena"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Jumlah total isomer struktur alkana dengan rumus molekul C₅H₁₂ adalah ....",
+      "options": [
+        "2 isomer",
+        "3 isomer",
+        "4 isomer",
+        "5 isomer",
+        "6 isomer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Dua molekul berbeda yang termasuk isomer posisi ditunjukkan oleh pasangan ....",
+      "options": [
+        "Etanol dan metoksimetana",
+        "Butana dan 2-metilpropana",
+        "Etanal dan propanon",
+        "Propan-1-ol dan propan-2-ol",
+        "Asam etanoat dan metil metanoat"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Menurut aturan prioritas Cahn–Ingold–Prelog (CIP), urutan prioritas DARI TERTINGGI KE TERENDAH untuk substituen –Cl, –OH, –CH₃, dan –H yang terikat langsung pada C=C adalah ....",
+      "options": [
+        "–CH₃ > –OH > –Cl > –H",
+        "–OH > –Cl > –CH₃ > –H",
+        "–H > –CH₃ > –OH > –Cl",
+        "–CH₃ > –Cl > –OH > –H",
+        "–Cl > –OH > –CH₃ > –H"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Nilai derajat ketidakjenuhan (DBE) untuk senyawa dengan rumus molekul C₆H₁₀O₂ adalah ....",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Jika struktur rantai pentana digambar berbelok 90° ke bawah pada atom karbon keempatnya, struktur baru yang tergambar tersebut merupakan ....",
+      "options": [
+        "Senyawa yang sama (tetap pentana)",
+        "Isomer rangka dari pentana",
+        "Isomer posisi dari pentana",
+        "Isomer geometri cis-pentana",
+        "Isomer gugus fungsi siklopentana"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Faktor utama yang menyebabkan etanol (Mr = 46) memiliki titik didih jauh lebih tinggi (78,4 °C) dibandingkan isomer fungsinya metoksimetana (Mr = 46, Td = −24,8 °C) adalah ....",
+      "options": [
+        "Massa molekul etanol lebih besar",
+        "Etanol membentuk ikatan hidrogen antarmolekul melalui gugus –OH",
+        "Metoksimetana bersifat ionik",
+        "Etanol memiliki ikatan rangkap C=C",
+        "Metoksimetana mempunyai gugus karbonil"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Pada perbandingan sifat fisis cis-but-2-ena dan trans-but-2-ena, pernyataan yang TEPAT adalah ....",
+      "options": [
+        "trans-but-2-ena lebih polar karena gugus metilnya searah",
+        "cis-but-2-ena memiliki titik leleh lebih tinggi karena bentuknya melengkung",
+        "Keduanya memiliki titik didih dan titik leleh yang identik",
+        "cis-but-2-ena memiliki momen dipol neto lebih besar sehingga titik didihnya lebih tinggi",
+        "trans-but-2-ena tidak memiliki ikatan rangkap karbon–karbon"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Isomer gugus fungsi yang berpasangan dengan asam butanoat (C₄H₈O₂) adalah ....",
+      "options": [
+        "Butan-1-ol",
+        "Butanal",
+        "Butanon",
+        "Dietil eter",
+        "Etil etanoat"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Bagaimana cara cepatmu memeriksa apakah dua gambar struktur kimia benar-benar merupakan isomer berbeda dan bukan molekul yang sama yang hanya diputar?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa syarat ketidaksamaan dua substituen pada masing-masing atom C ikatan rangkap (C=C) mutlak diperlukan agar isomer geometri cis–trans dapat terbentuk?"
+    }
+  ]
+}

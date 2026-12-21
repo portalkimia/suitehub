@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "gugus-fungsi-tata-nama-12",
+  "meta": {
+    "judul": "Gugus Fungsi Senyawa Karbon, Deret Homolog, dan Tata Nama IUPAC & Trivial",
+    "subjudul": "Mengenal 7 gugus fungsi utama turunan alkana (haloalkana, alkohol, eter, aldehida, keton, asam karboksilat, dan ester), hubungan isomer gugus fungsi, aturan prioritas IUPAC, serta nama trivial penting untuk Kelas XII.",
+    "kelas": "12",
+    "fase": "F",
+    "semester": "2",
+    "topik": "Bab 4: Senyawa Karbon & Gugus Fungsi",
+    "estimasiMenit": 60,
+    "prasyarat": [
+      "Tata nama IUPAC alkana dan radikal alkil (metil, etil, propil, isopropil)",
+      "Konsep keisomeran struktur dan rumus umum hidrokarbon",
+      "Kepolaran ikatan kovalen dan ikatan hidrogen antarmolekul"
+    ],
+    "kataKunci": [
+      "gugus fungsi",
+      "haloalkana",
+      "alkohol dan eter",
+      "aldehida dan keton",
+      "asam karboksilat",
+      "ester",
+      "isomer fungsi",
+      "tata nama IUPAC"
+    ],
+    "tujuanPembelajaran": [
+      "Mengidentifikasi tujuh gugus fungsi utama turunan alkana beserta rumus struktur umum dan rumus molekul homolognya.",
+      "Membedakan tiga pasangan isomer gugus fungsi utama (alkohol–eter, aldehida–keton, serta asam karboksilat–ester).",
+      "Menuliskan nama IUPAC dan nama trivial (lazim) yang benar untuk senyawa karbon berdasarkan urutan prioritas gugus fungsi.",
+      "Menghubungkan jenis gugus fungsi dengan sifat kepolaran, ikatan hidrogen, titik didih, dan pereaksi uji identifikasi khas."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَهُوَ الَّذِي أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجْنَا بِهِ نَبَاتَ كُلِّ شَيْءٍ فَأَخْرَجْنَا مِنْهُ خَضِرًا نُّخْرِجُ مِنْهُ حَبًّا مُّتَرَاكِبًا",
+    "arti": "Dan Dialah yang menurunkan air dari langit, lalu Kami tumbuhkan dengan air itu segala macam tumbuh-tumbuhan, maka Kami keluarkan dari tumbuh-tumbuhan itu tanaman yang menghijau, Kami keluarkan dari tanaman yang menghijau itu butir yang banyak;",
+    "sumber": "QS. Al-An'am (6): 99",
+    "tadabbur": "Keanekaragaman aroma buah dari senyawa ester, rasa asam sitrus dari asam karboksilat, hingga zat manis gula yang mengandung gugus hidroksil dan karbonil seluruhnya tersusun dari kerangka karbon yang dihiasi sedikit atom O, N, atau halogen. Mengganti satu gugus fungsi saja melahirkan sifat dan manfaat kehidupan yang beraneka ragam."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Gugus Fungsi & Tata Nama Senyawa Karbon",
+    "deskripsi": "Pilih setiap simpul untuk meninjau ringkasannya lalu tekan Pelajari.",
+    "nodes": [
+      {
+        "id": "gf-tujuh",
+        "label": "7 Gugus Fungsi Turunan Alkana",
+        "ringkasan": "Haloalkana (–X), Alkohol (–OH), Eter (–O–), Aldehida (–CHO), Keton (–CO–), Asam Karboksilat (–COOH), dan Ester (–COO–).",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "gf-isomer",
+        "label": "3 Pasangan Isomer Fungsi",
+        "ringkasan": "Alkohol ↔ Eter (CₙH₂ₙ₊₂O), Aldehida ↔ Keton (CₙH₂ₙO), dan Asam Karboksilat ↔ Ester (CₙH₂ₙO₂).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "gf-iupac",
+        "label": "Aturan Prioritas Tata Nama IUPAC",
+        "ringkasan": "Penomoran rantai induk terpanjang wajib memuat gugus fungsi utama dengan nomor terkecil sesuai tangga prioritas.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "gf-reaksi",
+        "label": "Sifat Fisis & Uji Identifikasi",
+        "ringkasan": "Ikatan hidrogen pada alkohol/asam karboksilat menaikkan titik didih; logam Na, Tollens, dan Fehling membedakan pasangan isomer fungsi.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "gf-app",
+        "label": "Anti-Miskonsepsi & Nama Trivial",
+        "ringkasan": "Membedakan sisi alkil vs alkanoat pada ester, posisi karbonil aldehida vs keton, dan penggunaan sehari-hari.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Rumus Umum 3 Pasangan Isomer Fungsi",
+      "rumus": "Alkohol / Eter: CₙH₂ₙ₊₂O || Aldehida / Keton: CₙH₂ₙO || Asam Karboksilat / Ester: CₙH₂ₙO₂",
+      "keterangan": "Rumus molekul sama, tetapi gugus fungsi berbeda sehingga sifat kimia dan titik didihnya berbeda jauh."
+    },
+    {
+      "label": "Derajat Ketakjenuhan (IHD) Senyawa C, H, O, X",
+      "rumus": "IHD = [[2C + 2 − H − X|2]]",
+      "keterangan": "Atom O tidak memengaruhi IHD; tiap ikatan C=O pada aldehida, keton, karboksilat, dan ester menyumbang IHD = 1."
+    },
+    {
+      "label": "Urutan Prioritas Gugus Fungsi IUPAC",
+      "rumus": "–COOH > –COOR′ > –CHO > –CO– > –OH > –NH₂ > C=C / C≡C > –O– / –X / –R",
+      "keterangan": "Gugus berprioritas tertinggi menentukan akhiran rantai induk dan memperoleh nomor posisi terkecil."
+    }
+  ],
+  "konstanta": [
+    {
+      "simbol": "R–OH vs R–O–R′",
+      "nilai": "CₙH₂ₙ₊₂O (n ≥ 2 untuk eter)",
+      "catatan": "Alkohol berikatan hidrogen (titik didih tinggi, bereaksi dengan Na); eter tidak berikatan H antarsesama"
+    },
+    {
+      "simbol": "R–CHO vs R–CO–R′",
+      "nilai": "CₙH₂ₙO (n ≥ 3 untuk keton)",
+      "catatan": "Aldehida mudah dioksidasi (positif Tollens & Fehling); keton tahan oksidasi ringan"
+    },
+    {
+      "simbol": "R–COOH vs R–COOR′",
+      "nilai": "CₙH₂ₙO₂ (n ≥ 2 untuk ester)",
+      "catatan": "Asam alkanoat bersifat asam (lakmus merah); alkil alkanoat beraroma buah harum"
+    },
+    {
+      "simbol": "Cermin Perak Tollens",
+      "nilai": "[Ag(NH₃)₂]⁺ → Ag(s)",
+      "catatan": "Uji spesifik gugus aldehida (–CHO) dan asam format (HCOOH)"
+    }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Etanol (dalam antiseptik) dan dimetil eter (gas pendorong aerosol) memiliki rumus molekul persis sama, yakni C₂H₆O. Mengapa etanol berupa cairan dengan titik didih 78 °C yang larut sempurna dalam air, sedangkan dimetil eter berupa gas pada suhu kamar?",
+    "narasi": [
+      "Jawabannya terletak pada ==gugus fungsi==—yakni atom atau gugus atom spesifik dalam molekul organik yang menjadi pusat kereaktifan dan penentu sifat fisis serta kimianya. Pada etanol (CH₃–CH₂–OH), terdapat ==gugus hidroksil (–OH)== yang sangat polar dan mampu membentuk ==ikatan hidrogen antarmolekul== yang kuat. Sebaliknya, pada dimetil eter (CH₃–O–CH₃), atom oksigen terjepit di antara dua atom karbon sebagai ==gugus alkoksi (–O–)== sehingga tidak ada atom H yang terikat pada O untuk membentuk ikatan hidrogen antarsesama molekul eter.",
+      "Dengan mengenali gugus fungsi—mulai dari –OH, karbonil C=O pada aldehida dan keton, karboksil –COOH, ester –COO–, hingga amina –NH₂—kita dapat langsung memprediksi wujud zat, kelarutan, cara penamaan sistematis IUPAC, dan pereaksi uji yang tepat untuk membedakannya di laboratorium."
+    ],
+    "gambar": {
+      "src": "./assets/img/gugus-fungsi-tata-nama-12/fenomena.webp",
+      "alt": "Tiga labu erlenmeyer berisi larutan berwarna berbeda dengan model bola-tongkat tiga gugus fungsi di atasnya: gugus hidroksil (–OH) di kiri, gugus karbonil (C=O) di tengah, dan heteroatom nitrogen amina di kanan.",
+      "caption": "Perbedaan gugus fungsi — hidroksil (kiri), karbonil (tengah), dan gugus nitrogen/amina (kanan) — menghasilkan sifat kepolaran dan respons uji kimia yang berbeda.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "gf-hs-oh",
+          "x": 19,
+          "y": 24,
+          "label": "Gugus Hidroksil (–OH) · Alkohol",
+          "penjelasan": "Ikatan O–H yang sangat polar memungkinkan alkohol membentuk ikatan hidrogen antarmolekul sehingga titik didihnya jauh lebih tinggi dibanding eter isomernya."
+        },
+        {
+          "id": "gf-hs-co",
+          "x": 50,
+          "y": 24,
+          "label": "Gugus Karbonil (C=O) · Aldehida & Keton",
+          "penjelasan": "Jika karbonil berada di ujung rantai (–CHO), ia disebut aldehida yang mudah dioksidasi; jika di tengah rantai (–CO–), ia disebut keton."
+        },
+        {
+          "id": "gf-hs-n",
+          "x": 81,
+          "y": 24,
+          "label": "Heteroatom Nitrogen · Gugus Amina",
+          "penjelasan": "Penggantian atom H pada amonia (NH₃) oleh gugus alkil menghasilkan amina yang bersifat basa lemah dengan pasangan elektron bebas pada atom N."
+        },
+        {
+          "id": "gf-hs-test",
+          "x": 50,
+          "y": 72,
+          "label": "Uji Pereaksi Identifikasi Gugus Fungsi",
+          "penjelasan": "Setiap gugus fungsi memberikan reaksi warna atau endapan khas saat diuji dengan logam Na, pereaksi Tollens, pereaksi Fehling, maupun indikator asam-basa."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Mengenal 7 Gugus Fungsi Utama Turunan Alkana",
+      "layout": "split",
+      "paragraf": [
+        "Senyawa turunan hidrokarbon diklasifikasikan berdasarkan ==gugus fungsi== yang melekat pada kerangka alkil (R–). Tujuh golongan utama yang wajib dikuasai di Kelas XII adalah ==haloalkana (R–X)==, ==alkohol/alkanol (R–OH)==, ==eter/alkoksi alkana (R–O–R′)==, ==aldehida/alkanal (R–CHO)==, ==keton/alkanon (R–CO–R′)==, ==asam karboksilat/asam alkanoat (R–COOH)==, dan ==ester/alkil alkanoat (R–COO–R′)==.",
+        "Setiap gugus fungsi memiliki pola akhiran IUPAC tersendiri dan merespons pereaksi kimia secara spesifik. Sebagai contoh, hanya alkohol dan asam karboksilat yang menghasilkan gelembung gas H₂ dengan logam Na, sedangkan hanya aldehida yang membentuk cermin perak dengan pereaksi Tollens."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tabel Master 7 Golongan Gugus Fungsi Turunan Alkana",
+          "kolom": [
+            "Golongan",
+            "Gugus Fungsi",
+            "Rumus Umum",
+            "Nama IUPAC & Contoh Trivial"
+          ],
+          "baris": [
+            [
+              "Haloalkana",
+              "–X (F, Cl, Br, I)",
+              "CₙH₂ₙ₊₁X",
+              "Haloalkana (CHCl₃: kloroform)"
+            ],
+            [
+              "Alkohol",
+              "–OH (hidroksil)",
+              "CₙH₂ₙ₊₂O",
+              "Alkanol (CH₃CH₂OH: etanol / alkohol)"
+            ],
+            [
+              "Eter",
+              "–O– (alkoksi)",
+              "CₙH₂ₙ₊₂O",
+              "Alkoksi alkana (C₂H₅OC₂H₅: dietil eter)"
+            ],
+            [
+              "Aldehida",
+              "–CHO (formil/ujung)",
+              "CₙH₂ₙO",
+              "Alkanal (HCHO: metanal / formaldehida)"
+            ],
+            [
+              "Keton",
+              "–CO– (karbonil tengah)",
+              "CₙH₂ₙO",
+              "Alkanon (CH₃COCH₃: propanon / aseton)"
+            ],
+            [
+              "Asam Karboksilat",
+              "–COOH (karboksil)",
+              "CₙH₂ₙO₂",
+              "Asam alkanoat (CH₃COOH: asam cuka / asetat)"
+            ],
+            [
+              "Ester",
+              "–COO– (karboalkoksi)",
+              "CₙH₂ₙO₂",
+              "Alkil alkanoat (CH₃COOC₂H₅: etil asetat)"
+            ]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": {
+          "mode": "functional-groups"
+        },
+        "caption": "Klik tiap gugus fungsi untuk melihat hasil uji pereaksi Tollens, Fehling, dan logam Na sebagai pembeda cepat di laboratorium."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Tiga Pasangan Isomer Gugus Fungsi & Perbedaan Titik Didih",
+      "layout": "split",
+      "paragraf": [
+        "==Isomer gugus fungsi== adalah senyawa berbeda golongan yang memiliki rumus molekul persis sama tetapi gugus fungsinya berlainan. Terdapat tiga pasangan utama: ==(1) Alkohol ↔ Eter (CₙH₂ₙ₊₂O)==, ==(2) Aldehida ↔ Keton (CₙH₂ₙO)==, dan ==(3) Asam Karboksilat ↔ Ester (CₙH₂ₙO₂)==.",
+        "Meskipun massa molekul relatifnya sama persis, titik didih pasangan isomer tersebut terpaut jauh akibat perbedaan ==gaya antarmolekul==. Alkohol dan asam karboksilat mampu membentuk ==ikatan hidrogen antarmolekul== (asam karboksilat bahkan membentuk dimer dengan dua ikatan hidrogen!) sehingga titik didihnya jauh lebih tinggi dibandingkan eter maupun ester yang hanya memiliki interaksi dipol–dipol dan gaya London."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus Homolog Pasangan Isomer Fungsi & Derajat Ketakjenuhan",
+          "syarat": "Berlaku untuk senyawa asiklik berheteroatom O dengan satu gugus fungsi utama",
+          "rumus": "Alkohol/Eter: CₙH₂ₙ₊₂O (IHD = 0) || Aldehida/Keton: CₙH₂ₙO (IHD = 1) || Asam Karboksilat/Ester: CₙH₂ₙO₂ (IHD = 1) || IHD = [[2C + 2 − H − X|2]]",
+          "kapanDipakai": "Menebak pasangan golongan isomer fungsi dan derajat ketakjenuhan dari rumus molekulnya",
+          "keterangan": [
+            {
+              "simbol": "IHD = 0",
+              "arti": "seluruh ikatan antaratom bersifat tunggal jenuh",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "IHD = 1",
+              "arti": "mengandung satu ikatan rangkap C=O (gugus karbonil)",
+              "satuan": "tanpa satuan"
+            },
+            {
+              "simbol": "X",
+              "arti": "jumlah atom halogen monovalen (F, Cl, Br, I) dalam molekul",
+              "satuan": "atom"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "bondingPolaritySim",
+        "config": {
+          "mode": "imf-boiling"
+        },
+        "caption": "Perhatikan lonjakan titik didih molekul yang memiliki ikatan hidrogen antarmolekul—prinsip sama yang membuat etanol (78 °C) jauh lebih sulit menguap daripada dimetil eter (−24 °C)."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Langkah Sistematis Penamaan IUPAC & Urutan Prioritas Gugus",
+      "layout": "split",
+      "paragraf": [
+        "Untuk memberi nama IUPAC yang bebas kesalahan, selalu ikuti aturan prioritas: ==pilih rantai karbon terpanjang yang wajib mengikat atom C gugus fungsi berprioritas tertinggi==. Penomoran harus dimulai dari ujung yang memberikan ==nomor sekecil mungkin kepada gugus fungsi utama==, bukan kepada cabang alkil atau ikatan rangkap.",
+        "Pada aldehida (–CHO) dan asam karboksilat (–COOH), atom karbon gugus fungsi selalu berada di ujung rantai sehingga ==otomatis bernomor 1== dan angka posisi 1-nya tidak perlu dituliskan (misal: asam 2-metilpropanoat, bukan asam 2-metil-1-propanoat). Untuk eter (alkoksi alkana), rantai terpanjang menjadi alkana induk, sedangkan gugus –OR yang lebih pendek disebut gugus alkoksi (misal metoksi, etoksi)."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Algoritma Penamaan IUPAC & Cara Membaca Nama Ester (Alkil Alkanoat)",
+          "langkah": [
+            "Identifikasi gugus fungsi paling prioritas: –COOH > –COOR′ > –CHO > –CO– > –OH > –O– > –X/alkil.",
+            "Tentukan rantai induk terpanjang yang mengandung gugus fungsi utama dan nomori dari ujung terdekat gugus utama tersebut.",
+            "Khusus keton (–CO–) dan alkohol (–OH) dengan ≥ 3 atom C, wajib mencantumkan nomor posisi gugus fungsi (misal 2-pentanol, 2-pentanon).",
+            "Khusus ester (R–C(=O)–O–R′): bagian –R′ yang menempel pada oksigen tunggal (–O–) dinamai sebagai ALKIL di depan, sedangkan bagian R–C(=O)– yang memuat karbonil C=O menjadi ALKANOAT di belakang."
+          ],
+          "kesimpulan": "Contoh Ester: CH₃–CH₂–COO–CH₃ → sisi O–CH₃ adalah metil, sisi CH₃–CH₂–COO adalah propanoat → metil propanoat."
+        }
+      ],
+      "visual": {
+        "tipe": "moleculeVseprView",
+        "config": {
+          "defaultShape": "trigonal"
+        },
+        "caption": "Atom karbon pada gugus karbonil (C=O) aldehida, keton, asam karboksilat, dan ester berhibridisasi sp² dengan geometri trigonal planar (~120°)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Nama Trivial Penting dan Uji Pembeda Kimia Sederhana",
+      "layout": "split",
+      "paragraf": [
+        "Selain nama baku IUPAC, dunia medis, industri, dan soal ujian sering memakai ==nama trivial (lazim)== seperti formaldehida/formalin (metanal), asetaldehida (etanal), aseton (propanon), asam format/semut (asam metanoat), asam asetat/cuka (asam etanoat), kloroform (triklorometana), serta dietil eter (etoksietana).",
+        "Di laboratorium, pasangan isomer fungsi dapat dibedakan dengan cepat: ==alkohol bereaksi dengan logam Na menghasilkan gas H₂== sedangkan eter tidak; ==aldehida mereduksi pereaksi Tollens menjadi cermin perak (Ag) dan Fehling menjadi endapan merah bata Cu₂O== sedangkan keton negatif; serta ==asam karboksilat memerahkan lakmus biru dan bereaksi dengan NaHCO₃ menghasilkan gas CO₂== sedangkan ester netral."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Jembatan Uji Laboratorium untuk Pasangan Isomer Fungsi",
+          "isi": "1) CₙH₂ₙ₊₂O: tambah logam Na → keluar gelembung H₂ (Alkohol) vs tidak bereaksi (Eter). 2) CₙH₂ₙO: tetesi pereaksi Fehling/Tollens → merah bata/cermin perak (Aldehida) vs tetap biru/jernih (Keton). 3) CₙH₂ₙO₂: uji lakmus biru atau NaHCO₃ → merah/gelembung CO₂ (Asam Karboksilat) vs netral beraroma buah (Ester)."
+        }
+      ],
+      "visual": {
+        "tipe": "organicMechanismSim",
+        "config": {
+          "mode": "reactions"
+        },
+        "caption": "Lihat reaksi esterifikasi (pembentukan ester beraroma buah dari asam karboksilat + alkohol) dan reaksi saponifikasi hidrolisis ester lemak."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Aplikasi Senyawa Turunan Karbon",
+      "layout": "wide",
+      "paragraf": [
+        "Sebagian besar kesalahan penamaan dan klasifikasi senyawa organik terjadi karena tertukarnya sisi ester serta anggapan keliru tentang penomoran rantai cabang."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Luruskan Miskonsepsi Gugus Fungsi & Tata Nama",
+          "item": [
+            {
+              "salah": "Pada ester CH₃–CH₂–COO–CH₃, gugus etil menempel di O dan metil di karbonil sehingga namanya etil etanoat.",
+              "benar": "Bagian karbonil C=O selalu menjadi induk alkanoat (3 karbon = propanoat), sedangkan gugus yang menempel di –O– menjadi alkil (metil) → metil propanoat.",
+              "alasan": "Ester terbentuk dari reaksi asam karboksilat (R–COOH) dengan alkohol (R′–OH); atom C karbonil berasal dari asam sehingga masuk ke nama alkanoat."
+            },
+            {
+              "salah": "Aldehida dan keton sama-sama punya gugus C=O sehingga keduanya positif terhadap uji Tollens dan Fehling.",
+              "benar": "Hanya aldehida (R–CHO) yang bereaksi positif dengan Tollens dan Fehling; keton (R–CO–R′) memberi hasil negatif.",
+              "alasan": "Keton tidak memiliki atom hidrogen pada karbon karbonil sehingga sangat sukar dioksidasi oleh oksidator lemah Tollens atau Fehling."
+            },
+            {
+              "salah": "Pada senyawa 3-kloro-1-butanol, atom Cl lebih elektronegatif daripada O sehingga penomoran dimulai dari ujung terdekat –Cl.",
+              "benar": "Penomoran selalu dimulai dari ujung terdekat gugus fungsi berprioritas lebih tinggi (–OH lebih prioritas daripada –Cl).",
+              "alasan": "Halogen (–F, –Cl, –Br, –I) selalu diperlakukan sebagai substituen setara cabang alkil, bukan penentu akhiran rantai induk."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Peran Senyawa Bergugus Fungsi di Sekitar Kita",
+          "item": [
+            {
+              "tag": "Kesehatan",
+              "konteks": "Etanol 70% & Aseton (Propanon)",
+              "penjelasan": "Etanol 70% efektif mendenaturasi protein mikroba sebagai antiseptik; aseton digunakan sebagai pelarut organik penghapus cat kuku."
+            },
+            {
+              "tag": "Pangan & Aroma",
+              "konteks": "Ester Alkil Alkanoat & Asam Asetat",
+              "penjelasan": "Oktil asetat memberi aroma jeruk, amil asetat aroma pisang, dan larutan encer asam etanoat (asam asetat) menjadi cuka dapur."
+            },
+            {
+              "tag": "Polimer & Bahan",
+              "konteks": "Formaldehida (Metanal) & Asam Tereftalat",
+              "penjelasan": "Metanal digunakan dalam resin melamin/bakelit dan pengawet spesimen biologi (formalin), bukan untuk pengawet makanan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "teori",
+      "judul": "Menamai Senyawa Alkohol dan Keton Bercabang dengan Aturan IUPAC",
+      "soal": "Tentukan nama IUPAC untuk kedua senyawa berikut: (a) CH₃–CH(CH₃)–CH(OH)–CH₂–CH₃ dan (b) CH₃–CH₂–CO–CH(CH₃)–CH₃.",
+      "diketahui": [
+        "(a) Gugus fungsi utama –OH (alkanol) pada rantai C₅",
+        "(b) Gugus fungsi utama –CO– (alkanon) pada rantai C₅"
+      ],
+      "strategi": "Cari rantai karbon terpanjang yang memuat karbon pengikat gugus fungsi, lalu beri nomor dari ujung terdekat gugus fungsi utama.",
+      "langkahPenyelesaian": [
+        "(a) Rantai terpanjang 5 C (pentanol). Dari kiri –OH di C-3 (sama dengan dari kanan C-3), tetapi dari kiri cabang metil berada di C-2 (lebih kecil daripada C-4) → 2-metil-3-pentanol.",
+        "(b) Rantai terpanjang 5 C (pentanon). Dari kiri –CO– bernomor 3, cabang metil di C-4; dari kanan –CO– bernomor 3 dan cabang metil di C-2 → pilih penomoran dari kanan agar cabang mendapat nomor lebih kecil → 2-metil-3-pentanon."
+      ],
+      "jawabanAkhir": "(a) 2-metil-3-pentanol | (b) 2-metil-3-pentanon."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Menentukan Nama IUPAC Ester dari Strukturnya",
+      "soal": "Tuliskan nama IUPAC dan tentukan pasangan isomer fungsi asam karboksilat dari ester dengan struktur HCOOCH₂CH₂CH₃.",
+      "diketahui": [
+        "Gugus fungsi ester: –COO–",
+        "Bagian kiri (mengandung C=O): H–COO– (1 atom C)",
+        "Bagian kanan (menempel pada O): –CH₂CH₂CH₃ (3 atom C)"
+      ],
+      "strategi": "Sisi O-alkil disebut terlebih dahulu (alkil), diikuti sisi karbonil C=O dengan akhiran -anoat.",
+      "langkahPenyelesaian": [
+        "Sisi –CH₂CH₂CH₃ merupakan gugus alkil berjumlah 3 C lurus → propil.",
+        "Sisi H–COO– memiliki 1 atom C → metanoat (atau format secara trivial).",
+        "Nama IUPAC: propil metanoat (rumus molekul total C₄H₈O₂).",
+        "Isomer fungsi asam karboksilat dari C₄H₈O₂ adalah asam butanoat atau asam 2-metilpropanoat."
+      ],
+      "jawabanAkhir": "Nama IUPAC: propil metanoat; isomer asam karboksilatnya misalnya asam butanoat."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "penerapan",
+      "judul": "Identifikasi Senyawa Tak Dikenal C₃H₆O dengan Uji Kimia",
+      "soal": "Sebuah botol berlabel rumus molekul C₃H₆O diuji di laboratorium. Ketika ditetesi pereaksi Fehling lalu dipanaskan, tidak terbentuk endapan merah bata, dan saat ditetesi pereaksi Tollens juga tidak terbentuk cermin perak. Tentukan golongan, nama IUPAC, dan nama trivial zat tersebut.",
+      "diketahui": [
+        "Rumus molekul C₃H₆O sesuai pola CₙH₂ₙO (n = 3)",
+        "Kemungkinan isomer fungsi: propanal (aldehida) atau propanon (keton)",
+        "Hasil uji Fehling (−) dan Tollens (−)"
+      ],
+      "strategi": "Gunakan respons negatif terhadap oksidator lemah Tollens/Fehling untuk membedakan keton dari aldehida.",
+      "langkahPenyelesaian": [
+        "Aldehida (propanal) bereaksi positif dengan Fehling dan Tollens, sedangkan keton bereaksi negatif.",
+        "Karena hasil kedua uji negatif, zat tersebut adalah golongan keton dengan 3 atom C: CH₃–CO–CH₃."
+      ],
+      "jawabanAkhir": "Golongan keton; nama IUPAC: propanon (atau 2-propanon); nama trivial: aseton."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Jumlah Isomer Struktural Alkohol C₄H₁₀O",
+      "soal": "Tuliskan semua isomer alkohol (alkanol) yang memiliki rumus molekul C₄H₁₀O beserta nama IUPAC-nya.",
+      "diketahui": [
+        "Rumus molekul C₄H₁₀O (pola CₙH₂ₙ₊₂O)",
+        "Gugus fungsi dibatasi hanya alkohol (–OH)"
+      ],
+      "strategi": "Variasikan kerangka karbon 4 atom C (lurus dan bercabang), lalu pindahkan posisi gugus –OH ke tiap posisi tak ekivalen.",
+      "langkahPenyelesaian": [
+        "Rangka lurus (butana): (1) CH₃–CH₂–CH₂–CH₂–OH → 1-butanol; (2) CH₃–CH₂–CH(OH)–CH₃ → 2-butanol.",
+        "Rangka bercabang (2-metilpropana): (3) (CH₃)₂CH–CH₂–OH → 2-metil-1-propanol; (4) (CH₃)₃C–OH → 2-metil-2-propanol."
+      ],
+      "jawabanAkhir": "Terdapat 4 isomer alkohol: 1-butanol, 2-butanol, 2-metil-1-propanol, dan 2-metil-2-propanol."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Penentuan Rumus Molekul & IHD",
+      "tipe": "hitungan",
+      "soal": "Suatu senyawa organik netral beraroma buah mengandung 60,0% massa karbon, 8,0% massa hidrogen, dan sisanya oksigen (Ar C = 12, H = 1, O = 16). Jika massa molekul relatif (Mr) senyawa tersebut adalah 100, tentukan rumus molekulnya dan tuliskan dua kemungkinan struktur ester yang sesuai."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Isomer Fungsi & Eter",
+      "tipe": "hitungan",
+      "soal": "Tuliskan seluruh isomer struktur golongan eter (alkoksi alkana) yang memiliki rumus molekul C₄H₁₀O beserta nama IUPAC dan nama trivialnya masing-masing."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Tata Nama IUPAC & Ester",
+      "tipe": "konsep",
+      "soal": "Berikan nama IUPAC yang tepat untuk struktur berikut: (a) CH₃–CH(Cl)–CH₂–COOH, (b) CH₃–O–CH(CH₃)–CH₂–CH₃, dan (c) CH₃–CH₂–CH₂–COO–CH₂–CH₃."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Titik Didih & Ikatan Hidrogen",
+      "tipe": "konsep",
+      "soal": "Asam asetat (CH₃COOH, Mr = 60) mendidih pada 118 °C, sedangkan metil format (HCOOCH₃, Mr = 60) mendidih pada 32 °C. Jelaskan perbedaan titik didih yang sangat besar ini berdasarkan gaya antarmolekulnya."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Uji Identifikasi Gugus Fungsi",
+      "tipe": "konsep",
+      "soal": "Kamu diberi tiga botol tanpa label yang masing-masing berisi etanol, dietil eter, dan etanal. Rancang urutan uji kimia sederhana di laboratorium untuk mengidentifikasi isi ketiga botol tersebut dengan pasti."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Gugus fungsi yang menjadi ciri khas golongan asam karboksilat dan eter secara berturut-turut adalah ....",
+      "options": [
+        "–COOH dan –O–",
+        "–CHO dan –OH",
+        "–COO– dan –CO–",
+        "–OH dan –X",
+        "–CO– dan –NH₂"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Pasangan golongan senyawa karbon yang merupakan isomer gugus fungsi dengan rumus umum CₙH₂ₙO adalah ....",
+      "options": [
+        "Alkohol dan eter",
+        "Aldehida dan keton",
+        "Asam karboksilat dan ester",
+        "Alkena dan haloalkana",
+        "Alkana dan sikloalkana"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Nama IUPAC yang tepat untuk senyawa CH₃–CH₂–O–CH(CH₃)–CH₃ adalah ....",
+      "options": [
+        "2-etoksibutana",
+        "1-etoksipropana",
+        "2-etoksipropana",
+        "2-metoksibutana",
+        "Etil propil keton"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Berdasarkan urutan prioritas gugus fungsi tata nama IUPAC, senyawa HO–CH₂–CH₂–COOH harus dinamai sebagai golongan utama ....",
+      "options": [
+        "Alkohol",
+        "Ester",
+        "Aldehida",
+        "Asam karboksilat",
+        "Keton"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Nama IUPAC yang benar untuk senyawa ester dengan rumus struktur CH₃–CH₂–COO–CH₂–CH₃ adalah ....",
+      "options": [
+        "Propil etanoat",
+        "Metil butanoat",
+        "Dietil keton",
+        "Etil etanoat",
+        "Etil propanoat"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Pereaksi yang tepat untuk membedakan propanal (CH₃CH₂CHO) dari propanon (CH₃COCH₃) adalah ....",
+      "options": [
+        "Pereaksi Tollens atau Fehling (aldehida positif, keton negatif)",
+        "Air murni (hanya keton yang dapat larut sempurna)",
+        "Kertas lakmus biru (aldehida langsung memerahkan lakmus)",
+        "Logam natrium (aldehida menghasilkan gas H₂ cepat)",
+        "Larutan garam NaCl jenuh"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Nama IUPAC untuk senyawa aldehida CH₃–CH(CH₃)–CH₂–CHO adalah ....",
+      "options": [
+        "2-metilbutanal",
+        "3-metilbutanal",
+        "2-metil-4-butanal",
+        "3-metil-1-butanon",
+        "Isopentanol"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Jika 1-propanol (Mr = 60) dan metoksi etana (Mr = 60) dibandingkan pada suhu kamar, 1-propanol memiliki titik didih jauh lebih tinggi karena ....",
+      "options": [
+        "Massa atom oksigen pada alkohol lebih berat",
+        "1-propanol membentuk ikatan ionik dengan udara",
+        "1-propanol membentuk ikatan hidrogen antarmolekul melalui gugus –OH",
+        "Metoksi etana memiliki ikatan rangkap dua C=O",
+        "1-propanol bersifat nonpolar sempurna"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Pasangan nama trivial dan nama IUPAC berikut yang BENAR adalah ....",
+      "options": [
+        "Aseton = etanal",
+        "Formaldehida = asam metanoat",
+        "Asam asetat = asam metanoat",
+        "Kloroform = triklorometana",
+        "Etil asetat = metil propanoat"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Suatu senyawa X berumus molekul C₄H₈O₂ tidak mengubah warna kertas lakmus biru, tetapi beraroma harum buah pisang dan dapat dihidrolisis menjadi asam karboksilat dan alkohol. Kemungkinan besar senyawa X adalah ....",
+      "options": [
+        "Asam butanoat",
+        "Butanal",
+        "2-butanon",
+        "1-butanol",
+        "Etil etanoat (ester)"
+      ],
+      "answer": 4
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Mengapa aturan pemisahan bagian alkil (dari alkohol) dan alkanoat (dari asam karboksilat) sangat membantu agar tidak terbalik saat menamai ester?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Gugus fungsi mana di sekitarmu (seperti etanol, aseton, asam cuka, atau ester pewangi) yang kini dapat kamu pahami sifat fisis dan kimianya?"
+    }
+  ]
+}
