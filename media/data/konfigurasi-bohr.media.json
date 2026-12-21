@@ -3,14 +3,15 @@
   "id": "konfigurasi-bohr",
   "meta": {
     "judul": "Konfigurasi Elektron Model Atom Niels Bohr",
-    "subjudul": "Menjelajahi lintasan stasioner kulit K–L–M–N, kapasitas maksimum 2n², elektron valensi, serta warna uji nyala khas unsur logam.",
+    "subjudul": "Menjelajahi lintasan stasioner kulit K–L–M–N, kapasitas maksimum 2n², elektron valensi, aturan oktet, serta warna uji nyala khas unsur logam.",
     "kelas": "10",
     "fase": "E",
-    "topik": "Struktur Atom: Model Bohr & Uji Nyala",
-    "estimasiMenit": 45,
+    "semester": "1",
+    "topik": "Bab 2: Struktur Atom & Sistem Periodik Unsur",
+    "estimasiMenit": 50,
     "prasyarat": [
       "Partikel penyusun atom (proton, neutron, elektron)",
-      "Pengertian nomor atom (Z) pada atom netral",
+      "Pengertian nomor atom (Z) pada atom netral dan ion",
       "Pengenalan dasar tabel periodik unsur"
     ],
     "kataKunci": [
@@ -19,14 +20,93 @@
       "rumus 2n²",
       "elektron valensi",
       "uji nyala",
-      "eksitasi dan emisi foton"
+      "eksitasi dan emisi foton",
+      "periode dan golongan"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan postulat lintasan stasioner Niels Bohr dan proses eksitasi–de-eksitasi elektron dalam menghasilkan spektrum emisi.",
+      "Menghitung kapasitas maksimum setiap kulit atom menggunakan rumus 2n² dan menyusun konfigurasi elektron unsur Z = 1–20.",
+      "Menentukan elektron valensi serta menghubungkannya dengan letak periode dan golongan utama pada tabel periodik unsur.",
+      "Menjelaskan keterbatasan model atom Bohr serta membedakan konfigurasi atom netral dari ionnya."
     ]
   },
+  "ayatOfTheDay": {
+    "arab": "وَهُوَ الَّذِي خَلَقَ اللَّيْلَ وَالنَّهَارَ وَالشَّمْسَ وَالْقَمَرَ ۖ كُلٌّ فِي فَلَكٍ يَسْبَحُونَ",
+    "arti": "Dan Dialah yang telah menciptakan malam dan siang, matahari dan bulan. Masing-masing beredar pada garis edarnya (orbitnya).",
+    "sumber": "QS. Al-Anbiya' (21): 33",
+    "tadabbur": "Keteraturan orbit benda langit menjadi inspirasi bagi Niels Bohr dalam merumuskan tingkat energi terkuantisasi di dalam atom. Sebagaimana alam makroskopis tunduk pada hukum keseimbangan, elektron di dalam atom pun menempati tingkat energi yang teratur—tidak jatuh ke inti dan melepaskan cahaya berenergi pasti saat berpindah tingkat."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Model Atom Bohr & Uji Nyala",
+    "deskripsi": "Klik setiap simpul untuk melihat ringkasan konsepnya, lalu tekan Pelajari untuk melompat ke slide terkait.",
+    "nodes": [
+      {
+        "id": "bohr-postulat",
+        "label": "Postulat Bohr (1913)",
+        "ringkasan": "Elektron berada pada kulit stasioner berenergi tetap tanpa memancarkan radiasi.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "bohr-2n2",
+        "label": "Kapasitas Kulit 2n²",
+        "ringkasan": "Daya tampung maksimum kulit K = 2, L = 8, M = 18, dan N = 32 elektron.",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "bohr-valensi",
+        "label": "Aturan Valensi ≤ 8",
+        "ringkasan": "Kulit terluar (elektron valensi) maks. 8 elektron; menentukan golongan utama dan sifat kimia.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "bohr-nyala",
+        "label": "Eksitasi & Uji Nyala",
+        "ringkasan": "De-eksitasi melepas foton ΔE = h·ν yang tampak sebagai warna nyala khas tiap kation.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "bohr-ion",
+        "label": "Ion & Keterbatasan",
+        "ringkasan": "Konfigurasi kation/anion serta batas model Bohr yang disempurnakan mekanika kuantum.",
+        "targetStepIndex": 4
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Kapasitas Maksimum Kulit Elektron",
+      "rumus": "e(maks) = 2n²",
+      "keterangan": "n = 1 (K: 2), n = 2 (L: 8), n = 3 (M: 18), n = 4 (N: 32)."
+    },
+    {
+      "label": "Energi Foton Emisi / Absorpsi",
+      "rumus": "ΔE = |E(akhir) − E(awal)| = h · ν = [[h · c|λ]]",
+      "keterangan": "h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s; λ = panjang gelombang (m)."
+    },
+    {
+      "label": "Hubungan Konfigurasi Bohr dengan SPU",
+      "rumus": "Nomor Periode = jumlah kulit terisi || Golongan A = elektron valensi",
+      "keterangan": "Berlaku tepat untuk unsur golongan utama (IA–VIIIA)."
+    },
+    {
+      "label": "Jumlah Elektron pada Ion",
+      "rumus": "e(ion) = Z − muatan ion",
+      "keterangan": "Kation (+q) melepas q elektron; anion (−q) menerima q elektron."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "h", "nilai": "6,626 × 10⁻³⁴ J·s", "catatan": "Tetapan Planck" },
+    { "simbol": "c", "nilai": "3,00 × 10⁸ m/s", "catatan": "Cepat rambat cahaya di vakum" },
+    { "simbol": "Li⁺ / Sr²⁺", "nilai": "Merah karmin (~671 nm)", "catatan": "Warna uji nyala khas" },
+    { "simbol": "Na⁺", "nilai": "Kuning keemasan (~589 nm)", "catatan": "Warna uji nyala kuat" },
+    { "simbol": "K⁺", "nilai": "Ungu pucat / lilac (~404 nm)", "catatan": "Warna uji nyala khas" },
+    { "simbol": "Cu²⁺", "nilai": "Hijau kebiruan (~510 nm)", "catatan": "Warna uji nyala khas" }
+  ],
   "fenomena": {
     "pertanyaanPemantik": "Mengapa kembang api dan uji nyala garam logam memancarkan warna yang sangat khas—merah karmin, kuning keemasan, ungu pucat, hingga hijau kebiruan?",
     "narasi": [
-      "Saat garam logam dipanaskan di atas nyala bunsen menggunakan kawat nikrom, elektron pada atom menyerap energi kalor dan melompat (eksitasi) ke kulit energi yang lebih tinggi. Keadaan ini tidak stabil sehingga elektron segera kembali (de-eksitasi) ke kulit yang lebih rendah.",
-      "Selisih energi antara dua kulit dilepaskan sebagai foton cahaya tampak (ΔE = h·ν). Karena tiap unsur memiliki jarak tingkat energi kulit yang unik, warna nyala menjadi 'sidik jari' spektral bagi masing-masing unsur."
+      "Saat garam logam dipanaskan di atas nyala bunsen menggunakan kawat nikrom, elektron pada atom menyerap energi kalor dan melompat (==eksitasi==) ke kulit energi yang lebih tinggi. Keadaan tereksitasi ini tidak stabil sehingga elektron segera kembali (==de-eksitasi==) ke kulit yang lebih rendah.",
+      "Selisih energi antara dua kulit dilepaskan sebagai ==foton cahaya tampak (ΔE = h·ν)==. Karena setiap unsur memiliki jarak tingkat energi kulit yang unik, warna nyala menjadi 'sidik jari' spektral bagi masing-masing unsur."
     ],
     "gambar": {
       "src": "./assets/img/konfigurasi-bohr/fenomena.webp",
@@ -36,52 +116,48 @@
       "hotspots": [
         {
           "id": "hs-li",
-          "x": 22,
-          "y": 45,
+          "x": 13,
+          "y": 36,
           "label": "Nyala Merah Karmin (Li⁺ / Sr²⁺)",
           "penjelasan": "Litium memancarkan merah karmin (~671 nm) akibat transisi elektron dengan selisih energi relatif kecil pada spektrum tampak."
         },
         {
           "id": "hs-na",
-          "x": 41,
-          "y": 45,
+          "x": 35,
+          "y": 36,
           "label": "Nyala Kuning Keemasan (Na⁺)",
           "penjelasan": "Natrium menghasilkan pancaran kuning kuat (~589 nm). Ini adalah prinsip dasar lampu natrium penerangan jalan."
         },
         {
           "id": "hs-k",
-          "x": 59,
-          "y": 45,
+          "x": 65,
+          "y": 36,
           "label": "Nyala Ungu Pucat (K⁺)",
           "penjelasan": "Kalium memancarkan warna ungu/lilac (~404 nm dan ~766 nm) yang menunjukkan transisi energi foton lebih besar di wilayah violet."
         },
         {
           "id": "hs-cu",
-          "x": 78,
-          "y": 45,
+          "x": 86,
+          "y": 36,
           "label": "Nyala Hijau Kebiruan (Cu²⁺)",
           "penjelasan": "Ion tembaga(II) memberikan warna hijau-biru khas yang sering dipakai dalam pewarnaan kembang api."
         }
       ]
-    },
-    "integrasiIslam": {
-      "arab": "وَهُوَ الَّذِي خَلَقَ اللَّيْلَ وَالنَّهَارَ وَالشَّمْسَ وَالْقَمَرَ ۖ كُلٌّ فِي فَلَكٍ يَسْبَحُونَ",
-      "arti": "Dan Dialah yang telah menciptakan malam dan siang, matahari dan bulan. Masing-masing beredar pada garis edarnya (orbitnya).",
-      "sumber": "QS. Al-Anbiya' (21): 33"
     }
   },
   "langkahKonsep": [
     {
       "id": "k1",
       "judul": "Postulat Lintasan Stasioner Niels Bohr (1913)",
+      "layout": "split",
       "paragraf": [
-        "Model atom Rutherford tidak dapat menjelaskan mengapa elektron bermuatan negatif tidak kehilangan energi lalu jatuh ke inti positif. Niels Bohr menyempurnakannya dengan mengusulkan bahwa elektron hanya boleh beredar pada lintasan stasioner (kulit K, L, M, N) dengan energi tertentu.",
-        "Selama elektron tetap berada pada satu lintasan stasioner, ia tidak memancarkan maupun menyerap radiasi energi. Tingkat energi paling rendah dimiliki oleh kulit terdekat dengan inti (K, n = 1)."
+        "Model atom Rutherford tidak dapat menjelaskan mengapa elektron bermuatan negatif tidak kehilangan energi lalu jatuh ke inti positif. Niels Bohr menyempurnakannya dengan mengusulkan bahwa ==elektron hanya boleh beredar pada lintasan stasioner (kulit K, L, M, N) dengan energi tertentu==.",
+        "Selama elektron tetap berada pada satu lintasan stasioner, ==ia tidak memancarkan maupun menyerap radiasi energi==. Tingkat energi paling rendah dimiliki oleh kulit terdekat dengan inti (K, n = 1), dan makin jauh dari inti tingkat energinya makin tinggi."
       ],
       "poinKunci": [
         "n = 1 (Kulit K), n = 2 (Kulit L), n = 3 (Kulit M), n = 4 (Kulit N)",
-        "Tidak ada radiasi energi selama elektron tetap di kulit stasioner",
-        "Makin jauh dari inti, tingkat energi kulit makin tinggi"
+        "Energi elektron terkuantisasi (hanya boleh bernilai diskret tertentu)",
+        "Elektron berpindah kulit hanya saat menyerap atau melepas foton berenergi ΔE"
       ],
       "visual": {
         "tipe": "atomOrbitalDiagram",
@@ -96,20 +172,94 @@
     {
       "id": "k2",
       "judul": "Kapasitas Maksimum Kulit: Rumus 2n²",
+      "layout": "wide",
       "paragraf": [
-        "Setiap kulit atom memiliki daya tampung elektron maksimum yang mengikuti rumus Pauli–Bury: Maksimum = 2n², dengan n adalah nomor kulit (bilangan kuantum utama).",
-        "Berdasarkan rumus tersebut, kulit K (n = 1) maksimal menampung 2 elektron, kulit L (n = 2) maksimal 8 elektron, kulit M (n = 3) maksimal 18 elektron, dan kulit N (n = 4) maksimal 32 elektron."
+        "Setiap kulit atom memiliki daya tampung elektron maksimum yang mengikuti aturan Pauli–Bury sebesar ==2n²==, dengan n adalah nomor kulit. Pengisian elektron dimulai dari kulit paling dalam (K) yang berenergi terendah.",
+        "Meski kulit M secara teoretis mampu menampung hingga 18 elektron, ==kulit terluar atom netral tidak boleh diisi lebih dari 8 elektron== demi kestabilan (aturan oktet awal)."
       ],
-      "poinKunci": [
-        "Kulit K (n = 1): 2 × 1² = 2 elektron",
-        "Kulit L (n = 2): 2 × 2² = 8 elektron",
-        "Kulit M (n = 3): 2 × 3² = 18 elektron; Kulit N (n = 4): 2 × 4² = 32 elektron"
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Kapasitas Maksimum Kulit",
+          "syarat": "Berlaku untuk nomor kulit utama n = 1, 2, 3, 4, ...",
+          "rumus": "e(maks) = 2n²",
+          "kapanDipakai": "Menentukan batas isi elektron setiap kulit",
+          "keterangan": [
+            { "simbol": "e(maks)", "arti": "jumlah maksimum elektron dalam satu kulit", "satuan": "elektron" },
+            { "simbol": "n", "arti": "nomor kulit utama (K=1, L=2, M=3, N=4)", "satuan": "bilangan bulat" }
+          ]
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Kapasitas Maksimum Kulit K sampai N",
+          "kolom": ["Kulit", "Nilai n", "Perhitungan 2n²", "Maksimum Elektron"],
+          "baris": [
+            ["K", "1", "2 × (1)²", "2 elektron"],
+            ["L", "2", "2 × (2)²", "8 elektron"],
+            ["M", "3", "2 × (3)²", "18 elektron"],
+            ["N", "4", "2 × (4)²", "32 elektron"]
+          ],
+          "catatan": "Untuk unsur dengan Z = 19 (K) dan Z = 20 (Ca), sisa elektron sesudah kulit K (2) dan L (8) tidak boleh langsung mengisi M = 9 atau 10, melainkan ditulis 2, 8, 8, 1 dan 2, 8, 8, 2."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Aturan Elektron Valensi, Periode, dan Golongan Utama",
+      "layout": "wide",
+      "paragraf": [
+        "==Elektron valensi== adalah elektron yang berada pada kulit terluar atom. Elektron inilah yang berperan dalam pembentukan ikatan kimia sehingga menentukan ==sifat kimia dan nomor golongan utama (IA–VIIIA)== suatu unsur.",
+        "Sementara itu, ==banyaknya kulit elektron yang terisi menentukan nomor periode== pada tabel periodik unsur. Misalnya natrium (₁₁Na: 2, 8, 1) mengisi 3 kulit dan memiliki 1 elektron valensi → Periode 3, Golongan IA."
       ],
-      "miskonsepsi": {
-        "salah": "Karena kapasitas kulit M adalah 18, konfigurasi Kalium (Z = 19) harus ditulis 2, 8, 9.",
-        "benar": "Konfigurasi Kalium (Z = 19) ditulis 2, 8, 8, 1, bukan 2, 8, 9.",
-        "alasan": "Untuk unsur golongan utama, kulit terluar tidak boleh memuat lebih dari 8 elektron. Jika sisa elektron antara 9–17, kulit tersebut diisi 8 terlebih dahulu lalu sisanya masuk ke kulit berikutnya."
-      },
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Langkah Menyusun Konfigurasi Bohr untuk Z = 1–20",
+          "langkah": [
+            "Tentukan jumlah elektron atom netral (sama dengan nomor atom Z).",
+            "Isi kulit K maksimal 2 elektron, lalu kulit L maksimal 8 elektron.",
+            "Jika sisa elektron di kulit M ≤ 8, tempatkan seluruhnya di kulit M (contoh: ₁₇Cl → 2, 8, 7).",
+            "Jika sisa elektron antara 9–18 (seperti ₁₉K atau ₂₀Ca), isi kulit M dengan 8 elektron terlebih dahulu, lalu sisanya masuk ke kulit N (₁₉K → 2, 8, 8, 1; ₂₀Ca → 2, 8, 8, 2)."
+          ],
+          "kesimpulan": "Pengecualian penting: ₂He memiliki konfigurasi 2 (valensi 2), tetapi tetap berada di Golongan VIIIA (gas mulia) karena kulit K-nya sudah penuh."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Contoh Pemetaan Konfigurasi Bohr ke Tabel Periodik",
+          "kolom": ["Unsur", "Konfigurasi K–L–M–N", "Jumlah Kulit (Periode)", "Elektron Valensi (Golongan)"],
+          "baris": [
+            ["₆C", "2, 4", "2 kulit → Periode 2", "4 → IVA"],
+            ["₁₁Na", "2, 8, 1", "3 kulit → Periode 3", "1 → IA"],
+            ["₁₇Cl", "2, 8, 7", "3 kulit → Periode 3", "7 → VIIA"],
+            ["₂₀Ca", "2, 8, 8, 2", "4 kulit → Periode 4", "2 → IIA"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Eksitasi, De-eksitasi, & Warna Uji Nyala (Spektrum Emisi)",
+      "layout": "split",
+      "paragraf": [
+        "Saat dipanaskan atau dialiri listrik, elektron menyerap energi untuk melompat ke kulit lebih tinggi (==eksitasi==). Sebaliknya, ketika elektron kembali ke kulit lebih rendah (==de-eksitasi==), ia memancarkan foton cahaya dengan energi tepat sebesar selisih kedua tingkat energi tersebut.",
+        "Semakin besar selisih energi ΔE, ==semakin tinggi frekuensi (ν) dan semakin pendek panjang gelombang (λ) cahaya yang dipancarkan== (cahaya biru/ungu berenergi lebih besar daripada merah/kuning)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Energi Foton Transisi Elektron",
+          "syarat": "Berlaku untuk perpindahan elektron antara dua lintasan stasioner Bohr",
+          "rumus": "ΔE = h · ν || ΔE = [[h · c|λ]]",
+          "kapanDipakai": "Menghubungkan warna cahaya nyala (λ) dengan selisih energi kulit",
+          "keterangan": [
+            { "simbol": "ΔE", "arti": "selisih energi antara dua kulit", "satuan": "joule (J)" },
+            { "simbol": "h", "arti": "tetapan Planck (6,626 × 10⁻³⁴)", "satuan": "J·s" },
+            { "simbol": "ν", "arti": "frekuensi cahaya foton", "satuan": "Hz (s⁻¹)" },
+            { "simbol": "λ", "arti": "panjang gelombang cahaya", "satuan": "meter (m)" }
+          ],
+          "catatan": "Ingat konversi: 1 nm = 10⁻⁹ m. Panjang gelombang 589 nm (kuning Na⁺) sama dengan 5,89 × 10⁻⁷ m."
+        }
+      ],
       "visual": {
         "tipe": "atomOrbitalDiagram",
         "config": {
@@ -117,316 +267,249 @@
           "showFlameTest": true,
           "showExcitation": true
         },
-        "caption": "Amati Kalium (Z = 19): konfigurasinya 2, 8, 8, 1 sehingga elektron valensinya 1 (Golongan IA, Periode 4) dengan nyala ungu pucat."
+        "caption": "Bandingkan warna spektrum emisi K (Z=19) dan Na (Z=11) menggunakan tombol eksitasi."
       }
     },
     {
-      "id": "k3",
-      "judul": "Elektron Valensi & Letak Unsur di Tabel Periodik",
+      "id": "k5",
+      "judul": "Konfigurasi Ion, Miskonsepsi, & Keterbatasan Model Bohr",
+      "layout": "wide",
       "paragraf": [
-        "Elektron yang menempati kulit paling luar disebut elektron valensi. Pada unsur golongan utama (IA–VIIIA), elektron valensi menentukan sifat kimia dan nomor Golongan unsur.",
-        "Sementara itu, banyaknya kulit yang terisi elektron menentukan nomor Periode unsur dalam tabel periodik. Contoh: atom 15P memiliki konfigurasi 2, 8, 5 (3 kulit → Periode 3; 5 elektron valensi → Golongan VA)."
+        "Atom cenderung mencapai susunan stabil seperti gas mulia (oktet = 8 elektron valensi atau duplet = 2 untuk periode 1) dengan membentuk ion. ==Kation (+) terbentuk dengan melepas elektron valensi==, sedangkan ==anion (−) terbentuk dengan menangkap elektron== ke kulit terluar.",
+        "Model Bohr sangat berhasil menjelaskan spektrum atom hidrogen (satu elektron), tetapi ==memiliki keterbatasan pada atom berelektron banyak== dan tidak mampu menjelaskan efek Zeeman (pemecahan garis spektrum dalam medan magnet). Model ini kemudian disempurnakan oleh mekanika kuantum (orbital)."
       ],
-      "poinKunci": [
-        "Jumlah kulit terisi = Nomor Periode",
-        "Elektron valensi (Golongan A) = Nomor Golongan",
-        "Pengecualian duplet stabil: Helium (Z = 2) berada di Golongan VIIIA"
-      ],
-      "cekPaham": {
-        "pertanyaan": "Jika atom netral X membentuk ion X²⁺ yang memiliki 10 elektron, di manakah letak unsur X dalam tabel periodik?",
-        "petunjuk": "Tambahkan kembali 2 elektron yang dilepas untuk mengetahui Z atom netral X."
-      },
-      "visual": {
-        "tipe": "atomOrbitalDiagram",
-        "config": {
-          "defaultZ": 15,
-          "showFlameTest": false,
-          "showExcitation": true
-        },
-        "caption": "Fosfor (Z = 15): 3 kulit terisi (K=2, L=8, M=5) → Periode 3, Golongan VA."
-      }
-    },
-    {
-      "id": "k4",
-      "judul": "Eksitasi, Emisi Foton & Batas Model Bohr",
-      "paragraf": [
-        "Energi foton yang diserap atau dipancarkan saat elektron berpindah kulit dirumuskan ΔE = h·ν. Spektrum garis inilah yang menjelaskan warna nyala logam pada kembang api dan identifikasi unsur oleh astronom.",
-        "Namun model Bohr hanya akurat untuk spesi berelektron tunggal (H, He⁺, Li²⁺), belum menjelaskan efek Zeeman, serta bertentangan dengan asas ketidakpastian Heisenberg sehingga kelak disempurnakan oleh model mekanika kuantum."
-      ],
-      "poinKunci": [
-        "Eksitasi (kulit dalam → luar): menyerap energi",
-        "De-eksitasi/emisi (kulit luar → dalam): memancarkan foton cahaya",
-        "Keterbatasan Bohr: hanya akurat untuk sistem 1 elektron"
-      ],
-      "visual": {
-        "tipe": "phenomenonFigure",
-        "config": {
-          "src": "./assets/img/konfigurasi-bohr/fenomena.webp",
-          "alt": "Empat nyala bunsen uji nyala kation logam",
-          "credit": "Ilustrasi editorial PortalKimia",
-          "hotspots": [
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum tentang Model Atom Bohr",
+          "item": [
             {
-              "id": "hb-na",
-              "x": 41,
-              "y": 45,
-              "label": "Emisi Natrium (~589 nm)",
-              "penjelasan": "Elektron Na kembali ke kulit lebih rendah memancarkan foton kuning keemasan."
+              "salah": "Menulis konfigurasi ₁₉K sebagai 2, 8, 9 karena kulit M muat 18 elektron.",
+              "benar": "2, 8, 8, 1",
+              "alasan": "Kulit terluar atom netral maksimal 8 elektron. Setelah kulit M terisi 8, elektron ke-19 masuk ke kulit N."
             },
             {
-              "id": "hb-k",
-              "x": 59,
-              "y": 45,
-              "label": "Emisi Kalium (~404/766 nm)",
-              "penjelasan": "Transisi energi elektron K memancarkan cahaya ungu pucat khas."
+              "salah": "Mengira warna uji nyala berasal dari inti atom yang terbakar.",
+              "benar": "Berasal dari de-eksitasi elektron antar tingkat energi kulit.",
+              "alasan": "Pemanasan api bunsen tidak mengubah inti atom, hanya mengeksitasi elektron valensi ke kulit lebih tinggi."
+            },
+            {
+              "salah": "Menyamakan elektron valensi ion Na⁺ dengan atom Na (1).",
+              "benar": "Na⁺: 2, 8 (elektron = 10, stabil oktet seperti Ne).",
+              "alasan": "Saat melepas 1 elektron dari kulit M, kulit M kosong sehingga kulit L (8 elektron) menjadi kulit terluar."
             }
           ]
         },
-        "caption": "Klik titik nyala untuk meninjau kaitan antara warna cahaya tampak dan de-eksitasi elektron."
-      }
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Model Energi Kulit dalam Kehidupan Sehari-hari",
+          "item": [
+            {
+              "tag": "Penerangan",
+              "konteks": "Lampu Jalan Natrium (Uap Na)",
+              "penjelasan": "Lampu jalan berwarna kuning keemasan memanfaatkan emisi foton khas uap natrium pada panjang gelombang ~589 nm yang efisien menembus kabut."
+            },
+            {
+              "tag": "Analitik",
+              "konteks": "Spektroskopi & Astronomi",
+              "penjelasan": "Para astronom mengetahui komposisi bintang jauh (seperti H dan He pada Matahari) dengan membaca garis spektrum emisi dan absorpsi unik tiap unsur."
+            },
+            {
+              "tag": "Kembang Api",
+              "konteks": "Pewarna Piroteknik",
+              "penjelasan": "Garam litium/stronsium memberi warna merah, tembaga memberi biru-hijau, natrium kuning, dan kalium ungu pucat."
+            }
+          ]
+        }
+      ]
     }
   ],
   "contohSoal": [
     {
-      "id": "c1",
-      "judul": "Konfigurasi Elektron Bohr untuk Kalium (₁₉K) dan Kalsium (₂₀Ca)",
-      "soal": "Tuliskan konfigurasi elektron model Bohr untuk unsur Kalium (Z = 19) dan Kalsium (Z = 20), lalu tentukan jumlah kulit serta elektron valensinya! Mengapa konfigurasi ₁₉K bukan 2, 8, 9?",
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menentukan Konfigurasi, Periode, dan Golongan Kalsium",
+      "soal": "Tentukan konfigurasi elektron Bohr, jumlah elektron valensi, periode, dan golongan unsur ₂₀Ca.",
       "diketahui": [
-        "Kalium: Z = 19 (19 elektron netral)",
-        "Kalsium: Z = 20 (20 elektron netral)"
+        "Nomor atom Z = 20 (atom netral → 20 elektron).",
+        "Kapasitas kulit K = 2, L = 8; sisa elektron maksimal di kulit terluar = 8."
       ],
-      "strategi": "Isi kulit K (2) dan L (8) terlebih dahulu, lalu terapkan aturan kulit terluar maksimal 8 elektron untuk sisa elektron antara 9 hingga 17.",
+      "strategi": "Isi K dan L terlebih dahulu; sisa 10 elektron tidak boleh semuanya di M sehingga diisi 8 di M dan 2 di N.",
       "langkahPenyelesaian": [
-        "Kulit K = 2 dan kulit L = 8 (total sementara = 10 elektron).",
-        "Pada ₁₉K tersisa 9 elektron. Karena belum mencapai 18 dan kulit terluar tidak boleh > 8, kulit M diisi 8 dan kulit N diisi 1 → 2, 8, 8, 1.",
-        "Pada ₂₀Ca tersisa 10 elektron → kulit M diisi 8 dan kulit N diisi 2 → 2, 8, 8, 2."
+        "K = 2, L = 8 (sudah terpakai 10 elektron, sisa 10).",
+        "Karena 10 > 8 dan ≤ 18, isi kulit M = 8 elektron (sisa 2).",
+        "Sisa 2 elektron masuk ke kulit N → konfigurasi: 2, 8, 8, 2.",
+        "Terdapat 4 kulit terisi (K–N) → Periode 4; elektron valensi = 2 → Golongan IIA."
       ],
-      "jawabanAkhir": "₁₉K: 2, 8, 8, 1 (4 kulit, valensi 1) | ₂₀Ca: 2, 8, 8, 2 (4 kulit, valensi 2)"
+      "jawabanAkhir": "2, 8, 8, 2 · elektron valensi 2 · Periode 4, Golongan IIA."
     },
     {
-      "id": "c2",
-      "judul": "Konfigurasi Unsur Periode 4 & 5 (₃₅Br dan ₅₃I)",
-      "soal": "Tentukan konfigurasi elektron Bohr, elektron valensi, periode, dan golongan untuk Bromin (₃₅Br) dan Iodin (₅₃I)!",
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Energi Foton Uji Nyala Natrium (λ = 589 nm)",
+      "soal": "Hitung energi satu foton cahaya kuning natrium dengan panjang gelombang λ = 589 nm (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s).",
       "diketahui": [
-        "Bromin: Z = 35",
-        "Iodin: Z = 53"
+        "λ = 589 nm = 5,89 × 10⁻⁷ m",
+        "h = 6,626 × 10⁻³⁴ J·s",
+        "c = 3,00 × 10⁸ m/s"
       ],
-      "strategi": "Jika sisa elektron setelah kulit L sudah ≥ 18, kulit M dapat diisi penuh 18 elektron.",
+      "strategi": "Konversi nm ke meter, lalu substitusi ke ΔE = h·c / λ.",
       "langkahPenyelesaian": [
-        "₃₅Br: K = 2, L = 8 (sisa 25 ≥ 18 → M = 18; sisa 7 → N = 7) → 2, 8, 18, 7.",
-        "₅₃I: K = 2, L = 8, M = 18 (sisa 25 < 32 → N = 18; sisa 7 → O = 7) → 2, 8, 18, 18, 7."
+        "ΔE = (6,626 × 10⁻³⁴ × 3,00 × 10⁸) / (5,89 × 10⁻⁷)",
+        "Pembilang = 1,9878 × 10⁻²⁵ J·m",
+        "ΔE = (1,9878 × 10⁻²⁵) / (5,89 × 10⁻⁷) ≈ 3,37 × 10⁻¹⁹ J"
       ],
-      "jawabanAkhir": "₃₅Br: 2, 8, 18, 7 (Periode 4, VIIA) | ₅₃I: 2, 8, 18, 18, 7 (Periode 5, VIIA)"
+      "jawabanAkhir": "ΔE ≈ 3,37 × 10⁻¹⁹ J per foton."
     },
     {
-      "id": "c3",
-      "judul": "Konfigurasi Ion Kation (Al³⁺) dan Anion (S²⁻)",
-      "soal": "Tuliskan konfigurasi elektron Bohr untuk ion ₁₃Al³⁺ dan ₁₆S²⁻, serta sebutkan gas mulia yang isoelektronik dengan masing-masing ion!",
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Konfigurasi Ion Klorida (Cl⁻) dan Ion Magnesium (Mg²⁺)",
+      "soal": "Tuliskan konfigurasi elektron Bohr dari ion ₁₇Cl⁻ dan ₁₂Mg²⁺, lalu sebutkan gas mulia yang isoelektronik dengannya.",
       "diketahui": [
-        "₁₃Al: konfigurasi atom netral 2, 8, 3",
-        "₁₆S: konfigurasi atom netral 2, 8, 6"
+        "₁₇Cl memiliki 17 proton; muatan −1 berarti menambah 1 elektron (18 e⁻).",
+        "₁₂Mg memiliki 12 proton; muatan +2 berarti melepas 2 elektron (10 e⁻)."
       ],
-      "strategi": "Kation melepas elektron dari kulit terluar; anion menerima elektron di kulit terluar hingga mencapai konfigurasi stabil.",
+      "strategi": "Hitung total elektron ion terlebih dahulu, lalu distribusikan sesuai aturan kulit Bohr.",
       "langkahPenyelesaian": [
-        "Al³⁺ melepas 3 elektron: 13 − 3 = 10 elektron → 2, 8 (isoelektronik dengan ₁₀Ne).",
-        "S²⁻ menangkap 2 elektron: 16 + 2 = 18 elektron → 2, 8, 8 (isoelektronik dengan ₁₈Ar)."
+        "₁₇Cl⁻: 17 + 1 = 18 elektron → 2, 8, 8 (isoelektronik dengan ₁₈Ar).",
+        "₁₂Mg²⁺: 12 − 2 = 10 elektron → 2, 8 (isoelektronik dengan ₁₀Ne)."
       ],
-      "jawabanAkhir": "Al³⁺ = 2, 8 (setara Ne) | S²⁻ = 2, 8, 8 (setara Ar)"
+      "jawabanAkhir": "Cl⁻ = 2, 8, 8 (Ar); Mg²⁺ = 2, 8 (Ne)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Perbandingan Energi Cahaya Merah vs Biru-Hijau pada Kembang Api",
+      "soal": "Kembang api mengandung garam litium (merah, ~671 nm) dan garam tembaga(II) (hijau kebiruan, ~510 nm). Garam manakah yang memiliki selisih energi transisi elektron (ΔE) lebih besar?",
+      "diketahui": [
+        "λ(Li⁺) ≈ 671 nm; λ(Cu²⁺) ≈ 510 nm",
+        "ΔE berbanding terbalik dengan panjang gelombang λ (ΔE = h·c / λ)."
+      ],
+      "strategi": "Bandingkan panjang gelombang kedua cahaya; semakin pendek λ, semakin besar ΔE.",
+      "langkahPenyelesaian": [
+        "λ(Cu²⁺) = 510 nm < λ(Li⁺) = 671 nm.",
+        "Karena ΔE ∝ 1/λ, maka foton hijau kebiruan Cu²⁺ membawa energi lebih besar daripada foton merah Li⁺."
+      ],
+      "jawabanAkhir": "Garam tembaga(II) (Cu²⁺) memiliki ΔE transisi elektron lebih besar."
     }
   ],
-  "praktikum": {
-    "labFile": "Lab_Uji_Nyala_Struktur_Atom_DeepDive.html",
-    "judulLab": "Lab Virtual Uji Nyala & Struktur Atom",
-    "petunjuk": "Buka Laboratorium Virtual Uji Nyala & Struktur Atom. Uji berbagai garam logam di nyala bunsen dan amati warna emisi, perkiraan panjang gelombang, serta keterkaitannya dengan kulit Bohr. Catat hasilmu pada tabel kosong di bawah.",
-    "tabelLkpd": {
-      "kolom": [
-        "Sampel Logam (Kation)",
-        "Warna Nyala Teramati",
-        "Panjang Gelombang (nm)",
-        "Konfigurasi Bohr Unsur"
-      ],
-      "baris": [
-        { "label": "Litium (Li, Z = 3)", "jumlahInput": 3 },
-        { "label": "Natrium (Na, Z = 11)", "jumlahInput": 3 },
-        { "label": "Kalium (K, Z = 19)", "jumlahInput": 3 },
-        { "label": "Kalsium (Ca, Z = 20)", "jumlahInput": 3 },
-        { "label": "Tembaga (Cu, Z = 29)", "jumlahInput": 3 }
-      ]
-    },
-    "esaiAnalisis": [
-      {
-        "id": "essay-1",
-        "pertanyaan": "Jelaskan mengapa unsur Li (Z = 3) dan K (Z = 19) berada pada golongan yang sama (Golongan IA) meskipun jumlah lintasan kulitnya berbeda jauh!",
-        "placeholder": "Tuliskan analisis perbandingan kulit dan elektron valensi..."
-      },
-      {
-        "id": "essay-2",
-        "pertanyaan": "Bagaimana perpindahan elektron (eksitasi dan de-eksitasi) menghasilkan warna nyala yang berbeda-beda pada setiap unsur logam?",
-        "placeholder": "Tuliskan penjelasan hubungan ΔE dan panjang gelombang cahaya..."
-      }
-    ]
-  },
   "latihanMandiri": [
     {
       "id": "latihan-mandiri-1",
-      "kategori": "Konfigurasi Kulit",
-      "soal": "Garam stronsium memberikan warna merah karmin yang indah pada kembang api. Jika nomor atom Stronsium adalah Z = 38, tuliskan konfigurasi elektron kulit Bohr untuk atom ₃₈Sr dan tentukan jumlah kulit serta elektron valensinya!"
+      "kategori": "Konfigurasi & Letak SPU",
+      "tipe": "hitungan",
+      "soal": "Tentukan konfigurasi elektron Bohr, jumlah elektron valensi, periode, dan golongan dari unsur fosforus (₁₅P) dan kalium (₁₉K)."
     },
     {
       "id": "latihan-mandiri-2",
-      "kategori": "Analisis Teori",
-      "soal": "Model atom Bohr sangat berhasil menghitung spektrum atom hidrogen (₁H), namun gagal menjelaskan spektrum atom berelektron banyak dan melanggar prinsip ketidakpastian kuantum. Jelaskan dua kelemahan utama model atom Bohr tersebut!"
+      "kategori": "Perhitungan Energi Foton",
+      "tipe": "hitungan",
+      "soal": "Transisi elektron atom kalium memancarkan cahaya violet dengan panjang gelombang λ = 404 nm. Hitung energi satu foton tersebut dalam joule (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s)."
     },
     {
       "id": "latihan-mandiri-3",
-      "kategori": "Golongan & Valensi",
-      "soal": "Bandingkan susunan elektron kulit atom Litium (Z = 3) dan Kalium (Z = 19). Jelaskan mengapa kedua unsur ini dimasukkan ke dalam golongan yang sama (Golongan IA) meskipun jumlah lintasannya berbeda!"
+      "kategori": "Konfigurasi Ion",
+      "tipe": "hitungan",
+      "soal": "Hitung jumlah elektron lalu tuliskan konfigurasi Bohr untuk ion ₈O²⁻ dan ₁₃Al³⁺. Sebutkan gas mulia yang memiliki jumlah elektron sama dengan kedua ion tersebut."
     },
     {
       "id": "latihan-mandiri-4",
-      "kategori": "Kapasitas Kulit M",
-      "soal": "Menurut rumus 2n², kulit M (n = 3) mampu menampung hingga 18 elektron. Mengapa pada Kalsium (Z = 20) elektron ke-19 dan ke-20 menempati kulit N terlebih dahulu (2, 8, 8, 2), bukan mengisi penuh kulit M menjadi (2, 8, 10)?"
+      "kategori": "Mekanisme Uji Nyala",
+      "tipe": "konsep",
+      "soal": "Jelaskan secara berurutan perbedaan antara proses eksitasi dan de-eksitasi elektron saat garam NaCl dipanaskan di atas nyala api bunsen sehingga tampak nyala kuning."
     },
     {
       "id": "latihan-mandiri-5",
-      "kategori": "Spektroskopi & Emisi",
-      "soal": "Pada uji nyala, natrium menghasilkan cahaya kuning (~589 nm) sedangkan kalium menghasilkan cahaya ungu pucat. Jelaskan bagaimana perbedaan selisih energi antar kulit atom memengaruhi warna cahaya yang dipancarkan!"
-    },
-    {
-      "id": "latihan-mandiri-6",
-      "kategori": "Konfigurasi Ion",
-      "soal": "Suatu ion negatif X⁻ memiliki konfigurasi elektron Bohr 2, 8, 8. Tentukan nomor atom (Z), konfigurasi atom netral X, serta letak periode dan golongan unsur X dalam tabel periodik!"
+      "kategori": "Evaluasi Model Bohr",
+      "tipe": "konsep",
+      "soal": "Mengapa seorang siswa keliru bila menulis konfigurasi elektron ₁₉K sebagai 2, 8, 9? Jelaskan pula satu keterbatasan utama model atom Bohr yang melatarbelakangi lahirnya model mekanika kuantum."
     }
   ],
   "evaluasi": [
     {
-      "q": "Kelemahan teori atom Rutherford yang berhasil disempurnakan oleh Niels Bohr adalah...",
-      "options": [
-        "Rutherford tidak dapat menjelaskan keberadaan neutron di dalam inti atom",
-        "Rutherford tidak dapat menjelaskan mengapa elektron tidak jatuh ke dalam inti atom akibat kehilangan energi radiasi",
-        "Rutherford menganggap muatan positif tersebar merata di seluruh bagian atom",
-        "Rutherford menyatakan bahwa atom merupakan bola pejal yang tidak dapat dibagi lagi"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Jumlah maksimum elektron yang dapat ditampung pada kulit atom M (n = 3) adalah...",
-      "options": [
-        "8 elektron",
-        "18 elektron",
-        "32 elektron",
-        "50 elektron"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Konfigurasi elektron model Bohr untuk atom Kalsium dengan nomor atom 20 adalah...",
-      "options": [
-        "2, 8, 10",
-        "2, 18",
-        "2, 8, 8, 2",
-        "2, 8, 9, 1"
-      ],
+      "q": "Kapasitas maksimum elektron pada kulit M (n = 3) menurut rumus 2n² adalah ....",
+      "options": ["2 elektron", "8 elektron", "18 elektron", "32 elektron", "50 elektron"],
       "answer": 2
     },
     {
-      "q": "Jumlah elektron valensi untuk atom Fosfor (P) dengan nomor atom 15 adalah...",
-      "options": [
-        "3 elektron",
-        "4 elektron",
-        "5 elektron",
-        "7 elektron"
-      ],
+      "q": "Konfigurasi elektron model Bohr yang benar untuk atom belerang (₁₆S) adalah ....",
+      "options": ["2, 8, 4", "2, 8, 6", "2, 8, 5, 1", "2, 6, 8", "2, 10, 4"],
+      "answer": 1
+    },
+    {
+      "q": "Konfigurasi elektron model Bohr yang tepat untuk atom kalsium (₂₀Ca) adalah ....",
+      "options": ["2, 8, 10", "2, 8, 9, 1", "2, 8, 8, 2", "2, 10, 8", "2, 8, 7, 3"],
       "answer": 2
     },
     {
-      "q": "Fenomena timbulnya warna-warni pada kembang api menurut teori atom Bohr disebabkan oleh...",
+      "q": "Suatu unsur X memiliki konfigurasi elektron 2, 8, 7. Letak unsur X dalam tabel periodik adalah ....",
       "options": [
-        "Elektron memancarkan proton saat mengalami reaksi pembakaran",
-        "Elektron menyerap energi kalor lalu memancarkan foton cahaya saat kembali ke tingkat energi asal (de-eksitasi)",
-        "Inti atom mengalami fusi nuklir sesaat yang menghasilkan percikan api",
-        "Elektron bertabrakan dengan neutron sehingga terlempar keluar dari atom"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Suatu atom memiliki konfigurasi elektron 2, 8, 7. Letak unsur tersebut pada tabel periodik adalah...",
-      "options": [
-        "Golongan IIA, Periode 7",
-        "Golongan VIIA, Periode 3",
-        "Golongan IIIA, Periode 7",
-        "Golongan VIIIA, Periode 2"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Berapa kapasitas maksimum elektron yang dapat ditampung pada kulit N (n = 4)?",
-      "options": [
-        "16 elektron",
-        "18 elektron",
-        "32 elektron",
-        "64 elektron"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Mengapa konfigurasi elektron Kalium (Z = 19) ditulis 2, 8, 8, 1 dan bukan 2, 8, 9?",
-      "options": [
-        "Karena kulit M hanya boleh menampung maksimal 8 elektron",
-        "Karena kulit terluar atom stabil maksimal hanya boleh ditempati 8 elektron sebelum mengisi kulit berikutnya",
-        "Karena nomor atom ganjil harus selalu diakhiri angka 1",
-        "Karena kulit N memiliki tingkat energi yang lebih rendah daripada kulit K"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Jika elektron melompat dari kulit n = 1 ke kulit n = 3, peristiwa ini disebut...",
-      "options": [
-        "Emisi energi",
-        "Eksitasi (absorpsi energi)",
-        "Ionisasi total",
-        "Peluruhan radioaktif"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Unsur gas mulia berikut yang mempunyai konfigurasi duplet (2 elektron valensi) yang stabil adalah...",
-      "options": [
-        "Neon (Z = 10)",
-        "Helium (Z = 2)",
-        "Argon (Z = 18)",
-        "Kripton (Z = 36)"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Suatu ion X²⁺ memiliki 10 elektron. Konfigurasi elektron atom netral X adalah...",
-      "options": [
-        "2, 6",
-        "2, 8",
-        "2, 8, 2",
-        "2, 8, 4"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Kelemahan model atom Bohr yang mendorong lahirnya teori mekanika kuantum gelombang adalah...",
-      "options": [
-        "Hanya berhasil menjelaskan spektrum atom sederhana (seperti hidrogen) dan gagal menerangkan efek Zeeman",
-        "Bohr menganggap elektron memiliki massa yang berubah-ubah",
-        "Bohr menyatakan bahwa proton berada di luar inti atom",
-        "Bohr tidak mengakui keberadaan energi kinetik pada elektron"
+        "Periode 3, Golongan VIIA",
+        "Periode 7, Golongan IIIA",
+        "Periode 3, Golongan VA",
+        "Periode 2, Golongan VIIA",
+        "Periode 4, Golongan IA"
       ],
       "answer": 0
+    },
+    {
+      "q": "Dalam uji nyala, garam yang menghasilkan warna nyala kuning keemasan kuat (~589 nm) mengandung ion ....",
+      "options": ["Li⁺", "K⁺", "Cu²⁺", "Na⁺", "Ba²⁺"],
+      "answer": 3
+    },
+    {
+      "q": "Peristiwa terlepasnya foton cahaya saat elektron berpindah dari kulit energi tinggi ke kulit energi lebih rendah disebut ....",
+      "options": ["ionisasi", "eksitasi", "isotopisasi", "hibridisasi", "de-eksitasi (emisi)"],
+      "answer": 4
+    },
+    {
+      "q": "Jika cahaya merah memiliki λ = 670 nm dan cahaya biru memiliki λ = 450 nm, pernyataan yang benar adalah ....",
+      "options": [
+        "Cahaya merah memiliki energi foton lebih besar",
+        "Cahaya biru memiliki frekuensi lebih kecil",
+        "Cahaya biru memiliki energi foton lebih besar",
+        "Keduanya membawa energi foton yang sama persis",
+        "Panjang gelombang tidak berhubungan dengan energi foton"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Konfigurasi elektron ion natrium (₁₁Na⁺) adalah ....",
+      "options": ["2, 8, 2", "2, 8, 1", "2, 7", "2, 8", "2, 8, 8"],
+      "answer": 3
+    },
+    {
+      "q": "Unsur ₂He memiliki 2 elektron valensi pada kulit K, tetapi diletakkan pada Golongan VIIIA karena ....",
+      "options": [
+        "Bersifat logam alkali tanah",
+        "Kulit K-nya sudah penuh maksimum (2 elektron) sehingga stabil",
+        "Memiliki nomor atom genap",
+        "Mudah melepaskan 2 elektron membentuk He²⁺",
+        "Berwujud padat pada suhu ruang"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Kelemahan utama model atom Bohr adalah tidak mampu menjelaskan ....",
+      "options": [
+        "Spektrum garis atom hidrogen",
+        "Pemecahan garis spektrum atom berelektron banyak dalam medan magnet (efek Zeeman)",
+        "Kestabilan atom hidrogen agar elektron tidak jatuh ke inti",
+        "Pembagian kulit utama K, L, M, N",
+        "Proses penyerapan energi saat eksitasi"
+      ],
+      "answer": 1
     }
   ],
   "refleksi": [
     {
-      "id": "ref-1",
-      "pertanyaan": "Mengapa memahami susunan elektron pada kulit atom penting untuk menjelaskan sifat benda dan teknologi modern seperti LED atau semikonduktor?"
+      "id": "refleksi-1",
+      "pertanyaan": "Bagian mana dari model atom Bohr (aturan 2n², elektron valensi, pengecualian K/Ca, atau energi foton uji nyala) yang kini paling jelas bagimu?"
     },
     {
-      "id": "ref-2",
-      "pertanyaan": "Bayangkan jika elektron tidak memiliki lintasan energi teratur—bagaimana hal itu menumbuhkan kekagumanmu terhadap keteraturan ciptaan Allah?"
+      "id": "refleksi-2",
+      "pertanyaan": "Mengapa aturan kestabilan maksimum 8 elektron di kulit terluar memengaruhi posisi unsur di tabel periodik modern?"
     }
   ]
 }

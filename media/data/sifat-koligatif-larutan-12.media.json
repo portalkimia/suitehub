@@ -3,362 +3,279 @@
   "id": "sifat-koligatif-larutan-12",
   "meta": {
     "judul": "Sifat Koligatif Larutan: ΔP, ΔTb, ΔTf, dan Tekanan Osmotik (π)",
-    "subjudul": "Memahami empat sifat koligatif larutan nonelektrolit dan elektrolit (faktor van't Hoff i) serta aplikasinya dari es puter hingga cairan infus isotonik.",
+    "subjudul": "Memahami empat sifat koligatif larutan nonelektrolit dan elektrolit (faktor van't Hoff i) serta penerapannya dari es puter hingga cairan infus isotonik untuk Kelas XII.",
     "kelas": "12",
     "fase": "F",
-    "topik": "Bab 1 Kelas XII: Sifat Koligatif Larutan",
-    "estimasiMenit": 50,
+    "semester": "1",
+    "topik": "Bab 1: Sifat Koligatif Larutan",
+    "estimasiMenit": 60,
     "prasyarat": [
-      "Perhitungan mol dari massa dan Mr",
-      "Pembedaan larutan elektrolit dan nonelektrolit",
-      "Konsep ionisasi garam dalam air"
+      "Molaritas (M), molalitas (m), dan fraksi mol (X)",
+      "Perbedaan larutan elektrolit kuat, lemah, dan nonelektrolit",
+      "Diagram fasa P–T air murni"
     ],
     "kataKunci": [
       "sifat koligatif",
-      "penurunan tekanan uap",
-      "kenaikan titik didih",
-      "penurunan titik beku",
-      "tekanan osmotik",
-      "faktor van't Hoff",
-      "isotonik"
+      "tekanan uap",
+      "Raoult",
+      "titik didih",
+      "titik beku",
+      "osmosis",
+      "isotonik",
+      "van't Hoff"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan ketergantungan sifat koligatif pada jumlah partikel terlarut, bukan jenis kimia zatnya.",
+      "Menghitung ΔP, ΔTb, ΔTf, dan tekanan osmotik (π) untuk larutan nonelektrolit maupun elektrolit menggunakan faktor van't Hoff (i).",
+      "Menerapkan konsep tonisitas larutan (isotonik, hipotonik, hipertonik) pada sel darah merah dan infus medis."
     ]
   },
+  "ayatOfTheDay": {
+    "arab": "مَرَجَ الْبَحْرَيْنِ يَلْتَقِيَانِ ۝ بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ",
+    "arti": "Dia membiarkan dua lautan mengalir yang keduanya kemudian bertemu, antara keduanya ada batas yang tidak dilampaui oleh masing-masing.",
+    "sumber": "QS. Ar-Rahman (55): 19–20",
+    "tadabbur": "Perbedaan kadar garam antara air laut dan air tawar melahirkan perbedaan sifat fisis seperti tekanan uap, titik beku, dan tekanan osmotik. Memahami sifat koligatif menyingkap betapa rapinya hukum kesetimbangan yang menjaga kehidupan dari tingkat sel hingga samudra."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Empat Sifat Koligatif Larutan",
+    "deskripsi": "Klik setiap simpul untuk meninjau intinya lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "sk-raoult", "label": "Penurunan Tekanan Uap (ΔP)", "ringkasan": "Partikel terlarut menghalangi penguapan pelarut: ΔP = X(terlarut) · P°.", "targetStepIndex": 0 },
+      { "id": "sk-tb-tf", "label": "ΔTb & ΔTf", "ringkasan": "Titik didih naik (Tb = 100 + ΔTb) dan titik beku turun (Tf = 0 − ΔTf).", "targetStepIndex": 1 },
+      { "id": "sk-vh", "label": "Faktor van't Hoff (i)", "ringkasan": "i = 1 + (n − 1)α; untuk elektrolit kuat (α = 1), i = jumlah ion n.", "targetStepIndex": 2 },
+      { "id": "sk-osmosis", "label": "Tekanan Osmotik (π)", "ringkasan": "π = M · R · T · i; mendasari infus isotonik, hipotonik, dan hipertonik.", "targetStepIndex": 3 },
+      { "id": "sk-app", "label": "Anti-Miskonsepsi & Aplikasi", "ringkasan": "Es puter, desalinasi reverse osmosis, cairan infus NaCl 0,9%, dan antibeku radiator.", "targetStepIndex": 4 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Penurunan Tekanan Uap (Hukum Raoult)", "rumus": "ΔP = P° · X(terlarut) · i || P = P° · X(pelarut)", "keterangan": "Untuk elektrolit: X(terlarut) efektif memakai mol partikel = i × n(terlarut)." },
+    { "label": "Kenaikan Titik Didih", "rumus": "ΔTb = m · Kb · i || Tb = Tb° + ΔTb", "keterangan": "Air murni: Tb° = 100 °C, Kb = 0,52 °C·kg/mol." },
+    { "label": "Penurunan Titik Beku", "rumus": "ΔTf = m · Kf · i || Tf = Tf° − ΔTf", "keterangan": "Air murni: Tf° = 0 °C, Kf = 1,86 °C·kg/mol." },
+    { "label": "Tekanan Osmotik", "rumus": "π = M · R · T · i", "keterangan": "R = 0,082 L·atm/(mol·K); T wajib dalam kelvin (T = t°C + 273)." },
+    { "label": "Faktor van't Hoff (i)", "rumus": "i = 1 + (n − 1)α", "keterangan": "Nonelektrolit: i = 1; elektrolit kuat encer (α = 1): i = n." }
+  ],
+  "konstanta": [
+    { "simbol": "Kb (air)", "nilai": "0,52 °C·kg/mol", "catatan": "Tb° air = 100 °C (1 atm)" },
+    { "simbol": "Kf (air)", "nilai": "1,86 °C·kg/mol", "catatan": "Tf° air = 0 °C (1 atm)" },
+    { "simbol": "R", "nilai": "0,082 L·atm/(mol·K)", "catatan": "Tetapan gas ideal" },
+    { "simbol": "Infus NaCl", "nilai": "0,9% b/v (~0,154 M)", "catatan": "Isotonik dengan plasma darah (π ≈ 7,7 atm pada 37 °C)" }
+  ],
   "fenomena": {
-    "pertanyaanPemantik": "Mengapa pedagang es puter menaburkan garam krosok ke pecahan es batu, sementara rumah sakit selalu memasang infus NaCl 0,9% (bukan air murni) ke pembuluh darah pasien?",
+    "pertanyaanPemantik": "Mengapa penjual es puter menaburkan garam kasar ke dalam es batu, dan mengapa cairan infus rumah sakit wajib mengandung NaCl 0,9% alih-alih air murni?",
     "narasi": [
-      "Es batu murni bersuhu 0 °C belum cukup dingin untuk membekukan adonan santan es puter. Saat ditaburi garam dapur (NaCl), ion Na⁺ dan Cl⁻ menurunkan titik beku campuran es-garam hingga sekitar −8 °C sampai −15 °C sehingga adonan membeku lembut.",
-      "Di bidang medis, sel darah merah manusia hanya stabil dalam cairan isotonik (π ≈ 7,6 atm pada 37 °C) seperti NaCl 0,9% atau glukosa 5,4%. Jika diganti air murni (hipotonik), osmosis akan menarik air masuk ke dalam sel hingga pecah (hemolisis)."
+      "Kedua peristiwa itu dikendalikan oleh ==sifat koligatif larutan== — yakni sifat fisis yang hanya bergantung pada ==jumlah total partikel zat terlarut==, bukan ukuran atau identitas kimianya. Garam pada es puter ==menurunkan titik beku campuran (ΔTf)== hingga suhu jauh di bawah 0 °C sehingga adonan santan membeku.",
+      "Sementara itu, infus NaCl 0,9% bersifat ==isotonik dengan plasma darah== sehingga air tidak mengalir masuk maupun keluar secara berlebihan menembus membran sel darah merah (menghindari lisis maupun krenasi)."
     ],
     "gambar": {
       "src": "./assets/img/sifat-koligatif-larutan-12/fenomena.webp",
-      "alt": "Ilustrasi tong kayu es puter berisi es batu bercampur garam yang mengelilingi tabung logam berembun es di sebelah kiri, dan tiang infus salin isotonik dengan pembesaran sel darah merah bikonkaf sehat di sebelah kanan.",
-      "caption": "Dua penerapan nyata sifat koligatif di Indonesia: penurunan titik beku (ΔTf) pada pembuatan es puter dan tekanan osmotik (π) isotonik pada cairan infus medis.",
+      "alt": "Ember kayu es puter berisi es batu bergaram di sisi kiri dan kantong cairan infus medis dengan sel darah merah di sisi kanan.",
+      "caption": "Dua penerapan nyata sifat koligatif: penurunan titik beku pada es puter (kiri) dan kesetimbangan osmosis cairan infus isotonik (kanan).",
       "credit": "Ilustrasi editorial PortalKimia",
       "hotspots": [
-        {
-          "id": "hs-canister",
-          "x": 26,
-          "y": 36,
-          "label": "Tabung Logam Adonan Es Puter",
-          "penjelasan": "Kalor berpindah dari adonan santan di dalam tabung logam menuju campuran es-garam yang bersuhu jauh di bawah 0 °C."
-        },
-        {
-          "id": "hs-ice-salt",
-          "x": 26,
-          "y": 58,
-          "label": "Campuran Es Batu & Garam Krosok (NaCl)",
-          "penjelasan": "Ion Na⁺ dan Cl⁻ menggandakan jumlah partikel (i ≈ 2), mengganggu kisi kristal es sehingga titik beku turun drastis (ΔTf = m·Kf·i)."
-        },
-        {
-          "id": "hs-iv-bag",
-          "x": 66,
-          "y": 39,
-          "label": "Kantong Infus Salin Normal (NaCl 0,9%)",
-          "penjelasan": "Larutan NaCl ~0,15 M menghasilkan π ≈ 7,6 atm pada 37 °C, setara (isotonik) dengan tekanan osmotik plasma darah."
-        },
-        {
-          "id": "hs-rbc",
-          "x": 85,
-          "y": 40,
-          "label": "Sel Darah Merah Sehat (Isotonik)",
-          "penjelasan": "Karena konsentrasi efektif di dalam dan luar membran seimbang, laju air masuk sama dengan keluar sehingga sel mempertahankan bentuk bikonkaf."
-        }
+        { "id": "sk-hs-can", "x": 18, "y": 28, "label": "Tabung Adonan Es Puter", "penjelasan": "Melepaskan kalor ke campuran es-garam yang bersuhu di bawah 0 °C sehingga santan membeku lembut." },
+        { "id": "sk-hs-ice", "x": 9, "y": 54, "label": "Campuran Es + Garam Kasar", "penjelasan": "Ion Na⁺ dan Cl⁻ menghalangi molekul air membentuk kisi kristal es → titik beku turun (ΔTf > 0)." },
+        { "id": "sk-hs-iv", "x": 58, "y": 24, "label": "Cairan Infus Isotonik (NaCl 0,9%)", "penjelasan": "Memiliki tekanan osmotik setara cairan sel darah merah sehingga aman dimasukkan langsung ke pembuluh darah." },
+        { "id": "sk-hs-rbc", "x": 91, "y": 30, "label": "Sel Darah Merah Normal", "penjelasan": "Dalam larutan isotonik, laju air masuk dan keluar membran semipermeabel seimbang — bentuk bikonkaf terjaga." }
       ]
-    },
-    "integrasiIslam": {
-      "arab": "مَرَجَ الْبَحْرَيْنِ يَلْتَقِيَانِ ۝ بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ",
-      "arti": "Dia membiarkan dua lautan mengalir yang keduanya kemudian bertemu, antara keduanya ada batas yang tidak dilampaui oleh masing-masing.",
-      "sumber": "QS. Ar-Rahman (55): 19–20"
     }
   },
   "langkahKonsep": [
     {
       "id": "k1",
-      "judul": "Apa Itu Sifat Koligatif? (Jumlah Partikel, Bukan Jenis)",
+      "judul": "Penurunan Tekanan Uap Jenuh (ΔP) & Hukum Raoult",
+      "layout": "split",
       "paragraf": [
-        "Sifat koligatif larutan hanya ditentukan oleh banyaknya partikel zat terlarut nonvolatil, bukan oleh jenis atau ukuran zatnya. Efek 0,1 mol glukosa (Mr = 180) dalam 1 kg air sama dengan 0,1 mol urea (Mr = 60) dalam 1 kg air.",
-        "Namun untuk larutan elektrolit (garam, asam, basa), satu satuan rumus terurai menjadi beberapa ion sehingga efek koligatifnya berlipat sesuai faktor van't Hoff: i = 1 + (n − 1)α."
+        "Ketika zat terlarut yang sukar menguap (nonvolatil) seperti gula atau garam ditambahkan ke dalam air, ==partikel terlarut menempati sebagian permukaan cairan== sehingga molekul air lebih sulit lepas menjadi uap. Akibatnya, ==tekanan uap larutan (P) selalu lebih rendah daripada tekanan uap pelarut murni (P°)==."
       ],
-      "poinKunci": [
-        "Nonelektrolit (glukosa, urea, sukrosa): α = 0 → i = 1",
-        "Elektrolit kuat encer (α = 1): i = n (NaCl = 2, CaCl₂ = 3, Al₂(SO₄)₃ = 5)",
-        "Elektrolit lemah (0 < α < 1): 1 < i < n"
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Hukum Raoult (Zat Nonvolatil)",
+          "syarat": "Larutan encer ideal; zat terlarut tidak mudah menguap",
+          "rumus": "ΔP = P° − P = P° · X(t) || P = P° · X(p)",
+          "kapanDipakai": "Menghitung tekanan uap larutan atau penurunan tekanan uap",
+          "keterangan": [
+            { "simbol": "P°", "arti": "tekanan uap jenuh pelarut murni", "satuan": "mmHg / atm" },
+            { "simbol": "X(p)", "arti": "fraksi mol pelarut = n(p) / (n(p) + i·n(t))", "satuan": "tanpa satuan" },
+            { "simbol": "X(t)", "arti": "fraksi mol terlarut = i·n(t) / (n(p) + i·n(t))", "satuan": "tanpa satuan" }
+          ]
+        }
       ],
       "visual": {
         "tipe": "colligativeSim",
-        "config": {
-          "mode": "vant-hoff"
-        },
-        "caption": "Bandingkan disosiasi Urea (i = 1), NaCl (i = 2), dan CaCl₂ (i = 3) dalam air serta pergeseran langsung termometer titik beku (Tf) dan titik didih (Tb)."
+        "config": { "mode": "vapor-pressure" },
+        "caption": "Tambahkan zat terlarut untuk mengamati permukaan terhalangi dan penurunan tekanan uap P."
       }
     },
     {
       "id": "k2",
-      "judul": "Tiga Satuan Konsentrasi & Kapan Dipakai",
+      "judul": "Kenaikan Titik Didih (ΔTb) & Penurunan Titik Beku (ΔTf)",
+      "layout": "wide",
       "paragraf": [
-        "Fraksi mol (X) dipakai untuk penurunan tekanan uap (ΔP): Xt = nt / (nt + np) dan Xp = np / (nt + np). Untuk elektrolit, kalikan nt dengan i baik di pembilang maupun penyebut: Xt,ef = (nt × i) / [(nt × i) + np].",
-        "Molalitas (m = mol terlarut / kg pelarut) dipakai pada ΔTb dan ΔTf karena massa pelarut tidak memuai terhadap perubahan suhu. Molaritas (M = mol terlarut / L larutan) dipakai pada tekanan osmotik (π) karena diukur pada suhu tetap."
+        "Karena tekanan uap larutan turun, dibutuhkan suhu lebih tinggi agar tekanan uapnya menyamai tekanan udara luar (==titik didih naik, Tb = Tb° + ΔTb==). Di sisi lain, partikel terlarut mengganggu pembentukan kisi kristal es sehingga diperlukan suhu lebih rendah agar membeku (==titik beku turun, Tf = Tf° − ΔTf==)."
       ],
-      "poinKunci": [
-        "ΔP → Fraksi Mol (X)",
-        "ΔTb & ΔTf → Molalitas (m)",
-        "Tekanan Osmotik (π) → Molaritas (M)"
-      ],
-      "miskonsepsi": {
-        "salah": "Rumus penurunan tekanan uap elektrolit adalah ΔP = Xt × i × P°.",
-        "benar": "Faktor van't Hoff (i) wajib masuk ke pembilang dan penyebut fraksi mol: Xt,ef = (nt × i) / [(nt × i) + np], lalu ΔP = Xt,ef × P°.",
-        "alasan": "Mengalikan i di luar pecahan membuat Xt × i dapat melebihi 1 pada larutan pekat sehingga menghasilkan tekanan uap negatif yang mustahil secara fisika."
-      },
-      "visual": {
-        "tipe": "colligativeSim",
-        "config": {
-          "mode": "vapor-pressure"
-        },
-        "caption": "Bandingkan pelarut murni (kiri) dan larutan (kanan): partikel zat terlarut menurunkan fraksi mol pelarut di permukaan sehingga panah uap dan tekanan P berkurang."
-      }
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · ΔTb dan ΔTf",
+          "syarat": "Konsentrasi dinyatakan dalam molalitas (m = mol terlarut / kg pelarut)",
+          "rumus": "ΔTb = m · Kb · i  (Tb = Tb° + ΔTb) || ΔTf = m · Kf · i  (Tf = Tf° − ΔTf)",
+          "kapanDipakai": "Menghitung perubahan titik didih/beku larutan encer",
+          "keterangan": [
+            { "simbol": "m", "arti": "molalitas = (g / Mr) × (1.000 / p dalam gram)", "satuan": "mol/kg (m)" },
+            { "simbol": "Kb / Kf", "arti": "tetapan ebulioskopi / krioskopi pelarut", "satuan": "°C·kg/mol" },
+            { "simbol": "i", "arti": "faktor van't Hoff (1 untuk nonelektrolit)", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "ΔTb dan ΔTf selalu bernilai positif. Jangan lupa mengurangkan ΔTf dari Tf° (untuk air: Tf = 0 − ΔTf)."
+        }
+      ]
     },
     {
       "id": "k3",
-      "judul": "Empat Rumus Utama: ΔP, ΔTb, ΔTf, dan π",
+      "judul": "Larutan Elektrolit & Faktor van't Hoff (i)",
+      "layout": "split",
       "paragraf": [
-        "1) Penurunan tekanan uap: ΔP = Xt,ef × P° dan P = P° − ΔP. 2) Kenaikan titik didih: ΔTb = m × Kb × i sehingga Tb = Tb° + ΔTb (air: Tb° = 100 °C, Kb = 0,52 °C/m).",
-        "3) Penurunan titik beku: ΔTf = m × Kf × i sehingga Tf = Tf° − ΔTf (air: Tf° = 0 °C, Kf = 1,86 °C/m). 4) Tekanan osmotik: π = M × R × T × i dengan R = 0,082 L·atm/(mol·K) dan T dalam Kelvin."
+        "Satu mol glukosa di dalam air menghasilkan 1 mol partikel. Sebaliknya, ==1 mol NaCl terionisasi menghasilkan ~2 mol ion (Na⁺ dan Cl⁻)==, dan ==1 mol CaCl₂ menghasilkan ~3 mol ion (Ca²⁺ dan 2 Cl⁻)==. Itulah mengapa pada molalitas yang sama, efek koligatif larutan garam jauh lebih besar daripada larutan gula."
       ],
-      "poinKunci": [
-        "Tb(larutan) = 100 °C + ΔTb (titik didih makin tinggi)",
-        "Tf(larutan) = 0 °C − ΔTf (titik beku makin rendah/minus)",
-        "π = M·R·T·i (T wajib Kelvin = °C + 273)"
-      ],
-      "miskonsepsi": {
-        "salah": "Makin banyak zat terlarut, titik beku larutan makin tinggi.",
-        "benar": "Makin banyak partikel zat terlarut, nilai ΔTf makin besar sehingga titik beku larutan (Tf = 0 °C − ΔTf) justru makin rendah (makin minus).",
-        "alasan": "Contoh: −3,72 °C adalah suhu lebih rendah daripada −1,86 °C."
-      },
-      "visual": {
-        "tipe": "phenomenonFigure",
-        "config": {
-          "src": "./assets/img/sifat-koligatif-larutan-12/fenomena.webp",
-          "alt": "Es puter dan kantong infus isotonik",
-          "credit": "Ilustrasi editorial PortalKimia",
-          "hotspots": [
-            {
-              "id": "hk-es",
-              "x": 26,
-              "y": 58,
-              "label": "ΔTf pada Es Puter",
-              "penjelasan": "Garam NaCl menurunkan titik beku es batu hingga di bawah −10 °C."
-            },
-            {
-              "id": "hk-ro",
-              "x": 85,
-              "y": 40,
-              "label": "Tekanan Osmotik Sel",
-              "penjelasan": "Sel darah merah terjaga bila π larutan di luar sama dengan π plasma darah (~7,6 atm)."
-            }
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 3 · Faktor van't Hoff (i)",
+          "syarat": "Untuk elektrolit kuat encer (α = 1) berlaku i ≈ n; elektrolit lemah 0 < α < 1",
+          "rumus": "i = 1 + (n − 1)α",
+          "kapanDipakai": "Mengoreksi jumlah partikel efektif zat elektrolit",
+          "keterangan": [
+            { "simbol": "n", "arti": "jumlah koefisien ion per satuan rumus (NaCl → 2, CaCl₂ → 3)", "satuan": "ion" },
+            { "simbol": "α", "arti": "derajat ionisasi (0 ≤ α ≤ 1)", "satuan": "tanpa satuan" }
           ]
-        },
-        "caption": "Klik titik pada ilustrasi untuk menghubungkan rumus ΔTf dan π dengan fenomena es puter dan infus."
+        }
+      ],
+      "visual": {
+        "tipe": "colligativeSim",
+        "config": { "mode": "vant-hoff" },
+        "caption": "Bandingkan glukosa (i=1), NaCl (i=2), dan CaCl₂ (i=3) pada konsentrasi yang sama."
       }
     },
     {
       "id": "k4",
-      "judul": "Batas Idealitas (Ion Pairing) & Penerapan Sehari-hari",
+      "judul": "Tekanan Osmotik (π) & Tonisitas Sel",
+      "layout": "split",
       "paragraf": [
-        "Rumus i = n (α = 1) adalah pendekatan larutan ideal sangat encer. Pada larutan nyata yang agak pekat, tarik-menarik elektrostatik kation–anion membentuk pasangan ion sementara (ion pairing), sehingga i terukur sedikit lebih kecil dari n (misal NaCl 0,1 m memiliki i terukur ≈ 1,87).",
-        "Selain es puter dan infus isotonik, prinsip sifat koligatif juga diterapkan pada pengawetan ikan asin (plasmolisis bakteri akibat larutan hipertonik), air radiator coolant (etilen glikol), dan pemurnian air laut dengan osmosis balik (Reverse Osmosis, P > π)."
+        "==Osmosis== adalah perpindahan bersih molekul pelarut melalui membran semipermeabel dari ==larutan encer (hipotonik) menuju larutan pekat (hipertonik)==. Tekanan minimum yang diperlukan untuk menghentikan aliran tersebut disebut ==tekanan osmotik (π)==."
       ],
-      "poinKunci": [
-        "Pada larutan nyata, efek pasangan ion membuat i terukur sedikit < n",
-        "Hipertonik: sel mengerut/plasmolisis; hipotonik: sel membengkak/hemolisis",
-        "Reverse Osmosis (RO) membutuhkan tekanan luar P > π"
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 4 · Persamaan Tekanan Osmotik (van't Hoff)",
+          "syarat": "Suhu wajib dikonversi ke Kelvin (T = t°C + 273)",
+          "rumus": "π = M · R · T · i",
+          "kapanDipakai": "Menentukan tekanan osmotik, larutan isotonik, atau Mr makromolekul",
+          "keterangan": [
+            { "simbol": "π", "arti": "tekanan osmotik larutan", "satuan": "atm" },
+            { "simbol": "M", "arti": "molaritas larutan (mol/L)", "satuan": "mol/L" },
+            { "simbol": "R", "arti": "tetapan gas (0,082)", "satuan": "L·atm/(mol·K)" },
+            { "simbol": "T", "arti": "suhu mutlak", "satuan": "K" }
+          ]
+        }
       ],
-      "cekPaham": {
-        "pertanyaan": "Jika kamu menambahkan sejumput kecil garam ke panci air mendidih, apakah titik didihnya melonjak 10 °C?",
-        "petunjuk": "Coba hitung kasar ΔTb = m × 0,52 × 2 jika garam yang larut hanya 0,1 molal!"
-      },
       "visual": {
         "tipe": "colligativeSim",
-        "config": {
-          "mode": "osmosis"
-        },
-        "caption": "Pilih kondisi hipotonik, isotonik, atau hipertonik untuk mengamati arah perpindahan air pada pipa U bermembran semipermeabel dan bentuk sel darah merah."
+        "config": { "mode": "osmosis" },
+        "caption": "Uji kondisi hipotonik (lisis), isotonik (normal), dan hipertonik (krenasi) pada sel darah merah."
       }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Penerapan Sehari-hari",
+      "layout": "wide",
+      "paragraf": [
+        "Sifat koligatif merupakan salah satu topik kimia yang paling dekat dengan kehidupan manusia, mulai dari dapur hingga ruang gawat darurat rumah sakit."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Sifat Koligatif",
+          "item": [
+            { "salah": "Pada osmosis, zat terlarut (garam/gula) mengalir menembus membran ke sisi encer.", "benar": "Molekul pelarut (air) yang berpindah dari larutan encer ke larutan pekat.", "alasan": "Membran semipermeabel hanya meloloskan molekul pelarut kecil seperti air." },
+            { "salah": "Garam ditambahkan ke es puter agar es mencair lebih cepat dan jadi lebih hangat.", "benar": "Suhu campuran justru turun di bawah 0 °C.", "alasan": "Peleburan es menyerap kalor dari sekitarnya dan titik beku larutan turun." },
+            { "salah": "1 m gula dan 1 m NaCl menghasilkan ΔTf yang sama besar.", "benar": "ΔTf NaCl sekitar 2× lebih besar daripada gula.", "alasan": "NaCl terionisasi menjadi 2 ion (i ≈ 2), sedangkan gula nonelektrolit (i = 1)." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Nyata Sifat Koligatif",
+          "item": [
+            { "tag": "Medis", "konteks": "Infus NaCl 0,9% & Tetes Mata", "penjelasan": "Dirancang isotonik terhadap cairan tubuh agar sel darah maupun kornea mata tidak membengkak atau mengerut." },
+            { "tag": "Air Bersih", "konteks": "Desalinasi Reverse Osmosis (RO)", "penjelasan": "Tekanan mekanik melebihi π diberikan pada air laut agar air murni menembus membran ke arah sebaliknya." },
+            { "tag": "Otomotif", "konteks": "Cairan Coolant / Etilen Glikol", "penjelasan": "Menaikkan titik didih air radiator agar tidak mudah mendidih sekaligus menurunkan titik bekunya di negara bersalju." }
+          ]
+        }
+      ]
     }
   ],
   "contohSoal": [
     {
-      "id": "c1",
-      "judul": "Penurunan Tekanan Uap Larutan Elektrolit (NaCl)",
-      "soal": "Sebanyak 0,2 mol garam NaCl (α = 1) dilarutkan ke dalam 1,6 mol air murni. Jika tekanan uap jenuh air murni adalah 20 mmHg, hitung ΔP dan tekanan uap jenuh larutan (P)!",
-      "diketahui": [
-        "nt (NaCl) = 0,2 mol; NaCl → Na⁺ + Cl⁻ (n = 2, α = 1 → i = 2)",
-        "np (air) = 1,6 mol; P° = 20 mmHg"
-      ],
-      "strategi": "Kalikan nt dengan i baik di pembilang maupun penyebut fraksi mol efektif Xt,ef, lalu hitung ΔP = Xt,ef × P°.",
-      "langkahPenyelesaian": [
-        "Mol partikel efektif zat terlarut = nt × i = 0,2 × 2 = 0,4 mol.",
-        "Total mol efektif = 0,4 + 1,6 = 2,0 mol → Xt,ef = 0,4 / 2,0 = 0,20.",
-        "ΔP = 0,20 × 20 mmHg = 4 mmHg.",
-        "P = P° − ΔP = 20 − 4 = 16 mmHg."
-      ],
-      "jawabanAkhir": "ΔP = 4 mmHg dan P = 16 mmHg"
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Penurunan Titik Beku Larutan Nonelektrolit (Urea)",
+      "soal": "Sebanyak 18 g glukosa (Mr = 180) dilarutkan dalam 500 g air (Kf = 1,86 °C·kg/mol). Tentukan titik beku larutan.",
+      "diketahui": ["n = 18/180 = 0,1 mol", "p = 0,5 kg", "i = 1 (nonelektrolit)"],
+      "strategi": "Hitung molalitas m, lalu ΔTf = m · Kf · i dan Tf = 0 − ΔTf.",
+      "langkahPenyelesaian": ["m = 0,1 / 0,5 = 0,2 m", "ΔTf = 0,2 × 1,86 × 1 = 0,372 °C", "Tf = 0 − 0,372 = −0,372 °C"],
+      "jawabanAkhir": "Tf = −0,372 °C."
     },
     {
-      "id": "c2",
-      "judul": "Perbandingan Titik Beku Glukosa vs NaCl pada Es Puter",
-      "soal": "Bandingkan titik beku larutan glukosa 0,5 m dengan larutan NaCl 0,5 m (α = 1) dalam pelarut air (Kf = 1,86 °C/m)!",
-      "diketahui": [
-        "m = 0,5 m; Kf air = 1,86 °C/m; Tf° air = 0 °C",
-        "Glukosa: nonelektrolit (i = 1); NaCl: elektrolit biner (i = 2)"
-      ],
-      "strategi": "Hitung ΔTf masing-masing larutan, lalu kurangkan dari 0 °C.",
-      "langkahPenyelesaian": [
-        "Glukosa: ΔTf = 0,5 × 1,86 × 1 = 0,93 °C → Tf = 0 − 0,93 = −0,93 °C.",
-        "NaCl: ΔTf = 0,5 × 1,86 × 2 = 1,86 °C → Tf = 0 − 1,86 = −1,86 °C."
-      ],
-      "jawabanAkhir": "Tf glukosa = −0,93 °C; Tf NaCl = −1,86 °C (NaCl dua kali lebih efektif)"
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Kenaikan Titik Didih Elektrolit Kuat (CaCl₂)",
+      "soal": "Hitung titik didih larutan 0,5 m CaCl₂ (α = 1; Kb air = 0,52 °C·kg/mol).",
+      "diketahui": ["CaCl₂ → Ca²⁺ + 2 Cl⁻ (n = 3)", "α = 1 → i = 3"],
+      "strategi": "Gunakan ΔTb = m · Kb · i lalu tambahkan ke 100 °C.",
+      "langkahPenyelesaian": ["ΔTb = 0,5 × 0,52 × 3 = 0,78 °C", "Tb = 100 + 0,78 = 100,78 °C"],
+      "jawabanAkhir": "Tb = 100,78 °C."
     },
     {
-      "id": "c3",
-      "judul": "Cairan Infus Isotonik di Rumah Sakit",
-      "soal": "Hitung tekanan osmotik larutan infus glukosa 0,3 M pada suhu tubuh 37 °C (310 K), lalu tentukan molaritas larutan NaCl (α = 1) yang isotonik dengannya!",
-      "diketahui": [
-        "M glukosa = 0,3 M (i = 1); T = 37 + 273 = 310 K",
-        "R = 0,082 L·atm/(mol·K); NaCl (i = 2)"
-      ],
-      "strategi": "Gunakan π = M·R·T·i untuk glukosa, lalu samakan M₁·i₁ = M₂·i₂ untuk syarat isotonik pada suhu sama.",
-      "langkahPenyelesaian": [
-        "π glukosa = 0,3 × 0,082 × 310 × 1 = 7,626 atm.",
-        "Syarat isotonik: M(NaCl) × 2 = 0,3 × 1 → M(NaCl) = 0,15 M (setara ~0,9% b/v salin normal)."
-      ],
-      "jawabanAkhir": "π = 7,63 atm; konsentrasi NaCl isotonik = 0,15 M"
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Tekanan Osmotik Larutan NaCl (Infus 0,15 M)",
+      "soal": "Hitung tekanan osmotik ideal larutan NaCl 0,15 M (i = 2) pada suhu tubuh 37 °C (310 K; R = 0,082).",
+      "diketahui": ["M = 0,15 M", "i = 2", "T = 37 + 273 = 310 K"],
+      "strategi": "Substitusi langsung ke π = M · R · T · i.",
+      "langkahPenyelesaian": ["π = 0,15 × 0,082 × 310 × 2 ≈ 7,63 atm"],
+      "jawabanAkhir": "π ≈ 7,63 atm (mendekati tekanan osmotik plasma darah)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Mengapa Sel Darah Rusak dalam Air Murni?",
+      "soal": "Apa yang terjadi bila sel darah merah direndam dalam akuades (air murni)?",
+      "diketahui": ["Akuades bersifat hipotonik terhadap sitoplasma sel"],
+      "strategi": "Tentukan arah aliran bersih air melalui membran sel.",
+      "langkahPenyelesaian": ["Air mengalir masuk ke dalam sel darah merah sehingga sel menggembung dan pecah (hemolisis)."],
+      "jawabanAkhir": "Sel membengkak lalu pecah (hemolisis)."
     }
   ],
-  "praktikum": {
-    "labFile": "Lab_Sifat_Koligatif_DeepDive.html",
-    "judulLab": "Lab Virtual Sifat Koligatif Larutan",
-    "petunjuk": "Buka Lab Sifat Koligatif DeepDive. Bandingkan nilai kenaikan titik didih (ΔTb), penurunan titik beku (ΔTf), serta faktor van't Hoff (i) ideal dan terukur untuk larutan 0,10 molal berikut. Catat seluruh data ke tabel kosong di bawah.",
-    "tabelLkpd": {
-      "kolom": [
-        "Larutan (0,10 molal)",
-        "Jenis Zat",
-        "i Ideal vs i Terukur",
-        "Titik Beku Ideal (Tf)",
-        "Titik Didih Ideal (Tb)"
-      ],
-      "baris": [
-        { "label": "Air Murni (Kontrol Pelarut)", "jumlahInput": 4 },
-        { "label": "Glukosa C₆H₁₂O₆ (0,10 m)", "jumlahInput": 4 },
-        { "label": "Urea CO(NH₂)₂ (0,10 m)", "jumlahInput": 4 },
-        { "label": "NaCl (0,10 m)", "jumlahInput": 4 },
-        { "label": "CaCl₂ (0,10 m)", "jumlahInput": 4 }
-      ]
-    },
-    "esaiAnalisis": [
-      {
-        "id": "essay-1",
-        "pertanyaan": "Mengapa larutan NaCl 0,10 m memiliki penurunan titik beku hampir dua kali lipat dibanding glukosa 0,10 m, dan mengapa nilai i terukur (≈ 1,87) sedikit lebih kecil dari nilai idealnya (2,00)?",
-        "placeholder": "Jelaskan peran disosiasi ion dan efek pasangan ion (ion pairing)..."
-      },
-      {
-        "id": "essay-2",
-        "pertanyaan": "Jelaskan bagaimana prinsip penurunan titik beku diterapkan pedagang es puter tradisional, serta bagaimana tekanan luar (P > π) pada Reverse Osmosis (RO) memurnikan air laut!",
-        "placeholder": "Tuliskan penjelasan kedua aplikasi nyata tersebut..."
-      }
-    ]
-  },
   "latihanMandiri": [
-    {
-      "id": "latihan-mandiri-1",
-      "kategori": "Penurunan Titik Beku",
-      "soal": "Berapa gram urea CO(NH₂)₂ (Mr = 60 g/mol) yang harus dilarutkan dalam 250 gram air agar larutan membeku pada suhu −3,72 °C (Kf air = 1,86 °C/m)?"
-    },
-    {
-      "id": "latihan-mandiri-2",
-      "kategori": "Urutan Titik Beku (HOTS)",
-      "soal": "Diketahui 4 larutan berair dengan molalitas sama (0,1 m): (1) C₆H₁₂O₆, (2) CH₃COOH (α = 0,1), (3) NaCl (α = 1), dan (4) K₂SO₄ (α = 1). Urutkan keempat larutan tersebut dari titik beku tertinggi ke terendah beserta alasannya!"
-    },
-    {
-      "id": "latihan-mandiri-3",
-      "kategori": "Kenaikan Titik Didih Elektrolit",
-      "soal": "Sebanyak 11,1 gram CaCl₂ (Mr = 111 g/mol) dilarutkan dalam 500 gram air (α = 0,90; Kb air = 0,52 °C/m). Tentukan titik didih larutan pada tekanan 1 atm!"
-    },
-    {
-      "id": "latihan-mandiri-4",
-      "kategori": "Penurunan Tekanan Uap",
-      "soal": "Hitunglah tekanan uap jenuh larutan yang dibuat dengan melarutkan 0,2 mol sukrosa (nonelektrolit) ke dalam 1,8 mol air murni pada suhu ketika tekanan uap jenuh air murni P° = 25 mmHg!"
-    },
-    {
-      "id": "latihan-mandiri-5",
-      "kategori": "Osmosis Biologis (HOTS)",
-      "soal": "Mengapa seorang korban tenggelam yang meminum air laut (hipertonik) justru mengalami dehidrasi sel yang lebih parah? Dan mengapa pemberian pupuk kimia pekat dekat akar tanaman dapat membuat tanaman layu?"
-    },
-    {
-      "id": "latihan-mandiri-6",
-      "kategori": "Tekanan Osmotik & Mr (HOTS)",
-      "soal": "Suatu larutan mengandung 3,6 gram zat nonelektrolit X dalam 200 mL air memiliki tekanan osmotik 2,46 atm pada suhu 27 °C (T = 300 K, R = 0,082 L·atm/(mol·K)). Tentukan massa molekul relatif (Mr) zat X!"
-    }
+    { "id": "latihan-mandiri-1", "kategori": "Titik Beku Elektrolit", "tipe": "hitungan", "soal": "Sebanyak 11,7 g NaCl (Mr = 58,5; α = 1) dilarutkan dalam 200 g air (Kf = 1,86 °C·kg/mol). Hitung titik beku larutan tersebut." },
+    { "id": "latihan-mandiri-2", "kategori": "Tekanan Uap Raoult", "tipe": "hitungan", "soal": "Tekanan uap jenuh air murni pada 25 °C adalah 24 mmHg. Jika fraksi mol glukosa dalam larutan adalah 0,1, hitung penurunan tekanan uap (ΔP) dan tekanan uap larutan (P)." },
+    { "id": "latihan-mandiri-3", "kategori": "Tekanan Osmotik", "tipe": "hitungan", "soal": "Hitung tekanan osmotik larutan urea 0,2 M (nonelektrolit) pada suhu 27 °C (R = 0,082 L·atm/(mol·K))." },
+    { "id": "latihan-mandiri-4", "kategori": "Konsep Faktor van't Hoff", "tipe": "konsep", "soal": "Urutkan titik beku dari paling tinggi ke paling rendah untuk larutan 0,1 m glukosa, 0,1 m NaCl, dan 0,1 m CaCl₂ (semua elektrolit dianggap α = 1). Jelaskan alasan urutannya." },
+    { "id": "latihan-mandiri-5", "kategori": "Tonisitas & Reverse Osmosis", "tipe": "konsep", "soal": "Jelaskan perbedaan arah perpindahan air pada osmosis alami vs teknologi desalinasi reverse osmosis (RO)." }
   ],
   "evaluasi": [
-    {
-      "q": "Di antara larutan berikut yang memiliki TITIK DIDIH PALING TINGGI dan TITIK BEKU PALING RENDAH pada konsentrasi molal yang sama (0,1 molal) adalah...",
-      "options": [
-        "Glukosa C₆H₁₂O₆ (Nonelektrolit, i = 1)",
-        "Garam dapur NaCl (Elektrolit biner, i = 2)",
-        "Kalsium klorida CaCl₂ (Elektrolit terner, i = 3)",
-        "Urea CO(NH₂)₂ (Nonelektrolit, i = 1)"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "Penurunan tekanan uap jenuh larutan (ΔP) menurut Hukum Raoult dan termodinamika larutan terjadi karena...",
-      "options": [
-        "Penambahan zat terlarut nonvolatil menurunkan fraksi mol (potensial kimia) pelarut dan meningkatkan entropi larutan pada kesetimbangan dinamis penguapan–pengembunan",
-        "Titik didih pelarut murni menjadi lebih rendah dari 100 °C",
-        "Molekul pelarut bereaksi kimia membentuk ikatan kovalen permanen dengan zat terlarut",
-        "Tekanan atmosfer udara luar di atas wadah larutan meningkat tajam"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "Sebanyak 18 gram glukosa (Mr = 180 g/mol) dilarutkan dalam 500 gram air. Jika Kf air = 1,86 °C/m, maka larutan tersebut akan membeku pada suhu...",
-      "options": [
-        "−0,186 °C",
-        "−0,372 °C",
-        "−0,744 °C",
-        "+0,372 °C"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Tekanan osmotik larutan sukrosa 0,1 M pada suhu 27 °C (T = 300 K, R = 0,082 L·atm/(mol·K)) adalah...",
-      "options": [
-        "1,23 atm",
-        "2,46 atm",
-        "4,92 atm",
-        "24,6 atm"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "Pedagang es puter tradisional menaburkan garam krosok (NaCl) dalam jumlah banyak ke pecahan es batu di sekeliling tabung adonan. Prinsip kimia yang bekerja pada proses tersebut adalah...",
-      "options": [
-        "Garam memberikan rasa asin menembus dinding logam tabung",
-        "Garam larut pada lapisan air es dan menurunkan titik beku campuran es-garam hingga di bawah −10 °C sehingga menyerap kalor dari adonan es puter",
-        "Garam menaikkan titik beku es batu menjadi +10 °C",
-        "Garam menghentikan perpindahan kalor antara tabung dan es batu"
-      ],
-      "answer": 1
-    }
+    { "q": "Sifat koligatif larutan adalah sifat fisis larutan yang hanya bergantung pada ....", "options": ["Warna zat terlarut", "Jumlah partikel zat terlarut", "Jenis ikatan zat terlarut", "Massa molekul relatif pelarut saja", "Bentuk wadah larutan"], "answer": 1 },
+    { "q": "Di antara larutan 0,1 m berikut, yang memiliki titik beku PALING RENDAH (asumsi α = 1) adalah ....", "options": ["Glukosa (C₆H₁₂O₆)", "Urea (CO(NH₂)₂)", "NaCl", "CaCl₂", "KBr"], "answer": 3 },
+    { "q": "Nilai faktor van't Hoff (i) teoretis untuk larutan elektrolit kuat MgCl₂ encer adalah ....", "options": ["1", "2", "3", "4", "5"], "answer": 2 },
+    { "q": "Jika 0,5 mol sukrosa dilarutkan dalam 1 kg air (Kb = 0,52 °C·kg/mol), maka titik didih larutannya adalah ....", "options": ["99,74 °C", "100,26 °C", "100,52 °C", "101,04 °C", "102,60 °C"], "answer": 1 },
+    { "q": "Pada peristiwa osmosis melalui membran semipermeabel, partikel yang berpindah secara bersih adalah ....", "options": ["Pelarut dari encer ke pekat", "Pelarut dari pekat ke encer", "Terlarut dari encer ke pekat", "Ion logam saja", "Udara terlarut"], "answer": 0 },
+    { "q": "Sel darah merah yang direndam dalam larutan garam sangat pekat (hipertonik) akan mengalami ....", "options": ["Hemolisis (pecah)", "Pembengkakan", "Krenasi (mengerut)", "Tidak berubah", "Ionisasi"], "answer": 2 },
+    { "q": "Penurunan titik beku dimanfaatkan langsung dalam kehidupan sehari-hari pada proses ....", "options": ["Pembuatan es puter dengan garam", "Penyulingan minyak bumi", "Elektrolisis air", "Fotosintesis daun", "Pengisian aki mobil"], "answer": 0 },
+    { "q": "Dua larutan yang memiliki tekanan osmotik sama besar pada suhu yang sama disebut ....", "options": ["Isomer", "Isotop", "Isotonik", "Isobar", "Isoton"], "answer": 2 },
+    { "q": "Suatu larutan nonelektrolit 1 M pada 300 K (R = 0,082) memiliki tekanan osmotik sebesar ....", "options": ["2,46 atm", "8,2 atm", "12,3 atm", "24,6 atm", "30,0 atm"], "answer": 3 },
+    { "q": "Pada teknologi desalinasi air laut (reverse osmosis), agar air tawar menembus membran keluar maka diberikan tekanan ....", "options": ["Lebih kecil dari π", "Sama dengan nol", "Lebih besar dari π air laut", "Hanya berupa pemanasan 25 °C", "Di bawah 1 atm"], "answer": 2 }
   ],
   "refleksi": [
-    {
-      "id": "ref-1",
-      "pertanyaan": "Mengapa ketepatan konsep faktor van't Hoff (i) sangat penting dalam membedakan sifat larutan nonelektrolit dan elektrolit?"
-    },
-    {
-      "id": "ref-2",
-      "pertanyaan": "Bagaimana keteraturan gradien osmotik (dari sel darah merah hingga batas air tawar–air laut) memperdalam penghayatanmu tentang ukuran yang teliti dalam ciptaan Allah?"
-    }
+    { "id": "refleksi-1", "pertanyaan": "Sifat koligatif mana yang paling sering kamu temui di rumah atau lingkungan sekitar? Jelaskan cara kerjanya." },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa faktor van't Hoff (i) menjadi penentu penting saat membandingkan larutan garam vs larutan gula?" }
   ]
 }

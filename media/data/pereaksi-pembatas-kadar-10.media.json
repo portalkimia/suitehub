@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "pereaksi-pembatas-kadar-10",
+  "meta": {
+    "judul": "Pereaksi Pembatas, Persen Hasil Reaksi, & Kadar Kemurnian",
+    "subjudul": "Menentukan zat yang habis lebih dulu, menghitung hasil teoretis vs aktual, serta kadar kemurnian sampel untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 4: Hukum Dasar Kimia & Stoikiometri",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Konsep mol dan massa molar (n = m / Mm)",
+      "Penyetaraan persamaan reaksi kimia",
+      "Rasio koefisien stoikiometri"
+    ],
+    "kataKunci": [
+      "pereaksi pembatas",
+      "pereaksi sisa",
+      "persen hasil",
+      "hasil teoretis",
+      "hasil aktual",
+      "kadar kemurnian"
+    ],
+    "tujuanPembelajaran": [
+      "Menentukan pereaksi pembatas dan sisa pereaksi menggunakan rasio mol terhadap koefisien (n / koef).",
+      "Menghitung massa produk teoretis dan persen hasil reaksi dari data eksperimen.",
+      "Menentukan kadar kemurnian suatu cuplikan/sampel menggunakan hubungan mol murni terhadap massa sampel."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "الَّذِي لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَلَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُنْ لَهُ شَرِيكٌ فِي الْمُلْكِ وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا",
+    "arti": "...dan Dia menciptakan segala sesuatu, lalu menetapkan ukuran-ukurannya dengan sangat rapi dan tepat.",
+    "sumber": "QS. Al-Furqan (25): 2",
+    "tadabbur": "Keterbatasan satu komponen menghentikan pembentukan produk keseluruhan — seperti prinsip pereaksi pembatas. Di industri maupun laboratorium, perhitungan kadar dan efisiensi hasil adalah bentuk ikhtiar menghindari pemborosan bahan dan energi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Stoikiometri Lanjut",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "pp-def", "label": "Pereaksi Pembatas", "ringkasan": "Zat dengan nilai (n awal / koefisien) paling kecil habis lebih dulu.", "targetStepIndex": 0 },
+      { "id": "pp-mrs", "label": "Tabel M–B–S", "ringkasan": "Mula-mula, Bereaksi, Sisa mempermudah perhitungan produk dan sisa reaktan.", "targetStepIndex": 1 },
+      { "id": "pp-yield", "label": "Persen Hasil", "ringkasan": "%Hasil = (massa aktual / massa teoretis) × 100%; idealnya ≤ 100%.", "targetStepIndex": 2 },
+      { "id": "pp-kadar", "label": "Kadar Kemurnian", "ringkasan": "%Kemurnian = (massa zat murni / massa sampel) × 100%.", "targetStepIndex": 3 },
+      { "id": "pp-aplikasi", "label": "QC & Aplikasi", "ringkasan": "Miskonsepsi umum (massa terkecil ≠ pembatas) & penerapan industri.", "targetStepIndex": 4 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Uji Pereaksi Pembatas", "rumus": "r = [[n awal|koefisien]]", "keterangan": "Pereaksi dengan nilai r terkecil adalah pereaksi pembatas." },
+    { "label": "Persen Hasil Reaksi", "rumus": "%Hasil = [[m(aktual)|m(teoretis)]] × 100%", "keterangan": "Jika hasil aktual > teoretis, kemungkinan produk masih basah/kotor." },
+    { "label": "Kadar Kemurnian Sampel", "rumus": "%Kemurnian = [[m(zat murni)|m(sampel total)]] × 100%", "keterangan": "Hanya zat murni yang dihitung ikut bereaksi pada persamaan stoikiometri." }
+  ],
+  "konstanta": [
+    { "simbol": "Ar N, H", "nilai": "N = 14 · H = 1 g/mol", "catatan": "Mr N₂ = 28, H₂ = 2, NH₃ = 17" },
+    { "simbol": "Ar Al, Cl", "nilai": "Al = 27 · Cl = 35,5 g/mol", "catatan": "Mr HCl = 36,5, AlCl₃ = 133,5" },
+    { "simbol": "Ar Ca, C, O", "nilai": "Ca = 40 · C = 12 · O = 16", "catatan": "Mr CaCO₃ = 100, CaO = 56, CO₂ = 44" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Jika kita memasukkan 3 sendok serbuk logam berlebih ke dalam sedikit larutan asam, mengapa reaksi berhenti menghasilkan gelembung padahal logam masih tersisa satu sendok di dasar wadah?",
+    "narasi": [
+      "Reaksi kimia berhenti ==begitu salah satu pereaksi habis terpakai seluruhnya==. Dalam ilustrasi ini, larutan asam bertindak sebagai ==pereaksi pembatas== yang menentukan jumlah maksimum gas yang dapat terbentuk, sedangkan sisa logam disebut ==pereaksi berlebih (sisa)==.",
+      "Pada dunia nyata, jumlah produk yang berhasil dikumpulkan juga sering ==lebih kecil daripada hitungan teoretis== karena sebagian zat tertinggal di alat atau bereaksi samping — rasio inilah yang diukur sebagai ==persen hasil==."
+    ],
+    "gambar": {
+      "src": "./assets/img/pereaksi-pembatas-kadar-10/fenomena.webp",
+      "alt": "Tiga sekop serbuk logam perak dan labu asam di sisi kiri, dibandingkan dengan labu reaksi bergelembung dan satu sekop logam tersisa di sisi kanan.",
+      "caption": "Analogi visual pereaksi pembatas: logam yang berlebih tidak dapat terus bereaksi ketika asam telah habis.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "pp-hs-metal", "x": 10, "y": 48, "label": "Pereaksi Berlebih (Logam)", "penjelasan": "Tersedia dalam jumlah mol lebih besar dari kebutuhan koefisien sehingga sebagian akan tersisa setelah reaksi selesai." },
+        { "id": "pp-hs-acid", "x": 46, "y": 32, "label": "Pereaksi Pembatas (Asam)", "penjelasan": "Nilai (n awal / koefisien) asam lebih kecil sehingga habis lebih dulu dan membatasi produk maksimum." },
+        { "id": "pp-hs-rx", "x": 61, "y": 24, "label": "Produk Reaksi (Gelembung Gas)", "penjelasan": "Total gas terbentuk dihitung sepenuhnya berdasarkan mol pereaksi pembatas, bukan pereaksi sisa." },
+        { "id": "pp-hs-leftover", "x": 88, "y": 63, "label": "Sisa Reaktan Tak Bereaksi", "penjelasan": "Serbuk logam yang tersisa tetap utuh secara kimia di akhir reaksi karena pasangan reaksinya sudah habis." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Konsep Pereaksi Pembatas (Bukan Massa Terkecil!)",
+      "layout": "split",
+      "paragraf": [
+        "==Pereaksi pembatas== adalah reaktan yang ==habis lebih dahulu== dalam suatu reaksi kimia sehingga menghentikan reaksi dan menentukan jumlah maksimum produk. Jangan terkecoh oleh angka gram — penentuan pembatas wajib dilakukan dalam ==satuan mol lalu dibagi koefisien setara==.",
+        "Analoginya seperti merakit sepeda: untuk 1 sepeda butuh 1 rangka dan 2 roda. Jika tersedia 4 rangka dan 6 roda, roda (6 ÷ 2 = 3) habis lebih dulu sehingga hanya terbentuk 3 sepeda dan 1 rangka tersisa!"
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 1 · Uji Pereaksi Pembatas",
+          "syarat": "Persamaan reaksi harus sudah setara & jumlah zat wajib dalam satuan mol (n)",
+          "rumus": "r = [[n(awal)|koefisien]]",
+          "kapanDipakai": "Memilih reaktan yang menjadi acuan perhitungan produk",
+          "keterangan": [
+            { "simbol": "n(awal)", "arti": "jumlah mol awal reaktan", "satuan": "mol" },
+            { "simbol": "koefisien", "arti": "angka stoikiometri pada persamaan setara", "satuan": "tanpa satuan" }
+          ],
+          "catatan": "Reaktan dengan nilai r paling kecil adalah pereaksi pembatas. Semua mol bereaksi & produk dihitung dari nilai r tersebut."
+        }
+      ],
+      "visual": {
+        "tipe": "reactionBalancerSim",
+        "config": { "mode": "limiting-yield", "variant": "nh3" },
+        "caption": "Geser mol N₂ dan H₂ untuk melihat perubahan pereaksi pembatas, sisa zat, dan hasil teoretis NH₃."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Tabel Mula-mula – Bereaksi – Sisa (M–B–S)",
+      "layout": "wide",
+      "paragraf": [
+        "Agar tidak keliru menghitung sisa zat dan produk, gunakan ==tabel M–B–S dalam satuan mol==. Baris ==Bereaksi (B)== selalu mengikuti perbandingan koefisien setara, sedangkan reaktan pembatas wajib memiliki nilai ==Sisa (S) = 0 mol==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Contoh Tabel M–B–S: N₂ + 3 H₂ → 2 NH₃ (Awal: 2 mol N₂ & 3 mol H₂)",
+          "kolom": ["Tahap", "N₂ (koef 1)", "3 H₂ (koef 3)", "2 NH₃ (koef 2)"],
+          "baris": [
+            ["Mula-mula (M)", "2,0 mol", "3,0 mol", "0 mol"],
+            ["Bereaksi (B)", "−1,0 mol", "−3,0 mol", "+2,0 mol"],
+            ["Sisa (S)", "1,0 mol (sisa)", "0 mol (pembatas)", "2,0 mol (produk)"]
+          ],
+          "catatan": "Cek uji rasio: N₂ → 2/1 = 2; H₂ → 3/3 = 1. Karena 1 < 2, maka H₂ adalah pereaksi pembatas."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Hasil Teoretis, Hasil Aktual, & Persen Hasil",
+      "layout": "wide",
+      "paragraf": [
+        "==Hasil teoretis== adalah massa maksimum produk yang dihitung dari pereaksi pembatas secara ideal. Di laboratorium maupun pabrik, massa yang benar-benar diperoleh (==hasil aktual==) hampir selalu lebih kecil karena reaksi samping, penguapan, atau kehilangan saat penyaringan.",
+        "Efisiensi sintesis dinyatakan dengan ==persen hasil (percent yield)==. Persen hasil teoretis yang benar tidak akan melampaui 100%; jika terukur > 100%, hampir pasti produk masih basah atau terkontaminasi pengotor."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 2 · Persen Hasil Reaksi",
+          "syarat": "Hasil aktual dan hasil teoretis harus memakai satuan yang sama (gram atau mol)",
+          "rumus": "%Hasil = [[m(aktual)|m(teoretis)]] × 100%",
+          "kapanDipakai": "Mengevaluasi keberhasilan suatu percobaan sintesis kimia",
+          "keterangan": [
+            { "simbol": "m(aktual)", "arti": "massa produk murni yang tertimbang di lab", "satuan": "gram (g)" },
+            { "simbol": "m(teoretis)", "arti": "massa produk maksimum dari stoikiometri pembatas", "satuan": "gram (g)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Kadar Kemurnian Sampel Mineral & Industri",
+      "layout": "split",
+      "paragraf": [
+        "Bahan tambang seperti batu kapur tidak 100% berupa CaCO₃ murni — biasanya tercampur pasir atau pengotor inert. ==Hanya massa zat murni yang boleh diubah ke mol untuk dihitung dengan persamaan reaksi==.",
+        "Sebaliknya, bila kita mengukur volume gas CO₂ atau massa endapan yang dihasilkan sampel kotor, kita dapat bekerja mundur untuk mencari ==massa zat murni== lalu membaginya dengan massa sampel total."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus 3 · Kadar Kemurnian Cuplikan",
+          "syarat": "Pengotor diasumsikan tidak ikut bereaksi",
+          "rumus": "%Kemurnian = [[m(zat murni)|m(sampel total)]] × 100%",
+          "kapanDipakai": "Menentukan persentase kemurnian batu kapur, bijih logam, atau obat",
+          "keterangan": [
+            { "simbol": "m(zat murni)", "arti": "massa komponen aktif yang bereaksi", "satuan": "gram (g)" },
+            { "simbol": "m(sampel total)", "arti": "massa awal bahan kotor yang ditimbang", "satuan": "gram (g)" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "molBridgeSim",
+        "config": { "mode": "stoichiometry" },
+        "caption": "Simulasi interaktif pereaksi pembatas Al + HCl lengkap dengan konversi massa dan gas."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Penerapan Industri",
+      "layout": "wide",
+      "paragraf": [
+        "Menguasai pereaksi pembatas, persen hasil, dan kadar kemurnian adalah kunci menghemat biaya bahan baku sekaligus mencegah limbah berbahaya."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "3 Miskonsepsi Stoikiometri Lanjut",
+          "item": [
+            { "salah": "Reaktan bermassa (gram) paling kecil pasti menjadi pereaksi pembatas.", "benar": "Bandingkan (n awal / koefisien), bukan gramnya.", "alasan": "Massa molar dan koefisien setiap zat berbeda; 2 g H₂ setara 1 mol, sedangkan 14 g N₂ hanya 0,5 mol." },
+            { "salah": "Memakai koefisien reaksi pada baris Mula-mula.", "benar": "Koefisien hanya mengatur perbandingan baris Bereaksi (B).", "alasan": "Jumlah awal zat ditentukan oleh eksperimen, bukan koefisien." },
+            { "salah": "Menganggap persen hasil 115% menandakan reaksi sangat hebat.", "benar": "Menandakan produk masih basah atau terkontaminasi pengotor.", "alasan": "Massa produk murni tidak boleh melampaui batas kekekalan massa teoretis." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Penerapan Nyata di Indonesia",
+          "item": [
+            { "tag": "Semen", "konteks": "Analisis Kadar CaCO₃ Batu Kapur", "penjelasan": "Pabrik semen menguji kadar CaCO₃ sebelum kalsinasi agar konsumsi energi tungku efisien dan mutu semen konsisten." },
+            { "tag": "Farmasi", "konteks": "Persen Hasil Sintesis Obat", "penjelasan": "Industri obat memaksimalkan persen hasil agar biaya produksi terjangkau dan limbah pelarut kimia minimal." },
+            { "tag": "Otomotif", "konteks": "Airbag & Pembakaran Mesin", "penjelasan": "Rasio udara–bahan bakar diatur tepat agar tidak meninggalkan karbon jelaga atau gas CO beracun akibat oksigen menjadi pembatas." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Pereaksi Pembatas & Massa Produk Maksimum",
+      "soal": "Sebanyak 28 g gas N₂ (Mr = 28) direaksikan dengan 9 g gas H₂ (Mr = 2) menurut reaksi: N₂ + 3 H₂ → 2 NH₃. Tentukan pereaksi pembatas, massa NH₃ (Mr = 17) teoretis, dan massa sisa reaktan.",
+      "diketahui": ["n(N₂) = 28 / 28 = 1,0 mol", "n(H₂) = 9 / 2 = 4,5 mol"],
+      "strategi": "Bandingkan n/koef untuk menentukan pembatas, lalu hitung produk dan sisa dari baris Bereaksi.",
+      "langkahPenyelesaian": [
+        "Uji rasio: N₂ → 1,0 / 1 = 1,0; H₂ → 4,5 / 3 = 1,5. Karena 1,0 < 1,5 → N₂ pembatas.",
+        "H₂ bereaksi = 3 × 1,0 = 3,0 mol → sisa H₂ = 4,5 − 3,0 = 1,5 mol (1,5 × 2 = 3 g).",
+        "NH₃ terbentuk = 2 × 1,0 = 2,0 mol → massa = 2,0 × 17 = 34 g."
+      ],
+      "jawabanAkhir": "Pembatas: N₂ · massa NH₃ = 34 g · sisa H₂ = 3 g."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Persen Hasil Reaksi",
+      "soal": "Jika dari percobaan sintesis NH₃ di atas hanya diperoleh massa aktual sebesar 27,2 g NH₃ (teoretis 34 g), berapa persen hasilnya?",
+      "diketahui": ["m(aktual) = 27,2 g", "m(teoretis) = 34 g"],
+      "strategi": "Substitusi langsung ke rumus %Hasil = (aktual / teoretis) × 100%.",
+      "langkahPenyelesaian": ["%Hasil = (27,2 / 34) × 100% = 0,80 × 100% = 80%."],
+      "jawabanAkhir": "Persen hasil = 80%."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Kadar Kemurnian Batu Kapur",
+      "soal": "Pemanasan 25 g cuplikan batu kapur kotor (CaCO₃, Mr = 100) menghasilkan 8,8 g gas CO₂ (Mr = 44) sesuai reaksi CaCO₃(s) → CaO(s) + CO₂(g). Hitung kadar kemurnian CaCO₃ dalam sampel.",
+      "diketahui": ["m(sampel) = 25 g", "n(CO₂) = 8,8 / 44 = 0,20 mol"],
+      "strategi": "Gunakan rasio koefisien 1 : 1 untuk mencari massa CaCO₃ murni.",
+      "langkahPenyelesaian": [
+        "n(CaCO₃ murni) = n(CO₂) = 0,20 mol.",
+        "m(CaCO₃ murni) = 0,20 × 100 = 20 g.",
+        "%Kemurnian = (20 / 25) × 100% = 80%."
+      ],
+      "jawabanAkhir": "Kadar kemurnian CaCO₃ = 80%."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "teori",
+      "judul": "Menilai Persen Hasil > 100%",
+      "soal": "Seorang siswa melaporkan persen hasil kristalisasi garamnya mencapai 112%. Kesimpulan logis apa yang paling tepat?",
+      "diketahui": ["%Hasil terukur = 112% (> 100%)"],
+      "strategi": "Evaluasi penyebab sistematis penambahan massa pada hasil timbangan.",
+      "langkahPenyelesaian": [
+        "Secara stoikiometri, hasil murni tidak mungkin melebihi 100% karena melanggar kekekalan massa.",
+        "Massa berlebih 12% berasal dari air yang belum menguap sempurna (produk masih lembap) atau adanya pengotor."
+      ],
+      "jawabanAkhir": "Produk belum kering sempurna atau masih mengandung pengotor."
+    }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Pereaksi Pembatas", "tipe": "hitungan", "soal": "Sebanyak 5,4 g Al (Ar = 27) direaksikan dengan 0,4 mol HCl menurut reaksi 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂. Tentukan pereaksi pembatas, mol H₂ terbentuk, dan massa reaktan sisa." },
+    { "id": "latihan-mandiri-2", "kategori": "Persen Hasil", "tipe": "hitungan", "soal": "Dari reaksi pembentukan 40 g MgO teoretis, praktikan hanya berhasil menimbang 30 g MgO kering. Hitung persen hasil percobaan tersebut." },
+    { "id": "latihan-mandiri-3", "kategori": "Kadar Kemurnian", "tipe": "hitungan", "soal": "Sebanyak 20 g sampel CaCO₃ (Mr = 100) dilarutkan dalam HCl berlebih menghasilkan 4,4 g gas CO₂ (Mr = 44). Hitung kadar kemurnian CaCO₃ dalam sampel tersebut." },
+    { "id": "latihan-mandiri-4", "kategori": "Miskonsepsi Massa vs Mol", "tipe": "konsep", "soal": "Jelaskan mengapa reaktan dengan massa (gram) paling kecil belum tentu menjadi pereaksi pembatas." },
+    { "id": "latihan-mandiri-5", "kategori": "Evaluasi Eksperimen", "tipe": "konsep", "soal": "Sebutkan dua faktor nyata di laboratorium yang menyebabkan persen hasil aktual hampir selalu lebih kecil daripada 100%." }
+  ],
+  "evaluasi": [
+    { "q": "Dalam reaksi N₂ + 3 H₂ → 2 NH₃, jika direaksikan 2 mol N₂ dan 3 mol H₂, maka pereaksi pembatasnya adalah ....", "options": ["N₂", "H₂", "NH₃", "Keduanya habis", "Tidak ada pembatas"], "answer": 1 },
+    { "q": "Besaran yang dibandingkan untuk menentukan pereaksi pembatas adalah ....", "options": ["Massa awal masing-masing reaktan", "Volume wadah reaksi", "Rasio mol awal terhadap koefisien setara", "Massa molar produk", "Jumlah indeks atom"], "answer": 2 },
+    { "q": "Jika hasil teoretis suatu sintesis adalah 50 g dan hasil aktual yang diperoleh 42,5 g, maka persen hasilnya adalah ....", "options": ["75%", "80%", "85%", "90%", "95%"], "answer": 2 },
+    { "q": "Sebanyak 40 g cuplikan batu kapur mengandung 30 g CaCO₃ murni. Kadar kemurnian sampel tersebut adalah ....", "options": ["25%", "50%", "60%", "75%", "80%"], "answer": 3 },
+    { "q": "Jika persen hasil eksperimen tercatat 108%, penjelasan yang paling masuk akal adalah ....", "options": ["Reaksi melanggar Hukum Lavoisier", "Produk masih mengandung air/pengotor", "Pereaksi pembatas salah dihitung", "Semua reaksi industri selalu > 100%", "Koefisien reaksi berubah otomatis"], "answer": 1 },
+    { "q": "Pada reaksi 2 H₂ + O₂ → 2 H₂O, 4 mol H₂ dan 3 mol O₂ direaksikan. Sisa pereaksi adalah ....", "options": ["1 mol H₂", "2 mol H₂", "1 mol O₂", "2 mol O₂", "0 mol (tepat habis)"], "answer": 2 },
+    { "q": "Pada reaksi A + 2 B → C, tersedia 3 mol A dan 4 mol B. Jumlah mol maksimum produk C yang terbentuk adalah ....", "options": ["1 mol", "2 mol", "3 mol", "4 mol", "5 mol"], "answer": 1 },
+    { "q": "Pada reaksi CaCO₃(s) → CaO(s) + CO₂(g), terbentuk 0,5 mol CO₂ dari 100 g sampel batu kapur kotor (Mr CaCO₃ = 100). Kadar CaCO₃ adalah ....", "options": ["25%", "40%", "50%", "75%", "80%"], "answer": 2 },
+    { "q": "Jika 2 mol Al bereaksi dengan 6 mol HCl (2 Al + 6 HCl → 2 AlCl₃ + 3 H₂) dengan persen hasil 80%, mol H₂ aktual yang terkumpul adalah ....", "options": ["1,6 mol", "2,0 mol", "2,4 mol", "3,0 mol", "3,6 mol"], "answer": 2 },
+    { "q": "Dalam tabel M–B–S, baris manakah yang wajib mengikuti perbandingan koefisien reaksi setara?", "options": ["Mula-mula (M)", "Bereaksi (B)", "Sisa (S)", "Semua baris selalu sama", "Tidak ada baris yang mengikuti koefisien"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Bagaimana tabel M–B–S membantumu menghindari kesalahan saat menentukan sisa pereaksi?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa konsep persen hasil dan kemurnian sangat menentukan efisiensi ekonomi dan lingkungan di pabrik kimia?" }
+  ]
+}

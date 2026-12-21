@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "kimia-hijau-keberlanjutan-10",
+  "meta": {
+    "judul": "Prinsip Kimia Hijau (Green Chemistry) & Pembangunan Berkelanjutan",
+    "subjudul": "Memahami 12 prinsip kimia hijau, perhitungan ekonomi atom, pelarut aman, dan katalisis berkelanjutan untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 5: Kimia Hijau & Lingkungan",
+    "estimasiMenit": 45,
+    "prasyarat": [
+      "Reaksi kimia dan persamaan reaksi setara",
+      "Massa molar (Mr) zat reaktan dan produk"
+    ],
+    "kataKunci": [
+      "kimia hijau",
+      "green chemistry",
+      "atom economy",
+      "katalis",
+      "pelarut aman",
+      "pencegahan limbah"
+    ],
+    "tujuanPembelajaran": [
+      "Menjelaskan konsep kimia hijau dan membedakannya dari sekadar pengolahan limbah.",
+      "Mengelompokkan 12 prinsip kimia hijau beserta contoh nyatanya dalam industri dan kehidupan sehari-hari.",
+      "Menghitung nilai ekonomi atom (atom economy) untuk menilai tingkat keberlanjutan suatu jalur sintesis."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا وَادْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِنَ الْمُحْسِنِينَ",
+    "arti": "Dan janganlah kamu berbuat kerusakan di bumi setelah (diciptakan) dengan baik, dan berdoalah kepada-Nya dengan rasa takut dan penuh harap. Sesungguhnya rahmat Allah sangat dekat kepada orang-orang yang berbuat kebaikan.",
+    "sumber": "QS. Al-A'raf (7): 56",
+    "tadabbur": "Kimia hijau adalah wujud nyata larangan berbuat kerusakan (ifsad) di bumi melalui sains: mencegah munculnya limbah beracun sejak tahap perancangan reaksi, bukan menunggu pencemaran terjadi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Kimia Hijau",
+    "deskripsi": "Klik simpul untuk membaca inti prinsipnya lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "kh-def", "label": "Konsep Dasar", "ringkasan": "Mencegah limbah sejak awal desain reaksi, bukan membersihkan setelah tercemar.", "targetStepIndex": 0 },
+      { "id": "kh-12", "label": "12 Prinsip Anastas–Warner", "ringkasan": "Pilar kimia hijau: pencegahan, katalis, bahan terbarukan, degradasi aman.", "targetStepIndex": 1 },
+      { "id": "kh-ae", "label": "Ekonomi Atom", "ringkasan": "AE = (Σ Mr produk utama / Σ Mr seluruh reaktan) × 100%.", "targetStepIndex": 2 },
+      { "id": "kh-solv", "label": "Pelarut & Katalis", "ringkasan": "Air/CO₂ superkritis menggantikan pelarut organik beracun; katalis hemat energi.", "targetStepIndex": 3 },
+      { "id": "kh-app", "label": "Aplikasi & SDGs", "ringkasan": "Bioplastik, deterjen biodegradable, dan pengurangan emisi karbon.", "targetStepIndex": 4 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Ekonomi Atom (Atom Economy)", "rumus": "AE = [[Σ Mr(produk utama)|Σ Mr(seluruh reaktan)]] × 100%", "keterangan": "Reaksi adisi memiliki AE ideal 100% karena tanpa produk samping." },
+    { "label": "Faktor Lingkungan (E-Factor)", "rumus": "E = [[m(total limbah)|m(produk utama)]]", "keterangan": "Semakin kecil E-Factor (mendekati 0), semakin ramah lingkungan." }
+  ],
+  "konstanta": [
+    { "simbol": "Pencetus", "nilai": "Paul Anastas & John Warner (1998)", "catatan": "12 Prinsip Green Chemistry" },
+    { "simbol": "AE Ideal", "nilai": "100%", "catatan": "Seluruh atom reaktan masuk ke produk utama" },
+    { "simbol": "SDGs Terkait", "nilai": "SDG 6, 7, 12, 13", "catatan": "Air bersih, energi, konsumsi bertanggung jawab, iklim" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Mengapa para kimiawan modern berlomba mengganti pelarut organik beracun dan plastik minyak bumi dengan air, katalis enzim, dan bioplastik pati singkong?",
+    "narasi": [
+      "Selama puluhan tahun, pabrik fokus pada cara membersihkan limbah sesudah terbentuk. ==Kimia hijau (green chemistry) membalik cara pandang itu==: merancang reaksi kimia sejak awal agar ==tidak menghasilkan zat berbahaya maupun limbah berlebih==.",
+      "Contoh nyatanya meliputi pemakaian ==bahan baku terbarukan nabati==, pelarut aman seperti air atau CO₂ superkritis, serta plastik biodegradable yang dapat terurai alami di tanah."
+    ],
+    "gambar": {
+      "src": "./assets/img/kimia-hijau-keberlanjutan-10/fenomena.webp",
+      "alt": "Labu alas bulat berisi tunas tanaman hijau, botol pipet amber minyak nabati, gelas kimia air jernih, dan cawan butiran bioplastik biodegradable.",
+      "caption": "Empat pilar kimia hijau: bahan baku nabati terbarukan, ekstrak alami, pelarut air aman, dan material biodegradable.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "kh-hs-plant", "x": 18, "y": 28, "label": "Bahan Baku Terbarukan", "penjelasan": "Biomassa tanaman dapat tumbuh kembali, berbeda dari minyak bumi yang terbatas dan menyumbang emisi fosil." },
+        { "id": "kh-hs-oil", "x": 44, "y": 38, "label": "Reagen & Katalis Alami", "penjelasan": "Minyak nabati dan biokatalis enzim bekerja pada suhu rendah sehingga menghemat energi." },
+        { "id": "kh-hs-water", "x": 64, "y": 34, "label": "Pelarut Aman (Air)", "penjelasan": "Air menggantikan pelarut organik mudah menguap dan beracun seperti benzena atau kloroform." },
+        { "id": "kh-hs-beads", "x": 86, "y": 74, "label": "Material Biodegradable", "penjelasan": "Dirancang agar terurai menjadi zat tidak berbahaya setelah masa pakainya berakhir." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Kimia Hijau vs Pengolahan Limbah (Remediasi)",
+      "layout": "wide",
+      "paragraf": [
+        "==Kimia hijau bukan berarti kimia yang berwarna hijau== dan bukan sekadar mengolah limbah setelah pabrik membuangnya. Kimia hijau adalah ==pendekatan pencegahan di hulu==: memilih bahan baku, pelarut, suhu, dan jalur reaksi yang paling aman bagi manusia dan ekosistem.",
+        "Sebaliknya, ==remediasi/pengolahan limbah bekerja di hilir== (memurnikan limbah yang telanjur terbentuk). Kedua pendekatan saling melengkapi, tetapi pencegahan jauh lebih hemat biaya dan aman."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbedaan Kimia Hijau vs Remediasi Lingkungan",
+          "kolom": ["Aspek", "Kimia Hijau (Green Chemistry)", "Pengolahan Limbah (Remediasi)"],
+          "baris": [
+            ["Fokus waktu", "Mencegah limbah sebelum terbentuk", "Menangani limbah setelah terbentuk"],
+            ["Titik intervensi", "Desain molekul & proses reaksi", "Instalasi penyaring / penetralan limbah"],
+            ["Biaya jangka panjang", "Lebih hemat (sedikit bahan terbuang)", "Cenderung mahal (operasi berulang)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "12 Prinsip Kimia Hijau (Anastas & Warner)",
+      "layout": "wide",
+      "paragraf": [
+        "Pada tahun 1998, Paul Anastas dan John Warner merumuskan ==12 prinsip kimia hijau== sebagai panduan merancang sintesis kimia yang berkelanjutan."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan 12 Prinsip Kimia Hijau",
+          "kolom": ["No", "Prinsip Utama", "Contoh Penerapan"],
+          "baris": [
+            ["1–2", "Pencegahan limbah & Ekonomi atom", "Memilih reaksi adisi daripada substitusi berlimbah"],
+            ["3–4", "Sintesis & produk kimia yang aman", "Cat berbahan dasar air bebas timbal"],
+            ["5–6", "Pelarut aman & Efisiensi energi", "Reaksi suhu ruang dengan CO₂ superkritis"],
+            ["7–8", "Bahan baku terbarukan & Kurangi derivatisasi", "Biodiesel minyak sawit / jelantah"],
+            ["9–10", "Katalisis & Desain mudah terurai", "Katalis enzim & bioplastik pati singkong"],
+            ["11–12", "Pemantauan real-time & Cegah kecelakaan", "Sensor otomatis & hindari gas mudah meledak"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Ekonomi Atom (Atom Economy)",
+      "layout": "split",
+      "paragraf": [
+        "Persen hasil hanya mengukur efisiensi satu produk, tetapi ==ekonomi atom (AE) mengukur berapa persen massa seluruh atom reaktan yang benar-benar masuk ke dalam produk utama==. Reaksi adisi umumnya ber-AE 100%, sedangkan reaksi substitusi atau eliminasi selalu melepaskan produk samping."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Persen Ekonomi Atom",
+          "syarat": "Gunakan persamaan reaksi setara lengkap dengan koefisiennya",
+          "rumus": "AE = [[Σ (koef × Mr) produk utama|Σ (koef × Mr) seluruh reaktan]] × 100%",
+          "kapanDipakai": "Membandingkan dua jalur sintesis untuk memilih yang paling sedikit menghasilkan limbah",
+          "keterangan": [
+            { "simbol": "Mr produk utama", "arti": "massa molar zat target yang diinginkan", "satuan": "g/mol" },
+            { "simbol": "Σ Mr reaktan", "arti": "total massa molar semua reaktan setara", "satuan": "g/mol" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "lab-green-chem" },
+        "caption": "Geser massa molar produk utama vs reaktan untuk mengamati persen ekonomi atom dan porsi limbah."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Pelarut Aman & Peran Katalis",
+      "layout": "wide",
+      "paragraf": [
+        "==Katalis mempercepat reaksi dengan menurunkan energi aktivasi (Ea)== tanpa ikut habis bereaksi, sehingga reaksi dapat berjalan pada suhu dan tekanan lebih rendah (hemat energi). ==Katalis jauh lebih hijau daripada reagen stoikiometri== yang dipakai sekali lalu menjadi limbah.",
+        "Sementara itu, pemilihan pelarut hijau seperti ==air, etanol bio, atau CO₂ superkritis== menggantikan pelarut organik toksik dan karsinogenik dalam proses ekstraksi kafein maupun cat."
+      ],
+      "blok": [
+        {
+          "tipe": "callout",
+          "gaya": "tip",
+          "judul": "Mengapa CO₂ Superkritis Populer dalam Kimia Hijau?",
+          "isi": "Pada suhu > 31 °C dan tekanan > 73 atm, CO₂ bersifat seperti pelarut cair namun tidak beracun dan tidak meninggalkan residu saat tekanan diturunkan (dipakai untuk dekafeinasi kopi dan dry cleaning ramah lingkungan)."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Kontribusi SDGs",
+      "layout": "wide",
+      "paragraf": [
+        "Kimia hijau tidak menolak kemajuan industri — justru ==mendorong inovasi teknologi yang lebih bersih, aman, dan menguntungkan secara jangka panjang==."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Kimia Hijau",
+          "item": [
+            { "salah": "Kimia hijau berarti berhenti memakai semua bahan kimia sintetis.", "benar": "Merancang proses dan zat kimia yang lebih aman dan minim limbah.", "alasan": "Banyak zat alami pun bisa beracun (seperti bisa atau arsenik), sementara zat sintetis bisa dirancang aman." },
+            { "salah": "Persen hasil 100% selalu berarti reaksi 100% ramah lingkungan.", "benar": "Periksa juga ekonomi atom (AE) dan toksisitas pelarut.", "alasan": "Reaksi substitusi bisa punya persen hasil 100% namun tetap membuang produk samping berbahaya." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Aplikasi Kimia Hijau di Indonesia",
+          "item": [
+            { "tag": "Bioplastik", "konteks": "Plastik Pati Singkong & Rumput Laut", "penjelasan": "Dapat terurai secara alami di tanah sehingga menekan penumpukan mikroplastik di laut." },
+            { "tag": "Energi", "konteks": "Biodiesel B35/B40", "penjelasan": "Memanfaatkan minyak kelapa sawit/jelantah (bahan baku terbarukan) untuk mengurangi ketergantungan solar fosil." },
+            { "tag": "Rumah Tangga", "konteks": "Deterjen Biodegradable", "penjelasan": "Menggunakan surfaktan rantai lurus (LAS) yang mudah diurai mikroorganisme sungai dibanding rantai bercabang (ABS)." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Ekonomi Atom Reaksi Adisi Etena",
+      "soal": "Hitung persen ekonomi atom reaksi hidrasi etena menjadi etanol: C₂H₄ (Mr = 28) + H₂O (Mr = 18) → C₂H₅OH (Mr = 46).",
+      "diketahui": ["Σ Mr reaktan = 28 + 18 = 46", "Mr produk utama = 46"],
+      "strategi": "Substitusi ke rumus AE = (produk utama / seluruh reaktan) × 100%.",
+      "langkahPenyelesaian": ["AE = (46 / 46) × 100% = 100%."],
+      "jawabanAkhir": "AE = 100% (sangat hijau, tanpa produk samping)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Ekonomi Atom Reaksi Fermentasi Glukosa",
+      "soal": "Fermentasi glukosa menghasilkan etanol dan gas CO₂: C₆H₁₂O₆ (Mr = 180) → 2 C₂H₅OH (Mr = 46) + 2 CO₂ (Mr = 44). Hitung AE untuk produk utama etanol.",
+      "diketahui": ["Mr reaktan = 180", "Σ Mr etanol = 2 × 46 = 92"],
+      "strategi": "Hitung rasio massa etanol terhadap glukosa saja (CO₂ dianggap produk samping).",
+      "langkahPenyelesaian": ["AE = (92 / 180) × 100% ≈ 51,1%."],
+      "jawabanAkhir": "AE ≈ 51,1% (48,9% massa berubah menjadi gas CO₂)."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Membandingkan Dua Jalur Sintesis",
+      "soal": "Jalur A memiliki persen hasil 90% dan AE 45%; Jalur B memiliki persen hasil 85% dan AE 95%. Mana yang lebih selaras dengan kimia hijau?",
+      "diketahui": ["Jalur A: hasil tinggi, AE rendah", "Jalur B: hasil baik, AE sangat tinggi"],
+      "strategi": "Nilai porsi limbah dari kedua jalur.",
+      "langkahPenyelesaian": ["Jalur B memasukkan 95% massa atom ke produk utama sehingga jauh lebih sedikit menghasilkan limbah."],
+      "jawabanAkhir": "Jalur B lebih hijau."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Penggantian Surfaktan Deterjen",
+      "soal": "Mengapa industri mengganti deterjen ABS (rantai bercabang) menjadi LAS (rantai lurus)?",
+      "diketahui": ["ABS sukar terurai mikroba", "LAS mudah terurai mikroba"],
+      "strategi": "Kaitkan dengan prinsip ke-10 kimia hijau (desain produk mudah terdegradasi).",
+      "langkahPenyelesaian": ["LAS mencegah penumpukan busa persisten di sungai yang menghalangi masuknya oksigen terlarut bagi biota air."],
+      "jawabanAkhir": "LAS memenuhi prinsip produk yang mudah terurai aman (biodegradable)."
+    }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Ekonomi Atom", "tipe": "hitungan", "soal": "Hitung ekonomi atom (AE) untuk pembuatan CaO (Mr = 56) dari pemanasan batu kapur: CaCO₃ (Mr = 100) → CaO + CO₂ (Mr = 44)." },
+    { "id": "latihan-mandiri-2", "kategori": "Ekonomi Atom Reaksi Adisi", "tipe": "hitungan", "soal": "Reaksi pembentukan etana dari etena: C₂H₄ (Mr = 28) + H₂ (Mr = 2) → C₂H₆ (Mr = 30). Hitung ekonomi atom dan E-Factor idealnya." },
+    { "id": "latihan-mandiri-3", "kategori": "Evaluasi Limbah", "tipe": "hitungan", "soal": "Suatu pabrik menghasilkan 200 kg obat dengan limbah samping 1.200 kg. Hitung nilai E-Factor proses tersebut." },
+    { "id": "latihan-mandiri-4", "kategori": "Kimia Hijau vs Remediasi", "tipe": "konsep", "soal": "Jelaskan perbedaan mendasar antara pendekatan kimia hijau dan pengolahan limbah konvensional beserta satu contoh nyata." },
+    { "id": "latihan-mandiri-5", "kategori": "Prinsip Katalisis & Energi", "tipe": "konsep", "soal": "Mengapa penggunaan katalis dalam industri mendukung lebih dari satu prinsip kimia hijau sekaligus?" }
+  ],
+  "evaluasi": [
+    { "q": "Fokus utama pendekatan kimia hijau (green chemistry) adalah ....", "options": ["Membersihkan sungai yang sudah tercemar", "Mencegah terbentuknya limbah berbahaya sejak perancangan reaksi", "Menghentikan seluruh kegiatan industri kimia", "Menimbun limbah beracun di bawah tanah", "Mengganti semua reaksi dengan pembakaran"], "answer": 1 },
+    { "q": "Jenis reaksi kimia yang secara ideal memiliki ekonomi atom (AE) sebesar 100% adalah ....", "options": ["Reaksi adisi", "Reaksi substitusi", "Reaksi eliminasi", "Reaksi penguraian", "Reaksi pengendapan berlimbah"], "answer": 0 },
+    { "q": "Jika Σ Mr seluruh reaktan = 150 dan Σ Mr produk utama = 120, maka nilai ekonomi atomnya adalah ....", "options": ["60%", "70%", "75%", "80%", "90%"], "answer": 3 },
+    { "q": "Manakah pelarut berikut yang paling direkomendasikan dalam kimia hijau?", "options": ["Benzena", "Kloroform", "Karbon tetraklorida", "Air / CO₂ superkritis", "Toluena berlebih"], "answer": 3 },
+    { "q": "Penggunaan minyak jelantah untuk produksi biodiesel paling sesuai dengan prinsip ....", "options": ["Menggunakan bahan baku terbarukan", "Menambah derivatisasi", "Meningkatkan suhu reaksi", "Memperbanyak produk samping", "Memakai logam berat"], "answer": 0 },
+    { "q": "Pabrik yang sangat ramah lingkungan diharapkan memiliki nilai E-Factor mendekati ....", "options": ["0", "10", "50", "100", "1.000"], "answer": 0 },
+    { "q": "Katalis mendukung prinsip efisiensi energi karena ....", "options": ["Menaikkan titik didih pelarut", "Menurunkan energi aktivasi sehingga suhu operasi lebih rendah", "Ikut bereaksi habis menjadi produk samping", "Mengubah entalpi produk menjadi nol", "Menghentikan reaksi eksoterm"], "answer": 1 },
+    { "q": "Pembuatan bioplastik dari pati singkong mencerminkan prinsip ....", "options": ["Derivatisasi kimia", "Desain produk yang mudah terurai aman", "Penggunaan pelarut klorin", "Peningkatan massa limbah", "Sintesis bertekanan ekstrem"], "answer": 1 },
+    { "q": "Nilai ekonomi atom pembuatan H₂O (Mr = 18) dari 2 H₂ (Mr = 2) + O₂ (Mr = 32) → 2 H₂O adalah ....", "options": ["50%", "64%", "75%", "89%", "100%"], "answer": 4 },
+    { "q": "Dua ilmuwan perumus 12 Prinsip Kimia Hijau tahun 1998 adalah ....", "options": ["Lavoisier dan Proust", "Arrhenius dan Brønsted", "Paul Anastas dan John Warner", "Bohr dan Rutherford", "Dalton dan Avogadro"], "answer": 2 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Prinsip kimia hijau mana yang paling mudah diterapkan mulai dari kehidupan sekolah sehari-hari?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa pencegahan limbah dinilai lebih baik secara ilmiah dan ekonomi dibanding pengolahan limbah?" }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "persamaan-penyetaraan-reaksi-10",
+  "meta": {
+    "judul": "Persamaan Reaksi Kimia & Metode Penyetaraan Koefisien",
+    "subjudul": "Menulis notasi fasa, membedakan koefisien dari indeks, dan menyetarakan persamaan reaksi secara akurat untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 4: Hukum Dasar Kimia & Stoikiometri",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Lambang unsur dan penulisan rumus kimia senyawa anorganik",
+      "Perbedaan unsur, molekul unsur, dan senyawa",
+      "Hukum Kekekalan Massa (Lavoisier)"
+    ],
+    "kataKunci": [
+      "persamaan reaksi",
+      "reaktan",
+      "produk",
+      "koefisien",
+      "indeks",
+      "wujud zat",
+      "metode aljabar"
+    ],
+    "tujuanPembelajaran": [
+      "Menuliskan simbol fasa zat (s), (l), (g), dan (aq) serta membaca arti kuantitatif koefisien reaksi.",
+      "Membedakan fungsi koefisien stoikiometri dan indeks bawah tanpa mengubah identitas zat.",
+      "Menyetarakan persamaan reaksi kimia menggunakan metode langsung maupun metode aljabar (abc)."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ",
+    "arti": "Sungguh, Kami menciptakan segala sesuatu menurut ukuran (perhitungan dan takaran yang tepat).",
+    "sumber": "QS. Al-Qamar (54): 49",
+    "tadabbur": "Setiap reaksi kimia berlangsung dengan takaran atom yang presisi—tidak ada satu atom pun yang tercipta atau hilang. Penyetaraan koefisien mencerminkan disiplin ilmuwan dalam menghormati keseimbangan hukum alam yang telah ditetapkan."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Persamaan & Penyetaraan Reaksi",
+    "deskripsi": "Klik simpul untuk membaca intinya lalu tekan Pelajari untuk melompat ke slide terkait.",
+    "nodes": [
+      { "id": "pr-anatomi", "label": "Anatomi Reaksi", "ringkasan": "Reaktan (kiri) → Produk (kanan) lengkap dengan fasa (s), (l), (g), (aq).", "targetStepIndex": 0 },
+      { "id": "pr-koef", "label": "Koefisien vs Indeks", "ringkasan": "Hanya koefisien di depan rumus yang boleh diubah; indeks bawah tetap.", "targetStepIndex": 1 },
+      { "id": "pr-langsung", "label": "Metode Langsung", "ringkasan": "Urutan aman: logam → nonlogam lain → H → O (setarakan atom paling jarang dulu).", "targetStepIndex": 2 },
+      { "id": "pr-aljabar", "label": "Metode Aljabar", "ringkasan": "Beri variabel a, b, c, d lalu susun persamaan linear untuk reaksi kompleks.", "targetStepIndex": 3 },
+      { "id": "pr-cek", "label": "Validasi & Aplikasi", "ringkasan": "Cek FPB koefisien, hindari miskonsepsi, dan kenali reaksi sehari-hari.", "targetStepIndex": 4 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Syarat Setara", "rumus": "Σ atom X (kiri) = Σ atom X (kanan)", "keterangan": "Berlaku untuk setiap jenis unsur X yang terlibat dalam reaksi." },
+    { "label": "Hitung Atom dalam Koefisien", "rumus": "Jumlah atom = koefisien × indeks", "keterangan": "Untuk gugus dalam kurung seperti 2 Al₂(SO₄)₃ → Al = 4, S = 6, O = 24." },
+    { "label": "Bentuk Baku Koefisien", "rumus": "FPB(a, b, c, ...) = 1 (bilangan bulat terkecil)", "keterangan": "Bila ada pecahan ½, kalikan seluruh koefisien dengan penyebutnya." }
+  ],
+  "konstanta": [
+    { "simbol": "(s)", "nilai": "Solid / Padatan", "catatan": "Contoh: Fe(s), CaCO₃(s), endapan AgCl(s)" },
+    { "simbol": "(l)", "nilai": "Liquid / Cairan murni", "catatan": "Contoh: H₂O(l), Br₂(l), C₂H₅OH(l)" },
+    { "simbol": "(g)", "nilai": "Gas", "catatan": "Contoh: O₂(g), H₂(g), CO₂(g)" },
+    { "simbol": "(aq)", "nilai": "Aqueous / Larutan dalam air", "catatan": "Contoh: HCl(aq), NaOH(aq), NaCl(aq)" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Ketika paku besi (Fe) berkarat dengan oksigen (O₂) membentuk oksida besi(III) (Fe₂O₃), apakah kita boleh menulis Fe + O₂ → FeO₂ saja agar angkanya tampak cocok?",
+    "narasi": [
+      "Tentu tidak! Mengubah rumus kimia Fe₂O₃ menjadi FeO₂ sama saja dengan menciptakan zat fiktif yang tidak ada di alam. Agar tetap sesuai ==Hukum Kekekalan Massa Lavoisier==, identitas senyawa (indeks bawah) wajib dijaga tetap, dan kita hanya boleh mengatur ==koefisien di depan rumus==.",
+      "Saat empat atom besi bergabung dengan tiga molekul gas oksigen, terbentuk tepat dua satuan rumus Fe₂O₃ — ==jumlah atom Fe (4) dan O (6) di kedua ruas menjadi sama persis==."
+    ],
+    "gambar": {
+      "src": "./assets/img/persamaan-penyetaraan-reaksi-10/fenomena.webp",
+      "alt": "Ilustrasi timbangan dua piringan berisi bola atom besi dan molekul oksigen di kiri setara dengan kristal oksida besi merah di kanan.",
+      "caption": "Analogi neraca persamaan reaksi: jumlah atom reaktan (kiri) tepat sama dengan atom produk (kanan) tanpa mengubah identitas zat.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "pr-hs-beam", "x": 50, "y": 12, "label": "Titik Setimbang (Tanda Panah →)", "penjelasan": "Lengan neraca horizontal melambangkan persamaan reaksi sudah setara: jumlah setiap unsur di kiri sama dengan di kanan." },
+        { "id": "pr-hs-left", "x": 24, "y": 63, "label": "Ruas Reaktan (Fe & O₂)", "penjelasan": "Pereaksi berada di sebelah kiri tanda panah; koefisien menentukan jumlah relatif partikel yang bereaksi." },
+        { "id": "pr-hs-right", "x": 76, "y": 63, "label": "Ruas Produk (Fe₂O₃)", "penjelasan": "Hasil reaksi memiliki rumus kimia tetap sesuai valensi unsur — tidak boleh diubah demi menyamakan angka." },
+        { "id": "pr-hs-base", "x": 60, "y": 86, "label": "Prinsip Kekekalan Atom", "penjelasan": "Reaksi kimia hanya menata ulang ikatan antaratom, bukan menciptakan atau memusnahkan atom." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Anatomi Persamaan Reaksi & Simbol Wujud Zat",
+      "layout": "split",
+      "paragraf": [
+        "Persamaan reaksi adalah ==bahasa ringkas yang menggambarkan perubahan kimia==: zat awal (==reaktan==) ditulis di sebelah kiri tanda panah (→) dan zat baru (==produk==) di sebelah kanan. Setiap spesi dilengkapi simbol wujud zat atau fasa agar kondisi reaksi jelas.",
+        "Perbedaan fasa sangat penting! Air cair ditulis H₂O(l), sedangkan uap air ditulis H₂O(g). Demikian pula ==HCl(g) adalah gas hidrogen klorida==, sementara ==HCl(aq) adalah larutan asam klorida==."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Empat Simbol Fasa Baku dalam Persamaan Kimia",
+          "kolom": ["Simbol", "Asal Istilah", "Makna", "Contoh Nyata"],
+          "baris": [
+            ["(s)", "solid", "Padatan atau endapan", "Na(s), CaCO₃(s), AgCl(s)"],
+            ["(l)", "liquid", "Zat cair murni", "H₂O(l), Br₂(l)"],
+            ["(g)", "gas", "Gas atau uap", "O₂(g), CO₂(g), H₂O(g)"],
+            ["(aq)", "aqueous", "Terlarut dalam air", "NaCl(aq), H₂SO₄(aq)"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "reactionBalancerSim",
+        "config": { "mode": "balancer", "defaultReaction": "h2o" },
+        "caption": "Ubah koefisien reaksi hingga neraca batang atom kiri dan kanan tepat setara."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Perbedaan Koefisien Stoikiometri vs Indeks Bawah",
+      "layout": "wide",
+      "paragraf": [
+        "==Koefisien== adalah angka besar di depan rumus kimia yang menunjukkan perbandingan jumlah partikel atau mol zat (angka 1 tidak ditulis). ==Indeks== adalah angka kecil di bawah lambang atom yang menunjukkan jumlah atom dalam satu satuan rumus.",
+        "Aturan emas penyetaraan: ==kamu hanya boleh mengubah koefisien, dilarang keras mengubah indeks!== Mengubah H₂O menjadi H₂O₂ mengubah air minum menjadi hidrogen peroksida yang berbahaya."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Aturan 1 · Menghitung Jumlah Atom",
+          "syarat": "Berlaku untuk rumus sederhana maupun yang mengandung tanda kurung poliatomik",
+          "rumus": "N(atom) = koefisien × indeks(dalam) × indeks(luar kurung)",
+          "kapanDipakai": "Memeriksa kesetaraan atom di ruas kiri dan kanan",
+          "keterangan": [
+            { "simbol": "koefisien", "arti": "angka di depan rumus kimia", "satuan": "tanpa satuan" },
+            { "simbol": "indeks", "arti": "angka kecil setelah lambang atom/kurung", "satuan": "atom per unit" }
+          ],
+          "catatan": "Contoh: pada 3 Ca(OH)₂ terdapat 3 atom Ca, 3 × 1 × 2 = 6 atom O, dan 3 × 1 × 2 = 6 atom H."
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Metode Langsung (Inspeksi Bertahap)",
+      "layout": "split",
+      "paragraf": [
+        "Untuk reaksi sederhana hingga sedang, metode langsung sangat cepat bila mengikuti urutan prioritas: ==logam → nonlogam selain H dan O → hidrogen (H) → oksigen (O)==. Unsur bebas seperti O₂ atau Fe sebaiknya disetarakan terakhir karena tidak mengganggu atom lain.",
+        "Pada reaksi pembakaran hidrokarbon, ==urutan C → H → O== hampir selalu menyelesaikan penyetaraan dalam satu langkah. Bila muncul koefisien pecahan seperti 5/2 O₂, kalikan seluruh persamaan dengan 2."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Urutan Aman Penyetaraan Reaksi Pembakaran",
+          "langkah": [
+            "Tentukan koefisien 1 pada senyawa paling kompleks (misal CₓHᵧ).",
+            "Setarakan atom karbon (C) di kanan menggunakan CO₂.",
+            "Setarakan atom hidrogen (H) di kanan menggunakan H₂O.",
+            "Terakhir, hitung total O di kanan lalu atur koefisien O₂ di kiri. Hilangkan pecahan bila ada."
+          ],
+          "kesimpulan": "Selalu pastikan FPB seluruh koefisien akhir sama dengan 1."
+        }
+      ],
+      "visual": {
+        "tipe": "reactionBalancerSim",
+        "config": { "mode": "balancer", "defaultReaction": "ch4" },
+        "caption": "Latih urutan C → H → O pada pembakaran gas metana (CH₄)."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Metode Aljabar (Variabel a, b, c, d)",
+      "layout": "wide",
+      "paragraf": [
+        "Jika sebuah unsur muncul di banyak senyawa sekaligus sehingga sulit ditebak, gunakan ==metode aljabar==. Tetapkan variabel huruf (a, b, c, d) sebagai koefisien di depan setiap zat, lalu tulis ==persamaan neraca untuk setiap jenis unsur==.",
+        "Pilih ==satu variabel yang paling sering muncul bernilai 1==, selesaikan variabel lainnya, lalu kalikan semua koefisien dengan KPK penyebut bila masih berupa pecahan."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Contoh Model · Al + HCl → AlCl₃ + H₂",
+          "syarat": "Tetapkan koefisien variabel: a Al + b HCl → c AlCl₃ + d H₂",
+          "rumus": "Al: a = c || Cl: b = 3c || H: b = 2d",
+          "kapanDipakai": "Reaksi rumit atau saat metode coba-coba mulai membingungkan",
+          "keterangan": [
+            { "simbol": "Misal c = 1", "arti": "a = 1, b = 3, d = [[3|2]]", "satuan": "pecahan" },
+            { "simbol": "× 2 semua", "arti": "a = 2, b = 6, c = 2, d = 3", "satuan": "bilangan bulat" }
+          ],
+          "catatan": "Persamaan setara akhir: 2 Al(s) + 6 HCl(aq) → 2 AlCl₃(aq) + 3 H₂(g)."
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Reaksi di Sekitar Kita",
+      "layout": "wide",
+      "paragraf": [
+        "Setelah selesai menyetarakan, ==biasakan melakukan uji silang tiga detik==: hitung ulang tiap atom di kiri dan kanan, pastikan tidak ada indeks yang berubah, dan pastikan koefisien sudah dalam perbandingan bulat paling sederhana."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Kesalahan Umum Saat Menyetarakan Reaksi",
+          "item": [
+            { "salah": "Menyetarakan H₂ + O₂ → H₂O menjadi H₂ + O₂ → H₂O₂.", "benar": "2 H₂ + O₂ → 2 H₂O", "alasan": "Mengubah indeks mengubah jenis zat (air menjadi peroksida)." },
+            { "salah": "Membiarkan koefisien 4 H₂ + 2 O₂ → 4 H₂O.", "benar": "2 H₂ + O₂ → 2 H₂O", "alasan": "FPB(4, 2, 4) = 2, sehingga wajib dibagi 2 ke rasio terkecil." },
+            { "salah": "Menghitung Al₂(SO₄)₃ hanya memiliki 4 atom O.", "benar": "12 atom O (4 × 3).", "alasan": "Angka 3 di luar kurung mengalikan seluruh atom di dalam kurung." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Reaksi Kimia Sehari-hari yang Setara",
+          "item": [
+            { "tag": "Energi", "konteks": "Kompor Gas LPG (Propana)", "penjelasan": "C₃H₈(g) + 5 O₂(g) → 3 CO₂(g) + 4 H₂O(g). Bila oksigen kurang, terjadi pembakaran tak sempurna menghasilkan gas beracun CO." },
+            { "tag": "Biologi", "konteks": "Fotosintesis Tumbuhan", "penjelasan": "6 CO₂(g) + 6 H₂O(l) → C₆H₁₂O₆(aq) + 6 O₂(g) dengan bantuan cahaya matahari dan klorofil." },
+            { "tag": "Industri", "konteks": "Sintesis Pupuk Amonia", "penjelasan": "N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) — bahan baku utama pembuatan pupuk urea." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Pembakaran Propana (Gas LPG)",
+      "soal": "Setarakan reaksi pembakaran sempurna gas propana: C₃H₈(g) + O₂(g) → CO₂(g) + H₂O(g).",
+      "diketahui": ["Reaktan: C₃H₈ dan O₂", "Produk: CO₂ dan H₂O"],
+      "strategi": "Gunakan urutan C → H → O dengan koefisien C₃H₈ = 1.",
+      "langkahPenyelesaian": [
+        "Setarakan C: 3 atom C di kiri → 3 CO₂ di kanan.",
+        "Setarakan H: 8 atom H di kiri → 4 H₂O di kanan.",
+        "Hitung O di kanan: (3 × 2) + (4 × 1) = 10 atom O → 5 O₂ di kiri."
+      ],
+      "jawabanAkhir": "C₃H₈(g) + 5 O₂(g) → 3 CO₂(g) + 4 H₂O(g)"
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Menghitung Atom dalam Koefisien Poliatomik",
+      "soal": "Tentukan jumlah atom Fe, S, dan O pada ruas kiri reaksi: 2 Fe₂(SO₄)₃.",
+      "diketahui": ["Koefisien = 2", "Indeks dalam kurung: S = 1, O = 4; luar kurung = 3"],
+      "strategi": "Kalikan koefisien dengan indeks setiap unsur (termasuk pengali di luar kurung).",
+      "langkahPenyelesaian": [
+        "Fe: 2 × 2 = 4 atom",
+        "S: 2 × 1 × 3 = 6 atom",
+        "O: 2 × 4 × 3 = 24 atom"
+      ],
+      "jawabanAkhir": "Fe = 4, S = 6, O = 24 atom."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "perhitungan",
+      "judul": "Metode Aljabar untuk Reaksi dengan Koefisien Pecahan",
+      "soal": "Setarakan reaksi pembakaran etana: C₂H₆(g) + O₂(g) → CO₂(g) + H₂O(g).",
+      "diketahui": ["a C₂H₆ + b O₂ → c CO₂ + d H₂O"],
+      "strategi": "Ambil a = 1, selesaikan c, d, dan b, lalu hilangkan pecahan.",
+      "langkahPenyelesaian": [
+        "C: 2a = c → c = 2",
+        "H: 6a = 2d → d = 3",
+        "O: 2b = 2c + d = 4 + 3 = 7 → b = 7/2",
+        "Kalikan semua koefisien dengan 2 → a = 2, b = 7, c = 4, d = 6."
+      ],
+      "jawabanAkhir": "2 C₂H₆(g) + 7 O₂(g) → 4 CO₂(g) + 6 H₂O(g)"
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Menulis Persamaan Setara dari Narasi Laboratorium",
+      "soal": "Padatan kalsium karbonat (batu kapur) bereaksi dengan larutan asam klorida menghasilkan larutan kalsium klorida, air cair, dan gas karbon dioksida. Tuliskan persamaan setaranya.",
+      "diketahui": ["Reaktan: CaCO₃(s), HCl(aq)", "Produk: CaCl₂(aq), H₂O(l), CO₂(g)"],
+      "strategi": "Tulis rumus tiap zat lengkap dengan fasanya, lalu setarakan Cl dan H.",
+      "langkahPenyelesaian": [
+        "Kerangka: CaCO₃(s) + HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g).",
+        "Atom Cl di kanan ada 2 → beri koefisien 2 pada HCl.",
+        "Cek akhir: Ca (1=1), C (1=1), O (3=1+2), H (2=2), Cl (2=2)."
+      ],
+      "jawabanAkhir": "CaCO₃(s) + 2 HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)"
+    }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Penyetaraan Pembakaran", "tipe": "hitungan", "soal": "Setarakan reaksi pembakaran butana berikut menggunakan bilangan bulat terkecil: C₄H₁₀(g) + O₂(g) → CO₂(g) + H₂O(g)." },
+    { "id": "latihan-mandiri-2", "kategori": "Metode Aljabar", "tipe": "hitungan", "soal": "Gunakan metode aljabar (variabel a, b, c, d) untuk menyetarakan reaksi: Al(s) + H₂SO₄(aq) → Al₂(SO₄)₃(aq) + H₂(g)." },
+    { "id": "latihan-mandiri-3", "kategori": "Menghitung Atom Poliatomik", "tipe": "hitungan", "soal": "Hitung jumlah masing-masing atom (Ca, P, dan O) pada penulisan 3 Ca₃(PO₄)₂." },
+    { "id": "latihan-mandiri-4", "kategori": "Konsep Koefisien vs Indeks", "tipe": "konsep", "soal": "Jelaskan mengapa kita tidak diperbolehkan mengubah rumus H₂O menjadi H₂O₂ saat menyetarakan persamaan reaksi H₂ + O₂ → H₂O." },
+    { "id": "latihan-mandiri-5", "kategori": "Arti Simbol Fasa", "tipe": "konsep", "soal": "Jelaskan perbedaan makna kimia antara penulisan HCl(g) dan HCl(aq) dalam suatu persamaan reaksi." }
+  ],
+  "evaluasi": [
+    { "q": "Dalam persamaan reaksi setara a Fe(s) + b O₂(g) → c Fe₂O₃(s), nilai a, b, c berturut-turut adalah ....", "options": ["2, 1, 1", "4, 3, 2", "2, 3, 2", "3, 2, 1", "4, 2, 2"], "answer": 1 },
+    { "q": "Jumlah atom oksigen pada penulisan 2 Ca(NO₃)₂ adalah ....", "options": ["3", "6", "9", "12", "14"], "answer": 3 },
+    { "q": "Koefisien O₂ pada pembakaran sempurna 1 mol propana (C₃H₈ + O₂ → CO₂ + H₂O) adalah ....", "options": ["3", "4", "5", "6", "7"], "answer": 2 },
+    { "q": "Simbol fasa zat untuk larutan yang terlarut di dalam pelarut air adalah ....", "options": ["(aq)", "(l)", "(s)", "(g)", "(w)"], "answer": 0 },
+    { "q": "Manakah persamaan reaksi berikut yang SUDAH setara dan dalam bentuk koefisien paling sederhana?", "options": ["2 H₂ + 2 O₂ → 2 H₂O", "4 H₂ + 2 O₂ → 4 H₂O", "N₂ + H₂ → NH₃", "N₂ + 3 H₂ → 2 NH₃", "CH₄ + O₂ → CO₂ + H₂O"], "answer": 3 },
+    { "q": "Pada reaksi a Al + b HCl → c AlCl₃ + d H₂, jumlah seluruh koefisien (a + b + c + d) paling sederhana adalah ....", "options": ["7", "9", "11", "13", "15"], "answer": 3 },
+    { "q": "Mengapa perubahan koefisien diperbolehkan sedangkan perubahan indeks dilarang dalam penyetaraan?", "options": ["Indeks menentukan jumlah mol zat", "Koefisien hanya mengubah jumlah partikel tanpa mengubah identitas senyawa", "Indeks selalu bernilai pecahan", "Koefisien hanya berlaku untuk gas", "Indeks hanya ditulis di sebelah kiri rumus"], "answer": 1 },
+    { "q": "Koefisien air (H₂O) pada reaksi setara Ca(OH)₂ + H₃PO₄ → Ca₃(PO₄)₂ + H₂O adalah ....", "options": ["2", "3", "4", "5", "6"], "answer": 4 },
+    { "q": "Reaksi fotosintesis setara membutuhkan ... molekul CO₂ untuk membentuk 1 molekul glukosa (C₆H₁₂O₆).", "options": ["3", "4", "5", "6", "12"], "answer": 3 },
+    { "q": "Pada reaksi Fe₂O₃(s) + 3 CO(g) → 2 Fe(s) + 3 CO₂(g), zat yang berperan sebagai produk adalah ....", "options": ["Fe₂O₃ dan CO", "Fe dan CO₂", "Fe₂O₃ dan Fe", "CO dan CO₂", "Hanya Fe"], "answer": 1 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Metode mana yang lebih mudah kamu gunakan untuk menyetarakan reaksi (langsung atau aljabar) dan pada jenis soal apa kamu memakainya?" },
+    { "id": "refleksi-2", "pertanyaan": "Mengapa pengecekan FPB koefisien dan tanda kurung poliatomik penting dilakukan sebagai langkah terakhir?" }
+  ]
+}

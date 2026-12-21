@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "id": "energi-alternatif-nanoteknologi-10",
+  "meta": {
+    "judul": "Energi Terbarukan Bahan Alam & Pengantar Nanoteknologi",
+    "subjudul": "Menjelajahi biofuel, sel surya, hidrogen hijau, skala nanometer (1–100 nm), rasio luas permukaan/volume, dan nanomaterial untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 5: Kimia Hijau & Lingkungan",
+    "estimasiMenit": 50,
+    "prasyarat": [
+      "Reaksi pembakaran dan prinsip kimia hijau",
+      "Satuan panjang dan notasi ilmiah (1 nm = 10⁻⁹ m)"
+    ],
+    "kataKunci": [
+      "energi terbarukan",
+      "biodiesel",
+      "bioetanol",
+      "hidrogen hijau",
+      "nanoteknologi",
+      "nanometer",
+      "grafena",
+      "fullerena",
+      "efek lotus"
+    ],
+    "tujuanPembelajaran": [
+      "Membedakan sumber energi terbarukan berbasis kimia (biodiesel, bioetanol, biogas, sel surya, hidrogen hijau).",
+      "Menghitung konversi skala nanometer serta perubahan rasio luas permukaan terhadap volume (SA/V).",
+      "Menjelaskan sifat unik dan penerapan nanomaterial seperti TiO₂, AgNP, grafena, fullerena, dan lapisan efek lotus."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "الَّذِي جَعَلَ لَكُمْ مِنَ الشَّجَرِ الْأَخْضَرِ نَارًا فَإِذَا أَنْتُمْ مِنْهُ تُوقِدُونَ",
+    "arti": "Yaitu Tuhan yang menjadikan untukmu api dari kayu yang hijau, maka tiba-tiba kamu menyalakan (api) dari kayu itu.",
+    "sumber": "QS. Yasin (36): 80",
+    "tadabbur": "Biomassa hijau menyimpan energi cahaya matahari dalam ikatan kimia yang dapat dilepaskan kembali sebagai energi terbarukan. Di sisi lain, rekayasa materi pada skala sangat kecil (nanometer) membuktikan bahwa struktur halus ciptaan-Nya menyimpan sifat fisik dan kimia luar biasa."
+  },
+  "petaKonsep": {
+    "judul": "Peta Konsep Energi Terbarukan & Nanoteknologi",
+    "deskripsi": "Klik simpul untuk meninjau ringkasan lalu tekan Pelajari.",
+    "nodes": [
+      { "id": "en-bio", "label": "Biofuel Nabati", "ringkasan": "Biodiesel (transesterifikasi minyak nabati), bioetanol (fermentasi), biogas (anaerob).", "targetStepIndex": 0 },
+      { "id": "en-h2", "label": "Sel Surya & Hidrogen", "ringkasan": "Energi matahari dan sel bahan bakar H₂ menghasilkan produk samping air murni.", "targetStepIndex": 1 },
+      { "id": "en-scale", "label": "Skala Nano (1–100 nm)", "ringkasan": "1 nm = 10⁻⁹ m; rasio luas permukaan terhadap volume (SA/V) melonjak tajam.", "targetStepIndex": 2 },
+      { "id": "en-mat", "label": "Nanomaterial Karbon", "ringkasan": "Grafena, fullerena (C₆₀), carbon nanotube (CNT), serta nanopartikel TiO₂ & Ag.", "targetStepIndex": 3 },
+      { "id": "en-etika", "label": "Aplikasi & Keamanan", "ringkasan": "Efek lotus, tabir surya transparan, serta kajian toksisitas nanomaterial.", "targetStepIndex": 4 }
+    ]
+  },
+  "ringkasanRumus": [
+    { "label": "Konversi Skala Nanometer", "rumus": "1 nm = 10⁻⁹ m = 10⁻⁶ mm = 10 Å", "keterangan": "Domain nanomaterial berada pada rentang ukuran 1–100 nm." },
+    { "label": "Rasio Luas Permukaan / Volume (Kubus)", "rumus": "SA / V = [[6 s²|s³]] = [[6|s]]", "keterangan": "Bila sisi partikel s diperkecil 10×, rasio SA/V meningkat 10× lipat." },
+    { "label": "Reaksi Sel Bahan Bakar Hidrogen", "rumus": "2 H₂(g) + O₂(g) → 2 H₂O(g) + energi listrik", "keterangan": "Emisi langsung hanya berupa uap air bersih." }
+  ],
+  "konstanta": [
+    { "simbol": "1 nm", "nilai": "1 × 10⁻⁹ m", "catatan": "Sepersemiliar meter" },
+    { "simbol": "Diameter rambut", "nilai": "~80.000 nm", "catatan": "Sekitar 800× batas atas skala nano" },
+    { "simbol": "C₆₀ Fullerena", "nilai": "~0,7–1 nm", "catatan": "Alotrop karbon berbentuk bola" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Bagaimana daun talas tetap kering bersih di tengah hujan, dan bagaimana minyak nabati dapat berubah menjadi bahan bakar kendaraan yang lebih rendah emisi sulfur?",
+    "narasi": [
+      "Tetesan air di atas daun talas/teratai membentuk bola sempurna karena permukaan daun dilapisi ==struktur lilin berskala nanometer== yang bersifat superhidrofobik (==efek lotus==). Ketika partikel diperkecil ke ukuran ==1–100 nm==, porsi atom di permukaan meningkat drastis sehingga sifat kimia dan optiknya berubah unik.",
+      "Di bidang energi, bahan baku nabati seperti ==buah kelapa sawit dan biomassa== dapat diolah menjadi ==biodiesel==, dipadukan dengan ==sel surya== untuk transisi menuju energi bersih."
+    ],
+    "gambar": {
+      "src": "./assets/img/energi-alternatif-nanoteknologi-10/fenomena.webp",
+      "alt": "Labu biodiesel emas, buah sawit, dan panel surya biru-teal di kiri; bola fullerena C60, kisi grafena heksagonal, dan daun teratai bertetesan air di kanan.",
+      "caption": "Dua inovasi kimia masa depan: energi terbarukan (biodiesel & panel surya) di kiri dan rekayasa nanomaterial (fullerena, grafena, efek lotus) di kanan.",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        { "id": "en-hs-bio", "x": 10, "y": 26, "label": "Biodiesel (FAME)", "penjelasan": "Ester asam lemak hasil reaksi transesterifikasi minyak nabati dengan metanol berkatalis basa." },
+        { "id": "en-hs-palm", "x": 16, "y": 76, "label": "Biomassa Nabati", "penjelasan": "Bahan baku terbarukan yang menyerap CO₂ saat tumbuh (mendekati netral karbon)." },
+        { "id": "en-hs-solar", "x": 47, "y": 37, "label": "Sel Surya (Fotovoltaik)", "penjelasan": "Mengubah energi cahaya matahari langsung menjadi energi listrik menggunakan semikonduktor atau pewarna (DSSC)." },
+        { "id": "en-hs-c60", "x": 58, "y": 21, "label": "Fullerena (C₆₀)", "penjelasan": "Molekul karbon berongga berbentuk bola sepak berdiameter ~1 nm." },
+        { "id": "en-hs-graph", "x": 91, "y": 36, "label": "Grafena (Kisi 2D)", "penjelasan": "Lapisan atom karbon setebal 1 atom dengan kekuatan mekanik dan konduktivitas listrik luar biasa." },
+        { "id": "en-hs-lotus", "x": 86, "y": 72, "label": "Efek Lotus Superhidrofobik", "penjelasan": "Permukaan bertekstur nano meminimalkan kontak air sehingga tetesan menggelinding membawa debu." }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Energi Terbarukan Berbasis Kimia: Biofuel",
+      "layout": "wide",
+      "paragraf": [
+        "Bahan bakar fosil terbentuk selama jutaan tahun dan melepas karbon purba ke atmosfer. ==Biofuel (bahan bakar nabati)== berasal dari biomassa yang dapat ditanam ulang, umumnya bebas belerang (SO₂ rendah)."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Tiga Jenis Biofuel Utama",
+          "kolom": ["Jenis Biofuel", "Bahan Baku", "Proses Kimia", "Pengganti Bahan Bakar"],
+          "baris": [
+            ["Biodiesel", "Minyak sawit, jarak, jelantah", "Transesterifikasi (dengan metanol/etanol)", "Solar diesel"],
+            ["Bioetanol", "Singkong, tebu, jagung", "Fermentasi ragi (glukosa → etanol + CO₂)", "Bensin (gasohol)"],
+            ["Biogas", "Kotoran ternak, limbah organik", "Digesti anaerob (dominan CH₄)", "Gas LPG memasak"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "judul": "Sel Surya & Hidrogen Hijau",
+      "layout": "split",
+      "paragraf": [
+        "==Hidrogen hijau (green hydrogen)== dihasilkan lewat ==elektrolisis air menggunakan listrik dari energi terbarukan== (surya/angin). Ketika hidrogen dipakai pada fuel cell kendaraan, satu-satunya emisi knalpotnya adalah uap air (H₂O)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Siklus Bersih Hidrogen Hijau",
+          "syarat": "Listrik elektrolisis berasal dari panel surya, angin, atau hidro",
+          "rumus": "2 H₂O(l) → 2 H₂(g) + O₂(g) || 2 H₂(g) + O₂(g) → 2 H₂O(g) + listrik",
+          "kapanDipakai": "Memahami transisi energi bersih tanpa emisi karbon langsung",
+          "keterangan": [
+            { "simbol": "Elektrolisis", "arti": "memecah air menjadi gas H₂ dan O₂", "satuan": "membutuhkan listrik" },
+            { "simbol": "Fuel cell", "arti": "mengubah energi kimia H₂ langsung menjadi listrik", "satuan": "efisiensi tinggi" }
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nuclearSpectroSim",
+        "config": { "mode": "lab-green-chem" },
+        "caption": "Bandingkan efisiensi ekonomi atom proses konversi energi bersih."
+      }
+    },
+    {
+      "id": "k3",
+      "judul": "Skala Nanometer & Lonjakan Rasio Luas Permukaan/Volume",
+      "layout": "wide",
+      "paragraf": [
+        "Nanoteknologi bekerja pada rentang ukuran ==1–100 nanometer (1 nm = 10⁻⁹ m)==. Ketika sebongkah kubus besar dipotong menjadi jutaan kubus berukuran nano, ==volume total tetap sama, tetapi luas permukaan total meningkat berlipat-lipat==. Akibatnya, laju reaksi katalis dan kereaktifan permukaan meningkat drastis."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Rumus · Rasio Luas Permukaan terhadap Volume",
+          "syarat": "Untuk model kubus padat berpanjang sisi s",
+          "rumus": "SA / V = [[6 s²|s³]] = [[6|s]]",
+          "kapanDipakai": "Menjelaskan mengapa nanopartikel jauh lebih reaktif dibanding bongkahan besar",
+          "keterangan": [
+            { "simbol": "SA", "arti": "luas permukaan total (6 × s²)", "satuan": "nm²" },
+            { "simbol": "V", "arti": "volume kubus (s³)", "satuan": "nm³" },
+            { "simbol": "s", "arti": "panjang rusuk kubus", "satuan": "nm" }
+          ],
+          "catatan": "Kubus s = 1 m memiliki SA/V = 6 m⁻¹. Bila dipecah menjadi kubus s = 1 nm (10⁻⁹ m), SA/V melonjak menjadi 6 × 10⁹ m⁻¹!"
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "judul": "Jenis & Sifat Unik Nanomaterial",
+      "layout": "wide",
+      "paragraf": [
+        "Pada skala nano, ==sifat optik, listrik, dan mekanik zat dapat berbeda dari bentuk massalnya (bulk)== — misalnya emas tampak merah keunguan dalam bentuk koloid nanopartikel."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Contoh Nanomaterial Populer & Penerapannya",
+          "kolom": ["Nanomaterial", "Dimensi / Bentuk", "Sifat Kunci", "Aplikasi Nyata"],
+          "baris": [
+            ["Fullerena (C₆₀)", "0D (bola berongga)", "Stabil, penangkap radikal", "Penghantar obat & pelumas"],
+            ["Carbon Nanotube (CNT)", "1D (tabung nano)", "Sangat kuat & ringan", "Komposit sepeda, pesawat, sensor"],
+            ["Grafena", "2D (lembaran 1 atom)", "Konduktor tinggi, transparan", "Baterai cepat & layar fleksibel"],
+            ["Nano-TiO₂ / ZnO", "Partikel nano", "Menyerap UV tanpa tampak putih", "Tabir surya bening & cat swa-bersih"],
+            ["Nanopartikel Perak (AgNP)", "Partikel nano", "Antibakteri permukaan luas", "Perban medis & pelapis tekstil"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "judul": "Anti-Miskonsepsi & Etika Keselamatan Nano",
+      "layout": "wide",
+      "paragraf": [
+        "Seperti setiap teknologi baru, pengembangan nanomaterial juga harus disertai kajian ==nanotoksikologi== agar partikel ultra-halus tidak mencemari paru-paru atau ekosistem air."
+      ],
+      "blok": [
+        {
+          "tipe": "misconceptionCards",
+          "judul": "Miskonsepsi Umum Energi & Nanoteknologi",
+          "item": [
+            { "salah": "Partikel 1 mikrometer (1 μm) sudah termasuk nanomaterial.", "benar": "1 μm = 1.000 nm (di luar rentang 1–100 nm).", "alasan": "Batas konvensi nanomaterial adalah minimal satu dimensi berukuran 1–100 nm." },
+            { "salah": "Membakar hidrogen hijau melepaskan gas CO₂.", "benar": "Hanya menghasilkan uap air (H₂O).", "alasan": "Hidrogen tidak mengandung atom karbon (C) dalam molekulnya." },
+            { "salah": "Sifat kimia nanomaterial selalu sama persis dengan bongkahan besarnya.", "benar": "Rasio permukaan/volume dan efek kuantum mengubah sifat optik serta reaktivitas.", "alasan": "Proporsi atom yang berada di permukaan jauh lebih besar." }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Peluang Inovasi di Indonesia",
+          "item": [
+            { "tag": "Kain & Cat", "konteks": "Pelapis Swa-Bersih (Efek Lotus)", "penjelasan": "Tekstil dan kaca gedung anti-noda mengurangi frekuensi pencucian dan pemakaian deterjen." },
+            { "tag": "Kesehatan", "konteks": "Nanokapsul Ekstrak Herbal", "penjelasan": "Meningkatkan penyerapan senyawa aktif temulawak/kunyit agar lebih tepat sasaran." },
+            { "tag": "Energi", "konteks": "DSSC Berbasis Pewarna Alami", "penjelasan": "Sel surya generasi baru memakai pigmen antosianin dari buah naga atau bunga telang." }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Konversi Ukuran ke Nanometer",
+      "soal": "Sebuah partikel memiliki diameter 0,045 μm. Nyatakan dalam nanometer (nm) dan tentukan apakah tergolong nanomaterial.",
+      "diketahui": ["1 μm = 1.000 nm"],
+      "strategi": "Kalikan ukuran dalam mikrometer dengan 1.000.",
+      "langkahPenyelesaian": ["0,045 × 1.000 = 45 nm. Karena 1 ≤ 45 ≤ 100, termasuk nanomaterial."],
+      "jawabanAkhir": "45 nm (termasuk nanomaterial)."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "perhitungan",
+      "judul": "Perbandingan Rasio SA/V Kubus",
+      "soal": "Kubus A memiliki sisi 20 nm dan kubus B memiliki sisi 2 nm. Berapa kali lebih besar rasio luas permukaan/volume (SA/V) kubus B dibanding kubus A?",
+      "diketahui": ["SA/V = 6/s"],
+      "strategi": "Hitung rasio (SA/V)_B : (SA/V)_A.",
+      "langkahPenyelesaian": ["(6/2) / (6/20) = 20 / 2 = 10× lebih besar."],
+      "jawabanAkhir": "10 kali lebih besar."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Menjelaskan Alasan Hidrogen Dijuluki 'Hijau'",
+      "soal": "Apakah semua gas H₂ otomatis disebut hidrogen hijau?",
+      "diketahui": ["H₂ bisa dibuat dari gas alam (grey) atau elektrolisis air listrik surya (green)."],
+      "strategi": "Tinjau sumber energi dan bahan baku pembuatan H₂.",
+      "langkahPenyelesaian": ["Hidrogen hijau hanya disematkan bila H₂ dihasilkan dari elektrolisis air menggunakan energi terbarukan tanpa emisi karbon."],
+      "jawabanAkhir": "Tidak; hanya H₂ dari elektrolisis air bertenaga terbarukan."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "penerapan",
+      "judul": "Nanopartikel TiO₂ pada Tabir Surya",
+      "soal": "Mengapa tabir surya modern memakai nano-TiO₂ daripada serbuk TiO₂ ukuran mikrometer?",
+      "diketahui": ["TiO₂ memblokir radiasi UV", "Ukuran nano lebih kecil dari panjang gelombang cahaya tampak"],
+      "strategi": "Hubungkan ukuran partikel dengan hamburan cahaya tampak.",
+      "langkahPenyelesaian": ["Partikel nano tetap menyerap/memantulkan UV namun tidak meninggalkan lapisan putih tebal (white cast) di kulit."],
+      "jawabanAkhir": "Tetap efektif menangkal UV sekaligus tampak bening di kulit."
+    }
+  ],
+  "latihanMandiri": [
+    { "id": "latihan-mandiri-1", "kategori": "Konversi Skala Nano", "tipe": "hitungan", "soal": "Konversikan ukuran 0,08 μm dan 2,5 × 10⁻⁸ m ke dalam satuan nanometer (nm). Tentukan mana yang berada dalam rentang nanomaterial." },
+    { "id": "latihan-mandiri-2", "kategori": "Rasio Luas Permukaan/Volume", "tipe": "hitungan", "soal": "Sebuah kubus logam berukuran sisi 10 cm dipotong menjadi kubus-kubus nano berukuran sisi 10 nm. Hitung berapa kali lipat rasio SA/V-nya meningkat." },
+    { "id": "latihan-mandiri-3", "kategori": "Stoikiometri Sel Bahan Bakar", "tipe": "hitungan", "soal": "Reaksi fuel cell adalah 2 H₂ + O₂ → 2 H₂O. Jika 4 g gas H₂ (Mr = 2) bereaksi sempurna, hitung massa uap air (Mr = 18) yang dihasilkan." },
+    { "id": "latihan-mandiri-4", "kategori": "Energi Terbarukan", "tipe": "konsep", "soal": "Jelaskan perbedaan proses pembuatan biodiesel dan bioetanol beserta bahan baku khas yang ada di Indonesia." },
+    { "id": "latihan-mandiri-5", "kategori": "Sifat Nanomaterial", "tipe": "konsep", "soal": "Jelaskan cara kerja efek lotus pada daun teratai dan mengapa sifat ini menginspirasi pembuatan kaca atau cat swa-bersih." }
+  ],
+  "evaluasi": [
+    { "q": "Rentang ukuran dimensi nanomaterial menurut konvensi ilmiah adalah ....", "options": ["0,1–1 mm", "1–100 μm", "1–100 nm", "100–1.000 nm", "1–10 cm"], "answer": 2 },
+    { "q": "Satu nanometer (1 nm) setara dengan ....", "options": ["10⁻³ m", "10⁻⁶ m", "10⁻⁹ m", "10⁻¹⁰ m", "10⁻¹² m"], "answer": 2 },
+    { "q": "Jika rusuk kubus diperkecil dari 100 nm menjadi 10 nm, maka rasio luas permukaan terhadap volume (SA/V) ....", "options": ["Turun 10×", "Tetap sama", "Naik 5×", "Naik 10×", "Naik 100×"], "answer": 3 },
+    { "q": "Biodiesel dihasilkan dari minyak nabati melalui reaksi kimia bernama ....", "options": ["Fermentasi", "Transesterifikasi", "Polimerisasi adisi", "Distilasi kering", "Elektrolisis"], "answer": 1 },
+    { "q": "Produk samping utama dari pemanfaatan hidrogen hijau dalam sel bahan bakar (fuel cell) adalah ....", "options": ["CO₂", "SO₂", "CO", "H₂O (air)", "NO₂"], "answer": 3 },
+    { "q": "Alotrop karbon berbentuk lembaran satu lapis atom dengan susunan heksagonal disebut ....", "options": ["Fullerena", "Grafena", "Intan", "Batu bara", "Arang"], "answer": 1 },
+    { "q": "Permukaan daun teratai tetap kering dan bersih karena memiliki struktur nano yang bersifat ....", "options": ["Hidrofilik", "Superhidrofobik (efek lotus)", "Radioaktif", "Asam kuat", "Feromagnetik"], "answer": 1 },
+    { "q": "Penggunaan bahan baku tebu atau singkong untuk menghasilkan bahan bakar melalui fermentasi menghasilkan ....", "options": ["Biodiesel", "Bioetanol", "Bensin oktan tinggi", "Minyak tanah", "Solar"], "answer": 1 },
+    { "q": "Nanopartikel perak (AgNP) banyak digunakan pada perban medis dan pelapis masker karena sifat ....", "options": ["Magnetik", "Antibakteri", "Mudah menguap", "Pelarut organik", "Sumber listrik"], "answer": 1 },
+    { "q": "Manakah ukuran berikut yang TIDAK termasuk dalam rentang nanomaterial?", "options": ["15 nm", "0,05 μm", "8 × 10⁻⁸ m", "250 nm", "2 nm"], "answer": 3 }
+  ],
+  "refleksi": [
+    { "id": "refleksi-1", "pertanyaan": "Mengapa memperkecil ukuran zat menjadi nanometer dapat meningkatkan efisiensi katalis maupun daya hantar?" },
+    { "id": "refleksi-2", "pertanyaan": "Sumber energi terbarukan apa yang paling potensial dikembangkan di daerahmu dan apa tantangan kimianya?" }
+  ]
+}
