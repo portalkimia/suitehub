@@ -129,29 +129,29 @@
       "hotspots": [
         {
           "id": "hd-hs-balloon",
-          "x": 24,
-          "y": 20,
+          "x": 16,
+          "y": 18,
           "label": "Balon Penyegel (Sistem Tertutup)",
           "penjelasan": "Balon menahan gas hasil reaksi agar tidak kabur ke udara sehingga seluruh atom tetap berada di dalam wadah saat ditimbang."
         },
         {
           "id": "hd-hs-balance",
-          "x": 29,
-          "y": 76,
+          "x": 37,
+          "y": 80,
           "label": "Neraca Analitik Digital",
           "penjelasan": "Dalam sistem tertutup, angka massa sebelum dan sesudah reaksi tidak berubah (Σ m awal = Σ m akhir)."
         },
         {
           "id": "hd-hs-o2",
           "x": 69,
-          "y": 55,
+          "y": 37,
           "label": "Wadah Gas Bervolume 1 Bagian",
           "penjelasan": "Pada suhu dan tekanan sama, setiap 1 bagian volume O₂ tepat bereaksi dengan 2 bagian volume H₂ (Gay-Lussac)."
         },
         {
           "id": "hd-hs-h2o",
           "x": 85,
-          "y": 55,
+          "y": 37,
           "label": "Wadah Produk 2 Bagian Volume",
           "penjelasan": "Menghasilkan 2 bagian volume uap H₂O(g) dengan jumlah molekul sebanding dengan volumenya (Avogadro)."
         }

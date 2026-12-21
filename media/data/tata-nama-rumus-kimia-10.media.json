@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "id": "tata-nama-rumus-kimia-10",
+  "meta": {
+    "judul": "Tata Nama Senyawa Anorganik & Perumusan Rumus Kimia",
+    "subjudul": "Menguasai bahasa resmi IUPAC untuk senyawa ionik biner & poliatomik, sistem Stock, kovalen biner, asam-basa, dan hidrat secara bertahap untuk Kelas X Semester 2.",
+    "kelas": "10",
+    "fase": "E",
+    "semester": "2",
+    "topik": "Bab 4: Hukum Dasar Kimia & Stoikiometri",
+    "estimasiMenit": 55,
+    "prasyarat": [
+      "Lambang unsur logam, metaloid, dan nonlogam pada tabel periodik",
+      "Perbedaan ikatan ionik dan ikatan kovalen secara dasar",
+      "Konsep muatan ion (kation dan anion) serta bilangan oksidasi sederhana"
+    ],
+    "kataKunci": [
+      "IUPAC",
+      "tata nama",
+      "kation",
+      "anion",
+      "sistem Stock",
+      "ion poliatomik",
+      "awalan Yunani",
+      "senyawa hidrat",
+      "asam oksi",
+      "rumus empiris"
+    ],
+    "tujuanPembelajaran": [
+      "Menyusun rumus empiris senyawa ionik yang netral muatan dengan penyederhanaan FPB dan tanda kurung poliatomik yang tepat.",
+      "Membedakan penamaan kation bermuatan tetap dan bermuatan ganda menggunakan sistem Stock (angka Romawi).",
+      "Menamai senyawa kovalen biner dengan awalan Yunani (termasuk aturan peluluhan vokal dan pengecualian mono-) serta membedakannya dari senyawa ionik.",
+      "Mengidentifikasi rumus dan nama IUPAC untuk asam biner, asam oksi, basa, serta senyawa hidrat dalam konteks sehari-hari."
+    ]
+  },
+  "ayatOfTheDay": {
+    "arab": "وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلَائِكَةِ فَقَالَ أَنْبِئُونِي بِأَسْمَاءِ هَٰؤُلَاءِ إِنْ كُنْتُمْ صَادِقِينَ",
+    "arti": "Dan Dia ajarkan kepada Adam nama-nama (benda-benda) semuanya, kemudian Dia perlihatkan kepada para malaikat seraya berfirman: 'Sebutkanlah kepada-Ku nama benda-benda itu jika kamu benar!'",
+    "sumber": "QS. Al-Baqarah (2): 31",
+    "tadabbur": "Pemberian nama (al-asma') adalah anugerah ilmu pertama yang Allah ajarkan kepada manusia. Dalam kimia, tata nama IUPAC bukan sekadar hafalan, melainkan bahasa universal yang menyingkap jenis ikatan, perbandingan ion, dan tingkat oksidasi suatu zat agar ilmuwan di seluruh dunia tidak salah komunikasi."
+  },
+  "petaKonsep": {
+    "judul": "Peta Alur Tata Nama Senyawa Anorganik",
+    "deskripsi": "Klik setiap simpul untuk membaca ringkasan aturannya, lalu tekan Pelajari untuk melompat ke sub-materi terkait.",
+    "nodes": [
+      {
+        "id": "tn-netral",
+        "label": "Netralitas Muatan",
+        "ringkasan": "Total muatan kation + anion = 0; indeks ionik selalu disederhanakan dengan FPB.",
+        "targetStepIndex": 0
+      },
+      {
+        "id": "tn-biner-ion",
+        "label": "Ionik Biner & Stock",
+        "ringkasan": "Kation tetap tanpa Romawi; logam transisi bermuatan ganda memakai angka Romawi (II), (III).",
+        "targetStepIndex": 1
+      },
+      {
+        "id": "tn-poli",
+        "label": "Ionik Poliatomik",
+        "ringkasan": "Tanda kurung wajib dipakai hanya bila satu kesatuan ion poliatomik berjumlah > 1.",
+        "targetStepIndex": 2
+      },
+      {
+        "id": "tn-kovalen",
+        "label": "Kovalen Biner",
+        "ringkasan": "Nonlogam + nonlogam memakai awalan Yunani (di-, tri-, tetra-) tanpa mono- di depan.",
+        "targetStepIndex": 3
+      },
+      {
+        "id": "tn-asam-hidrat",
+        "label": "Asam, Basa & Hidrat",
+        "ringkasan": "Asam diawali H⁺, basa mengandung OH⁻, hidrat mengikat molekul H₂O kristal (tanda titik tengah).",
+        "targetStepIndex": 4
+      },
+      {
+        "id": "tn-pohon",
+        "label": "Pohon Keputusan IUPAC",
+        "ringkasan": "Rangkuman alur cepat membedakan ionik, kovalen, asam-basa, dan bebas miskonsepsi.",
+        "targetStepIndex": 5
+      }
+    ]
+  },
+  "ringkasanRumus": [
+    {
+      "label": "Keseimbangan Muatan Ionik",
+      "rumus": "a × (+m) + b × (−n) = 0   |   Aᵐ⁺ + Bⁿ⁻ → AₙBₘ (÷ FPB)",
+      "keterangan": "Indeks ionik selalu berupa perbandingan bilangan bulat paling sederhana."
+    },
+    {
+      "label": "Aturan Tanda Kurung Poliatomik",
+      "rumus": "Jika jumlah ion poliatomik > 1 → beri tanda kurung",
+      "keterangan": "Contoh benar: Ca(OH)₂ dan Al₂(SO₄)₃ (bukan CaOH₂)."
+    },
+    {
+      "label": "Sistem Stock (Muatan Ganda)",
+      "rumus": "Nama logam(biloks Romawi) + nama anion",
+      "keterangan": "Hanya untuk logam bermuatan lebih dari satu seperti Fe, Cu, Sn, Pb; dilarang untuk Na, Ca, Al, Zn, Ag."
+    },
+    {
+      "label": "Biloks dari Rumus Senyawa Netral",
+      "rumus": "Σ (jumlah atom × biloks) = 0",
+      "keterangan": "Dipakai untuk mencari angka Romawi, misal pada SnO₂ → Sn + 2(−2) = 0 → Sn = +4."
+    },
+    {
+      "label": "Kovalen Biner (Nonlogam + Nonlogam)",
+      "rumus": "[awalan] nonlogam₁ + [awalan] nonlogam₂-ida",
+      "keterangan": "Awalan mono- tidak dipakai pada unsur pertama; vokal bertemu diluluhkan (monoksida)."
+    },
+    {
+      "label": "Senyawa Hidrat",
+      "rumus": "Nama garam anhidrat + [awalan Yunani]hidrat",
+      "keterangan": "Titik tengah (·) menyatakan molekul H₂O kristal terikat, bukan perkalian."
+    }
+  ],
+  "konstanta": [
+    { "simbol": "Muatan Tetap", "nilai": "IA (+1), IIA (+2), Al³⁺, Zn²⁺, Ag⁺", "catatan": "Tanpa angka Romawi Stock" },
+    { "simbol": "Muatan Ganda", "nilai": "Fe²⁺/³⁺, Cu⁺/²⁺, Sn²⁺/⁴⁺, Pb²⁺/⁴⁺", "catatan": "Wajib angka Romawi (I, II, III, IV)" },
+    { "simbol": "Anion −1", "nilai": "OH⁻ hidroksida · NO₃⁻ nitrat · NO₂⁻ nitrit", "catatan": "CH₃COO⁻ asetat · ClO⁻ hipoklorit" },
+    { "simbol": "Anion −2", "nilai": "SO₄²⁻ sulfat · SO₃²⁻ sulfit · CO₃²⁻ karbonat", "catatan": "S²⁻ sulfida · O²⁻ oksida" },
+    { "simbol": "Anion −3", "nilai": "PO₄³⁻ fosfat · PO₃³⁻ fosfit · N³⁻ nitrida", "catatan": "Kation poliatomik umum: NH₄⁺ amonium" },
+    { "simbol": "Awalan 1–10", "nilai": "mono, di, tri, tetra, penta, heksa, hepta, okta, nona, deka", "catatan": "Digunakan pada kovalen biner & hidrat" }
+  ],
+  "fenomena": {
+    "pertanyaanPemantik": "Di pasaran kita sering mendengar batu kapur, kapur tohor, dan air kapur (kapur sirih). Semuanya sama-sama disebut 'kapur', padahal rumus dan sifat kimianya berbeda jauh. Mengapa kimia membutuhkan aturan penamaan resmi yang bebas tafsir?",
+    "narasi": [
+      "Nama sehari-hari sering membingungkan: ==batu kapur (CaCO₃)== tidak larut dan aman sebagai bahan bangunan, ==kapur tohor (CaO)== bereaksi melepaskan panas tinggi saat terkena air, sedangkan ==air kapur/kapur sirih (Ca(OH)₂)== bersifat basa. Hal serupa terjadi pada dua oksida besi: ==FeO (serbuk hitam)== dan ==Fe₂O₃ (serbuk merah karat)== memiliki rasio atom dan muatan besi yang berbeda.",
+      "Belum lagi ==kristal biru terusi (CuSO₄·5H₂O)== yang mengandung lima molekul air kristal di dalam kisinya. Melalui ==tata nama resmi IUPAC==, setiap rumus kimia hanya memiliki satu makna yang jelas dan setiap nama baku selalu merujuk pada tepat satu zat."
+    ],
+    "gambar": {
+      "src": "./assets/img/tata-nama-rumus-kimia-10/fenomena.webp",
+      "alt": "Ilustrasi editorial tiga sampel kapur di sisi kiri (batu kapur, serbuk kapur tohor, gelas kimia air kapur) dan tiga sampel mineral di sisi kanan (kristal biru terusi, serbuk hitam oksida besi(II), serbuk merah oksida besi(III)).",
+      "caption": "Enam zat anorganik nyata di laboratorium: trio kapur (kiri) dan kristal hidrat serta dua oksida besi dengan tingkat oksidasi berbeda (kanan).",
+      "credit": "Ilustrasi editorial PortalKimia",
+      "hotspots": [
+        {
+          "id": "tn-hs-caco3",
+          "x": 17,
+          "y": 27,
+          "label": "Batu Kapur (CaCO₃)",
+          "penjelasan": "Kalsium karbonat: garam ionik poliatomik tersusun dari Ca²⁺ dan CO₃²⁻ (netral 1 : 1), penyusun marmer dan cangkang kerang."
+        },
+        {
+          "id": "tn-hs-cao",
+          "x": 9,
+          "y": 58,
+          "label": "Kapur Tohor (CaO)",
+          "penjelasan": "Kalsium oksida: tersusun dari Ca²⁺ dan O²⁻. Hasil penyederhanaan FPB dari Ca₂O₂ menjadi CaO; bereaksi eksotermis dengan air."
+        },
+        {
+          "id": "tn-hs-caoh2",
+          "x": 44,
+          "y": 50,
+          "label": "Air Kapur / Kapur Sirih (Ca(OH)₂)",
+          "penjelasan": "Kalsium hidroksida: memakai tanda kurung karena terdapat 2 ion poliatomik OH⁻ untuk mengimbangi 1 ion Ca²⁺."
+        },
+        {
+          "id": "tn-hs-cuso4",
+          "x": 84,
+          "y": 26,
+          "label": "Terusi (CuSO₄·5H₂O)",
+          "penjelasan": "Tembaga(II) sulfat pentahidrat: warna biru azure muncul karena 5 molekul H₂O terikat sebagai air kristal di sekitar ion Cu²⁺."
+        },
+        {
+          "id": "tn-hs-feo",
+          "x": 56,
+          "y": 56,
+          "label": "Besi(II) Oksida (FeO)",
+          "penjelasan": "Oksida besi berwarna hitam pekat dengan bilangan oksidasi Fe = +2 (ditulis memakai angka Romawi II pada sistem Stock)."
+        },
+        {
+          "id": "tn-hs-fe2o3",
+          "x": 93,
+          "y": 58,
+          "label": "Besi(III) Oksida (Fe₂O₃)",
+          "penjelasan": "Oksida besi berwarna cokelat-merah karat (hematit) dengan bilangan oksidasi Fe = +3; berbeda sifat dari FeO."
+        }
+      ]
+    }
+  },
+  "langkahKonsep": [
+    {
+      "id": "k1",
+      "judul": "Netralitas Muatan & Penulisan Rumus Senyawa Ionik",
+      "layout": "split",
+      "paragraf": [
+        "Senyawa ionik tersusun atas ==kation (ion positif)== dan ==anion (ion negatif)== dalam kisi kristal yang secara keseluruhan harus ==netral secara listrik (jumlah muatan total = 0)==. Karena itu, rumus senyawa ionik merupakan rumus empiris yang menunjukkan perbandingan jumlah ion paling sederhana.",
+        "Untuk menulis rumus ionik dengan cepat, kamu dapat menukar nilai muatan kedua ion menjadi indeks bawah (metode silang), lalu ==wajib membagi kedua indeks dengan FPB-nya== jika masih bisa disederhanakan. Misalnya dari Ca²⁺ dan O²⁻ diperoleh rasio awal 2 : 2, yang harus disederhanakan menjadi CaO (bukan Ca₂O₂)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Prinsip 1 · Neraca Muatan Netral",
+          "syarat": "Berlaku untuk seluruh senyawa ionik netral (biner maupun poliatomik)",
+          "rumus": "n(kation) × (+m) + n(anion) × (−n) = 0 || [[n(kation)|n(anion)]] = [[n / FPB(m,n)|m / FPB(m,n)]]",
+          "kapanDipakai": "Menyusun rumus empiris dari pasangan ion",
+          "keterangan": [
+            { "simbol": "m", "arti": "besar muatan positif pada kation", "satuan": "tanpa satuan" },
+            { "simbol": "n", "arti": "besar muatan negatif pada anion", "satuan": "tanpa satuan" },
+            { "simbol": "FPB(m,n)", "arti": "faktor persekutuan terbesar dari m dan n", "satuan": "bilangan bulat" }
+          ],
+          "catatan": "Kation selalu ditulis lebih dahulu di sebelah kiri, diikuti anion di sebelah kanan. Indeks angka 1 tidak pernah ditulis."
+        }
+      ],
+      "visual": {
+        "tipe": "nomenclatureSim",
+        "config": {
+          "mode": "ionic-builder",
+          "defaultCation": "na",
+          "defaultAnion": "cl"
+        },
+        "caption": "Uji kombinasi kation dan anion (misal Ca²⁺ + O²⁻ atau Fe³⁺ + O²⁻) untuk mengamati penyederhanaan FPB dan keseimbangan muatan."
+      }
+    },
+    {
+      "id": "k2",
+      "judul": "Ionik Biner: Kation Muatan Tetap vs Muatan Ganda (Sistem Stock)",
+      "layout": "wide",
+      "paragraf": [
+        "Senyawa ionik biner hanya mengandung ==dua jenis unsur==: satu unsur logam (kation) dan satu unsur nonlogam (anion). Nama anion nonlogam dibentuk dari akar nama unsur ditambah akhiran ==-ida== (klorida, oksida, sulfida, nitrida).",
+        "Kesalahan paling sering adalah memakaikan angka Romawi atau awalan Yunani secara sembarangan. ==Kation bermuatan tetap tidak boleh diberi angka Romawi==, sedangkan ==logam bermuatan ganda wajib diberi angka Romawi dalam kurung== (Sistem Stock) tanpa spasi setelah nama logam untuk menunjukkan muatannya."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Perbedaan Aturan Kation Tetap vs Kation Muatan Ganda",
+          "kolom": ["Kelompok Kation", "Contoh Ion Utama", "Aturan Angka Romawi", "Contoh Rumus → Nama IUPAC"],
+          "baris": [
+            [
+              "Muatan Tetap",
+              "Gol. IA (Na⁺, K⁺), Gol. IIA (Mg²⁺, Ca²⁺), Al³⁺, Zn²⁺, Ag⁺",
+              "==Dilarang== memakai angka Romawi maupun awalan Yunani",
+              "NaCl → natrium klorida · ZnO → seng oksida · MgCl₂ → magnesium klorida"
+            ],
+            [
+              "Muatan Ganda (Sistem Stock)",
+              "Fe²⁺/Fe³⁺, Cu⁺/Cu²⁺, Sn²⁺/Sn⁴⁺, Pb²⁺/Pb⁴⁺, Hg₂²⁺/Hg²⁺",
+              "==Wajib== memakai angka Romawi sesuai muatan kation",
+              "FeO → besi(II) oksida · Fe₂O₃ → besi(III) oksida · CuCl₂ → tembaga(II) klorida"
+            ]
+          ],
+          "catatan": "Aturan praktis: angka Romawi menunjukkan besar muatan (biloks) kation, bukan jumlah atom logam pada rumus kimia! Pada Fe₂O₃ terdapat 2 atom Fe, tetapi muatan setiap Fe adalah +3 sehingga namanya besi(III) oksida."
+        },
+        {
+          "tipe": "formulaBox",
+          "judul": "Prinsip 2 · Menghitung Muatan Kation (Sistem Stock)",
+          "syarat": "Total bilangan oksidasi dalam senyawa netral selalu sama dengan nol",
+          "rumus": "(jumlah kation × biloks kation) + (jumlah anion × biloks anion) = 0",
+          "kapanDipakai": "Menentukan angka Romawi dari rumus kimia",
+          "keterangan": [
+            { "simbol": "biloks O", "arti": "umumnya −2 pada oksida normal", "satuan": "muatan formal" },
+            { "simbol": "biloks X", "arti": "halida (F, Cl, Br, I) = −1 pada ionik biner", "satuan": "muatan formal" },
+            { "simbol": "biloks S", "arti": "−2 pada senyawa sulfida biner", "satuan": "muatan formal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "judul": "Ionik Poliatomik & Aturan Tanda Kurung",
+      "layout": "split",
+      "paragraf": [
+        "Ion poliatomik adalah ==sekelompok atom yang berikatan kovalen dan bertindak sebagai satu kesatuan bermuatan==, seperti OH⁻ (hidroksida), NO₃⁻ (nitrat), SO₄²⁻ (sulfat), CO₃²⁻ (karbonat), PO₄³⁻ (fosfat), dan kation NH₄⁺ (amonium). Akhiran ==-at== umumnya menandakan jumlah atom oksigen lebih banyak daripada ==-it== (misalnya NO₃⁻ nitrat vs NO₂⁻ nitrit).",
+        "Saat menyusun rumus, ==tanda kurung wajib digunakan hanya jika jumlah ion poliatomik lebih dari satu==. Bila indeksnya tepat 1, tanda kurung tidak ditulis. Contoh: Ca(OH)₂ membutuhkan kurung karena ada dua gugus OH⁻, sedangkan NaOH tidak memakai kurung."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Mengapa Ca(OH)₂ Tidak Boleh Ditulis CaOH₂?",
+          "langkah": [
+            "Penulisan CaOH₂ bermakna 1 atom Ca, 1 atom O, dan 2 atom H — kehilangan satu atom O dan melanggar neraca muatan.",
+            "Dengan tanda kurung, Ca(OH)₂ menyatakan 1 ion Ca²⁺ (+2) berpasangan dengan 2 unit ion OH⁻ (2 × −1 = −2).",
+            "Total muatan: (+2) + (−2) = 0 (netral)."
+          ],
+          "kesimpulan": "Aturan aman: kurung dipasang pada satu paket ion poliatomik setiap kali indeks pengalinya ≥ 2."
+        },
+        {
+          "tipe": "comparisonTable",
+          "judul": "Daftar Cepat Akhiran -at vs -it",
+          "kolom": ["Anion (-at, O lebih banyak)", "Anion (-it, O lebih sedikit)", "Muatan"],
+          "baris": [
+            ["NO₃⁻ (nitrat)", "NO₂⁻ (nitrit)", "−1"],
+            ["SO₄²⁻ (sulfat)", "SO₃²⁻ (sulfit)", "−2"],
+            ["PO₄³⁻ (fosfat)", "PO₃³⁻ (fosfit)", "−3"],
+            ["ClO₃⁻ (klorat)", "ClO₂⁻ (klorit)", "−1"]
+          ]
+        }
+      ],
+      "visual": {
+        "tipe": "nomenclatureSim",
+        "config": {
+          "mode": "ionic-builder",
+          "defaultCation": "al",
+          "defaultAnion": "so4"
+        },
+        "caption": "Default aktif: Al³⁺ + SO₄²⁻ membentuk Al₂(SO₄)₃ (aluminium sulfat). Coba ubah ke Ca²⁺ + OH⁻ atau NH₄⁺ + SO₄²⁻."
+      }
+    },
+    {
+      "id": "k4",
+      "judul": "Senyawa Kovalen Biner: Awalan Yunani & Nama Trivial Baku",
+      "layout": "split",
+      "paragraf": [
+        "Senyawa kovalen biner terbentuk dari ==dua jenis unsur nonlogam== yang berbagi pasangan elektron. Karena dua nonlogam dapat bergabung dalam berbagai rasio (misalnya CO dan CO₂, atau NO₂ dan N₂O₄), ==jumlah setiap atom dinyatakan langsung dengan awalan Yunani== dan rumus molekulnya tidak disederhanakan dengan FPB.",
+        "Dua aturan penting yang sering menjebak: pertama, ==awalan mono- tidak pernah dipakai pada unsur pertama== (CO adalah karbon monoksida, bukan monokarbon monoksida). Kedua, ==huruf vokal ganda pada awalan yang bertemu 'oksida' diluluhkan== pada penamaan baku IUPAC (monoksida, bukan monooksida; untuk N₂O₄ dan N₂O₅ di buku ajar Indonesia lazim ditulis dinitrogen tetraoksida/tetroksida dan dinitrogen pentaoksida/pentoksida)."
+      ],
+      "blok": [
+        {
+          "tipe": "formulaBox",
+          "judul": "Prinsip 3 · Pola Tata Nama Kovalen Biner",
+          "syarat": "Khusus dua unsur nonlogam (bukan senyawa ionik logam + nonlogam)",
+          "rumus": "[awalan₁] nama nonlogam₁  +  [awalan₂] akar nonlogam₂-ida",
+          "kapanDipakai": "Menamai molekul seperti CO, CO₂, PCl₃, N₂O₅, SF₆",
+          "keterangan": [
+            { "simbol": "1 = mono-", "arti": "hanya untuk unsur kedua", "satuan": "dilarang di unsur 1" },
+            { "simbol": "2–5", "arti": "di-, tri-, tetra-, penta-", "satuan": "awalan Yunani" },
+            { "simbol": "6–10", "arti": "heksa-, hepta-, okta-, nona-, deka-", "satuan": "awalan Yunani" }
+          ],
+          "catatan": "Beberapa molekul kovalen memiliki nama trivial baku yang diterima secara internasional oleh IUPAC: H₂O (air), NH₃ (amonia), dan CH₄ (metana)."
+        }
+      ],
+      "visual": {
+        "tipe": "nomenclatureSim",
+        "config": {
+          "mode": "covalent-hydrates"
+        },
+        "caption": "Bandingkan pasangan senyawa yang paling sering tertukar: ionik vs kovalen, peluluhan monoksida, sistem Stock, dan hidrat."
+      }
+    },
+    {
+      "id": "k5",
+      "judul": "Asam (Biner & Oksi), Basa, dan Senyawa Hidrat",
+      "layout": "wide",
+      "paragraf": [
+        "Menurut Arrhenius dalam larutan berair (aq), ==asam melepaskan ion H⁺== sehingga rumusnya umumnya diawali huruf H, sedangkan ==basa umumnya mengandung ion hidroksida OH⁻==. Penting membedakan wujud fisik asam biner: HCl(g) disebut hidrogen klorida, sedangkan larutan berairnya ==HCl(aq) disebut asam klorida==.",
+        "Adapun ==senyawa hidrat== adalah garam kristal ionik yang mengikat sejumlah molekul air secara tetap di dalam struktur kristalnya. Jumlah molekul air dinyatakan dengan ==awalan Yunani diikuti kata 'hidrat'== setelah titik tengah (·) — titik tengah tersebut menandakan ikatan air kristal, bukan tanda perkalian matematika."
+      ],
+      "blok": [
+        {
+          "tipe": "comparisonTable",
+          "judul": "Ringkasan Tata Nama Asam, Basa, dan Senyawa Hidrat",
+          "kolom": ["Kategori", "Pola Nama IUPAC", "Contoh Rumus → Nama Resmi", "Catatan Kritis"],
+          "baris": [
+            [
+              "Asam Biner (tanpa O)",
+              "asam + akar nonlogam + -ida",
+              "HCl(aq) → asam klorida · H₂S(aq) → asam sulfida · HF(aq) → asam fluorida",
+              "Dalam fasa gas (g) dinamai kovalen: HCl(g) = hidrogen klorida"
+            ],
+            [
+              "Asam Oksi (dengan O)",
+              "asam + nama anion oksi (tanpa kata ion)",
+              "HNO₃ → asam nitrat · HNO₂ → asam nitrit · H₂SO₄ → asam sulfat · H₂SO₃ → asam sulfit",
+              "Terkait langsung dengan akhiran anion -at / -it"
+            ],
+            [
+              "Basa Hidroksida",
+              "nama kation (+ Romawi bila ganda) + hidroksida",
+              "NaOH → natrium hidroksida · Ca(OH)₂ → kalsium hidroksida · Fe(OH)₃ → besi(III) hidroksida",
+              "NH₃(aq) disebut larutan amonia (basa lemah)"
+            ],
+            [
+              "Senyawa Hidrat",
+              "nama garam anhidrat + [awalan]hidrat",
+              "CuSO₄·5H₂O → tembaga(II) sulfat pentahidrat · CaSO₄·2H₂O → kalsium sulfat dihidrat (gips)",
+              "H₂O netral (biloks 0), sehingga biloks logam tidak berubah"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k6",
+      "judul": "Pohon Keputusan IUPAC, Anti-Miskonsepsi, & Aplikasi Sehari-hari",
+      "layout": "wide",
+      "paragraf": [
+        "Sebelum menamai senyawa apa pun di soal atau label kemasan, ==selalu klasifikasikan dulu jenis zatnya==: apakah asam (diawali H dalam aq), senyawa ionik (kation logam atau NH₄⁺ + anion), kovalen biner (dua nonlogam), atau garam hidrat (memiliki ·xH₂O). Langkah klasifikasi tunggal ini mencegah hampir seluruh kesalahan umum."
+      ],
+      "blok": [
+        {
+          "tipe": "workedRule",
+          "judul": "Pohon Keputusan Cepat Penamaan Senyawa (4 Langkah)",
+          "langkah": [
+            "Ada tanda titik tengah (·xH₂O)? Beri nama garam anhidrat di depannya, lalu tambahkan [awalan Yunani]hidrat di belakang.",
+            "Diawali H dalam fasa larutan (aq)? Gunakan aturan Asam (asam biner berakhiran -ida, asam oksi mengikuti -at/-it).",
+            "Dimulai dari logam atau NH₄⁺? Gunakan aturan Ionik: cek apakah muatan kation ganda (perlu angka Romawi Stock?) dan apakah ada ion poliatomik > 1 (perlu kurung?). Jangan pernah pakai awalan di-/tri-.",
+            "Dua unsur nonlogam saja? Gunakan aturan Kovalen Biner dengan awalan Yunani (tanpa mono- pada unsur pertama)."
+          ],
+          "kesimpulan": "Klasifikasi ikatan terlebih dahulu adalah kunci 100% akurat dalam tata nama IUPAC."
+        },
+        {
+          "tipe": "misconceptionCards",
+          "judul": "4 Miskonsepsi Paling Sering Terjadi",
+          "item": [
+            {
+              "salah": "Menamai Fe₂O₃ sebagai 'dibesi trioksida' atau 'besi(II) oksida'.",
+              "benar": "besi(III) oksida",
+              "alasan": "Fe₂O₃ adalah senyawa ionik (tanpa awalan di-/tri-). Muatan total O adalah 3×(−2) = −6, sehingga 2 ion Fe menyumbang +6 (masing-masing Fe³⁺ → Romawi III)."
+            },
+            {
+              "salah": "Menamai CaCl₂ sebagai 'kalsium diklorida' atau 'kalsium(II) klorida'.",
+              "benar": "kalsium klorida",
+              "alasan": "Ca adalah logam Gol. IIA bermuatan tetap +2, sehingga tidak boleh memakai awalan Yunani maupun angka Romawi."
+            },
+            {
+              "salah": "Menulis rumus magnesium oksida sebagai Mg₂O₂.",
+              "benar": "MgO",
+              "alasan": "Rumus senyawa ionik adalah rumus empiris. Rasio 2 : 2 wajib disederhanakan dengan FPB(2,2) = 2 menjadi 1 : 1."
+            },
+            {
+              "salah": "Menulis rumus kalsium hidroksida sebagai CaOH₂.",
+              "benar": "Ca(OH)₂",
+              "alasan": "Ion hidroksida (OH⁻) bersifat poliatomik. Tanpa tanda kurung, angka 2 hanya mengikat atom H saja."
+            }
+          ]
+        },
+        {
+          "tipe": "applicationCards",
+          "judul": "Kimia di Sekitar Kita: Label Zat di Indonesia",
+          "item": [
+            {
+              "tag": "Konstruksi",
+              "konteks": "Tiga Jenis Kapur (CaCO₃, CaO, Ca(OH)₂)",
+              "penjelasan": "Batu kapur (kalsium karbonat) dibakar menghasilkan kapur tohor (kalsium oksida), yang bila ditambah air membentuk air kapur/kapur sirih (kalsium hidroksida) untuk cat tembok dan pengapuran tanah asam."
+            },
+            {
+              "tag": "Pertanian & Kolam",
+              "konteks": "Terusi Biru (CuSO₄·5H₂O)",
+              "penjelasan": "Tembaga(II) sulfat pentahidrat dipakai sebagai fungisida pertanian dan pengendali lumut kolam. Ketika dipanaskan, air kristalnya menguap menghasilkan serbuk putih anhidrat CuSO₄."
+            },
+            {
+              "tag": "Rumah Tangga & Otomotif",
+              "konteks": "Asam Cuka, Aki, dan Soda Kue",
+              "penjelasan": "Soda kue adalah natrium hidrogen karbonat / bikarbonat (NaHCO₃), air aki mengandung asam sulfat (H₂SO₄), sedangkan cuka dapur adalah larutan asam asetat (CH₃COOH)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contohSoal": [
+    {
+      "id": "cs-1",
+      "kategori": "perhitungan",
+      "judul": "Menyusun Rumus Ionik & Penyederhanaan FPB",
+      "soal": "Tentukan rumus kimia dan nama resmi IUPAC dari pasangan ion berikut: (a) Al³⁺ dengan SO₄²⁻, serta (b) Mg²⁺ dengan O²⁻.",
+      "diketahui": [
+        "Pasangan (a): kation Al³⁺ (muatan tetap +3) dan anion poliatomik SO₄²⁻ (−2).",
+        "Pasangan (b): kation Mg²⁺ (muatan tetap +2) dan anion O²⁻ (−2)."
+      ],
+      "strategi": "Seimbangkan total muatan menjadi 0 menggunakan metode silang yang disederhanakan dengan FPB. Pasang tanda kurung jika ion poliatomik berjumlah > 1.",
+      "langkahPenyelesaian": [
+        "(a) Al³⁺ dan SO₄²⁻: silang muatan memberi 2 ion Al³⁺ (+6) dan 3 ion SO₄²⁻ (−6). FPB(2,3) = 1 (tidak disederhanakan). Karena SO₄²⁻ poliatomik berjumlah 3 (> 1), wajib diberi kurung → Al₂(SO₄)₃.",
+        "Nama (a): Al adalah kation bermuatan tetap (+3), sehingga tidak memakai angka Romawi → aluminium sulfat.",
+        "(b) Mg²⁺ dan O²⁻: silang muatan memberi rasio 2 : 2. Karena FPB(2,2) = 2, bagi keduanya dengan 2 menjadi 1 : 1 → MgO (bukan Mg₂O₂).",
+        "Nama (b): Mg bermuatan tetap (+2) → magnesium oksida."
+      ],
+      "jawabanAkhir": "(a) Al₂(SO₄)₃ — aluminium sulfat; (b) MgO — magnesium oksida."
+    },
+    {
+      "id": "cs-2",
+      "kategori": "teori",
+      "judul": "Menentukan Angka Romawi Sistem Stock",
+      "soal": "Tentukan nama resmi IUPAC dari tiga oksida logam berikut: FeO, Fe₂O₃, dan ZnO. Jelaskan mengapa hanya dua di antaranya memakai angka Romawi.",
+      "diketahui": [
+        "Biloks O pada oksida normal = −2.",
+        "Besi (Fe) adalah logam transisi bermuatan ganda (+2 dan +3), sedangkan seng (Zn) bermuatan tetap (+2)."
+      ],
+      "strategi": "Gunakan prinsip Σ biloks = 0 untuk menghitung muatan setiap kation, lalu terapkan angka Romawi hanya pada kation bermuatan ganda.",
+      "langkahPenyelesaian": [
+        "FeO: biloks Fe + (−2) = 0 → biloks Fe = +2 → besi(II) oksida.",
+        "Fe₂O₃: 2 × (biloks Fe) + 3 × (−2) = 0 → 2 × biloks Fe = +6 → biloks Fe = +3 → besi(III) oksida.",
+        "ZnO: biloks Zn + (−2) = 0 → biloks Zn = +2. Karena Zn termasuk kation bermuatan tetap, angka Romawi tidak digunakan → seng oksida."
+      ],
+      "jawabanAkhir": "FeO = besi(II) oksida; Fe₂O₃ = besi(III) oksida; ZnO = seng oksida."
+    },
+    {
+      "id": "cs-3",
+      "kategori": "teori",
+      "judul": "Membedakan Penamaan Ionik vs Kovalen Biner",
+      "soal": "Berikan nama resmi IUPAC untuk CaCl₂, PCl₃, dan N₂O₅.",
+      "diketahui": [
+        "Ca adalah logam Gol. IIA; P, N, Cl, dan O adalah unsur nonlogam."
+      ],
+      "strategi": "Klasifikasikan dulu setiap senyawa sebagai ionik (logam + nonlogam) atau kovalen biner (nonlogam + nonlogam).",
+      "langkahPenyelesaian": [
+        "CaCl₂: logam + nonlogam → senyawa ionik. Ca bermuatan tetap (+2), tanpa awalan di- dan tanpa (II) → kalsium klorida.",
+        "PCl₃: nonlogam + nonlogam → senyawa kovalen biner. 1 atom P (tanpa mono-) dan 3 atom Cl (tri-) → fosforus triklorida.",
+        "N₂O₅: nonlogam + nonlogam → senyawa kovalen biner. 2 atom N (di-) dan 5 atom O (penta- / pent-) → dinitrogen pentaoksida (bentuk elisi IUPAC: dinitrogen pentoksida)."
+      ],
+      "jawabanAkhir": "CaCl₂ = kalsium klorida; PCl₃ = fosforus triklorida; N₂O₅ = dinitrogen pentaoksida (dinitrogen pentoksida)."
+    },
+    {
+      "id": "cs-4",
+      "kategori": "perhitungan",
+      "judul": "Biloks & Penamaan Senyawa Hidrat CuSO₄·5H₂O",
+      "soal": "Tentukan bilangan oksidasi tembaga (Cu) dan nama resmi IUPAC untuk kristal terusi CuSO₄·5H₂O.",
+      "diketahui": [
+        "Muatan ion poliatomik sulfat (SO₄²⁻) = −2.",
+        "Molekul air kristal (H₂O) bersifat netral (total muatan = 0)."
+      ],
+      "strategi": "Hitung muatan Cu dari neraca total senyawa netral, lalu gabungkan nama garam anhidrat dengan awalan Yunani untuk 5 molekul H₂O.",
+      "langkahPenyelesaian": [
+        "Neraca muatan: biloks Cu + (−2) + 5 × (0) = 0 → biloks Cu = +2.",
+        "Karena Cu merupakan logam bermuatan ganda (+1/+2), nama garam anhidratnya adalah tembaga(II) sulfat.",
+        "Lima molekul air kristal (5H₂O) diberi awalan Yunani penta- diikuti kata hidrat → pentahidrat."
+      ],
+      "jawabanAkhir": "Biloks Cu = +2; nama IUPAC: tembaga(II) sulfat pentahidrat."
+    },
+    {
+      "id": "cs-5",
+      "kategori": "penerapan",
+      "judul": "Identifikasi Tiga Jenis Kapur di Kehidupan Nyata",
+      "soal": "Seorang siswa melihat tiga bahan bangunan/laboratorium berlabel 'kapur': batu kapur untuk semen, kapur tohor yang terasa panas saat disiram air, dan air kapur untuk uji gas CO₂. Pasangkan masing-masing dengan rumus kimia dan nama IUPAC-nya.",
+      "diketahui": [
+        "Tiga zat kapur berbeda memiliki anion berbeda: CO₃²⁻, O²⁻, dan OH⁻."
+      ],
+      "strategi": "Identifikasi nama resmi masing-masing senyawa kalsium berdasarkan fungsinya dalam reaksi pengapuran.",
+      "langkahPenyelesaian": [
+        "Batu kapur (bahan semen/marmer, tidak larut dalam air): kalsium karbonat → CaCO₃.",
+        "Kapur tohor (padatan hasil pembakaran batu kapur yang bereaksi eksotermis dengan air): kalsium oksida → CaO.",
+        "Air kapur / kapur sirih (larutan/suspensi basa hasil reaksi CaO + H₂O): kalsium hidroksida → Ca(OH)₂."
+      ],
+      "jawabanAkhir": "Batu kapur = CaCO₃ (kalsium karbonat); kapur tohor = CaO (kalsium oksida); air kapur = Ca(OH)₂ (kalsium hidroksida)."
+    }
+  ],
+  "latihanMandiri": [
+    {
+      "id": "latihan-mandiri-1",
+      "kategori": "Rumus & Nama Ionik Poliatomik",
+      "tipe": "hitungan",
+      "soal": "Tentukan rumus empiris (termasuk penggunaan tanda kurung bila diperlukan) dan nama resmi IUPAC dari senyawa yang tersusun atas kation Fe³⁺ dan anion poliatomik SO₄²⁻. Tuliskan muatan ion yang diketahui, langkah penyetaraan muatan, dan hasil akhirnya."
+    },
+    {
+      "id": "latihan-mandiri-2",
+      "kategori": "Sistem Stock & Bilangan Oksidasi",
+      "tipe": "hitungan",
+      "soal": "Hitung bilangan oksidasi timah (Sn) dalam senyawa SnO₂ dengan menganggap biloks oksigen = −2, lalu tuliskan nama resmi IUPAC senyawa tersebut sesuai Sistem Stock."
+    },
+    {
+      "id": "latihan-mandiri-3",
+      "kategori": "Konversi Nama ke Rumus Kimia",
+      "tipe": "hitungan",
+      "soal": "Tuliskan rumus kimia yang tepat untuk: (a) magnesium fosfat (tersusun dari ion Mg²⁺ dan PO₄³⁻), dan (b) dinitrogen tetraoksida. Sertakan alasan penyederhanaan atau penggunaan awalan pada masing-masing bagian."
+    },
+    {
+      "id": "latihan-mandiri-4",
+      "kategori": "Konsep Ionik vs Kovalen Biner",
+      "tipe": "konsep",
+      "soal": "Jelaskan mengapa senyawa CaCl₂ tidak diberi awalan 'di-' (dinamai kalsium klorida), sedangkan CO₂ wajib memakai awalan 'di-' (dinamai karbon dioksida)."
+    },
+    {
+      "id": "latihan-mandiri-5",
+      "kategori": "Analisis Kesalahan Tata Nama",
+      "tipe": "konsep",
+      "soal": "Identifikasi dan perbaiki dua kesalahan berikut: (a) menulis rumus kalsium hidroksida sebagai CaOH₂, dan (b) menamai Al₂(SO₄)₃ sebagai aluminium(III) sulfat. Jelaskan alasan kimia untuk masing-masing perbaikan."
+    }
+  ],
+  "evaluasi": [
+    {
+      "q": "Rumus kimia senyawa ionik yang terbentuk dari ion Ca²⁺ dan PO₄³⁻ adalah ....",
+      "options": [
+        "CaPO₄",
+        "Ca₂(PO₄)₃",
+        "Ca₃(PO₄)₂",
+        "Ca₃PO₄₂",
+        "Ca(PO₄)₂"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nama resmi IUPAC untuk senyawa Fe₂O₃ adalah ....",
+      "options": [
+        "dibesi trioksida",
+        "besi(II) oksida",
+        "besi oksida",
+        "besi(III) oksida",
+        "besi(III) trioksida"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Pasangan rumus kimia dan nama IUPAC berikut yang benar adalah ....",
+      "options": [
+        "ZnO — seng(II) oksida",
+        "AlCl₃ — aluminium triklorida",
+        "MgCl₂ — magnesium klorida",
+        "Na₂O — dinatrium oksida",
+        "FeS — besi(III) sulfida"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nama resmi IUPAC untuk senyawa kovalen biner CO adalah ....",
+      "options": [
+        "monokarbon monoksida",
+        "karbon monooksida",
+        "karbon oksida",
+        "karbon monoksida",
+        "monokarbon oksida"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Penulisan rumus kimia yang benar untuk kalsium hidroksida (air kapur/kapur sirih) adalah ....",
+      "options": [
+        "CaOH₂",
+        "Ca(OH)₂",
+        "Ca₂OH",
+        "(CaOH)₂",
+        "CaO₂H"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Senyawa hidrat CuSO₄·5H₂O (terusi) memiliki nama resmi IUPAC ....",
+      "options": [
+        "tembaga sulfat pentahidrat",
+        "tembaga(I) sulfat pentahidrat",
+        "tembaga(II) sulfat heksahidrat",
+        "tembaga(II) sulfit pentahidrat",
+        "tembaga(II) sulfat pentahidrat"
+      ],
+      "answer": 4
+    },
+    {
+      "q": "Rumus kimia senyawa magnesium nitrida yang terbentuk dari ion Mg²⁺ dan N³⁻ adalah ....",
+      "options": [
+        "MgN",
+        "Mg₂N₃",
+        "Mg₃N₂",
+        "Mg(NO₃)₂",
+        "Mg(NO₂)₂"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Nama resmi IUPAC untuk larutan asam oksi HNO₃(aq) dan HNO₂(aq) secara berturut-turut adalah ....",
+      "options": [
+        "asam nitrat dan asam nitrit",
+        "asam nitrit dan asam nitrat",
+        "asam nitrida dan asam nitrit",
+        "hidrogen nitrat dan hidrogen nitrida",
+        "asam mononitrat dan asam dinitrit"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Mengapa rumus molekul N₂O₄ tidak disederhanakan menjadi NO₂, berbeda dengan Mg₂O₂ yang disederhanakan menjadi MgO?",
+      "options": [
+        "Karena atom oksigen pada N₂O₄ memiliki muatan −1",
+        "Karena N₂O₄ adalah senyawa kovalen sehingga rumusnya menyatakan jumlah atom nyata dalam satu molekul",
+        "Karena nitrogen termasuk golongan logam transisi",
+        "Karena NO₂ bukan senyawa kimia yang dapat terbentuk",
+        "Karena semua rumus kovalen wajib berangka genap"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Urutan rumus kimia untuk batu kapur, kapur tohor, dan air kapur secara berturut-turut adalah ....",
+      "options": [
+        "CaO, CaCO₃, Ca(OH)₂",
+        "Ca(OH)₂, CaO, CaCO₃",
+        "CaCO₃, Ca(OH)₂, CaO",
+        "CaCO₃, CaO, Ca(OH)₂",
+        "CaSO₄, CaO, Ca(OH)₂"
+      ],
+      "answer": 3
+    }
+  ],
+  "refleksi": [
+    {
+      "id": "refleksi-1",
+      "pertanyaan": "Aturan tata nama mana (angka Romawi Stock, tanda kurung poliatomik, awalan Yunani, atau hidrat) yang sebelumnya paling sering membuatmu ragu, dan bagaimana pohon keputusan membantumu membedakannya?"
+    },
+    {
+      "id": "refleksi-2",
+      "pertanyaan": "Carilah satu label bahan rumah tangga di sekitarmu (misalnya sabun, pasta gigi, pupuk, atau minuman) lalu tuliskan satu nama zat anorganik yang kamu temukan beserta perkiraan rumus kimianya."
+    }
+  ]
+}
