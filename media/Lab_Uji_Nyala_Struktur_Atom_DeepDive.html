@@ -19,7 +19,7 @@
       --text-muted: #94a3b8;
       --lcd-bg: #03131a;
       --lcd-text: #22d3ee;
-      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     * {
@@ -236,7 +236,7 @@
     }
 
     .lcd-val {
-      font-family: "Courier New", Courier, monospace;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
       font-size: 1.15rem;
       font-weight: 700;
       color: var(--lcd-text);
@@ -302,7 +302,7 @@
 
     .form-label .val {
       color: var(--accent-cyan);
-      font-family: monospace;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
       font-size: 0.85rem;
     }
 
@@ -436,7 +436,7 @@
 
     td {
       color: var(--text-main);
-      font-family: monospace;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     }
 
     footer {
@@ -504,7 +504,30 @@
       .nav-back-group { margin-right: 6px; }
     }
 
-  </style>
+  
+    /* PK Wave 3 Polish: JetBrains Mono, dark scrollbars, passive box clarity, responsive canvas */
+    :root { --pk-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+    * { scrollbar-width: thin; scrollbar-color: rgba(56, 178, 172, 0.35) rgba(15, 23, 42, 0.65); }
+    *::-webkit-scrollbar { width: 7px; height: 7px; }
+    *::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.55); border-radius: 999px; }
+    *::-webkit-scrollbar-thumb { background: rgba(56, 178, 172, 0.36); border-radius: 999px; }
+    *::-webkit-scrollbar-thumb:hover { background: rgba(56, 178, 172, 0.58); }
+    header { flex-wrap: wrap; gap: 10px; }
+    .viewport-canvas { width: 100%; height: auto; max-width: 100%; }
+    .lcd-panel { flex-wrap: wrap; gap: 10px 14px; cursor: default; }
+    .info-card { cursor: default; background: rgba(15, 23, 42, 0.52) !important; border: 1px dashed rgba(56, 178, 172, 0.38) !important; box-shadow: none !important; }
+    .struct-box { cursor: default; border-style: dashed !important; border-color: rgba(148, 163, 184, 0.32) !important; background: rgba(9, 13, 22, 0.68) !important; }
+    #pk-mobile-tabs .pk-mob-tab[data-pk-tab="data"] { display: none; }
+    @media (min-width: 1101px) {
+      body.pk-focus-hide-data main { grid-template-columns: 1fr 330px !important; }
+    }
+    @media (max-width: 640px) {
+      main { padding: 10px 12px !important; }
+      header { padding: 10px 12px !important; }
+    }
+</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -550,43 +573,7 @@
     </div>
   </header>
 <!-- PK-RELATED-MODULES-BAR-START -->
-<div id="pk-related-modules-bar" style="background:linear-gradient(90deg,rgba(6,78,59,0.55),rgba(15,23,42,0.92));border-bottom:1px solid rgba(16,185,129,0.28);padding:8px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;z-index:45;position:relative;">
-  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
-    <span style="font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.05em;margin-right:4px;">🔗 Modul Materi Terkait:</span>
-    <a href="Media_Pembelajaran_Kimia_Drive/Bilangan_Kuantum_10_Fase_E.html" data-pk-modfile="Bilangan_Kuantum_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Bilangan Kuantum <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Konfigurasi_Elektron_Mekanika_Kuantum_10_Fase_E.html" data-pk-modfile="Konfigurasi_Elektron_Mekanika_Kuantum_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Konfigurasi Elektron Mekanika Kuantum <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Konfigurasi_Elektron_Model_Bohr_10_Fase_E.html" data-pk-modfile="Konfigurasi_Elektron_Model_Bohr_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Konfigurasi Elektron Model Bohr <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Partikel_Atom_Isotop_Isobar_Isoton_10_Fase_E.html" data-pk-modfile="Partikel_Atom_Isotop_Isobar_Isoton_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Partikel Penyusun Atom, Notasi Unsur, Isotop, Isobar, & Isoton <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Periode_dan_Golongan_10_Fase_E.html" data-pk-modfile="Periode_dan_Golongan_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Periode dan Golongan <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Sejarah_Perkembangan_SPU_10_Fase_E.html" data-pk-modfile="Sejarah_Perkembangan_SPU_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Sejarah Perkembangan SPU <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Sifat_Keperiodikan_Unsur_10_Fase_E.html" data-pk-modfile="Sifat_Keperiodikan_Unsur_10_Fase_E.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Sifat Keperiodikan Unsur <span style="opacity:0.75;font-weight:500;">(Kelas 10)</span></a>
-  </div>
-  <a href="LaboratoriumVirtual.html" id="pk-back-hub-link" style="font-size:11px;font-weight:700;color:#cbd5e1;text-decoration:none;padding:4px 10px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(30,41,59,0.7);">← Semua 26 Lab Virtual</a>
-</div>
-<script>
-(function(){
-  var inDriveSubdir = window.location.pathname.indexOf('/Media_Pembelajaran_Kimia_Drive/') !== -1;
-  var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
-  var isLocal = window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname === '';
-  var links = document.querySelectorAll('#pk-related-modules-bar .pk-relmod-link');
-  for (var i = 0; i < links.length; i++) {
-    var mf = links[i].getAttribute('data-pk-modfile');
-    if (!mf) continue;
-    if (isGas) {
-      var base = window.location.href.split('?')[0];
-      links[i].href = base + '?page=' + encodeURIComponent(mf.replace(/\.html$/i, ''));
-    } else if (isLocal) {
-      if (inDriveSubdir) {
-        links[i].href = mf;
-      } else {
-        links[i].href = 'Media_Pembelajaran_Kimia_Drive/' + mf;
-      }
-    } else {
-      // Di GitHub Pages / hosting online: arahkan ke index.html?materi= agar ditarik langsung dari Google Drive
-      var baseStem = mf.replace(/\.html$/i, '');
-      links[i].href = 'index.html?materi=' + encodeURIComponent(baseStem);
-    }
-  }
-  var hubLink = document.getElementById('pk-back-hub-link');
-  if (hubLink && isGas) {
-    hubLink.href = window.location.href.split('?')[0] + '?page=LaboratoriumVirtual';
-  }
-})();
-</script>
+<!-- Digabungkan rapi ke popover Materi Terkait di dalam #pk-guide-bar -->
 <!-- PK-RELATED-MODULES-BAR-END -->
 
 
@@ -600,7 +587,7 @@
           <div class="stage-title" id="stageTitle">
             <span>🔥</span> UJI NYALA EMISI ATOM DENGAN PEMBAKAR BUNSEN
           </div>
-          <div id="stageSubBadge" style="font-size:0.75rem; color:#94a3b8; font-family:monospace;">
+          <div id="stageSubBadge" style="font-size:0.75rem; color:#94a3b8; font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;">
             SUHU NYALA: 1350 °C (API OKSIDASI BIRU)
           </div>
         </div>
@@ -746,7 +733,7 @@
 
       <!-- Theory Explanation Card -->
       <div class="info-card" id="panelTheory">
-        <strong>Uji Nyala Api & Teori Kuantum:</strong> Energi termal nyala Bunsen mengeksitasi elektron terluar kation logam ke tingkat energi yang lebih tinggi. Ketika elektron kembali turun ke tingkat energi dasar (*ground state*), energi dilepaskan seketika dalam bentuk foton cahaya tampak dengan panjang gelombang diskrit: $\Delta E = h \cdot \nu = \frac{h \cdot c}{\lambda}$.
+        <strong>Uji Nyala Api &amp; Teori Kuantum:</strong> Energi termal nyala Bunsen mengeksitasi elektron terluar kation logam ke tingkat energi lebih tinggi. Saat elektron kembali ke tingkat dasar (<em>ground state</em>), energi dilepaskan sebagai foton cahaya tampak diskrit:<div class="pk-formula-block">&Delta;E = h &middot; &nu; = <span class="pk-frac"><span class="pk-frac-num">h &middot; c</span><span class="pk-frac-den">&lambda;</span></span></div>
       </div>
 
       <!-- Observation History Table -->
@@ -1000,7 +987,7 @@
         document.getElementById('controlsBohr').style.display = 'block';
         stageTitle.innerHTML = '<span>⚛️</span> MODEL ATOM BOHR: EKSITASI & EMISI FOTON KUANTUM';
         subBadge.textContent = 'TRANSISI ELEKTRON ANTARKULIT ENERGI';
-        panelTheory.innerHTML = '<strong>Model Atom Bohr:</strong> Elektron mengelilingi inti pada tingkat energi stasioner tertentu ($n = 1, 2, 3...$). Energi foton yang dipancarkan tepat sama dengan selisih energi kedua lintasan: $\Delta E = E_2 - E_1 = h \\cdot \\nu = \\frac{h \\cdot c}{\\lambda}$.';
+        panelTheory.innerHTML = '<strong>Model Atom Bohr:</strong> Elektron mengelilingi inti pada tingkat energi stasioner tertentu (<strong>n = 1, 2, 3, ...</strong>). Energi foton yang dipancarkan tepat sama dengan selisih energi kedua lintasan:<div class="pk-formula-block">&Delta;E = E<sub>2</sub> &minus; E<sub>1</sub> = h &middot; &nu; = <span class="pk-frac"><span class="pk-frac-num">h &middot; c</span><span class="pk-frac-den">&lambda;</span></span></div>';
       } else if (mode === 'spectra') {
         document.getElementById('controlsSpectra').style.display = 'block';
         stageTitle.innerHTML = '<span>🌈</span> SPEKTROSKOP: SPEKTRUM EMISI GARIS DISKRIT';
@@ -1569,5 +1556,822 @@
     }
 
   </script>
+<!-- PK-LAB-UX-START -->
+<style id="pk-lab-ux-style">
+  :root {
+    --pk-ux-bg: rgba(15, 21, 28, 0.94);
+    --pk-ux-surface: #181f27;
+    --pk-ux-subtle: #202934;
+    --pk-ux-border: rgba(148, 163, 184, 0.22);
+    --pk-ux-ink: #f1f5f9;
+    --pk-ux-muted: #94a3b8;
+    --pk-ux-accent: #38b2ac;
+    --pk-ux-accent-deep: #0f5c59;
+    --pk-ux-accent-soft: rgba(56, 178, 172, 0.16);
+    --pk-ux-accent-border: rgba(56, 178, 172, 0.45);
+    --pk-ux-font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --pk-ux-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Formula helpers matching PortalKimia Media */
+  .pk-frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 0.22em;
+    line-height: 1.15;
+  }
+  .pk-frac-num {
+    padding: 0 0.3em 0.14em;
+    border-bottom: 1.5px solid currentColor;
+    font-size: 0.92em;
+  }
+  .pk-frac-den {
+    padding: 0.14em 0.3em 0;
+    font-size: 0.92em;
+  }
+  .pk-formula-block {
+    margin: 0.65rem 0;
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(56, 178, 172, 0.30);
+    text-align: center;
+    font-family: var(--pk-ux-mono);
+    font-size: 0.92rem;
+    color: #e2e8f0;
+    overflow-x: auto;
+  }
+
+  /* Keep lab header non-sticky so #pk-guide-bar is NEVER occluded when scrolling */
+  header, header.lab-header {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  /* Guided Stepper Bar */
+  #pk-guide-bar {
+    position: sticky;
+    top: 0;
+    z-index: 48;
+    width: 100%;
+    background: var(--pk-ux-bg);
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 8px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--pk-ux-font);
+    color: var(--pk-ux-ink);
+  }
+  @media (max-width: 1023px) {
+    #pk-guide-bar {
+      position: relative;
+      top: auto;
+    }
+  }
+  #pk-guide-bar.pk-collapsed {
+    display: none !important;
+  }
+  .pk-guide-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1 1 380px;
+  }
+  .pk-step-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .pk-step-pill {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .pk-step-pill:hover {
+    border-color: var(--pk-ux-accent);
+    color: var(--pk-ux-ink);
+  }
+  .pk-step-pill.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(56, 178, 172, 0.28);
+  }
+  .pk-step-pill.done {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent-border);
+    color: #5eead4;
+  }
+  .pk-step-copy {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .pk-step-title {
+    font-weight: 700;
+    color: #5eead4;
+    white-space: nowrap;
+  }
+  .pk-step-text {
+    color: #e2e8f0;
+  }
+  .pk-guide-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+  }
+  .pk-ux-btn {
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: #cbd5e1;
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+  .pk-ux-btn:hover {
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary:hover {
+    background: #13746f;
+  }
+  .pk-ux-btn.active {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent);
+    color: #5eead4;
+  }
+  .pk-ux-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Collapsible Related Modules Popover */
+  .pk-rel-wrap { position: relative; }
+  #pk-rel-popover {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: min(360px, 88vw);
+    padding: 10px;
+    border-radius: 12px;
+    background: #161d26;
+    border: 1px solid var(--pk-ux-accent-border);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+    z-index: 95;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+  }
+  #pk-rel-popover.open { display: flex; }
+  .pk-rel-head {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #5eead4;
+    font-weight: 700;
+    padding: 2px 4px;
+  }
+  .pk-rel-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    text-decoration: none;
+    color: #f1f5f9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+    transition: all 0.15s ease;
+  }
+  .pk-rel-item:hover {
+    border-color: var(--pk-ux-accent);
+    background: var(--pk-ux-accent-soft);
+    color: #99f6e4;
+  }
+  .pk-rel-item small {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    font-weight: 500;
+    color: #94a3b8;
+  }
+
+  /* Restore Guide Pill when collapsed */
+  #pk-guide-reopen {
+    position: fixed;
+    bottom: 14px;
+    left: 14px;
+    z-index: 80;
+    display: none;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--pk-ux-accent);
+    background: var(--pk-ux-accent-deep);
+    color: #ffffff;
+    font-family: var(--pk-ux-font);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    align-items: center;
+    gap: 6px;
+  }
+  #pk-guide-reopen.visible { display: inline-flex; }
+
+  /* Focus Mode */
+  @media (min-width: 961px) {
+    body.pk-focus-hide-data main {
+      grid-template-columns: 1fr 330px !important;
+    }
+    body.pk-focus-hide-data [data-pk-panel="data"] {
+      display: none !important;
+    }
+  }
+
+  /* Mobile/Tablet Tab Switcher (< 1024px) */
+  #pk-mobile-tabs {
+    display: none;
+    position: sticky;
+    top: 0;
+    z-index: 44;
+    background: #10161e;
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .pk-mob-tab {
+    flex: 1;
+    height: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pk-mob-tab.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  @media (max-width: 1023px) {
+    #pk-mobile-tabs { display: flex; }
+    body.pk-mob-tab-control [data-pk-panel="stage"],
+    body.pk-mob-tab-control [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-stage [data-pk-panel="control"],
+    body.pk-mob-tab-stage [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-data [data-pk-panel="control"],
+    body.pk-mob-tab-data [data-pk-panel="stage"] { display: none !important; }
+  }
+
+  /* Pulse highlight for active step target */
+  [data-pk-panel] {
+    scroll-margin-top: 96px;
+  }
+  @keyframes pkSpotPulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(56, 178, 172, 0.78), 0 0 0 3px rgba(56, 178, 172, 0.92);
+    }
+    50% {
+      box-shadow: 0 0 0 9px rgba(56, 178, 172, 0), 0 0 0 3px rgba(94, 234, 212, 1);
+    }
+  }
+  .pk-spot-highlight {
+    position: relative;
+    z-index: 40;
+    animation: pkSpotPulse 0.95s ease-in-out 3 !important;
+    outline: 2px solid #5eead4 !important;
+    outline-offset: 2px !important;
+  }
+
+  /* Quick-Start Welcome Modal */
+  #pk-quickstart-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(7, 10, 15, 0.74);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: var(--pk-ux-font);
+  }
+  #pk-quickstart-modal.open { display: flex; }
+  .pk-qs-card {
+    width: 100%;
+    max-width: 560px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: #151c24;
+    border: 1px solid rgba(56, 178, 172, 0.42);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    color: #f1f5f9;
+  }
+  .pk-qs-head {
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--pk-ux-border);
+    background: linear-gradient(135deg, rgba(15, 92, 89, 0.35), rgba(21, 28, 36, 0.95));
+  }
+  .pk-qs-kicker {
+    display: inline-block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 6px;
+  }
+  .pk-qs-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #ffffff;
+  }
+  .pk-qs-head p {
+    margin: 6px 0 0;
+    font-size: 12.8px;
+    line-height: 1.55;
+    color: #cbd5e1;
+  }
+  .pk-qs-body {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .pk-qs-zones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 520px) {
+    .pk-qs-zones { grid-template-columns: 1fr; }
+  }
+  .pk-qs-zone {
+    padding: 9px 10px;
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid var(--pk-ux-border);
+    font-size: 11.5px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .pk-qs-zone strong {
+    display: block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 2px;
+  }
+  .pk-qs-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pk-qs-steps li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .pk-qs-num {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--pk-ux-accent-deep);
+    border: 1px solid var(--pk-ux-accent);
+    color: #ffffff;
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .pk-qs-steps strong { color: #ffffff; display: block; font-size: 12.5px; }
+  .pk-qs-steps span { color: #cbd5e1; font-size: 12px; }
+  .pk-qs-foot {
+    padding: 13px 20px;
+    border-top: 1px solid var(--pk-ux-border);
+    background: #10161e;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pk-qs-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #94a3b8;
+    cursor: pointer;
+  }
+  .pk-qs-check input { accent-color: var(--pk-ux-accent); }
+</style>
+
+<script id="pk-lab-ux-script">
+(function () {
+  'use strict';
+  var CFG = {"labId":"uji-nyala-struktur-atom","title":"Lab Virtual: Struktur Atom & Uji Nyala Api","summary":"Identifikasi warna nyala kation logam dengan pembakar Bunsen & kaca kobalt, simulasikan transisi elektron Bohr, dan bandingkan spektrum emisi diskrit.","zones":[{"label":"Kiri · Eksperimen","desc":"Amati warna nyala Bunsen, orbit atom Bohr, dan pita spektrum emisi."},{"label":"Kanan · Kation","desc":"Pilih garam kation logam, masukkan kawat ose, atau filter kaca kobalt."},{"label":"Bawah · Kuantum","desc":"Baca panjang gelombang (λ), frekuensi (ν), dan energi foton (ΔE)."}],"steps":[{"title":"Pilih Mode Kuantum","instruction":"Gunakan tombol mode di atas: Uji Nyala Api, Model Atom Bohr, atau Spektrum Emisi.","target":".mode-nav","tab":"stage"},{"title":"Pilih Kation Logam","instruction":"Tentukan garam logam (Li⁺, Na⁺, K⁺, Cu²⁺, Ca²⁺, dll.) di panel kanan.","target":"aside.sidebar","tab":"control"},{"title":"Celupkan ke Nyala Bunsen","instruction":"Klik tombol masukkan kawat ose ke api (dan coba filter kaca kobalt untuk membedakan K⁺ dari Na⁺).","target":"#labCanvas","tab":"stage"},{"title":"Catat Energi Foton","instruction":"Amati warna nyala serta garis spektrum dan baca nilai λ (nm), ν, dan ΔE pada LCD bawah.","target":".lcd-panel","tab":"stage"}],"relatedModules":[{"file":"Bilangan_Kuantum_10_Fase_E.html","id":"bilangan-kuantum","title":"Bilangan Kuantum","grade":"Kelas 10"},{"file":"Konfigurasi_Elektron_Mekanika_Kuantum_10_Fase_E.html","id":"konfigurasi-kuantum","title":"Konfigurasi Elektron Mekanika Kuantum","grade":"Kelas 10"},{"file":"Konfigurasi_Elektron_Model_Bohr_10_Fase_E.html","id":"konfigurasi-bohr","title":"Konfigurasi Elektron Model Bohr","grade":"Kelas 10"},{"file":"Partikel_Atom_Isotop_Isobar_Isoton_10_Fase_E.html","id":"partikel-atom-isotop-10","title":"Partikel Penyusun Atom, Notasi Unsur, Isotop, Isobar, & Isoton","grade":"Kelas 10"},{"file":"Periode_dan_Golongan_10_Fase_E.html","id":"periode-golongan","title":"Periode dan Golongan","grade":"Kelas 10"},{"file":"Sejarah_Perkembangan_SPU_10_Fase_E.html","id":"sejarah-spu","title":"Sejarah Perkembangan SPU","grade":"Kelas 10"},{"file":"Sifat_Keperiodikan_Unsur_10_Fase_E.html","id":"sifat-keperiodikan","title":"Sifat Keperiodikan Unsur","grade":"Kelas 10"}],"panels":{"control":"aside.sidebar","stage":"section.stage-container","data":".info-card"},"gridSelector":"main"};
+  var STORAGE_SEEN = 'pk_lab_qs_seen_' + CFG.labId;
+  var currentStep = 0;
+  var maxVisited = 0;
+  var focusMode = false;
+  var mobileTab = 'stage';
+  var spotTimer = null;
+
+  function resolveModuleHref(mod) {
+    var baseName = String(mod.file || '').replace(/\.html$/i, '');
+    var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
+    if (isGas) {
+      var base = window.location.href.split('?')[0];
+      return base + '?page=' + encodeURIComponent(baseName);
+    }
+    if (mod.id) {
+      return './reader.html?id=' + encodeURIComponent(mod.id) + '&media=' + encodeURIComponent(mod.id) + '&title=' + encodeURIComponent(mod.title || '');
+    }
+    return './index.html?materi=' + encodeURIComponent(baseName);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function tagPanels() {
+    if (CFG.panels.control) {
+      var c = document.querySelector(CFG.panels.control);
+      if (c) c.setAttribute('data-pk-panel', 'control');
+    }
+    if (CFG.panels.stage) {
+      var s = document.querySelector(CFG.panels.stage);
+      if (s) s.setAttribute('data-pk-panel', 'stage');
+    }
+    if (CFG.panels.data) {
+      var d = document.querySelector(CFG.panels.data);
+      if (d) d.setAttribute('data-pk-panel', 'data');
+    }
+  }
+
+  function triggerResize() {
+    window.requestAnimationFrame(function () {
+      window.dispatchEvent(new Event('resize'));
+    });
+  }
+
+  function applyFocusState() {
+    var hideData = focusMode && currentStep < 2;
+    document.body.classList.toggle('pk-focus-hide-data', hideData);
+    var btn = document.getElementById('pk-ux-focus-btn');
+    if (btn) {
+      btn.classList.toggle('active', focusMode);
+      btn.textContent = focusMode ? 'Mode Fokus: ON' : 'Mode Fokus';
+    }
+    triggerResize();
+  }
+
+  function applyMobileTab(tab) {
+    mobileTab = tab;
+    document.body.classList.remove('pk-mob-tab-control', 'pk-mob-tab-stage', 'pk-mob-tab-data');
+    document.body.classList.add('pk-mob-tab-' + tab);
+    var btns = document.querySelectorAll('.pk-mob-tab');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', btns[i].getAttribute('data-pk-tab') === tab);
+    }
+    triggerResize();
+  }
+
+  function highlightStepTarget(stepIdx) {
+    var step = CFG.steps[stepIdx];
+    if (!step) return;
+    if (window.innerWidth < 1024 && step.tab) {
+      applyMobileTab(step.tab);
+    }
+    if (focusMode && step.tab === 'data') {
+      document.body.classList.remove('pk-focus-hide-data');
+      triggerResize();
+    }
+    var target = step.target ? document.querySelector(step.target) : null;
+    if (!target) return;
+    var prev = document.querySelectorAll('.pk-spot-highlight');
+    for (var i = 0; i < prev.length; i++) prev[i].classList.remove('pk-spot-highlight');
+    if (spotTimer) clearTimeout(spotTimer);
+    var rect = target.getBoundingClientRect();
+    var isMobile = window.innerWidth < 1024;
+    // On desktop, only scroll if the target's top is completely out of view so #pk-guide-bar stays visible
+    if (isMobile && (rect.top < 80 || rect.bottom > window.innerHeight)) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+    } else if (!isMobile && (rect.top < 0 || rect.top > window.innerHeight - 100)) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+    }
+    target.classList.add('pk-spot-highlight');
+    spotTimer = setTimeout(function () {
+      target.classList.remove('pk-spot-highlight');
+    }, 2800);
+  }
+
+  function renderStepper() {
+    var pills = document.getElementById('pk-step-pills');
+    var titleEl = document.getElementById('pk-step-title');
+    var textEl = document.getElementById('pk-step-text');
+    var prevBtn = document.getElementById('pk-ux-prev');
+    var nextBtn = document.getElementById('pk-ux-next');
+    if (!pills || !titleEl || !textEl) return;
+
+    pills.innerHTML = CFG.steps.map(function (st, idx) {
+      var cls = 'pk-step-pill';
+      if (idx === currentStep) cls += ' active';
+      else if (idx <= maxVisited && idx < currentStep) cls += ' done';
+      var label = (idx < currentStep && idx <= maxVisited) ? '&#10003;' : String(idx + 1);
+      return '<button type="button" class="' + cls + '" data-pk-step="' + idx + '" title="Langkah ' + (idx + 1) + ': ' + esc(st.title) + '">' + label + '</button>';
+    }).join('');
+
+    var cur = CFG.steps[currentStep];
+    titleEl.textContent = 'Langkah ' + (currentStep + 1) + '/' + CFG.steps.length + ': ' + cur.title;
+    textEl.textContent = cur.instruction;
+
+    if (prevBtn) prevBtn.disabled = currentStep === 0;
+    if (nextBtn) {
+      nextBtn.textContent = currentStep >= CFG.steps.length - 1 ? 'Selesai ✓' : 'Lanjut →';
+    }
+    applyFocusState();
+  }
+
+  function goToStep(idx, shouldHighlight) {
+    if (idx < 0) idx = 0;
+    if (idx >= CFG.steps.length) idx = CFG.steps.length - 1;
+    currentStep = idx;
+    if (idx > maxVisited) maxVisited = idx;
+    renderStepper();
+    if (shouldHighlight) highlightStepTarget(idx);
+  }
+
+  function mount() {
+    tagPanels();
+    var header = document.querySelector('header');
+    if (!header) return;
+
+    // 1. Build Guide Bar
+    var bar = document.createElement('div');
+    bar.id = 'pk-guide-bar';
+    var relCount = CFG.relatedModules.length;
+    var relHtml = '';
+    if (relCount > 0) {
+      relHtml =
+        '<div class="pk-rel-wrap">' +
+          '<button type="button" id="pk-rel-toggle" class="pk-ux-btn" aria-expanded="false">Materi Terkait (' + relCount + ') ▾</button>' +
+          '<div id="pk-rel-popover" role="menu">' +
+            '<div class="pk-rel-head">Bacaan PortalKimia Media</div>' +
+            CFG.relatedModules.map(function (m) {
+              return '<a class="pk-rel-item" href="' + esc(resolveModuleHref(m)) + '">' +
+                esc(m.title) +
+                (m.grade ? '<small>' + esc(m.grade) + ' &middot; Buka di Reader →</small>' : '<small>Buka di Reader →</small>') +
+              '</a>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+    }
+
+    bar.innerHTML =
+      '<div class="pk-guide-left">' +
+        '<div class="pk-step-pills" id="pk-step-pills"></div>' +
+        '<div class="pk-step-copy">' +
+          '<span class="pk-step-title" id="pk-step-title"></span>' +
+          '<span class="pk-step-text" id="pk-step-text"></span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pk-guide-actions">' +
+        '<button type="button" id="pk-ux-spot" class="pk-ux-btn" title="Sorot area kerja untuk langkah ini">Tunjukkan Area</button>' +
+        '<button type="button" id="pk-ux-prev" class="pk-ux-btn" title="Langkah sebelumnya">←</button>' +
+        '<button type="button" id="pk-ux-next" class="pk-ux-btn primary">Lanjut →</button>' +
+        '<button type="button" id="pk-ux-focus-btn" class="pk-ux-btn" title="Sembunyikan panel kanan pada Langkah 1-2 agar layar lebih lega">Mode Fokus</button>' +
+        relHtml +
+        '<button type="button" id="pk-ux-qs-btn" class="pk-ux-btn" title="Buka ringkasan awal praktikum">? Mulai dari Awal</button>' +
+        '<button type="button" id="pk-ux-hide" class="pk-ux-btn" title="Sembunyikan bar panduan">Sembunyikan</button>' +
+      '</div>';
+
+    // 2. Build Mobile Tabs
+    var mobTabs = document.createElement('div');
+    mobTabs.id = 'pk-mobile-tabs';
+    mobTabs.innerHTML =
+      '<button type="button" class="pk-mob-tab" data-pk-tab="control">1. Kontrol</button>' +
+      '<button type="button" class="pk-mob-tab active" data-pk-tab="stage">2. Simulasi</button>' +
+      '<button type="button" class="pk-mob-tab" data-pk-tab="data">3. Data &amp; Grafik</button>';
+
+    header.insertAdjacentElement('afterend', mobTabs);
+    header.insertAdjacentElement('afterend', bar);
+
+    // 3. Restore Pill
+    var reopen = document.createElement('button');
+    reopen.id = 'pk-guide-reopen';
+    reopen.type = 'button';
+    reopen.innerHTML = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+    document.body.appendChild(reopen);
+
+    // 4. Quick-Start Modal
+    var modal = document.createElement('div');
+    modal.id = 'pk-quickstart-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.innerHTML =
+      '<div class="pk-qs-card">' +
+        '<div class="pk-qs-head">' +
+          '<span class="pk-qs-kicker">Panduan Memulai Praktikum</span>' +
+          '<h2>' + esc(CFG.title) + '</h2>' +
+          '<p>' + esc(CFG.summary) + '</p>' +
+        '</div>' +
+        '<div class="pk-qs-body">' +
+          '<div class="pk-qs-zones">' +
+            CFG.zones.map(function (z) {
+              return '<div class="pk-qs-zone"><strong>' + esc(z.label) + '</strong>' + esc(z.desc) + '</div>';
+            }).join('') +
+          '</div>' +
+          '<ol class="pk-qs-steps">' +
+            CFG.steps.map(function (st, i) {
+              return '<li><span class="pk-qs-num">' + (i + 1) + '</span><div><strong>' + esc(st.title) + '</strong><span>' + esc(st.instruction) + '</span></div></li>';
+            }).join('') +
+          '</ol>' +
+        '</div>' +
+        '<div class="pk-qs-foot">' +
+          '<label class="pk-qs-check"><input type="checkbox" id="pk-qs-dont-show" /> Jangan tampilkan otomatis lagi</label>' +
+          '<div style="display:flex;gap:8px;">' +
+            '<button type="button" id="pk-qs-close" class="pk-ux-btn">Tutup</button>' +
+            '<button type="button" id="pk-qs-start" class="pk-ux-btn primary">Mulai Langkah 1 →</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(modal);
+
+    function openQs() {
+      modal.classList.add('open');
+    }
+    function closeQs() {
+      var cb = document.getElementById('pk-qs-dont-show');
+      if (cb && cb.checked) {
+        try { localStorage.setItem(STORAGE_SEEN, '1'); } catch (e) {}
+      }
+      modal.classList.remove('open');
+    }
+
+    // Event bindings
+    bar.addEventListener('click', function (e) {
+      var pill = e.target.closest('[data-pk-step]');
+      if (pill) {
+        goToStep(parseInt(pill.getAttribute('data-pk-step'), 10), true);
+      }
+    });
+    document.getElementById('pk-ux-spot').addEventListener('click', function () {
+      highlightStepTarget(currentStep);
+    });
+    document.getElementById('pk-ux-prev').addEventListener('click', function () {
+      goToStep(currentStep - 1, true);
+    });
+    document.getElementById('pk-ux-next').addEventListener('click', function () {
+      if (currentStep < CFG.steps.length - 1) {
+        goToStep(currentStep + 1, true);
+      } else {
+        bar.classList.add('pk-collapsed');
+        reopen.textContent = 'Panduan Selesai ✓ (Buka)';
+        reopen.classList.add('visible');
+      }
+    });
+    document.getElementById('pk-ux-focus-btn').addEventListener('click', function () {
+      focusMode = !focusMode;
+      applyFocusState();
+    });
+    document.getElementById('pk-ux-qs-btn').addEventListener('click', openQs);
+    document.getElementById('pk-ux-hide').addEventListener('click', function () {
+      bar.classList.add('pk-collapsed');
+      reopen.textContent = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+      reopen.classList.add('visible');
+      triggerResize();
+    });
+    reopen.addEventListener('click', function () {
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      triggerResize();
+    });
+
+    var relToggle = document.getElementById('pk-rel-toggle');
+    var relPop = document.getElementById('pk-rel-popover');
+    if (relToggle && relPop) {
+      relToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = relPop.classList.toggle('open');
+        relToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function (e) {
+        if (!relPop.contains(e.target) && e.target !== relToggle) {
+          relPop.classList.remove('open');
+          relToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    mobTabs.addEventListener('click', function (e) {
+      var tabBtn = e.target.closest('[data-pk-tab]');
+      if (tabBtn) applyMobileTab(tabBtn.getAttribute('data-pk-tab'));
+    });
+
+    document.getElementById('pk-qs-close').addEventListener('click', closeQs);
+    document.getElementById('pk-qs-start').addEventListener('click', function () {
+      closeQs();
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      goToStep(0, true);
+    });
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeQs();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeQs();
+    });
+
+    // Initial render
+    applyMobileTab('stage');
+    renderStepper();
+
+    var seen = false;
+    try { seen = localStorage.getItem(STORAGE_SEEN) === '1'; } catch (e) {}
+    if (!seen) {
+      openQs();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+})();
+</script>
+<!-- PK-LAB-UX-END -->
 </body>
 </html>

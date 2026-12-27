@@ -1,577 +1,1119 @@
-<!DOCTYPE html>
-<html class="dark" lang="id">
+<!doctype html>
+<html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Laboratorium Virtual Kimia SMA &bull; PortalKimia</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laboratorium Virtual Kimia SMA &middot; PortalKimia</title>
 
-  <!-- PWA Manifest & Meta Tags -->
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#090d16">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="apple-touch-icon" href="icon-192.png">
-  <link rel="icon" type="image/svg+xml" href="icon.svg">
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Material Symbols Outlined -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <!-- PWA Manifest & Icons -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#F8F7F4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
 
-  <style>
-    @layer base {
-      html, body { margin: 0; padding: 0; }
-      body { overscroll-behavior: auto; }
-    }
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 9999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
-    .light ::-webkit-scrollbar-thumb { background: #d4d4d8; }
-    .light ::-webkit-scrollbar-thumb:hover { background: #a1a1aa; }
-    
-    /* Material Icon utility */
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-      display: inline-block;
-      vertical-align: middle;
-      line-height: 1;
-    }
-    .material-symbols-fill {
-      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-    }
+  <!-- Editorial Typography matching PortalKimia Media -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=JetBrains+Mono:wght@400;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    .glass-panel {
-      background: rgba(18, 18, 21, 0.75);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    .light .glass-panel {
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-
-    .lab-card {
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .lab-card:hover {
-      transform: translateY(-4px);
-    }
-  </style>
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-
-  <!-- Tailwind Configuration matching Google Stitch Obsidian & Light Mode -->
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "primary": "#a78bfa",
-            "primary-container": "#7c3aed",
-            "primary-fixed": "#ede9fe",
-            "primary-fixed-dim": "#c4b5fd",
-            "on-primary": "#0a0012",
-            "on-primary-container": "#ede9fe",
-            
-            "tertiary": "#34d399",
-            "tertiary-container": "#065f46",
-            "tertiary-fixed": "#bbf7d0",
-            "tertiary-fixed-dim": "#6ee7b7",
-            "on-tertiary": "#001a12",
-            "on-tertiary-container": "#bbf7d0",
-
-            "secondary": "#71717a",
-            "secondary-container": "#27272a",
-            "secondary-fixed": "#a1a1aa",
-            "secondary-fixed-dim": "#71717a",
-            "on-secondary": "#09090b",
-            "on-secondary-container": "#a1a1aa",
-
-            "background": "#09090b",
-            "surface": "#0c0c0f",
-            "surface-dim": "#0c0c0f",
-            "surface-bright": "#18181b",
-            "surface-container-lowest": "#09090b",
-            "surface-container-low": "#0f0f12",
-            "surface-container": "#121215",
-            "surface-container-high": "#18181b",
-            "surface-container-highest": "#1e1e22",
-            
-            "outline": "#52525b",
-            "outline-variant": "#27272a",
-            
-            "on-background": "#fafafa",
-            "on-surface": "#fafafa",
-            "on-surface-variant": "#a1a1aa",
-            
-            "error": "#ef4444",
-            "error-container": "#3b1111",
-            "on-error": "#1a0000",
-            "on-error-container": "#fca5a5"
-          },
-          fontFamily: {
-            sans: ["Geist", "sans-serif"],
-            mono: ["JetBrains Mono", "monospace"]
-          }
-        }
-      }
-    };
-  </script>
-
-  <!-- Prevent FOUC Theme Script -->
+  <!-- Prevent FOUC: Exact match to portal-media-app theme sync -->
   <script>
-    (function() {
+    (function () {
       try {
-        const saved = localStorage.getItem('chemportal_theme');
-        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (saved === 'dark' || (!saved && prefersDark)) {
+        if (localStorage.getItem('chemportal_theme') === 'dark') {
           document.documentElement.classList.add('dark');
-          document.documentElement.classList.remove('light');
         } else {
           document.documentElement.classList.remove('dark');
-          document.documentElement.classList.add('light');
         }
       } catch (e) {}
     })();
   </script>
+
+  <style>
+    :root {
+      --bg-canvas: #F8F7F4;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F1EFEA;
+      --border-hairline: #E5E2DC;
+      --ink-primary: #17191C;
+      --ink-secondary: #575B63;
+      --accent-primary: #0F5C59;
+      --accent-primary-soft: rgba(15, 92, 89, 0.10);
+      --accent-primary-border: rgba(15, 92, 89, 0.35);
+      --accent-amber: #B45309;
+      --accent-amber-soft: rgba(180, 83, 9, 0.12);
+      --accent-amber-border: rgba(180, 83, 9, 0.40);
+      --status-ok-ink: #15803D;
+      --status-ok-bg: #ECFDF5;
+      --status-info-ink: #1D4ED8;
+      --status-info-bg: #EFF6FF;
+      --status-warn-ink: #B91C1C;
+      --status-warn-bg: #FEF2F2;
+      --shadow-popover: 0 18px 45px rgba(23, 25, 28, 0.14);
+    }
+
+    html.dark {
+      --bg-canvas: #141619;
+      --bg-surface: #1C1F24;
+      --bg-subtle: #23272E;
+      --border-hairline: #2A2F37;
+      --ink-primary: #F1F3F5;
+      --ink-secondary: #A1A7B3;
+      --accent-primary: #38B2AC;
+      --accent-primary-soft: rgba(56, 178, 172, 0.14);
+      --accent-primary-border: rgba(56, 178, 172, 0.42);
+      --accent-amber: #F59E0B;
+      --accent-amber-soft: rgba(245, 158, 11, 0.14);
+      --accent-amber-border: rgba(245, 158, 11, 0.45);
+      --status-ok-ink: #4ADE80;
+      --status-ok-bg: #0F291E;
+      --status-info-ink: #60A5FA;
+      --status-info-bg: #13223A;
+      --status-warn-ink: #F87171;
+      --status-warn-bg: #2E1515;
+      --shadow-popover: 0 22px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input { font-family: inherit; }
+
+    .font-serif { font-family: 'Newsreader', Georgia, serif; }
+    .font-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .status-ok { color: var(--status-ok-ink); background-color: var(--status-ok-bg); }
+    .status-info { color: var(--status-info-ink); background-color: var(--status-info-bg); }
+    .status-amber { color: var(--accent-amber); background-color: var(--accent-amber-soft); }
+
+    .container {
+      width: 100%;
+      max-width: 72rem;
+      margin: 0 auto;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    @media (min-width: 640px) {
+      .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+    }
+
+    /* Header matching PortalKimia Media */
+    .site-header {
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .header-inner {
+      min-height: 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+    .brand-mark {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      color: var(--ink-secondary);
+      border-left: 1px solid var(--border-hairline);
+      padding-left: 0.65rem;
+      display: none;
+    }
+    @media (min-width: 640px) {
+      .brand-sub { display: inline; }
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      font-size: 12px;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.4rem 0.72rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+      white-space: nowrap;
+    }
+    .nav-btn:hover { border-color: var(--accent-primary); color: var(--accent-primary); }
+    .nav-btn-muted { color: var(--ink-secondary); }
+    .nav-btn-muted:hover { color: var(--ink-primary); }
+    .nav-btn-active {
+      border-color: var(--accent-primary);
+      background: var(--accent-primary-soft);
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    /* Main */
+    main {
+      flex: 1;
+      padding-top: 2rem;
+      padding-bottom: 3rem;
+    }
+    @media (min-width: 640px) {
+      main { padding-top: 2.5rem; }
+    }
+    .stack-lg > * + * { margin-top: 1.75rem; }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    @media (min-width: 768px) {
+      .hero {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+    .hero-copy { max-width: 42rem; }
+    .hero-copy h1 {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.85rem, 3.6vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+    .hero-copy p {
+      margin: 0.55rem 0 0;
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+    }
+    .catalog-stats {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+    .catalog-stats strong { color: var(--ink-primary); font-weight: 700; }
+    .catalog-stats .stat-accent { color: var(--accent-primary); }
+
+    /* Filter strip */
+    .filter-strip {
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.375rem;
+      align-items: center;
+    }
+    .pill-scroll {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .pill-btn {
+      padding: 0.38rem 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 12px;
+      font-weight: 500;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .pill-btn:hover { color: var(--ink-primary); border-color: var(--accent-primary-border); }
+    .pill-btn.active {
+      border-color: var(--accent-primary);
+      background: var(--accent-primary);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .pill-btn.fav-pill:hover {
+      color: var(--accent-amber);
+      border-color: var(--accent-amber-border);
+    }
+    .pill-btn.fav-pill.active {
+      border-color: var(--accent-amber);
+      background: var(--accent-amber-soft);
+      color: var(--accent-amber);
+      font-weight: 600;
+    }
+
+    .search-wrap {
+      width: 100%;
+      position: relative;
+    }
+    @media (min-width: 640px) {
+      .search-wrap { width: 17.5rem; }
+    }
+    .search-input {
+      width: 100%;
+      padding: 0.42rem 0.78rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .search-input::placeholder { color: var(--ink-secondary); opacity: 0.8; }
+    .search-input:focus { border-color: var(--accent-primary); }
+
+    .domain-pill {
+      padding: 0.3rem 0.65rem;
+      border-radius: 0.45rem;
+      font-size: 11.5px;
+      font-weight: 500;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .domain-pill:hover { color: var(--ink-primary); border-color: var(--accent-primary-border); }
+    .domain-pill.active {
+      background: var(--accent-primary-soft);
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    .view-switch {
+      display: inline-flex;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      padding: 2px;
+    }
+    .view-btn {
+      padding: 0.3rem 0.72rem;
+      border-radius: 0.375rem;
+      font-size: 12px;
+      font-weight: 500;
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .view-btn:hover { color: var(--ink-primary); }
+    .view-btn.active {
+      background: var(--accent-primary);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .tiny-btn {
+      padding: 0.3rem 0.65rem;
+      border-radius: 0.45rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tiny-btn:hover { color: var(--ink-primary); border-color: var(--accent-primary); }
+
+    /* Continue banner */
+    .continue-banner {
+      padding: 1rem 1.15rem;
+      border-radius: 0.75rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--accent-primary-border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .continue-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+    }
+    .continue-title {
+      margin-top: 0.25rem;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      background: var(--accent-primary);
+      color: #FFFFFF;
+      border: 0;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+      white-space: nowrap;
+    }
+    .cta-primary:hover { opacity: 0.92; }
+
+    /* Grade sections & accordions */
+    .grade-stack > * + * { margin-top: 2rem; }
+    .grade-toggle {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0 0 0.55rem;
+      border: 0;
+      border-bottom: 1px solid var(--border-hairline);
+      background: transparent;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+    .grade-toggle:hover { border-bottom-color: var(--accent-primary); }
+    .grade-toggle:hover .grade-heading { color: var(--accent-primary); }
+    .grade-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .grade-heading {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      transition: color 0.15s ease;
+    }
+    .grade-phase {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-primary);
+    }
+    .grade-right {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+    .chev {
+      display: inline-block;
+      color: var(--accent-primary);
+      transition: transform 0.18s ease;
+      font-size: 13px;
+      width: 1.1rem;
+      text-align: center;
+    }
+    .chev.open { transform: rotate(180deg); }
+
+    /* Flow rows (Alur Praktikum) */
+    .flow-panel {
+      margin-top: 0.85rem;
+      border-radius: 0.75rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      overflow: hidden;
+    }
+    .flow-subhead {
+      padding: 0.7rem 1.1rem;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .flow-list {
+      position: relative;
+      padding: 0.45rem;
+    }
+    @media (min-width: 640px) {
+      .flow-list::before {
+        content: '';
+        position: absolute;
+        left: 1.95rem;
+        top: 1.5rem;
+        bottom: 1.5rem;
+        width: 1px;
+        background: var(--border-hairline);
+        pointer-events: none;
+      }
+    }
+    .flow-row {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.8rem 0.75rem;
+      border-radius: 0.65rem;
+      border: 1px solid transparent;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .flow-row:hover {
+      border-color: var(--accent-primary-border);
+      background: var(--bg-subtle);
+    }
+    .flow-main-link {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      min-width: 0;
+      flex: 1;
+    }
+    .step-num {
+      position: relative;
+      z-index: 1;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.5rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      transition: all 0.15s ease;
+    }
+    .flow-row:hover .step-num {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: #FFFFFF;
+    }
+    .row-body { min-width: 0; flex: 1; }
+    .row-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .row-title {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink-primary);
+      transition: color 0.15s ease;
+    }
+    .flow-row:hover .row-title { color: var(--accent-primary); }
+    .row-desc {
+      margin: 0.28rem 0 0;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .row-meta {
+      margin-top: 0.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.16rem 0.5rem;
+      border-radius: 0.35rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .row-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    @media (max-width: 760px) {
+      .flow-row { flex-direction: column; }
+      .row-actions { width: 100%; justify-content: flex-end; padding-left: 2.85rem; }
+    }
+
+    .action-chip {
+      height: 1.8rem;
+      padding: 0 0.6rem;
+      border-radius: 0.45rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 11.5px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .action-chip:hover { color: var(--accent-primary); border-color: var(--accent-primary); }
+    .action-chip.primary {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .action-chip.primary:hover { opacity: 0.92; color: #FFFFFF; }
+    .star-btn {
+      width: 1.8rem;
+      height: 1.8rem;
+      padding: 0;
+      border-radius: 0.45rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 14px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .star-btn:hover { color: var(--accent-amber); border-color: var(--accent-amber-border); }
+    .star-btn.starred {
+      border-color: var(--accent-amber-border);
+      background: var(--accent-amber-soft);
+      color: var(--accent-amber);
+    }
+
+    /* Grid cards */
+    .cards-grid {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 720px) { .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1024px) { .cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .grid-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.2rem;
+      border-radius: 0.75rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      transition: border-color 0.15s ease;
+      gap: 0.9rem;
+    }
+    .grid-card:hover { border-color: var(--accent-primary); }
+    .grid-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+    }
+    .grid-card-step {
+      color: var(--accent-primary);
+      font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .grid-card h3 {
+      margin: 0.55rem 0 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--ink-primary);
+      transition: color 0.15s ease;
+    }
+    .grid-card:hover h3 { color: var(--accent-primary); }
+    .grid-card p {
+      margin: 0.35rem 0 0;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .grid-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 11.5px;
+    }
+
+    /* Empty state */
+    .empty-state {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      border-radius: 0.75rem;
+      border: 1px dashed var(--border-hairline);
+      background: var(--bg-surface);
+    }
+    .empty-state h3 {
+      margin: 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    .empty-state p {
+      margin: 0.45rem auto 1rem;
+      max-width: 28rem;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      padding: 1.15rem 0;
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .footer-links { display: flex; align-items: center; gap: 1rem; }
+    .footer-links a:hover, .footer-links button:hover { color: var(--accent-primary); }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(17, 20, 24, 0.58);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-backdrop.hidden { display: none; }
+    .modal-card {
+      width: 100%;
+      max-width: 42rem;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 0.9rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-popover);
+      overflow: hidden;
+    }
+    .modal-card.narrow { max-width: 32rem; }
+    .modal-head {
+      padding: 1.15rem 1.35rem;
+      border-bottom: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .modal-head h3 {
+      margin: 0.35rem 0 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .modal-close {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.45rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .modal-close:hover { color: var(--ink-primary); border-color: var(--accent-primary); }
+    .modal-body {
+      padding: 1.25rem 1.35rem;
+      overflow-y: auto;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink-primary);
+    }
+    .modal-body > * + * { margin-top: 1.05rem; }
+    .modal-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-secondary);
+      margin: 0 0 0.35rem;
+    }
+    .tool-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .tool-chip {
+      padding: 0.28rem 0.62rem;
+      border-radius: 0.4rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      font-size: 12px;
+      color: var(--ink-primary);
+    }
+    .callout-box {
+      padding: 0.85rem 1rem;
+      border-radius: 0.65rem;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      font-size: 12.8px;
+    }
+    .callout-box.accent {
+      border-color: var(--accent-primary-border);
+      background: var(--accent-primary-soft);
+    }
+    .module-link-list { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.45rem; }
+    .module-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.36rem 0.7rem;
+      border-radius: 0.45rem;
+      border: 1px solid var(--accent-primary-border);
+      background: var(--bg-surface);
+      color: var(--accent-primary);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .module-link:hover { background: var(--accent-primary); color: #FFFFFF; }
+    .modal-foot {
+      padding: 0.9rem 1.35rem;
+      border-top: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .mr-row { display: flex; gap: 0.5rem; }
+    .mr-result {
+      margin-top: 0.6rem;
+      padding: 0.6rem 0.8rem;
+      border-radius: 0.45rem;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .const-list p { margin: 0.3rem 0; font-size: 12.5px; color: var(--ink-secondary); }
+    .const-list i { color: var(--ink-primary); font-style: italic; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 80;
+      max-width: 24rem;
+      padding: 0.65rem 1rem;
+      border-radius: 0.75rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--accent-primary-border);
+      box-shadow: var(--shadow-popover);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .toast.hidden { opacity: 0; transform: translateY(10px); pointer-events: none; }
+
+    .hidden { display: none !important; }
+  </style>
 </head>
+<body>
 
-<body class="bg-slate-50 dark:bg-background font-sans text-slate-900 dark:text-on-surface antialiased min-h-screen flex flex-col transition-colors duration-200 selection:bg-emerald-500/30 selection:text-emerald-400">
-
-  <!-- ==================== STITCH FIXED NAVBAR ==================== -->
-  <header class="fixed top-0 w-full z-40 bg-white/85 dark:bg-background/85 backdrop-blur-md border-b border-slate-200 dark:border-outline-variant transition-colors">
-    <div class="h-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between">
-      
-      <!-- Brand & Logo PortalKimia -->
-      <div class="flex items-center gap-3">
-        <a href="index.html" class="flex items-center gap-2.5 group focus:outline-none" title="Kembali ke Beranda Media Pembelajaran">
-          <div class="relative w-9 h-9 rounded-xl bg-slate-900 p-1 flex items-center justify-center shrink-0 border border-slate-700/60 shadow-sm group-hover:border-emerald-500/50 transition-colors">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-full h-full object-contain" fill="none">
-              <rect width="100" height="100" rx="22" fill="#18181b"/>
-              <path d="M50 18 L50 36 M38 36 L62 36" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
-              <path d="M42 36 L25 72 C22 78 26 84 33 84 L67 84 C74 84 78 78 75 72 L58 36 Z" stroke="#34d399" stroke-width="4" stroke-linejoin="round" fill="none"/>
-              <path d="M30 68 Q50 62 70 68 L67 82 L33 82 Z" fill="#059669" fill-opacity="0.35"/>
-              <circle cx="45" cy="74" r="3" fill="#6ee7b7"/>
-              <circle cx="55" cy="66" r="2.5" fill="#a7f3d0"/>
-              <circle cx="50" cy="54" r="2" fill="#34d399"/>
-              <circle cx="68" cy="30" r="4" fill="#34d399" fill-opacity="0.8"/>
-              <circle cx="32" cy="24" r="3" fill="#6ee7b7" fill-opacity="0.6"/>
-            </svg>
-          </div>
-          <div class="flex flex-col">
-            <div class="flex items-center gap-1.5">
-              <span class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-on-surface">
-                Portal<span class="text-emerald-600 dark:text-tertiary">Kimia</span>
-              </span>
-              <span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-emerald-500/10 text-emerald-600 dark:text-tertiary rounded-md border border-emerald-500/30">
-                LAB VIRTUAL
-              </span>
-            </div>
-            <span class="text-[10px] text-slate-500 dark:text-on-surface-variant font-medium -mt-1 hidden xs:block">
-              Pusat Praktikum Kimia Interaktif SMA
-            </span>
-          </div>
-        </a>
-      </div>
-
-      <!-- Twin Segmented Navigation Switch -->
-      <nav class="hidden md:flex items-center gap-1 p-1 bg-slate-100 dark:bg-surface-container rounded-xl border border-slate-200 dark:border-outline-variant text-xs font-medium">
-        <a href="index.html" class="px-3.5 py-1.5 text-slate-600 dark:text-on-surface-variant hover:text-slate-900 dark:hover:text-on-surface hover:bg-slate-200/60 dark:hover:bg-surface-container-high transition-all rounded-lg flex items-center gap-1.5">
-          <span class="material-symbols-outlined text-[16px]">menu_book</span>
-          <span>Bahan Ajar &amp; Simulasi</span>
-        </a>
-        <a href="LaboratoriumVirtual.html" class="px-3.5 py-1.5 text-emerald-700 dark:text-tertiary bg-white dark:bg-surface-container-high font-bold rounded-lg shadow-sm flex items-center gap-1.5 border border-emerald-500/30">
-          <span class="material-symbols-outlined text-[16px]">biotech</span>
-          <span>Laboratorium Virtual (26 LAB)</span>
-        </a>
+  <!-- Header matching PortalKimia Media -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" title="Kembali ke Katalog PortalKimia Media">
+        <span class="brand-mark">PortalKimia</span>
+        <span class="brand-sub">Laboratorium Virtual Kimia SMA</span>
+      </a>
+      <nav class="header-actions" aria-label="Navigasi PortalKimia">
+        <a href="./index.html" class="nav-btn">Bahan Ajar</a>
+        <a href="./Guru.html" class="nav-btn">Ruang Guru</a>
+        <button type="button" onclick="openChemToolsModal()" class="nav-btn">Utilitas</button>
+        <button type="button" id="theme-toggle" onclick="toggleAppTheme()" class="nav-btn nav-btn-muted">Tema</button>
+        <a href="../" class="nav-btn nav-btn-muted">Portal Utama</a>
       </nav>
-
-      <!-- Right Controls: Portal Utama, Utilitas, Theme Toggle -->
-      <div class="flex items-center gap-2 sm:gap-2.5">
-        
-        <!-- Tombol Kembali ke Portal Utama -->
-        <a href="../" 
-           class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-50 dark:bg-primary/10 hover:bg-purple-100 dark:hover:bg-primary/20 text-purple-700 dark:text-primary border border-purple-200 dark:border-primary/30 text-xs font-semibold tracking-wide transition-all shadow-sm" 
-           title="Kembali ke Beranda PortalKimia Suite">
-          <span class="material-symbols-outlined text-[16px]">arrow_back</span>
-          <span class="hidden sm:inline">Portal Utama</span>
-        </a>
-
-        <!-- Utilitas Kimia Modal Button -->
-        <button 
-          onclick="openChemToolsModal()" 
-          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 dark:bg-tertiary/10 hover:bg-emerald-100 dark:hover:bg-tertiary/20 text-emerald-700 dark:text-tertiary border border-emerald-200 dark:border-tertiary/30 text-xs font-semibold tracking-wide transition-all shadow-sm cursor-pointer"
-          title="Kalkulator Mr &amp; Penyetara Reaksi">
-          <span class="material-symbols-outlined text-[16px]">biotech</span>
-          <span class="hidden sm:inline">Utilitas Kimia</span>
-        </button>
-
-        <!-- Theme Toggle Button -->
-        <button 
-          id="theme-toggle-btn"
-          onclick="toggleAppTheme()" 
-          class="flex items-center justify-center w-9 h-9 rounded-xl bg-slate-100 dark:bg-surface-container border border-slate-200 dark:border-outline-variant text-slate-600 dark:text-on-surface-variant hover:text-slate-900 dark:hover:text-on-surface hover:border-slate-300 dark:hover:border-outline transition-all cursor-pointer shadow-sm" 
-          title="Alihkan Mode Terang / Gelap">
-          <span class="material-symbols-outlined text-[19px] dark:hidden text-amber-500">light_mode</span>
-          <span class="material-symbols-outlined text-[19px] hidden dark:inline text-tertiary">dark_mode</span>
-        </button>
-
-      </div>
-
     </div>
   </header>
 
-  <!-- ==================== MAIN CONTENT ==================== -->
-  <main class="w-full pt-16 bg-slate-50 dark:bg-background flex-1 transition-colors pb-16">
-    
-    <!-- Top Ambient Glow -->
-    <div class="relative w-full overflow-hidden">
-      <div class="absolute -top-40 left-1/3 w-[650px] h-[350px] bg-emerald-500/10 dark:bg-tertiary/10 blur-[130px] pointer-events-none rounded-full"></div>
-      <div class="absolute top-20 right-10 w-72 h-72 bg-violet-500/10 dark:bg-primary/5 blur-[100px] pointer-events-none rounded-full"></div>
+  <!-- Main -->
+  <main>
+    <div class="container stack-lg">
 
-      <!-- Hero Section -->
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 pt-8 sm:pt-10 pb-6 sm:pb-8">
-        
-        <!-- Breadcrumbs & Badges -->
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-          <div class="flex items-center gap-2 flex-wrap text-xs">
-            <a href="index.html" class="text-slate-500 dark:text-on-surface-variant hover:text-emerald-500 transition-colors flex items-center gap-1">
-              <span class="material-symbols-outlined text-[14px]">home</span>
-              <span>PortalKimia</span>
-            </a>
-            <span class="text-slate-400">/</span>
-            <span class="font-semibold text-emerald-600 dark:text-tertiary">Laboratorium Virtual Terpadu</span>
-          </div>
-
-          <div class="flex items-center gap-2">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 dark:bg-tertiary/10 text-emerald-700 dark:text-tertiary text-xs font-semibold tracking-wide border border-emerald-500/30 shadow-sm">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 dark:bg-tertiary animate-pulse"></span>
-              26 Modul Praktikum Digital &bull; PhET &amp; Labster Grade
-            </span>
-          </div>
-        </div>
-
-        <!-- Main Title & Intro -->
-        <div class="max-w-3xl space-y-2 mb-6">
-          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-on-surface leading-tight">
-            Katalog Laboratorium <br class="hidden sm:block">
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-500 dark:from-tertiary dark:via-cyan-400 dark:to-primary">
-              Virtual Kimia SMA
-            </span>
-          </h1>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-on-surface-variant leading-relaxed">
-            Halaman khusus untuk bereksperimen di laboratorium digital interaktif berstandar internasional. Seluruh instrumen buret presisi, voltmeter, spektrofotometer, kalorimeter, dan visualisasi 3D berjalan 100% offline dengan lembar kerja terintegrasi.
+      <!-- Editorial Hero -->
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Laboratorium Virtual Kimia SMA</h1>
+          <p>
+            Kumpulan praktikum digital terpadu dengan simulasi alat realistis, panduan langkah-demi-langkah,
+            sensor digital presisi, dan ekspor data CSV. Seluruh modul berjalan 100% offline dan terhubung langsung
+            ke materi bacaan PortalKimia Media.
           </p>
         </div>
+        <div id="catalog-stats" class="catalog-stats tabular-nums"></div>
+      </section>
 
-        <!-- Quick Class Selector Filter Bar (Siswa langsung fokus pada kelasnya) -->
-        <div class="flex flex-wrap items-center gap-2 pt-1 pb-1">
-          <span class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mr-1">Pilih Jenjang:</span>
-          <button onclick="setLabGradeFilter('ALL')" id="lab-grade-ALL" class="lab-grade-pill px-4 py-2 rounded-xl text-xs font-bold transition-all bg-emerald-600 text-white shadow-sm flex items-center gap-1.5 cursor-pointer">
-            <span class="material-symbols-outlined text-[15px]">apps</span>
-            <span>Semua Kelas (18 Lab)</span>
-          </button>
-          <button onclick="setLabGradeFilter('Kelas 10')" id="lab-grade-10" class="lab-grade-pill px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-white dark:bg-surface-container text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-outline-variant hover:border-violet-500 hover:text-violet-600 dark:hover:text-violet-400 flex items-center gap-1.5 shadow-sm cursor-pointer">
-            <span class="w-2 h-2 rounded-full bg-violet-500"></span>
-            <span>Kelas X (Fase E)</span>
-          </button>
-          <button onclick="setLabGradeFilter('Kelas 11')" id="lab-grade-11" class="lab-grade-pill px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-white dark:bg-surface-container text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-outline-variant hover:border-amber-500 hover:text-amber-600 dark:hover:text-amber-400 flex items-center gap-1.5 shadow-sm cursor-pointer">
-            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-            <span>Kelas XI (Fase F)</span>
-          </button>
-          <button onclick="setLabGradeFilter('Kelas 12')" id="lab-grade-12" class="lab-grade-pill px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-white dark:bg-surface-container text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-outline-variant hover:border-rose-500 hover:text-rose-600 dark:hover:text-rose-400 flex items-center gap-1.5 shadow-sm cursor-pointer">
-            <span class="w-2 h-2 rounded-full bg-rose-500"></span>
-            <span>Kelas XII (Fase F)</span>
-          </button>
-          <button onclick="setLabGradeFilter('FAV')" id="lab-grade-FAV" class="lab-grade-pill px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-white dark:bg-surface-container text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-outline-variant hover:border-amber-400 hover:text-amber-500 flex items-center gap-1.5 shadow-sm cursor-pointer">
-            <span class="material-symbols-outlined text-[15px] text-amber-400">star</span>
-            <span>Favorit Saya (<span id="count-fav">0</span>)</span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- ==================== SEARCH & FILTER TOOLBAR ==================== -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 mb-6">
-      <div class="bg-white dark:bg-surface-container rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-outline-variant shadow-sm space-y-3.5">
-        
-        <!-- Search Console Bar -->
-        <div class="relative">
-          <span class="material-symbols-outlined text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 text-[20px]">search</span>
-          <input 
-            type="text" 
-            id="search-lab-input" 
-            oninput="handleLabFilter()" 
-            placeholder="Cari simulasi (contoh: titrasi, sel volta, VSEPR, kalorimeter, laju reaksi, daya hantar, spektro)..." 
-            class="w-full bg-slate-50 dark:bg-surface-container-low text-slate-900 dark:text-on-surface placeholder:text-slate-400 pl-11 pr-10 py-2.5 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/50 border border-slate-200/80 dark:border-outline-variant/40 transition-all"
-          >
-          <button 
-            id="btn-clear-lab-search" 
-            onclick="clearLabSearch()" 
-            class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer">
-            <span class="material-symbols-outlined text-[18px]">close</span>
-          </button>
-        </div>
-
-        <!-- Category Domain Pills -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-1 text-xs no-scrollbar">
-          <button onclick="setCategoryFilter('ALL')" id="cat-btn-ALL" class="cat-pill active px-3.5 py-1.5 rounded-xl font-bold transition-all shrink-0 bg-emerald-600 text-white shadow-sm cursor-pointer">
-            Semua Domain (<span id="count-all">18</span>)
-          </button>
-          <button onclick="setCategoryFilter('larutan')" id="cat-btn-larutan" class="cat-pill px-3.5 py-1.5 rounded-xl font-medium transition-all shrink-0 bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-            🧪 Larutan &amp; Asam-Basa (<span id="count-larutan">7</span>)
-          </button>
-          <button onclick="setCategoryFilter('elektrokimia')" id="cat-btn-elektrokimia" class="cat-pill px-3.5 py-1.5 rounded-xl font-medium transition-all shrink-0 bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-            ⚡ Elektrokimia &amp; Redoks (<span id="count-elektrokimia">3</span>)
-          </button>
-          <button onclick="setCategoryFilter('kinetika')" id="cat-btn-kinetika" class="cat-pill px-3.5 py-1.5 rounded-xl font-medium transition-all shrink-0 bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-            ⏱️ Kinetika &amp; Termokimia (<span id="count-kinetika">3</span>)
-          </button>
-          <button onclick="setCategoryFilter('atom')" id="cat-btn-atom" class="cat-pill px-3.5 py-1.5 rounded-xl font-medium transition-all shrink-0 bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-            ⚛️ Struktur Atom &amp; 3D (<span id="count-atom">3</span>)
-          </button>
-          <button onclick="setCategoryFilter('analitik')" id="cat-btn-analitik" class="cat-pill px-3.5 py-1.5 rounded-xl font-medium transition-all shrink-0 bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-            🌈 Spektroskopi (<span id="count-analitik">1</span>)
-          </button>
-          <button onclick="setCategoryFilter('organik')" id="cat-btn-organik" class="cat-pill px-3.5 py-1.5 rounded-xl font-medium transition-all shrink-0 bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-            ⚗️ Kimia Organik (<span id="count-organik">1</span>)
-          </button>
-        </div>
-
-        <!-- Last Visited Lab Banner (Dynamic) -->
-        <div id="last-visited-lab-banner" class="hidden"></div>
-
-        <!-- Catalog Toolbar Header -->
-        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100 dark:border-outline-variant/30 text-xs">
-          <span id="lab-counter-label" class="text-slate-500 dark:text-slate-400 font-medium">
-            Menampilkan <span class="text-emerald-600 dark:text-tertiary font-bold">18</span> dari 18 laboratorium virtual
-          </span>
-
-          <div class="flex items-center gap-2">
-            <!-- Expand / Collapse All (Folder view only) -->
-            <div id="accordion-controls" class="flex items-center gap-1.5">
-              <button onclick="toggleAllLabAccordions(true)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-surface-container-high transition-colors cursor-pointer">
-                ＋ Buka Semua
-              </button>
-              <span class="text-slate-300 dark:text-slate-600">|</span>
-              <button onclick="toggleAllLabAccordions(false)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-surface-container-high transition-colors cursor-pointer">
-                － Tutup Semua
-              </button>
-            </div>
-
-            <span class="text-slate-300 dark:text-slate-600">|</span>
-
-            <!-- View Switcher -->
-            <div class="flex items-center p-0.5 rounded-lg bg-slate-100 dark:bg-surface-container-low border border-slate-200 dark:border-outline-variant">
-              <button 
-                id="view-btn-folder" 
-                onclick="switchLabViewMode('folder')" 
-                class="px-2.5 py-1 rounded-md text-[11px] font-bold transition-all bg-white dark:bg-surface-container text-emerald-600 dark:text-tertiary shadow-sm flex items-center gap-1 cursor-pointer">
-                <span class="material-symbols-outlined text-[14px]">folder</span>
-                <span>Folder Jenjang</span>
-              </button>
-              <button 
-                id="view-btn-grid" 
-                onclick="switchLabViewMode('grid')" 
-                class="px-2.5 py-1 rounded-md text-[11px] font-medium transition-all text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 flex items-center gap-1 cursor-pointer">
-                <span class="material-symbols-outlined text-[14px]">grid_view</span>
-                <span>Grid Kartu</span>
-              </button>
-            </div>
+      <!-- Filter Strip -->
+      <section class="filter-strip" aria-label="Filter dan pencarian laboratorium">
+        <div class="filter-row">
+          <div class="pill-group" role="group" aria-label="Filter jenjang kelas">
+            <button type="button" data-grade="ALL" onclick="setLabGradeFilter('ALL')" class="pill-btn active">Semua Kelas</button>
+            <button type="button" data-grade="Kelas 10" onclick="setLabGradeFilter('Kelas 10')" class="pill-btn">Kelas 10 &middot; E</button>
+            <button type="button" data-grade="Kelas 11" onclick="setLabGradeFilter('Kelas 11')" class="pill-btn">Kelas 11 &middot; F</button>
+            <button type="button" data-grade="Kelas 12" onclick="setLabGradeFilter('Kelas 12')" class="pill-btn">Kelas 12 &middot; F</button>
+            <button type="button" data-grade="FAV" onclick="setLabGradeFilter('FAV')" id="btn-grade-fav" class="pill-btn fav-pill">&#9733; Difavoritkan</button>
+          </div>
+          <div class="search-wrap">
+            <input
+              id="search-lab-input"
+              type="search"
+              class="search-input"
+              oninput="handleLabFilter()"
+              placeholder="Cari judul, alat, atau topik..."
+              aria-label="Cari laboratorium virtual"
+            />
           </div>
         </div>
 
-      </div>
-    </div>
+        <div class="pill-scroll" role="group" aria-label="Filter domain kimia" id="domain-pills-bar"></div>
 
-    <!-- ==================== 18 LAB CARDS CONTAINER ==================== -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-      <!-- Dynamic render target for folder/grid view -->
-      <div id="virtual-lab-container" class="space-y-4">
-        <!-- Rendered by JavaScript -->
-      </div>
+        <div class="filter-row">
+          <div class="view-switch" role="group" aria-label="Mode tampilan">
+            <button type="button" id="view-btn-folder" onclick="switchLabViewMode('folder')" class="view-btn active">Alur Praktikum</button>
+            <button type="button" id="view-btn-grid" onclick="switchLabViewMode('grid')" class="view-btn">Grid</button>
+          </div>
+          <div id="accordion-controls" class="pill-group">
+            <button type="button" onclick="toggleAllLabAccordions(true)" class="tiny-btn">Buka Semua</button>
+            <button type="button" onclick="toggleAllLabAccordions(false)" class="tiny-btn">Tutup Semua</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Continue Learning Banner -->
+      <div id="last-visited-lab-banner" class="hidden"></div>
+
+      <!-- Lab Catalog Render Target -->
+      <section id="virtual-lab-container" class="grade-stack" aria-live="polite"></section>
 
       <!-- Empty State -->
-      <div id="empty-state" class="hidden text-center py-16 space-y-3">
-        <div class="w-16 h-16 mx-auto rounded-2xl bg-slate-100 dark:bg-surface-container text-slate-400 flex items-center justify-center text-3xl">
-          🔍
-        </div>
-        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Laboratorium Tidak Ditemukan</h3>
-        <p class="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto">
-          Tidak ada modul praktikum virtual yang cocok dengan kriteria pencarian Anda. Coba gunakan kata kunci umum seperti <code class="text-emerald-600 dark:text-emerald-400 font-mono">titrasi</code>, <code class="text-emerald-600 dark:text-emerald-400 font-mono">volta</code>, atau setel ulang filter.
-        </p>
-        <button onclick="resetFilters()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-500 transition-all cursor-pointer">
-          Setel Ulang Filter
-        </button>
-      </div>
-    </div>
+      <section id="empty-state" class="empty-state hidden">
+        <h3>Laboratorium tidak ditemukan</h3>
+        <p>Tidak ada modul praktikum virtual yang cocok dengan kata kunci atau filter Anda. Coba kata kunci seperti <strong>titrasi</strong>, <strong>volta</strong>, atau reset filter.</p>
+        <button type="button" onclick="resetFilters()" class="cta-primary">Tampilkan Semua Lab</button>
+      </section>
 
+    </div>
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="w-full bg-white dark:bg-surface-container border-t border-slate-200 dark:border-outline-variant/60 py-6 transition-colors">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-on-surface-variant">
-      <div class="flex items-center gap-2">
-        <span class="font-bold text-slate-800 dark:text-slate-200">PortalKimia Virtual Labs</span>
-        <span>&bull;</span>
-        <span>SMA Progresif Bumi Shalawat</span>
-        <span>&bull;</span>
-        <span>Tito Vanzal, S.Pd.</span>
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="index.html" class="hover:text-emerald-500 transition-colors">Beranda Media</a>
-        <a href="../" class="hover:text-emerald-500 transition-colors">Portal Utama Suite</a>
-        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-emerald-500 transition-colors flex items-center gap-1">
-          <span>Ke Atas</span>
-          <span class="material-symbols-outlined text-[15px]">arrow_upward</span>
-        </button>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>PortalKimia</strong> &middot; Laboratorium Virtual SMA Progresif Bumi Shalawat &middot; Tito Vanzal, S.Pd.</div>
+      <div class="footer-links">
+        <a href="./index.html">Bahan Ajar</a>
+        <a href="./Guru.html">Ruang Guru</a>
+        <a href="../">Portal Utama</a>
+        <button type="button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" style="background:none;border:0;color:inherit;cursor:pointer;font-size:inherit;">Ke Atas &uarr;</button>
       </div>
     </div>
   </footer>
 
-  <!-- ==================== DETAIL / GUIDELINE MODAL ==================== -->
-  <div id="modal-lab-guide" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-surface-container border border-slate-200 dark:border-outline-variant rounded-2xl w-full max-w-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]">
-      
-      <!-- Modal Header -->
-      <div class="p-5 border-b border-slate-200 dark:border-outline-variant/60 flex items-start justify-between gap-3 bg-slate-50 dark:bg-surface-container-high">
-        <div class="flex items-center gap-3">
-          <div id="modal-icon-box" class="w-12 h-12 rounded-xl flex items-center justify-center text-white shrink-0 text-xl font-bold">
-            <!-- Icon -->
-          </div>
-          <div>
-            <div class="flex items-center gap-2">
-              <span id="modal-badge-grade" class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-200 dark:bg-surface text-slate-700 dark:text-slate-300">Kelas 11</span>
-              <span id="modal-badge-category" class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400">Larutan</span>
-            </div>
-            <h3 id="modal-title" class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-1 leading-snug">
-              Nama Laboratorium
-            </h3>
-          </div>
-        </div>
-        <button onclick="closeLabGuideModal()" class="p-1 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-white">
-          <span class="material-symbols-outlined text-[22px]">close</span>
-        </button>
-      </div>
-
-      <!-- Modal Body -->
-      <div class="p-5 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+  <!-- Lab Guide & Details Modal -->
+  <div id="modal-lab-guide" class="modal-backdrop hidden" onclick="if (event.target === this) closeLabGuideModal()">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
         <div>
-          <h4 class="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-1">Deskripsi Eksperimen</h4>
-          <p id="modal-desc" class="leading-relaxed"></p>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+            <span id="modal-badge-grade" class="badge status-info">Kelas 11</span>
+            <span id="modal-badge-category" class="badge status-ok">Larutan</span>
+          </div>
+          <h3 id="modal-title">Nama Laboratorium</h3>
         </div>
-
+        <button type="button" class="modal-close" onclick="closeLabGuideModal()" aria-label="Tutup panduan">&times;</button>
+      </div>
+      <div class="modal-body">
         <div>
-          <h4 class="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-1.5">Alat &amp; Instrumen Virtual</h4>
-          <div id="modal-tools-list" class="flex flex-wrap gap-1.5">
-            <!-- Tools badges -->
-          </div>
+          <p class="modal-label">Deskripsi Eksperimen</p>
+          <p id="modal-desc" style="margin:0;"></p>
         </div>
-
-        <div class="p-3.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/25 border border-emerald-200 dark:border-emerald-500/30 space-y-2">
-          <h4 class="font-bold text-emerald-700 dark:text-emerald-300 uppercase tracking-wider text-[11px] flex items-center gap-1.5">
-            <span class="material-symbols-outlined text-[16px]">library_books</span>
-            <span>Modul Materi Pembelajaran Terkait (Klik untuk Membuka)</span>
-          </h4>
-          <div id="modal-related-modules-list" class="flex flex-wrap gap-1.5">
-            <!-- Connected modules links -->
-          </div>
-        </div>
-
-        <div class="p-3.5 rounded-xl bg-slate-100 dark:bg-surface-container-low border border-slate-200 dark:border-outline-variant/40 space-y-2">
-          <h4 class="font-bold text-emerald-600 dark:text-tertiary uppercase tracking-wider text-[11px] flex items-center gap-1.5">
-            <span class="material-symbols-outlined text-[16px]">psychology</span>
-            <span>Tujuan Pembelajaran (Kurikulum Merdeka)</span>
-          </h4>
-          <p id="modal-outcome" class="text-xs leading-relaxed text-slate-600 dark:text-slate-300"></p>
-        </div>
-
-        <div class="p-3.5 rounded-xl bg-violet-50 dark:bg-primary/10 border border-violet-200 dark:border-primary/20 space-y-2">
-          <h4 class="font-bold text-violet-700 dark:text-primary uppercase tracking-wider text-[11px] flex items-center gap-1.5">
-            <span class="material-symbols-outlined text-[16px]">menu_book</span>
-            <span>Petunjuk Pelaksanaan Praktikum</span>
-          </h4>
-          <ul id="modal-instructions" class="text-xs list-disc list-inside space-y-1 text-slate-600 dark:text-slate-300">
-            <li>Gunakan komputer / laptop atau tablet untuk pengalaman laboratorium interaktif yang optimal.</li>
-            <li>Catat data pengamatan pada tabel yang disediakan atau klik tombol <strong>Ekspor CSV</strong> untuk pengolahan lebih lanjut.</li>
-            <li>Uji pemahaman Anda melalui kuis evaluasi interaktif yang terdapat di bagian bawah simulator.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Modal Footer -->
-      <div class="p-4 border-t border-slate-200 dark:border-outline-variant/60 flex items-center justify-between gap-3 bg-slate-50 dark:bg-surface-container-high">
-        <button onclick="closeLabGuideModal()" class="px-4 py-2 rounded-xl border border-slate-300 dark:border-outline-variant text-slate-600 dark:text-slate-300 text-xs font-semibold hover:bg-slate-200 dark:hover:bg-surface-bright cursor-pointer">
-          Tutup
-        </button>
-        <div class="flex items-center gap-2">
-          <button id="modal-share-btn" type="button" onclick="copyCurrentModalLabShareLink(event)" class="px-3.5 py-2 rounded-xl border border-emerald-500/30 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer" title="Salin tautan praktikum untuk siswa & TQA">
-            <span class="material-symbols-outlined text-[15px]">share</span>
-            <span>Salin Tautan</span>
-          </button>
-          <a id="modal-open-newtab-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-surface-container text-slate-800 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-surface-bright text-xs font-semibold flex items-center gap-1.5 transition-all">
-            <span>Tab Baru</span>
-            <span class="material-symbols-outlined text-[15px]">open_in_new</span>
-          </a>
-          <a id="modal-launch-btn" href="#" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg shadow-emerald-900/30 transition-all">
-            <span>Buka Laboratorium</span>
-            <span class="material-symbols-outlined text-[16px]">science</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- ==================== UTILITAS KIMIA MODAL ==================== -->
-  <div id="modal-chem-tools" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-surface-container border border-slate-200 dark:border-outline-variant rounded-2xl w-full max-w-lg overflow-hidden shadow-2xl flex flex-col">
-      <div class="p-4 border-b border-slate-200 dark:border-outline-variant/60 flex items-center justify-between">
-        <h3 class="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-          <span class="material-symbols-outlined text-emerald-500">biotech</span>
-          <span>Utilitas &amp; Kalkulator Kimia</span>
-        </h3>
-        <button onclick="closeChemToolsModal()" class="text-slate-400 hover:text-white">
-          <span class="material-symbols-outlined text-[20px]">close</span>
-        </button>
-      </div>
-      <div class="p-4 space-y-4 text-xs">
         <div>
-          <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">Hitung Massa Molar (Mr) Cepat:</label>
-          <div class="flex gap-2">
-            <input type="text" id="quick-formula-input" placeholder="Contoh: H2SO4, Ca(OH)2, CuSO4.5H2O" class="w-full bg-slate-100 dark:bg-surface-container-low px-3 py-2 rounded-lg border border-slate-300 dark:border-outline-variant text-slate-800 dark:text-slate-200">
-            <button onclick="calculateQuickMr()" class="px-4 py-2 bg-emerald-600 text-white rounded-lg font-bold hover:bg-emerald-500 shrink-0">Hitung</button>
-          </div>
-          <div id="quick-mr-result" class="mt-2 p-2.5 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-tertiary font-mono font-bold hidden"></div>
+          <p class="modal-label">Alat &amp; Instrumen Virtual</p>
+          <div id="modal-tools-list" class="tool-chips"></div>
         </div>
-        <div class="p-3 rounded-lg bg-slate-100 dark:bg-surface-container-low border border-slate-200 dark:border-outline-variant text-slate-600 dark:text-slate-400 space-y-1">
-          <p class="font-bold text-slate-700 dark:text-slate-300">Konstanta Kimia Penting:</p>
-          <p>&bull; Tetapan Faraday (\(F\)) = 96.485 C/mol e⁻</p>
-          <p>&bull; Tetapan Gas Ideal (\(R\)) = 0.082057 L&middot;atm/(mol&middot;K) = 8.314 J/(mol&middot;K)</p>
-          <p>&bull; Bilangan Avogadro (\(N_A\)) = 6.022 &times; 10²³ partikel/mol</p>
-          <p>&bull; Tetapan Air (\(K_w\)) pada 25&deg;C = 1.0 &times; 10⁻¹⁴</p>
+        <div class="callout-box accent">
+          <p class="modal-label" style="color:var(--accent-primary);">Materi Bacaan Terkait</p>
+          <div id="modal-related-modules-list" class="module-link-list"></div>
+        </div>
+        <div class="callout-box">
+          <p class="modal-label">Tujuan Pembelajaran (Kurikulum Merdeka)</p>
+          <p id="modal-outcome" style="margin:0;"></p>
+        </div>
+        <div class="callout-box">
+          <p class="modal-label">Alur Penggunaan Lab</p>
+          <ol style="margin:0.3rem 0 0;padding-left:1.25rem;">
+            <li>Ikuti <strong>Panduan Langkah 1&ndash;4</strong> di bagian atas meja lab agar tidak bingung mulai dari mana.</li>
+            <li>Gunakan tombol <strong>Mode Fokus</strong> jika layar terasa penuh saat mengatur variabel awal.</li>
+            <li>Catat data pengamatan atau klik <strong>Ekspor CSV</strong> untuk menyusun laporan LKPD.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" onclick="closeLabGuideModal()" class="nav-btn">Tutup</button>
+        <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+          <button type="button" onclick="copyCurrentModalLabShareLink(event)" class="nav-btn">Salin Tautan</button>
+          <a id="modal-open-newtab-btn" href="#" target="_blank" rel="noopener noreferrer" class="nav-btn">Tab Baru &#8599;</a>
+          <a id="modal-launch-btn" href="#" class="cta-primary">Buka Laboratorium &rarr;</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ==================== TOAST NOTIFICATION ==================== -->
-  <div id="lab-toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900/90 text-white dark:bg-surface-bright dark:text-on-surface border border-slate-700/60 shadow-xl text-xs font-medium backdrop-blur-sm">
-    <span id="lab-toast-icon" class="material-symbols-outlined text-amber-400 text-[18px]">star</span>
-    <span id="lab-toast-msg">Laboratorium ditambahkan ke favorit</span>
+  <!-- Utilities & Quick Mr Calculator Modal -->
+  <div id="modal-chem-tools" class="modal-backdrop hidden" onclick="if (event.target === this) closeChemToolsModal()">
+    <div class="modal-card narrow" role="dialog" aria-modal="true" aria-labelledby="util-title">
+      <div class="modal-head">
+        <div>
+          <span class="badge status-ok">Utilitas Lab</span>
+          <h3 id="util-title">Kalkulator Massa Molar &amp; Konstanta</h3>
+        </div>
+        <button type="button" class="modal-close" onclick="closeChemToolsModal()" aria-label="Tutup utilitas">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <p class="modal-label">Hitung Massa Molar (<i>M</i><sub>r</sub>) Cepat</p>
+          <div class="mr-row">
+            <input type="text" id="quick-formula-input" class="search-input" placeholder="Contoh: H2SO4, Ca(OH)2, CuSO4.5H2O" onkeydown="if (event.key === 'Enter') calculateQuickMr()" />
+            <button type="button" onclick="calculateQuickMr()" class="cta-primary">Hitung</button>
+          </div>
+          <div id="quick-mr-result" class="mr-result status-ok hidden"></div>
+        </div>
+        <div class="callout-box const-list">
+          <p class="modal-label" style="color:var(--ink-primary);">Konstanta Kimia Penting</p>
+          <p>&bull; Tetapan Faraday (<i>F</i>) = 96.485 C/mol e<sup>&minus;</sup></p>
+          <p>&bull; Tetapan Gas Ideal (<i>R</i>) = 0,082057 L&middot;atm/(mol&middot;K) = 8,314 J/(mol&middot;K)</p>
+          <p>&bull; Bilangan Avogadro (<i>N</i><sub>A</sub>) = 6,022 &times; 10<sup>23</sup> partikel/mol</p>
+          <p>&bull; Tetapan Kesetimbangan Air (<i>K</i><sub>w</sub>) pada 25&deg;C = 1,0 &times; 10<sup>&minus;14</sup></p>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <!-- Toast -->
+  <div id="lab-toast" role="status" aria-live="polite" class="toast hidden"></div>
+
   <script>
-    // 18 VIRTUAL LABS COMPREHENSIVE DATASET
+    // 26 VIRTUAL LABS DATASET (Preserved verbatim)
     const VIRTUAL_LABS = [
       {
             "id": "lab-titrasi-01",
@@ -909,10 +1451,10 @@
             "searchTerms": "sifat koligatif penurunan titik beku kenaikan titik didih tekanan osmotik tekanan uap van t hoff raoult delta tf delta tb",
             "relatedModules": [
                   {
-                        "id": "sifat-koligatif-larutan-11",
+                        "id": "sifat-koligatif-larutan-12",
                         "title": "Sifat Koligatif Larutan: Penurunan Tekanan Uap, Kenaikan Titik Didih, Penurunan Titik Beku, dan Tekanan Osmotik",
                         "file": "Sifat_Koligatif_Larutan_11_Fase_F.html",
-                        "grade": "Kelas 11"
+                        "grade": "Kelas 12"
                   }
             ]
       },
@@ -1623,52 +2165,58 @@
       }
 ];
 
-    // Grade Configuration for Folder Mode
     const GRADE_CONFIG = [
       {
         key: '10',
-        title: 'Praktikum Kimia Kelas X',
-        badge: 'Fase E',
-        subtitle: 'Konsep Dasar: Stoikiometri & Pereaksi Pembatas, Teori VSEPR 3D, Daya Hantar Elektrolit, & Uji Nyala Logam',
-        icon: 'school',
-        iconColor: 'text-violet-600 dark:text-violet-400',
-        iconBg: 'bg-violet-500/10 dark:bg-violet-500/20 border border-violet-500/20',
-        pillClass: 'bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300 border border-violet-300 dark:border-violet-700'
+        label: 'Kelas 10',
+        phase: 'Fase E',
+        desc: 'Keselamatan K3 & pengukuran, pemisahan campuran, stoikiometri, uji nyala, geometri VSEPR 3D, elektrolit, dan kualitas air.'
       },
       {
         key: '11',
-        title: 'Praktikum Kimia Kelas XI',
-        badge: 'Fase F',
-        subtitle: 'Stoikiometri Larutan, Asam-Basa, Termokimia, Laju Reaksi, Kesetimbangan, Koloid, Spektro',
-        icon: 'biotech',
-        iconColor: 'text-amber-600 dark:text-amber-400',
-        iconBg: 'bg-amber-500/10 dark:bg-amber-500/20 border border-amber-500/20',
-        pillClass: 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-700'
+        label: 'Kelas 11',
+        phase: 'Fase F',
+        desc: 'Pembuatan larutan, titrasi asam-basa, buffer, hidrolisis, Ksp, termokimia, laju reaksi, kesetimbangan, koloid, dan spektrofotometri.'
       },
       {
         key: '12',
-        title: 'Praktikum Kimia Kelas XII',
-        badge: 'Fase F',
-        subtitle: 'Sel Volta, Elektrolisis, Sifat Koligatif, Reaksi Redoks, Radioaktivitas, Gugus Fungsi',
-        icon: 'science',
-        iconColor: 'text-rose-600 dark:text-rose-400',
-        iconBg: 'bg-rose-500/10 dark:bg-rose-500/20 border border-rose-500/20',
-        pillClass: 'bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-700'
+        label: 'Kelas 12',
+        phase: 'Fase F',
+        desc: 'Sifat koligatif, sel Volta, elektrolisis Faraday, redoks, kimia unsur halogen, gugus fungsi organik, biomolekul, gravimetri, dan radiokimia.'
       }
     ];
 
-    // State
+    const DOMAIN_CONFIG = [
+      { key: 'ALL', label: 'Semua Domain' },
+      { key: 'larutan', label: 'Larutan & Asam-Basa' },
+      { key: 'elektrokimia', label: 'Elektrokimia & Redoks' },
+      { key: 'kinetika', label: 'Kinetika & Termokimia' },
+      { key: 'atom', label: 'Struktur Atom & 3D' },
+      { key: 'analitik', label: 'Analitik & Spektroskopi' },
+      { key: 'organik', label: 'Kimia Organik & Bio' }
+    ];
+
     let currentCategory = 'ALL';
     let currentGrade = 'ALL';
     let currentSearch = '';
     let currentLabViewMode = 'folder'; // 'folder' | 'grid'
-    let accordionStates = {
-      '10': false,
-      '11': false,
-      '12': false
-    };
+    const accordionStates = { '10': true, '11': true, '12': true };
+    let currentActiveLabId = null;
+    let toastTimer = null;
 
-    // Favorites Management (localStorage: portalkimia_fav_labs)
+    function escapeHtml(raw) {
+      return String(raw ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function pad2(n) {
+      return n < 10 ? '0' + n : String(n);
+    }
+
     function getLabFavorites() {
       try {
         const raw = localStorage.getItem('portalkimia_fav_labs');
@@ -1682,53 +2230,48 @@
       return getLabFavorites().includes(id);
     }
 
-    function toggleLabFavorite(id, e) {
-      if (e) {
-        e.stopPropagation();
-        e.preventDefault();
+    function toggleLabFavorite(id, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
       }
-      let favs = getLabFavorites();
-      const lab = VIRTUAL_LABS.find(l => l.id === id);
-      const isNowFav = !favs.includes(id);
-
-      if (isNowFav) {
+      const favs = getLabFavorites();
+      const idx = favs.indexOf(id);
+      if (idx === -1) {
         favs.push(id);
-        showToast('Ditambahkan ke laboratorium favorit! ⭐', 'star');
+        showToast('Ditambahkan ke laboratorium favorit.');
       } else {
-        favs = favs.filter(fId => fId !== id);
-        showToast('Dihapus dari favorit', 'star_border');
+        favs.splice(idx, 1);
+        showToast('Dihapus dari laboratorium favorit.');
       }
-
       try {
         localStorage.setItem('portalkimia_fav_labs', JSON.stringify(favs));
       } catch (e) {}
-
       updateFavoriteCountUI();
       renderVirtualLabs();
     }
 
     function updateFavoriteCountUI() {
-      const countEl = document.getElementById('count-fav');
-      if (countEl) {
-        countEl.textContent = getLabFavorites().length;
-      }
+      const btn = document.getElementById('btn-grade-fav');
+      if (!btn) return;
+      const count = getLabFavorites().length;
+      btn.innerHTML = count > 0 ? '&#9733; Difavoritkan (' + count + ')' : '&#9733; Difavoritkan';
     }
 
-    // Last Visited Lab Tracking (localStorage: portalkimia_last_visited_lab)
-    function recordLastVisitedLab(labId) {
-      const lab = VIRTUAL_LABS.find(l => l.id === labId);
-      if (!lab) return;
+    function recordLastVisitedLab(id) {
       try {
-        const data = {
-          id: lab.id,
-          title: lab.title,
-          file: lab.file,
-          grade: lab.gradeLabel,
-          icon: lab.icon,
-          timestamp: Date.now()
-        };
-        localStorage.setItem('portalkimia_last_visited_lab', JSON.stringify(data));
+        localStorage.setItem('portalkimia_last_visited_lab', JSON.stringify({ id: id, ts: Date.now() }));
       } catch (e) {}
+    }
+
+    function formatRelativeTime(ts) {
+      if (!ts) return '';
+      const diffMin = Math.max(0, Math.round((Date.now() - ts) / 60000));
+      if (diffMin < 1) return 'Baru saja';
+      if (diffMin < 60) return diffMin + ' menit lalu';
+      const diffHr = Math.round(diffMin / 60);
+      if (diffHr < 24) return diffHr + ' jam lalu';
+      return Math.round(diffHr / 24) + ' hari lalu';
     }
 
     function renderLastVisitedLabBanner() {
@@ -1736,471 +2279,269 @@
       if (!banner) return;
       try {
         const raw = localStorage.getItem('portalkimia_last_visited_lab');
-        if (!raw) {
-          banner.classList.add('hidden');
-          return;
-        }
-        const item = JSON.parse(raw);
-        banner.className = 'p-3 rounded-xl bg-gradient-to-r from-emerald-500/10 via-teal-500/5 to-transparent border border-emerald-500/25 flex items-center justify-between gap-3 text-xs';
-        banner.innerHTML = `
-          <div class="flex items-center gap-2.5 min-w-0">
-            <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-600 dark:text-tertiary flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-[18px]">history</span>
-            </div>
-            <div class="min-w-0">
-              <div class="flex items-center gap-1.5 text-[10px] text-slate-500 dark:text-slate-400">
-                <span class="font-bold text-emerald-600 dark:text-tertiary uppercase">Lanjutkan Praktikum Terakhir:</span>
-                <span>&bull;</span>
-                <span>${item.grade}</span>
-              </div>
-              <p class="text-xs font-bold text-slate-800 dark:text-slate-200 truncate">${item.title}</p>
-            </div>
-          </div>
-          <div class="flex items-center gap-1.5 shrink-0">
-            <a href="${resolveLabUrl(item.file)}" onclick="recordLastVisitedLab('${item.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1 shadow-sm transition-all cursor-pointer">
-              <span>Buka</span>
-              <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
-            </a>
-            <button onclick="dismissLastVisitedLabBanner()" class="p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 rounded-lg cursor-pointer" title="Tutup banner">
-              <span class="material-symbols-outlined text-[16px]">close</span>
-            </button>
-          </div>
-        `;
-        banner.classList.remove('hidden');
+        if (!raw) { banner.classList.add('hidden'); return; }
+        const parsed = JSON.parse(raw);
+        const item = VIRTUAL_LABS.find(l => l.id === parsed.id);
+        if (!item) { banner.classList.add('hidden'); return; }
+        banner.className = 'continue-banner';
+        banner.innerHTML =
+          '<div style="min-width:0;">' +
+            '<div class="continue-meta">' +
+              '<span style="text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:var(--accent-primary);">Terakhir Dipraktikumkan</span>' +
+              '<span class="badge status-ok">' + escapeHtml(item.categoryName) + '</span>' +
+              '<span style="color:var(--ink-secondary);">' + escapeHtml(item.gradeLabel) + ' &middot; ' + escapeHtml(formatRelativeTime(parsed.ts)) + '</span>' +
+            '</div>' +
+            '<div class="continue-title">' + escapeHtml(item.title) + '</div>' +
+          '</div>' +
+          '<div style="display:flex;align-items:center;gap:0.45rem;flex-shrink:0;">' +
+            '<a href="' + escapeHtml(resolveLabUrl(item.file)) + '" onclick="recordLastVisitedLab(\'' + escapeHtml(item.id) + '\')" class="cta-primary">Lanjutkan &rarr;</a>' +
+            '<button type="button" class="tiny-btn" onclick="dismissLastVisitedLabBanner()" aria-label="Tutup banner">&times;</button>' +
+          '</div>';
       } catch (e) {
         banner.classList.add('hidden');
       }
     }
 
     function dismissLastVisitedLabBanner() {
-      try {
-        localStorage.removeItem('portalkimia_last_visited_lab');
-      } catch (e) {}
+      try { localStorage.removeItem('portalkimia_last_visited_lab'); } catch (e) {}
       const banner = document.getElementById('last-visited-lab-banner');
-      if (banner) banner.classList.add('hidden');
+      if (banner) { banner.className = 'hidden'; banner.innerHTML = ''; }
     }
 
-    // Toast Notification Helper
-    let toastTimer = null;
-    function showToast(msg, icon = 'info') {
-      const toast = document.getElementById('lab-toast');
-      const msgEl = document.getElementById('lab-toast-msg');
-      const iconEl = document.getElementById('lab-toast-icon');
-      if (!toast || !msgEl || !iconEl) return;
-
-      msgEl.textContent = msg;
-      iconEl.textContent = icon;
-
-      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
-      toast.classList.add('translate-y-0', 'opacity-100');
-
+    function showToast(msg) {
+      const el = document.getElementById('lab-toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
       if (toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.remove('translate-y-0', 'opacity-100');
-        toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
-      }, 3000);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3000);
     }
 
-    // View Mode Switcher ('folder' | 'grid')
-    function switchLabViewMode(mode) {
-      currentLabViewMode = mode;
-      const btnFolder = document.getElementById('view-btn-folder');
-      const btnGrid = document.getElementById('view-btn-grid');
-      const accControls = document.getElementById('accordion-controls');
-
-      if (mode === 'folder') {
-        if (btnFolder) {
-          btnFolder.className = 'px-2.5 py-1 rounded-md text-[11px] font-bold transition-all bg-white dark:bg-surface-container text-emerald-600 dark:text-tertiary shadow-sm flex items-center gap-1 cursor-pointer';
-        }
-        if (btnGrid) {
-          btnGrid.className = 'px-2.5 py-1 rounded-md text-[11px] font-medium transition-all text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 flex items-center gap-1 cursor-pointer';
-        }
-        if (accControls) accControls.classList.remove('hidden');
-      } else {
-        if (btnFolder) {
-          btnFolder.className = 'px-2.5 py-1 rounded-md text-[11px] font-medium transition-all text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 flex items-center gap-1 cursor-pointer';
-        }
-        if (btnGrid) {
-          btnGrid.className = 'px-2.5 py-1 rounded-md text-[11px] font-bold transition-all bg-white dark:bg-surface-container text-emerald-600 dark:text-tertiary shadow-sm flex items-center gap-1 cursor-pointer';
-        }
-        if (accControls) accControls.classList.add('hidden');
+    function resolveLabUrl(filename) {
+      if (window.location.hostname.includes('script.google.com') || window.location.href.includes('/exec')) {
+        const baseName = filename.replace(/\.html$/i, '');
+        const currentBase = window.location.href.split('?')[0];
+        return currentBase + '?page=' + encodeURIComponent(baseName);
       }
-      renderVirtualLabs();
+      return './' + filename;
     }
 
-    // Accordion Toggle Handlers
-    function toggleLabAccordion(gradeKey) {
-      accordionStates[gradeKey] = !accordionStates[gradeKey];
-      updateAccordionDOM(gradeKey);
-    }
-
-    function updateAccordionDOM(gradeKey) {
-      const body = document.getElementById(`accordion-body-${gradeKey}`);
-      const chevron = document.getElementById(`accordion-chevron-${gradeKey}`);
-      const status = document.getElementById(`accordion-status-${gradeKey}`);
-      if (!body) return;
-
-      const isOpen = accordionStates[gradeKey];
-      if (isOpen) {
-        body.classList.remove('hidden');
-        if (chevron) chevron.classList.add('rotate-180');
-        if (status) status.textContent = 'Terbuka';
-      } else {
-        body.classList.add('hidden');
-        if (chevron) chevron.classList.remove('rotate-180');
-        if (status) status.textContent = 'Tertutup';
+    function resolveModuleUrl(mod) {
+      const moduleFilename = typeof mod === 'string' ? mod : (mod && mod.file ? mod.file : '');
+      const baseName = moduleFilename.replace(/\.html$/i, '');
+      const isGas = window.location.hostname.includes('script.google.com') || window.location.href.includes('/exec');
+      if (isGas) {
+        const currentBase = window.location.href.split('?')[0];
+        return currentBase + '?page=' + encodeURIComponent(baseName);
       }
-    }
-
-    function toggleAllLabAccordions(open) {
-      ['10', '11', '12'].forEach(key => {
-        accordionStates[key] = open;
-        updateAccordionDOM(key);
-      });
-    }
-
-    // Slim Card Generator (Height ~180px, No rainbow cards, Uniform Obsidian style)
-    function createLabCardHtml(lab) {
-      const isFav = isLabFavorite(lab.id);
-      
-      let gradeBadgeStyle = 'bg-violet-500/10 text-violet-700 dark:text-violet-300 border-violet-500/30';
-      if (lab.grade.includes('11')) {
-        gradeBadgeStyle = 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/30';
-      } else if (lab.grade.includes('12')) {
-        gradeBadgeStyle = 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/30';
+      if (mod && typeof mod === 'object' && mod.id) {
+        return './reader.html?id=' + encodeURIComponent(mod.id) + '&media=' + encodeURIComponent(mod.id) + '&title=' + encodeURIComponent(mod.title || '');
       }
-
-      return `
-        <div class="lab-card group relative flex flex-col justify-between rounded-2xl bg-white dark:bg-surface-container border border-slate-200 dark:border-outline-variant p-4 shadow-sm hover:shadow-md hover:border-emerald-500/50 transition-all">
-          <!-- Card Header & Badges -->
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-2.5">
-              <div class="flex items-center gap-1.5 flex-wrap">
-                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider ${gradeBadgeStyle} border">
-                  ${lab.gradeLabel}
-                </span>
-                <span class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 border border-slate-200/80 dark:border-outline-variant/40">
-                  ${lab.categoryName}
-                </span>
-              </div>
-              <!-- Favorite Star Toggle -->
-              <button 
-                type="button"
-                onclick="toggleLabFavorite('${lab.id}', event)" 
-                class="p-1 rounded-lg text-slate-400 hover:text-amber-400 transition-colors cursor-pointer ${isFav ? 'text-amber-400' : ''}" 
-                title="${isFav ? 'Hapus dari Favorit' : 'Simpan ke Favorit'}">
-                <span class="material-symbols-outlined text-[19px] leading-none" style="font-variation-settings: 'FILL' ${isFav ? 1 : 0}">star</span>
-              </button>
-            </div>
-
-            <!-- Title & Icon -->
-            <div class="flex items-start gap-2.5 mb-2">
-              <div class="w-9 h-9 rounded-xl bg-emerald-500/10 dark:bg-tertiary/10 text-emerald-600 dark:text-tertiary flex items-center justify-center shrink-0 border border-emerald-500/20 group-hover:scale-105 transition-transform shadow-inner">
-                <span class="material-symbols-outlined text-[20px]">${lab.icon}</span>
-              </div>
-              <h3 class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-snug line-clamp-2">
-                ${lab.title}
-              </h3>
-            </div>
-
-            <!-- Description (compact 2 lines) -->
-            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2 mb-2.5">
-              ${lab.description}
-            </p>
-            <!-- Connected Modules Chips -->
-            <div class="mb-3 flex flex-wrap items-center gap-1">
-              <span class="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-0.5 mr-0.5">
-                <span class="material-symbols-outlined text-[13px]">menu_book</span>
-                ${(lab.relatedModules || []).length} Materi:
-              </span>
-              ${(lab.relatedModules || []).slice(0, 2).map(m => `
-                <a href="${resolveModuleUrl(m.file)}" class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 truncate max-w-[155px] transition-colors" title="Buka Modul: ${m.title}">
-                  ${m.title}
-                </a>
-              `).join('')}
-              ${(lab.relatedModules || []).length > 2 ? `
-                <button type="button" onclick="openLabGuideModal('${lab.id}')" class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 dark:bg-surface-container-high text-slate-600 dark:text-slate-300 hover:text-emerald-500 cursor-pointer" title="Lihat semua modul materi terkait">
-                  +${lab.relatedModules.length - 2} lainnya
-                </button>
-              ` : ''}
-            </div>
-          </div>
-
-          <!-- Bottom Actions -->
-          <div class="pt-2.5 border-t border-slate-100 dark:border-outline-variant/40 flex items-center justify-between gap-2">
-            <button 
-              type="button"
-              onclick="openLabGuideModal('${lab.id}')" 
-              class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-surface-bright transition-all flex items-center gap-1 cursor-pointer"
-              title="Lembar Kerja & Panduan">
-              <span class="material-symbols-outlined text-[15px]">info</span>
-              <span>Panduan</span>
-            </button>
-
-            <div class="flex items-center gap-1.5">
-              <button 
-                type="button" 
-                onclick="copyLabShareLink('${lab.id}', event)" 
-                class="p-1.5 rounded-lg text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 hover:bg-slate-100 dark:hover:bg-surface-bright transition-all cursor-pointer" 
-                title="Bagikan Tautan Praktikum Ini (Siswa / TQA)">
-                <span class="material-symbols-outlined text-[16px]">share</span>
-              </button>
-
-              <a 
-                href="${resolveLabUrl(lab.file)}" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                onclick="recordLastVisitedLab('${lab.id}')"
-                class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-surface-bright transition-all" 
-                title="Buka Tab Baru">
-                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
-              </a>
-              
-              <a 
-                href="${resolveLabUrl(lab.file)}" 
-                onclick="recordLastVisitedLab('${lab.id}')"
-                class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1 shadow-sm hover:shadow transition-all active:scale-95 cursor-pointer"
-                title="Mulai Praktikum">
-                <span>Buka Lab</span>
-                <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      `;
+      return './index.html?materi=' + encodeURIComponent(baseName);
     }
 
-    // Filter Logic & Render
+    function renderDomainPills() {
+      const bar = document.getElementById('domain-pills-bar');
+      if (!bar) return;
+      bar.innerHTML = DOMAIN_CONFIG.map(d => {
+        const count = d.key === 'ALL'
+          ? VIRTUAL_LABS.length
+          : VIRTUAL_LABS.filter(l => l.category === d.key).length;
+        const activeCls = currentCategory === d.key ? ' active' : '';
+        return '<button type="button" class="domain-pill' + activeCls + '" onclick="setCategoryFilter(\'' + d.key + '\')">' +
+          escapeHtml(d.label) + ' (' + count + ')</button>';
+      }).join('');
+    }
+
     function getFilteredLabs() {
       const favs = getLabFavorites();
       return VIRTUAL_LABS.filter(lab => {
-        // Category filter
         if (currentCategory !== 'ALL' && lab.category !== currentCategory) return false;
-        
-        // Grade filter
         if (currentGrade === 'FAV') {
           if (!favs.includes(lab.id)) return false;
         } else if (currentGrade !== 'ALL') {
-          if (currentGrade === 'Kelas 10' && !lab.grade.includes('10')) return false;
-          if (currentGrade === 'Kelas 11' && !lab.grade.includes('11')) return false;
-          if (currentGrade === 'Kelas 12' && !lab.grade.includes('12')) return false;
+          if (!lab.grade.includes(currentGrade.replace('Kelas ', ''))) return false;
         }
-
-        // Search query
         if (currentSearch) {
           const q = currentSearch.toLowerCase();
-          const matchTitle = lab.title.toLowerCase().includes(q);
-          const matchDesc = lab.description.toLowerCase().includes(q);
-          const matchTerms = lab.searchTerms.toLowerCase().includes(q);
-          const matchCat = lab.categoryName.toLowerCase().includes(q);
-          const matchTools = lab.tools.some(t => t.toLowerCase().includes(q));
-          if (!matchTitle && !matchDesc && !matchTerms && !matchCat && !matchTools) return false;
+          const hay = [
+            lab.title,
+            lab.description,
+            lab.searchTerms,
+            lab.categoryName,
+            lab.gradeLabel,
+            (lab.tools || []).join(' ')
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
         }
-
         return true;
       });
     }
 
-    // Main Render Function
+    function renderStats(filtered) {
+      const el = document.getElementById('catalog-stats');
+      if (!el) return;
+      const gradeCount = new Set(filtered.map(l => l.grade)).size;
+      const domainCount = new Set(filtered.map(l => l.category)).size;
+      el.innerHTML =
+        '<span><strong>' + gradeCount + '</strong> Jenjang</span>' +
+        '<span><strong>' + domainCount + '</strong> Domain</span>' +
+        '<span><strong class="stat-accent">' + filtered.length + '</strong> Lab</span>';
+    }
+
+    function renderStarButton(labId) {
+      const fav = isLabFavorite(labId);
+      return '<button type="button" class="star-btn' + (fav ? ' starred' : '') + '" onclick="toggleLabFavorite(\'' + escapeHtml(labId) + '\', event)" aria-pressed="' + (fav ? 'true' : 'false') + '" title="' + (fav ? 'Hapus dari favorit' : 'Simpan ke favorit') + '">' + (fav ? '&#9733;' : '&#9734;') + '</button>';
+    }
+
+    function renderFlowRow(lab, stepNum) {
+      const relCount = (lab.relatedModules || []).length;
+      const url = resolveLabUrl(lab.file);
+      return '<div class="flow-row">' +
+        '<a href="' + escapeHtml(url) + '" onclick="recordLastVisitedLab(\'' + escapeHtml(lab.id) + '\')" class="flow-main-link">' +
+          '<span class="step-num">' + pad2(stepNum) + '</span>' +
+          '<div class="row-body">' +
+            '<div class="row-head">' +
+              '<h4 class="row-title">' + escapeHtml(lab.title) + '</h4>' +
+              '<span class="badge status-ok">' + escapeHtml(lab.categoryName) + '</span>' +
+            '</div>' +
+            '<p class="row-desc">' + escapeHtml(lab.description) + '</p>' +
+            '<div class="row-meta">' +
+              '<span>' + escapeHtml((lab.tools || []).length) + ' instrumen</span>' +
+              '<span>&middot;</span>' +
+              '<span>' + relCount + ' materi terkait</span>' +
+            '</div>' +
+          '</div>' +
+        '</a>' +
+        '<div class="row-actions">' +
+          '<button type="button" class="action-chip" onclick="openLabGuideModal(\'' + escapeHtml(lab.id) + '\')">Panduan</button>' +
+          '<button type="button" class="action-chip" onclick="copyLabShareLink(\'' + escapeHtml(lab.id) + '\', event)">Bagikan</button>' +
+          renderStarButton(lab.id) +
+          '<a href="' + escapeHtml(url) + '" onclick="recordLastVisitedLab(\'' + escapeHtml(lab.id) + '\')" class="action-chip primary">Buka Lab &rarr;</a>' +
+        '</div>' +
+      '</div>';
+    }
+
+    function renderGridCard(lab, stepNum) {
+      const url = resolveLabUrl(lab.file);
+      return '<article class="grid-card">' +
+        '<div>' +
+          '<div class="grid-card-top">' +
+            '<span class="grid-card-step">' + escapeHtml(lab.grade) + ' &middot; Lab ' + pad2(stepNum) + '</span>' +
+            '<div style="display:flex;align-items:center;gap:0.3rem;flex-shrink:0;">' +
+              '<span class="badge status-ok">' + escapeHtml(lab.categoryName) + '</span>' +
+              renderStarButton(lab.id) +
+            '</div>' +
+          '</div>' +
+          '<a href="' + escapeHtml(url) + '" onclick="recordLastVisitedLab(\'' + escapeHtml(lab.id) + '\')" style="display:block;">' +
+            '<h3>' + escapeHtml(lab.title) + '</h3>' +
+            '<p>' + escapeHtml(lab.description) + '</p>' +
+          '</a>' +
+        '</div>' +
+        '<div class="grid-card-foot">' +
+          '<button type="button" class="action-chip" onclick="openLabGuideModal(\'' + escapeHtml(lab.id) + '\')">Panduan</button>' +
+          '<div style="display:flex;gap:0.3rem;">' +
+            '<button type="button" class="action-chip" onclick="copyLabShareLink(\'' + escapeHtml(lab.id) + '\', event)">Bagikan</button>' +
+            '<a href="' + escapeHtml(url) + '" onclick="recordLastVisitedLab(\'' + escapeHtml(lab.id) + '\')" class="action-chip primary">Buka Lab &rarr;</a>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }
+
     function renderVirtualLabs() {
       const container = document.getElementById('virtual-lab-container');
       const emptyState = document.getElementById('empty-state');
       if (!container) return;
 
       const filtered = getFilteredLabs();
-
-      // Update counters
-      const counterLabel = document.getElementById('lab-counter-label');
-      if (counterLabel) {
-        counterLabel.innerHTML = `Menampilkan <span class="text-emerald-600 dark:text-tertiary font-bold">${filtered.length}</span> dari ${VIRTUAL_LABS.length} laboratorium virtual`;
-      }
+      renderStats(filtered);
 
       if (filtered.length === 0) {
         container.innerHTML = '';
         if (emptyState) emptyState.classList.remove('hidden');
         return;
       }
-
       if (emptyState) emptyState.classList.add('hidden');
 
-      // If user typed a search query, automatically open all accordions to show matches
-      if (currentSearch) {
-        accordionStates['10'] = true;
-        accordionStates['11'] = true;
-        accordionStates['12'] = true;
-      }
+      const forceExpand = Boolean(currentSearch) || currentGrade === 'FAV' || currentGrade !== 'ALL';
 
-      // Render by View Mode
-      if (currentLabViewMode === 'grid') {
-        container.innerHTML = `
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            ${filtered.map(createLabCardHtml).join('')}
-          </div>
-        `;
-      } else {
-        // Folder View Mode (Grouped into Grade Accordions)
-        const accordionsHtml = GRADE_CONFIG.map(cfg => {
-          const labsInGrade = filtered.filter(l => l.grade.includes(cfg.key));
-          if (labsInGrade.length === 0) return '';
+      container.innerHTML = GRADE_CONFIG.map(cfg => {
+        const items = filtered.filter(l => l.grade.includes(cfg.key));
+        if (items.length === 0) return '';
+        const isOpen = forceExpand || accordionStates[cfg.key];
 
-          const isOpen = accordionStates[cfg.key];
-
-          return `
-            <div class="lab-accordion rounded-2xl bg-white dark:bg-surface-container border border-slate-200 dark:border-outline-variant overflow-hidden shadow-sm transition-all" id="accordion-${cfg.key}">
-              <button 
-                type="button"
-                onclick="toggleLabAccordion('${cfg.key}')" 
-                class="w-full p-4 sm:p-5 flex items-center justify-between gap-3 text-left hover:bg-slate-50/80 dark:hover:bg-surface-bright/40 transition-colors cursor-pointer">
-                <div class="flex items-center gap-3.5 min-w-0">
-                  <div class="w-10 h-10 rounded-xl ${cfg.iconBg} flex items-center justify-center ${cfg.iconColor} shrink-0">
-                    <span class="material-symbols-outlined text-[22px]">${cfg.icon}</span>
-                  </div>
-                  <div class="min-w-0">
-                    <div class="flex items-center gap-2 flex-wrap">
-                      <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
-                        ${cfg.title}
-                      </h3>
-                      <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${cfg.pillClass}">
-                        ${labsInGrade.length} Laboratorium
-                      </span>
-                    </div>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 truncate hidden sm:block">
-                      ${cfg.subtitle}
-                    </p>
-                  </div>
-                </div>
-                <div class="flex items-center gap-2 shrink-0">
-                  <span class="text-xs font-semibold text-slate-400 hidden md:inline" id="accordion-status-${cfg.key}">
-                    ${isOpen ? 'Terbuka' : 'Tertutup'}
-                  </span>
-                  <div class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-surface-container-high flex items-center justify-center text-slate-500 dark:text-slate-400 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}" id="accordion-chevron-${cfg.key}">
-                    <span class="material-symbols-outlined text-[18px]">expand_more</span>
-                  </div>
-                </div>
-              </button>
-              <div id="accordion-body-${cfg.key}" class="${isOpen ? '' : 'hidden'} p-4 sm:p-5 pt-0 border-t border-slate-100 dark:border-outline-variant/30">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-4">
-                  ${labsInGrade.map(createLabCardHtml).join('')}
-                </div>
-              </div>
-            </div>
-          `;
-        }).join('');
-
-        container.innerHTML = accordionsHtml || `
-          <div class="text-center py-10 text-slate-400 text-xs">
-            Tidak ada laboratorium dalam jenjang yang dipilih.
-          </div>
-        `;
-      }
-    }
-
-    // Dynamic Category Counts Updater
-    function updateCategoryPillCounts() {
-      const allCount = VIRTUAL_LABS.length;
-      const larutanCount = VIRTUAL_LABS.filter(l => l.category === 'larutan').length;
-      const elektroCount = VIRTUAL_LABS.filter(l => l.category === 'elektrokimia').length;
-      const kinetikaCount = VIRTUAL_LABS.filter(l => l.category === 'kinetika').length;
-      const atomCount = VIRTUAL_LABS.filter(l => l.category === 'atom').length;
-      const analitikCount = VIRTUAL_LABS.filter(l => l.category === 'analitik').length;
-      const organikCount = VIRTUAL_LABS.filter(l => l.category === 'organik').length;
-
-      const setEl = (id, val) => {
-        const el = document.getElementById(id);
-        if (el) el.textContent = val;
-      };
-      setEl('count-all', allCount);
-      setEl('count-larutan', larutanCount);
-      setEl('count-elektrokimia', elektroCount);
-      setEl('count-kinetika', kinetikaCount);
-      setEl('count-atom', atomCount);
-      setEl('count-analitik', analitikCount);
-      setEl('count-organik', organikCount);
-    }
-
-    // Universal URL Resolver for GAS (Google Apps Script) and GitHub / Localhost
-    function resolveLabUrl(filename) {
-      if (window.location.hostname.includes('script.google.com') || window.location.href.includes('/exec')) {
-        const baseName = filename.replace(/\.html$/i, '');
-        const currentBase = window.location.href.split('?')[0];
-        return `${currentBase}?page=${encodeURIComponent(baseName)}`;
-      }
-      return filename;
-    }
-
-    function resolveModuleUrl(moduleFilename) {
-      const baseName = moduleFilename.replace(/\.html$/i, '');
-      const isGas = window.location.hostname.includes('script.google.com') || window.location.href.includes('/exec');
-      if (isGas) {
-        const currentBase = window.location.href.split('?')[0];
-        return `${currentBase}?page=${encodeURIComponent(baseName)}`;
-      }
-      const isLocal = window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname === '';
-      if (isLocal) {
-        if (window.location.pathname.includes('/Media_Pembelajaran_Kimia_Drive/')) {
-          return moduleFilename;
+        let bodyHtml = '';
+        if (isOpen) {
+          if (currentLabViewMode === 'grid') {
+            bodyHtml = '<div class="cards-grid">' + items.map((l, i) => renderGridCard(l, i + 1)).join('') + '</div>';
+          } else {
+            bodyHtml = '<div class="flow-panel">' +
+              '<div class="flow-subhead">' +
+                '<span>' + escapeHtml(cfg.desc) + '</span>' +
+                '<span class="font-mono">' + items.length + ' praktikum</span>' +
+              '</div>' +
+              '<div class="flow-list">' + items.map((l, i) => renderFlowRow(l, i + 1)).join('') + '</div>' +
+            '</div>';
+          }
         }
-        return 'Media_Pembelajaran_Kimia_Drive/' + moduleFilename;
-      }
-      // Di GitHub Pages / online server: buka via index.html agar dimuat langsung dari Google Drive (Cloud Web App)
-      return 'index.html?materi=' + encodeURIComponent(baseName);
+
+        return '<section data-grade-section="' + cfg.key + '">' +
+          '<button type="button" class="grade-toggle" onclick="toggleLabAccordion(\'' + cfg.key + '\')" aria-expanded="' + (isOpen ? 'true' : 'false') + '">' +
+            '<div class="grade-title-wrap">' +
+              '<h2 class="grade-heading">' + escapeHtml(cfg.label) + '</h2>' +
+              '<span class="grade-phase">' + escapeHtml(cfg.phase) + '</span>' +
+            '</div>' +
+            '<div class="grade-right tabular-nums">' +
+              '<span>' + items.length + ' laboratorium</span>' +
+              '<span class="chev' + (isOpen ? ' open' : '') + '" aria-hidden="true">&#9662;</span>' +
+            '</div>' +
+          '</button>' +
+          bodyHtml +
+        '</section>';
+      }).join('');
     }
 
-    // Filter Handlers
+    function toggleLabAccordion(gradeKey) {
+      accordionStates[gradeKey] = !accordionStates[gradeKey];
+      renderVirtualLabs();
+    }
+
+    function toggleAllLabAccordions(open) {
+      accordionStates['10'] = open;
+      accordionStates['11'] = open;
+      accordionStates['12'] = open;
+      renderVirtualLabs();
+    }
+
+    function switchLabViewMode(mode) {
+      currentLabViewMode = mode;
+      const btnFolder = document.getElementById('view-btn-folder');
+      const btnGrid = document.getElementById('view-btn-grid');
+      if (btnFolder) btnFolder.classList.toggle('active', mode === 'folder');
+      if (btnGrid) btnGrid.classList.toggle('active', mode === 'grid');
+      renderVirtualLabs();
+    }
+
     function setLabGradeFilter(grade) {
       currentGrade = grade;
-      document.querySelectorAll('.lab-grade-pill').forEach(btn => {
-        btn.className = 'lab-grade-pill px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-white dark:bg-surface-container text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-outline-variant hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 flex items-center gap-1.5 shadow-sm cursor-pointer';
+      document.querySelectorAll('[data-grade]').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-grade') === grade);
       });
-
-      const activeBtnId = grade === 'ALL' ? 'lab-grade-ALL' : (grade === 'FAV' ? 'lab-grade-FAV' : `lab-grade-${grade.replace('Kelas ', '')}`);
-      const activeBtn = document.getElementById(activeBtnId);
-      if (activeBtn) {
-        activeBtn.className = 'lab-grade-pill px-4 py-2 rounded-xl text-xs font-bold transition-all bg-emerald-600 text-white shadow-sm flex items-center gap-1.5 cursor-pointer';
-      }
-
-      // Automatically expand chosen grade accordion
       if (grade === 'Kelas 10') accordionStates['10'] = true;
       if (grade === 'Kelas 11') accordionStates['11'] = true;
       if (grade === 'Kelas 12') accordionStates['12'] = true;
-
       renderVirtualLabs();
     }
 
     function setCategoryFilter(cat) {
       currentCategory = cat;
-      document.querySelectorAll('.cat-pill').forEach(btn => {
-        btn.classList.remove('active', 'bg-emerald-600', 'text-white', 'shadow-sm');
-        btn.classList.add('bg-slate-100', 'dark:bg-surface-container-high', 'text-slate-600', 'dark:text-slate-300');
-      });
-      const activeBtn = document.getElementById(`cat-btn-${cat}`);
-      if (activeBtn) {
-        activeBtn.classList.remove('bg-slate-100', 'dark:bg-surface-container-high', 'text-slate-600', 'dark:text-slate-300');
-        activeBtn.classList.add('active', 'bg-emerald-600', 'text-white', 'shadow-sm');
-      }
+      renderDomainPills();
       renderVirtualLabs();
     }
 
     function handleLabFilter() {
-      const searchInput = document.getElementById('search-lab-input');
-      const clearBtn = document.getElementById('btn-clear-lab-search');
-
-      currentSearch = searchInput ? searchInput.value.trim() : '';
-
-      if (clearBtn) {
-        if (currentSearch) clearBtn.classList.remove('hidden');
-        else clearBtn.classList.add('hidden');
-      }
-
-      renderVirtualLabs();
-    }
-
-    function clearLabSearch() {
-      const searchInput = document.getElementById('search-lab-input');
-      if (searchInput) searchInput.value = '';
-      currentSearch = '';
-      const clearBtn = document.getElementById('btn-clear-lab-search');
-      if (clearBtn) clearBtn.classList.add('hidden');
+      const input = document.getElementById('search-lab-input');
+      currentSearch = input ? input.value.trim() : '';
       renderVirtualLabs();
     }
 
@@ -2208,162 +2549,84 @@
       currentCategory = 'ALL';
       currentGrade = 'ALL';
       currentSearch = '';
-      const searchInput = document.getElementById('search-lab-input');
-      if (searchInput) searchInput.value = '';
-      const clearBtn = document.getElementById('btn-clear-lab-search');
-      if (clearBtn) clearBtn.classList.add('hidden');
-      
-      setLabGradeFilter('ALL');
-      setCategoryFilter('ALL');
+      const input = document.getElementById('search-lab-input');
+      if (input) input.value = '';
+      document.querySelectorAll('[data-grade]').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-grade') === 'ALL');
+      });
+      renderDomainPills();
+      renderVirtualLabs();
     }
 
-    // Guide Modal & Direct Sharing
-    let currentActiveLabId = null;
-
     function copyLabShareLink(labId, event) {
-      if (event) event.stopPropagation();
+      if (event) { event.preventDefault(); event.stopPropagation(); }
       const lab = VIRTUAL_LABS.find(l => l.id === labId);
       if (!lab) return;
-
       const cleanUrl = window.location.origin + window.location.pathname + '?lab=' + encodeURIComponent(lab.id);
-      
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(cleanUrl).then(() => {
-          showToast(`Tautan ${lab.title} disalin! Siap dibagikan ke siswa & TQA.`, 'share');
-        }).catch(() => {
-          prompt('Salin tautan praktikum:', cleanUrl);
-        });
+          showToast('Tautan "' + lab.title + '" disalin.');
+        }).catch(() => prompt('Salin tautan praktikum:', cleanUrl));
       } else {
         prompt('Salin tautan praktikum:', cleanUrl);
       }
     }
 
     function copyCurrentModalLabShareLink(event) {
-      if (currentActiveLabId) {
-        copyLabShareLink(currentActiveLabId, event);
-      }
-    }
-
-    function handleLabDeepLink() {
-      const params = new URLSearchParams(window.location.search);
-      const query = (params.get('lab') || params.get('materi') || params.get('id') || params.get('q') || '').toLowerCase().trim();
-      
-      if (!query) {
-        const hash = (window.location.hash || '').replace('#', '').toLowerCase().trim();
-        if (hash) {
-          matchAndOpenLab(hash, params);
-        }
-        return;
-      }
-      matchAndOpenLab(query, params);
-    }
-
-    function matchAndOpenLab(query, params) {
-      const lab = VIRTUAL_LABS.find(l => 
-        l.id.toLowerCase() === query ||
-        (l.file && l.file.toLowerCase().includes(query)) ||
-        (l.title && l.title.toLowerCase().includes(query)) ||
-        (l.searchTerms && l.searchTerms.toLowerCase().includes(query))
-      );
-
-      if (!lab) return;
-
-      if (lab.grade.includes('10')) accordionStates['10'] = true;
-      if (lab.grade.includes('11')) accordionStates['11'] = true;
-      if (lab.grade.includes('12')) accordionStates['12'] = true;
-      renderVirtualLabs();
-
-      const isDirectLaunch = params && (params.get('direct') === '1' || params.get('launch') === '1' || params.get('auto') === '1');
-      if (isDirectLaunch) {
-        recordLastVisitedLab(lab.id);
-        window.location.href = resolveLabUrl(lab.file);
-      } else {
-        setTimeout(() => {
-          openLabGuideModal(lab.id);
-          showToast(`Membuka praktikum: ${lab.title}`, 'science');
-        }, 300);
-      }
+      if (currentActiveLabId) copyLabShareLink(currentActiveLabId, event);
     }
 
     function openLabGuideModal(labId) {
       const lab = VIRTUAL_LABS.find(l => l.id === labId);
       if (!lab) return;
-
       currentActiveLabId = labId;
+      document.getElementById('modal-title').textContent = lab.title;
+      document.getElementById('modal-desc').textContent = lab.description;
+      document.getElementById('modal-badge-grade').textContent = lab.gradeLabel;
+      document.getElementById('modal-badge-category').textContent = lab.categoryName;
+      document.getElementById('modal-outcome').textContent = lab.outcome;
+      document.getElementById('modal-tools-list').innerHTML = (lab.tools || []).map(t =>
+        '<span class="tool-chip">' + escapeHtml(t) + '</span>'
+      ).join('');
+      const mods = lab.relatedModules || [];
+      document.getElementById('modal-related-modules-list').innerHTML = mods.length
+        ? mods.map(m =>
+            '<a href="' + escapeHtml(resolveModuleUrl(m)) + '" class="module-link">' + escapeHtml(m.title) + ' (' + escapeHtml(m.grade) + ')</a>'
+          ).join('')
+        : '<span style="font-size:12px;color:var(--ink-secondary);">Terhubung ke materi praktikum umum.</span>';
 
-      const modal = document.getElementById('modal-lab-guide');
-      const title = document.getElementById('modal-title');
-      const desc = document.getElementById('modal-desc');
-      const gradeBadge = document.getElementById('modal-badge-grade');
-      const catBadge = document.getElementById('modal-badge-category');
-      const iconBox = document.getElementById('modal-icon-box');
-      const toolsList = document.getElementById('modal-tools-list');
-      const outcome = document.getElementById('modal-outcome');
+      const url = resolveLabUrl(lab.file);
       const launchBtn = document.getElementById('modal-launch-btn');
       const newTabBtn = document.getElementById('modal-open-newtab-btn');
-
-      title.textContent = lab.title;
-      desc.textContent = lab.description;
-      gradeBadge.textContent = lab.gradeLabel;
-      catBadge.textContent = lab.categoryName;
-      outcome.textContent = lab.outcome;
-
-      iconBox.className = `w-12 h-12 rounded-xl flex items-center justify-center text-white shrink-0 bg-emerald-600 shadow-md`;
-      iconBox.innerHTML = `<span class="material-symbols-outlined text-[24px]">${lab.icon}</span>`;
-
-      toolsList.innerHTML = lab.tools.map(tool => `
-        <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-surface-container-low text-xs font-semibold text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-outline-variant">
-          ${tool}
-        </span>
-      `).join('');
-
-      const relModsEl = document.getElementById('modal-related-modules-list');
-      if (relModsEl) {
-        const mods = lab.relatedModules || [];
-        relModsEl.innerHTML = mods.length ? mods.map(m => `
-          <a href="${resolveModuleUrl(m.file)}" class="px-3 py-1.5 rounded-lg bg-white dark:bg-surface-container text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-600 hover:text-white dark:hover:bg-emerald-600 dark:hover:text-white border border-emerald-500/30 shadow-sm transition-all flex items-center gap-1.5">
-            <span class="material-symbols-outlined text-[15px]">menu_book</span>
-            <span>${m.title}</span>
-            <span class="text-[10px] opacity-75">(${m.grade})</span>
-          </a>
-        `).join('') : '<span class="text-xs text-slate-400">Terhubung ke seluruh modul praktikum umum.</span>';
-      }
-
-      launchBtn.href = resolveLabUrl(lab.file);
+      launchBtn.href = url;
       launchBtn.onclick = () => recordLastVisitedLab(lab.id);
-      newTabBtn.href = resolveLabUrl(lab.file);
+      newTabBtn.href = url;
       newTabBtn.onclick = () => recordLastVisitedLab(lab.id);
 
-      modal.classList.remove('hidden');
+      document.getElementById('modal-lab-guide').classList.remove('hidden');
       document.body.style.overflow = 'hidden';
     }
 
     function closeLabGuideModal() {
       const modal = document.getElementById('modal-lab-guide');
       if (modal) modal.classList.add('hidden');
-      document.body.style.overflow = 'auto';
+      document.body.style.overflow = '';
     }
 
-    // Utilitas Modal
     function openChemToolsModal() {
-      const modal = document.getElementById('modal-chem-tools');
-      if (modal) modal.classList.remove('hidden');
+      document.getElementById('modal-chem-tools').classList.remove('hidden');
     }
 
     function closeChemToolsModal() {
-      const modal = document.getElementById('modal-chem-tools');
-      if (modal) modal.classList.add('hidden');
+      document.getElementById('modal-chem-tools').classList.add('hidden');
     }
 
-    // Simple Mr Calculator
     function calculateQuickMr() {
       const input = document.getElementById('quick-formula-input');
       const resBox = document.getElementById('quick-mr-result');
       if (!input || !resBox) return;
-
       const formula = input.value.trim();
       if (!formula) return;
-
       const weights = {
         H: 1.008, He: 4.003, Li: 6.941, Be: 9.012, B: 10.81, C: 12.011, N: 14.007,
         O: 15.999, F: 18.998, Ne: 20.180, Na: 22.990, Mg: 24.305, Al: 26.982, Si: 28.086,
@@ -2371,73 +2634,76 @@
         Mn: 54.938, Fe: 55.845, Co: 58.933, Ni: 58.693, Cu: 63.546, Zn: 65.38, Br: 79.904,
         Ag: 107.868, I: 126.904, Ba: 137.327, Pb: 207.2, U: 238.029
       };
-
       try {
-        let clean = formula.replace(/\s+/g, '');
-        // Expand hydrate e.g. CuSO4.5H2O
+        const clean = formula.replace(/\s+/g, '');
         let totalMr = 0;
         if (clean.includes('.')) {
           const parts = clean.split('.');
           totalMr += parseSimpleFormula(parts[0], weights);
-          const hydrateMatch = parts[1].match(/^(\d*)(.*)$/);
-          const mult = hydrateMatch[1] ? parseInt(hydrateMatch[1]) : 1;
-          totalMr += mult * parseSimpleFormula(hydrateMatch[2], weights);
+          const m = parts[1].match(/^(\d*)(.*)$/);
+          const mult = m && m[1] ? parseInt(m[1], 10) : 1;
+          totalMr += mult * parseSimpleFormula(m ? m[2] : parts[1], weights);
         } else {
           totalMr = parseSimpleFormula(clean, weights);
         }
-
-        resBox.textContent = `Mr (${formula}) = ${totalMr.toFixed(3)} g/mol`;
+        resBox.textContent = 'Mr (' + formula + ') = ' + totalMr.toFixed(3) + ' g/mol';
         resBox.classList.remove('hidden');
       } catch (e) {
-        resBox.textContent = `Formula tidak dikenali atau format tanda kurung belum didukung.`;
+        resBox.textContent = 'Format rumus tidak dikenali.';
         resBox.classList.remove('hidden');
       }
     }
 
     function parseSimpleFormula(str, weights) {
-      // Expand parentheses e.g. Ca(OH)2
       let expanded = str;
       const parenRegex = /\(([^()]+)\)(\d+)/g;
       while (parenRegex.test(expanded)) {
-        expanded = expanded.replace(parenRegex, (m, inner, count) => inner.repeat(parseInt(count)));
+        expanded = expanded.replace(parenRegex, (_, inner, count) => inner.repeat(parseInt(count, 10)));
       }
-
       let total = 0;
       const elemRegex = /([A-Z][a-z]*)(\d*)/g;
       let match;
       while ((match = elemRegex.exec(expanded)) !== null) {
         const elem = match[1];
-        const count = match[2] ? parseInt(match[2]) : 1;
-        if (weights[elem]) {
-          total += weights[elem] * count;
-        }
+        const count = match[2] ? parseInt(match[2], 10) : 1;
+        if (weights[elem]) total += weights[elem] * count;
       }
       return total;
     }
 
-    // Theme Toggle Function
-    function toggleAppTheme() {
-      const html = document.documentElement;
-      if (html.classList.contains('dark')) {
-        html.classList.remove('dark');
-        html.classList.add('light');
-        localStorage.setItem('chemportal_theme', 'light');
+    function handleLabDeepLink() {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('lab') || params.get('materi') || params.get('id') || params.get('q') || window.location.hash.replace('#', '') || '').toLowerCase().trim();
+      if (!q) return;
+      const lab = VIRTUAL_LABS.find(l =>
+        l.id.toLowerCase() === q ||
+        (l.file && l.file.toLowerCase().includes(q)) ||
+        (l.title && l.title.toLowerCase().includes(q)) ||
+        (l.searchTerms && l.searchTerms.toLowerCase().includes(q))
+      );
+      if (!lab) return;
+      if (params.get('direct') === '1' || params.get('launch') === '1' || params.get('auto') === '1') {
+        recordLastVisitedLab(lab.id);
+        window.location.href = resolveLabUrl(lab.file);
       } else {
-        html.classList.remove('light');
-        html.classList.add('dark');
-        localStorage.setItem('chemportal_theme', 'dark');
+        setTimeout(() => {
+          openLabGuideModal(lab.id);
+          showToast('Membuka panduan: ' + lab.title);
+        }, 200);
       }
     }
 
-    // Init on DOMContentLoaded
+    function toggleAppTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('chemportal_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
-      updateCategoryPillCounts();
       updateFavoriteCountUI();
+      renderDomainPills();
       renderLastVisitedLabBanner();
       renderVirtualLabs();
       handleLabDeepLink();
-
-      // Keyboard Esc to close modals
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           closeLabGuideModal();

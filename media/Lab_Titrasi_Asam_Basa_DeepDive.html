@@ -6,7 +6,7 @@
   <title>Virtual Lab: Titrasi Asam–Basa Presisi & pH-Metri • PortalKimia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-space: #0c0f17;
@@ -30,7 +30,7 @@
       --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
       --shadow-lg: 0 20px 35px -8px rgba(0, 0, 0, 0.6);
       --font-ui: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --font-mono: 'Fira Code', monospace;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
     }
 
     * {
@@ -335,6 +335,38 @@
       color: var(--text-muted);
     }
 
+    /* Passive read-only reagent info strip (distinct from clickable controls) */
+    .reagent-info-readonly {
+      background: rgba(15, 20, 31, 0.35);
+      border: 1px dashed rgba(148, 163, 184, 0.28);
+      border-radius: 10px;
+      padding: 9px 11px;
+      cursor: default;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .reagent-info-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .reagent-info-tag {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      padding: 1px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
     /* Indicator Swatches */
     .indicator-list {
       display: flex;
@@ -374,12 +406,13 @@
     /* === CENTER STAGE: WORKBENCH CANVAS & APPARATUS === */
     .stage-panel {
       position: relative;
-      background: radial-gradient(circle at 50% 25%, #1c2333 0%, #111520 65%, #0a0d14 100%);
-      border: 1px solid var(--border-glass);
+      background: radial-gradient(ellipse at 52% 28%, #1f2a3a 0%, #121824 58%, #0b0f17 100%);
+      border: 1px solid rgba(56, 178, 172, 0.22);
       border-radius: 16px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      min-height: 620px;
     }
 
     /* Lab Environment Backdrop */
@@ -393,17 +426,18 @@
       background-size: 24px 24px, 100% 100%;
     }
 
-    /* Benchtop Surface */
+    /* Benchtop Surface (aligned under the apparatus SVG) */
     .benchtop-surface {
       position: absolute;
-      bottom: 0;
+      bottom: 62px;
       left: 0;
       right: 0;
-      height: 145px;
-      background: linear-gradient(to bottom, #1e2636 0%, #131924 35%, #0b0f16 100%);
-      border-top: 3px solid #2d374d;
-      box-shadow: inset 0 3px 12px rgba(255, 255, 255, 0.08);
+      height: 92px;
+      background: linear-gradient(to bottom, #243040 0%, #171f2b 45%, #0e131b 100%);
+      border-top: 2px solid #3a495f;
+      box-shadow: inset 0 3px 14px rgba(255, 255, 255, 0.08);
       z-index: 1;
+      pointer-events: none;
     }
 
     .benchtop-reflection {
@@ -428,20 +462,22 @@
     svg#lab-apparatus-svg {
       width: 100%;
       height: 100%;
-      min-height: 520px;
+      max-height: 590px;
+      min-height: 490px;
+      display: block;
     }
 
     /* Magnifier Loupe Floating Overlay */
     .magnifier-loupe {
       position: absolute;
-      top: 90px;
-      left: 32px;
-      width: 160px;
-      height: 160px;
+      top: 18px;
+      right: 20px;
+      width: 152px;
+      height: 152px;
       border-radius: 50%;
-      border: 4px solid #3b82f6;
-      box-shadow: 0 0 24px rgba(59, 130, 246, 0.4), inset 0 0 16px rgba(0, 0, 0, 0.6);
-      background: #0b101b;
+      border: 3px solid #38b2ac;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), inset 0 0 18px rgba(0, 0, 0, 0.65);
+      background: #0b1119;
       overflow: hidden;
       z-index: 20;
       pointer-events: none;
@@ -454,15 +490,20 @@
 
     .loupe-header {
       position: absolute;
-      top: 10px;
-      font-size: 9px;
+      top: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: 7.5px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: #93c5fd;
-      background: rgba(15, 23, 42, 0.8);
-      padding: 2px 6px;
-      border-radius: 4px;
+      letter-spacing: 0.35px;
+      color: #99f6e4;
+      background: rgba(11, 17, 25, 0.9);
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 178, 172, 0.35);
+      z-index: 6;
     }
 
     .loupe-hairline {
@@ -479,12 +520,15 @@
     .loupe-hairline::after {
       content: 'MENISKUS';
       position: absolute;
-      right: 8px;
+      right: 14px;
       top: -12px;
-      font-size: 8px;
+      font-size: 7px;
       font-family: var(--font-mono);
-      color: #ef4444;
-      font-weight: bold;
+      color: #fca5a5;
+      font-weight: 700;
+      background: rgba(11, 17, 25, 0.72);
+      padding: 0 3px;
+      border-radius: 3px;
     }
 
     .loupe-reading {
@@ -500,22 +544,18 @@
       border: 1px solid rgba(56, 189, 248, 0.3);
     }
 
-    /* Floating Workbench Control Bar (Bottom Stage) */
+    /* Docked Workbench Control Bar (Cleanly below apparatus, zero overlap) */
     .bench-control-bar {
-      position: absolute;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: rgba(15, 20, 31, 0.92);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 14px;
-      padding: 8px 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: var(--shadow-lg), 0 0 20px rgba(0, 0, 0, 0.5);
+      position: relative;
       z-index: 25;
+      background: rgba(13, 18, 26, 0.96);
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 11px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
     }
 
     .btn-act {
@@ -669,11 +709,10 @@
     }
 
     .chart-title {
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
-      color: #94a3b8;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
+      color: #cbd5e1;
+      letter-spacing: 0.2px;
     }
 
     .chart-toggles {
@@ -968,43 +1007,7 @@
     </div>
   </header>
 <!-- PK-RELATED-MODULES-BAR-START -->
-<div id="pk-related-modules-bar" style="background:linear-gradient(90deg,rgba(6,78,59,0.55),rgba(15,23,42,0.92));border-bottom:1px solid rgba(16,185,129,0.28);padding:8px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;z-index:45;position:relative;">
-  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
-    <span style="font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.05em;margin-right:4px;">🔗 Modul Materi Terkait:</span>
-    <a href="Media_Pembelajaran_Kimia_Drive/Teori_Asam_Basa_dan_pH_11_Fase_F.html" data-pk-modfile="Teori_Asam_Basa_dan_pH_11_Fase_F.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Teori Asam-Basa (Arrhenius, Brønsted-Lowry, Lewis) dan Perhitungan pH Larutan <span style="opacity:0.75;font-weight:500;">(Kelas 11)</span></a><a href="Media_Pembelajaran_Kimia_Drive/Titrasi_Asam_Basa_dan_Indikator_11_Fase_F.html" data-pk-modfile="Titrasi_Asam_Basa_dan_Indikator_11_Fase_F.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Titrasi Asam-Basa, Kurva Titrasi, dan Pemilihan Indikator <span style="opacity:0.75;font-weight:500;">(Kelas 11)</span></a>
-  </div>
-  <a href="LaboratoriumVirtual.html" id="pk-back-hub-link" style="font-size:11px;font-weight:700;color:#cbd5e1;text-decoration:none;padding:4px 10px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(30,41,59,0.7);">← Semua 26 Lab Virtual</a>
-</div>
-<script>
-(function(){
-  var inDriveSubdir = window.location.pathname.indexOf('/Media_Pembelajaran_Kimia_Drive/') !== -1;
-  var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
-  var isLocal = window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname === '';
-  var links = document.querySelectorAll('#pk-related-modules-bar .pk-relmod-link');
-  for (var i = 0; i < links.length; i++) {
-    var mf = links[i].getAttribute('data-pk-modfile');
-    if (!mf) continue;
-    if (isGas) {
-      var base = window.location.href.split('?')[0];
-      links[i].href = base + '?page=' + encodeURIComponent(mf.replace(/\.html$/i, ''));
-    } else if (isLocal) {
-      if (inDriveSubdir) {
-        links[i].href = mf;
-      } else {
-        links[i].href = 'Media_Pembelajaran_Kimia_Drive/' + mf;
-      }
-    } else {
-      // Di GitHub Pages / hosting online: arahkan ke index.html?materi= agar ditarik langsung dari Google Drive
-      var baseStem = mf.replace(/\.html$/i, '');
-      links[i].href = 'index.html?materi=' + encodeURIComponent(baseStem);
-    }
-  }
-  var hubLink = document.getElementById('pk-back-hub-link');
-  if (hubLink && isGas) {
-    hubLink.href = window.location.href.split('?')[0] + '?page=LaboratoriumVirtual';
-  }
-})();
-</script>
+<!-- Digabungkan rapi ke popover Materi Terkait di dalam #pk-guide-bar -->
 <!-- PK-RELATED-MODULES-BAR-END -->
 
 
@@ -1038,17 +1041,22 @@
         <!-- Burette Titrant Configuration -->
         <div class="form-group">
           <div class="section-title">Larutan di Buret (Titran)</div>
-          <div class="reagent-grid">
-            <div class="reagent-card selected" id="card-titrant">
-              <span class="reagent-name" id="titrant-name">Natrium Hidroksida</span>
-              <span class="reagent-formula" id="titrant-formula">NaOH</span>
-              <span class="reagent-type" id="titrant-desc">Basa Kuat Standar</span>
+          <div class="reagent-info-readonly" id="info-titrant" aria-label="Informasi zat titran (otomatis mengikuti sistem)">
+            <div class="reagent-info-top">
+              <span class="reagent-name">
+                <span id="titrant-name">Natrium Hidroksida</span>
+                <code class="reagent-formula" id="titrant-formula" style="margin-left:4px;">NaOH</code>
+              </span>
+              <span class="reagent-info-tag">Otomatis dari Sistem</span>
             </div>
-            <div class="reagent-card" style="cursor: default;">
-              <span class="reagent-name">Konsentrasi Titran</span>
-              <span class="reagent-formula" id="titrant-molarity-label">0.100 M</span>
-              <span class="reagent-type">Baku Primer / Sekunder</span>
-            </div>
+            <span class="reagent-type" id="titrant-desc">Basa Kuat Standar</span>
+          </div>
+          <label for="slider-titrant-mol" style="margin-top:4px;">
+            <span>Konsentrasi Titran</span>
+            <span class="val-badge" id="badge-titrant-mol">0.100 M</span>
+          </label>
+          <div class="range-wrap">
+            <input type="range" id="slider-titrant-mol" class="lab-slider" min="0.05" max="0.25" step="0.01" value="0.10">
           </div>
         </div>
 
@@ -1128,7 +1136,7 @@
 
       <!-- Magnifier Loupe Floating -->
       <div class="magnifier-loupe" id="magnifier">
-        <span class="loupe-header">Zoom Meniskus Buret</span>
+        <span class="loupe-header">Zoom Meniskus</span>
         <div class="loupe-hairline"></div>
         <svg id="loupe-svg" width="160" height="160" viewBox="0 0 160 160"></svg>
         <span class="loupe-reading" id="loupe-reading-text">0.00 mL</span>
@@ -1136,196 +1144,333 @@
 
       <!-- Main Apparatus Viewport -->
       <div class="apparatus-viewport">
-        <svg id="lab-apparatus-svg" viewBox="0 0 650 620" preserveAspectRatio="xMidYMid meet">
+        <svg id="lab-apparatus-svg" viewBox="0 0 650 600" preserveAspectRatio="xMidYMid meet">
           <defs>
-            <!-- Glass Gradients & Filters -->
+            <!-- Soft lab bench perspective & ambient halo -->
+            <radialGradient id="benchHalo" cx="50%" cy="62%" r="48%">
+              <stop offset="0%" stop-color="rgba(56, 178, 172, 0.14)"/>
+              <stop offset="55%" stop-color="rgba(56, 189, 248, 0.05)"/>
+              <stop offset="100%" stop-color="rgba(0, 0, 0, 0)"/>
+            </radialGradient>
+
+            <!-- Borosilicate Burette Glass -->
             <linearGradient id="buretteGlassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="rgba(255,255,255,0.4)"/>
-              <stop offset="25%" stop-color="rgba(255,255,255,0.08)"/>
-              <stop offset="70%" stop-color="rgba(255,255,255,0.02)"/>
-              <stop offset="100%" stop-color="rgba(255,255,255,0.3)"/>
+              <stop offset="0%" stop-color="rgba(255,255,255,0.42)"/>
+              <stop offset="18%" stop-color="rgba(226,238,255,0.16)"/>
+              <stop offset="48%" stop-color="rgba(255,255,255,0.02)"/>
+              <stop offset="82%" stop-color="rgba(203,213,225,0.10)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0.34)"/>
             </linearGradient>
 
+            <!-- Borosilicate Erlenmeyer Glass -->
             <linearGradient id="flaskGlassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="rgba(255,255,255,0.35)"/>
-              <stop offset="15%" stop-color="rgba(255,255,255,0.06)"/>
-              <stop offset="85%" stop-color="rgba(255,255,255,0.03)"/>
-              <stop offset="100%" stop-color="rgba(255,255,255,0.25)"/>
+              <stop offset="0%" stop-color="rgba(255,255,255,0.36)"/>
+              <stop offset="14%" stop-color="rgba(241,245,249,0.12)"/>
+              <stop offset="42%" stop-color="rgba(255,255,255,0.02)"/>
+              <stop offset="78%" stop-color="rgba(186,230,253,0.07)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0.30)"/>
             </linearGradient>
 
+            <linearGradient id="flaskWallTint" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="rgba(148,163,184,0.12)"/>
+              <stop offset="100%" stop-color="rgba(15,23,42,0.38)"/>
+            </linearGradient>
+
+            <!-- Brushed Stainless Steel Rod -->
             <linearGradient id="metalStandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#475569"/>
-              <stop offset="40%" stop-color="#94a3b8"/>
-              <stop offset="70%" stop-color="#64748b"/>
+              <stop offset="0%" stop-color="#334155"/>
+              <stop offset="22%" stop-color="#cbd5e1"/>
+              <stop offset="46%" stop-color="#e2e8f0"/>
+              <stop offset="74%" stop-color="#64748b"/>
+              <stop offset="100%" stop-color="#1e293b"/>
+            </linearGradient>
+
+            <!-- Horizontal Clamp Shaft -->
+            <linearGradient id="clampShaftGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#e2e8f0"/>
+              <stop offset="45%" stop-color="#94a3b8"/>
               <stop offset="100%" stop-color="#334155"/>
             </linearGradient>
 
-            <linearGradient id="liquidBuretteGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="rgba(190, 215, 245, 0.45)"/>
-              <stop offset="50%" stop-color="rgba(220, 235, 255, 0.3)"/>
-              <stop offset="100%" stop-color="rgba(180, 210, 240, 0.4)"/>
+            <!-- Cast Iron Retort Base -->
+            <linearGradient id="castIronGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#334155"/>
+              <stop offset="25%" stop-color="#1e293b"/>
+              <stop offset="100%" stop-color="#0f172a"/>
             </linearGradient>
 
-            <!-- Drop Shadow Filter -->
+            <!-- Magnetic Stirrer Body -->
+            <linearGradient id="stirrerBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#2a3548"/>
+              <stop offset="16%" stop-color="#1b2433"/>
+              <stop offset="100%" stop-color="#0e141e"/>
+            </linearGradient>
+
+            <!-- White Ceramic Plate -->
+            <linearGradient id="ceramicPlateGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#cbd5e1"/>
+              <stop offset="18%" stop-color="#f8fafc"/>
+              <stop offset="72%" stop-color="#f1f5f9"/>
+              <stop offset="100%" stop-color="#94a3b8"/>
+            </linearGradient>
+
+            <!-- Titrant Fluid inside Burette -->
+            <linearGradient id="liquidBuretteGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(125, 211, 252, 0.58)"/>
+              <stop offset="32%" stop-color="rgba(224, 242, 254, 0.44)"/>
+              <stop offset="72%" stop-color="rgba(186, 230, 253, 0.36)"/>
+              <stop offset="100%" stop-color="rgba(56, 189, 248, 0.52)"/>
+            </linearGradient>
+
+            <!-- PTFE Stopcock Handle -->
+            <linearGradient id="ptfeHandleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="50%" stop-color="#0284c7"/>
+              <stop offset="100%" stop-color="#0369a1"/>
+            </linearGradient>
+
+            <!-- Local Color Diffusion Plume on Drop Impact -->
+            <radialGradient id="plumeGrad" cx="50%" cy="18%" r="72%">
+              <stop id="plume-stop-inner" offset="0%" stop-color="rgba(244, 114, 182, 0.92)"/>
+              <stop id="plume-stop-mid" offset="48%" stop-color="rgba(244, 114, 182, 0.35)"/>
+              <stop offset="100%" stop-color="rgba(244, 114, 182, 0)"/>
+            </radialGradient>
+
+            <!-- Contact Shadows & Depth -->
             <filter id="shadowFilter" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.45"/>
+              <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+            </filter>
+            <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="2.5" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
             </filter>
           </defs>
 
-          <!-- 1. RETORT STAND & CLAMP -->
+          <!-- Subtle Ambient Backlight Halo -->
+          <ellipse cx="325" cy="390" rx="260" ry="200" fill="url(#benchHalo)" pointer-events="none"/>
+
+          <!-- Realistic Lab Benchtop Horizon Line inside SVG (matches base at Y = 544) -->
+          <rect x="0" y="534" width="650" height="66" fill="rgba(15, 23, 42, 0.35)" pointer-events="none"/>
+          <line x1="0" y1="534" x2="650" y2="534" stroke="rgba(148, 163, 184, 0.25)" stroke-width="1"/>
+          <ellipse cx="275" cy="548" rx="190" ry="11" fill="rgba(0, 0, 0, 0.55)" pointer-events="none"/>
+
+          <!-- 1. RETORT STAND & DOUBLE BURETTE CLAMP (Rod at X=168, Burette centered at X=325) -->
           <g id="retort-stand" filter="url(#shadowFilter)">
-            <!-- Base of Stand -->
-            <rect x="110" y="525" width="220" height="20" rx="4" fill="#1e293b" stroke="#334155" stroke-width="2"/>
-            <rect x="115" y="527" width="210" height="4" rx="2" fill="rgba(255,255,255,0.15)"/>
-            <!-- Vertical Rod -->
-            <rect x="145" y="25" width="10" height="502" rx="2" fill="url(#metalStandGrad)"/>
-            <!-- Bosshead Clamp at Top -->
-            <rect x="140" y="80" width="30" height="18" rx="3" fill="#334155" stroke="#475569"/>
-            <line x1="165" y1="89" x2="265" y2="89" stroke="url(#metalStandGrad)" stroke-width="7" stroke-linecap="round"/>
-            <path d="M 260 76 Q 275 89 260 102" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
-            <path d="M 290 76 Q 275 89 290 102" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
-            <!-- Bosshead Clamp at Mid -->
-            <rect x="140" y="270" width="30" height="18" rx="3" fill="#334155" stroke="#475569"/>
-            <line x1="165" y1="279" x2="265" y2="279" stroke="url(#metalStandGrad)" stroke-width="7" stroke-linecap="round"/>
-            <path d="M 260 266 Q 275 279 260 292" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
-            <path d="M 290 266 Q 275 279 290 292" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+            <!-- Heavy Beveled Cast-Iron Base (X=112..424, Y=524..544) -->
+            <path d="M 118 524 L 418 524 L 428 534 L 428 544 Q 428 548 422 548 L 114 548 Q 108 548 108 544 L 108 534 Z" fill="url(#castIronGrad)" stroke="#475569" stroke-width="1.2"/>
+            <line x1="119" y1="526" x2="417" y2="526" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+            <!-- Threaded Rod Collar on Base -->
+            <rect x="155" y="516" width="26" height="9" rx="2" fill="#334155" stroke="#64748b" stroke-width="1"/>
+            <!-- Stainless Steel Vertical Rod -->
+            <rect x="163" y="24" width="10" height="493" rx="2" fill="url(#metalStandGrad)"/>
+            <ellipse cx="168" cy="24" rx="5" ry="2.2" fill="#e2e8f0" stroke="#475569" stroke-width="0.8"/>
+
+            <!-- Upper Burette Clamp (Y=82) -->
+            <g id="clamp-upper">
+              <!-- Bosshead block & thumbscrew -->
+              <rect x="157" y="72" width="26" height="20" rx="3" fill="#334155" stroke="#64748b" stroke-width="1"/>
+              <line x1="143" y1="82" x2="157" y2="82" stroke="url(#clampShaftGrad)" stroke-width="4.5" stroke-linecap="round"/>
+              <rect x="137" y="75" width="7" height="14" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+              <!-- Clamp horizontal shaft to X=314 -->
+              <rect x="183" y="78" width="131" height="8" rx="2" fill="url(#clampShaftGrad)" stroke="#334155" stroke-width="0.6"/>
+              <!-- Collar nut -->
+              <rect x="303" y="74" width="10" height="16" rx="2" fill="#475569" stroke="#94a3b8" stroke-width="0.8"/>
+              <!-- Rubber-sleeved curved jaws hugging burette barrel (X=317..333) -->
+              <path d="M 313 77 Q 325 69 337 77" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M 313 87 Q 325 95 337 87" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M 313 77 Q 325 69 337 77" fill="none" stroke="#38b2ac" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+              <path d="M 313 87 Q 325 95 337 87" fill="none" stroke="#38b2ac" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+            </g>
+
+            <!-- Lower Burette Clamp (Y=232) -->
+            <g id="clamp-lower">
+              <rect x="157" y="222" width="26" height="20" rx="3" fill="#334155" stroke="#64748b" stroke-width="1"/>
+              <line x1="143" y1="232" x2="157" y2="232" stroke="url(#clampShaftGrad)" stroke-width="4.5" stroke-linecap="round"/>
+              <rect x="137" y="225" width="7" height="14" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+              <rect x="183" y="228" width="131" height="8" rx="2" fill="url(#clampShaftGrad)" stroke="#334155" stroke-width="0.6"/>
+              <rect x="303" y="224" width="10" height="16" rx="2" fill="#475569" stroke="#94a3b8" stroke-width="0.8"/>
+              <path d="M 313 227 Q 325 219 337 227" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M 313 237 Q 325 245 337 237" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M 313 227 Q 325 219 337 227" fill="none" stroke="#38b2ac" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+              <path d="M 313 237 Q 325 245 337 237" fill="none" stroke="#38b2ac" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+            </g>
+
+            <!-- Articulated pH Electrode Support Arm (Y=316, sweeps cleanly to right side of Erlenmeyer neck) -->
+            <g id="probe-arm">
+              <rect x="157" y="307" width="24" height="18" rx="3" fill="#334155" stroke="#64748b" stroke-width="1"/>
+              <path d="M 181 316 L 368 316 Q 378 316 378 326 L 378 334" fill="none" stroke="url(#clampShaftGrad)" stroke-width="4.5" stroke-linecap="round"/>
+              <line x1="378" y1="334" x2="342" y2="334" stroke="url(#clampShaftGrad)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="378" cy="316" r="4" fill="#475569" stroke="#cbd5e1" stroke-width="0.9"/>
+            </g>
           </g>
 
-          <!-- 2. MAGNETIC STIRRER HOTPLATE -->
-          <g id="magnetic-stirrer" transform="translate(200, 480)" filter="url(#shadowFilter)">
-            <!-- Stirrer Main Body -->
-            <rect x="0" y="0" width="150" height="48" rx="8" fill="#1e2433" stroke="#2e384d" stroke-width="2"/>
-            <!-- Top Ceramic Plate -->
-            <rect x="8" y="-6" width="134" height="10" rx="3" fill="#e2e8f0" stroke="#cbd5e1"/>
-            <!-- Speed Dial Knob -->
-            <circle cx="108" cy="24" r="14" fill="#0f172a" stroke="#475569" stroke-width="2"/>
-            <line id="stirrer-dial-indicator" x1="108" y1="24" x2="108" y2="13" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-            <!-- Power Switch & LED Indicator -->
-            <circle id="stirrer-led" cx="35" cy="24" r="5" fill="#ef4444" filter="drop-shadow(0 0 6px #ef4444)"/>
-            <text x="50" y="28" font-size="10" font-family="'Plus Jakarta Sans',sans-serif" font-weight="700" fill="#94a3b8">STIRRER</text>
+          <!-- 2. MAGNETIC STIRRER HOTPLATE (Centered on X=325, seated FLUSH on retort base at Y=524) -->
+          <g id="magnetic-stirrer" transform="translate(245, 474)" filter="url(#shadowFilter)">
+            <!-- Rubber Feet -->
+            <rect x="14" y="47" width="16" height="4" rx="1.5" fill="#090d14"/>
+            <rect x="130" y="47" width="16" height="4" rx="1.5" fill="#090d14"/>
+            <!-- Main Housing -->
+            <rect x="0" y="2" width="160" height="46" rx="8" fill="url(#stirrerBodyGrad)" stroke="#3e4c63" stroke-width="1.5"/>
+            <line x1="10" y1="4" x2="150" y2="4" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <!-- Raised White Ceramic Plate (top surface sits at Y = 468) -->
+            <rect x="10" y="-6" width="140" height="10" rx="3" fill="url(#ceramicPlateGrad)" stroke="#94a3b8" stroke-width="1"/>
+            <line x1="14" y1="-4.5" x2="146" y2="-4.5" stroke="#ffffff" stroke-width="1" opacity="0.8"/>
+            <!-- Front Control Panel Bezel -->
+            <rect x="12" y="12" width="136" height="28" rx="5" fill="#0f1520" stroke="rgba(148,163,184,0.22)" stroke-width="1"/>
+            <!-- Power LED & Silkscreen Label -->
+            <circle id="stirrer-led" cx="27" cy="26" r="4.5" fill="#10b981" filter="url(#softGlow)"/>
+            <text x="38" y="24" font-size="7.5" font-family="'JetBrains Mono',monospace" font-weight="700" fill="#cbd5e1" letter-spacing="0.6">STIRRER</text>
+            <text x="38" y="33" font-size="6.5" font-family="'JetBrains Mono',monospace" fill="#64748b">320 RPM • DIGITAL</text>
+            <!-- Tactile Speed Dial Knob -->
+            <circle cx="126" cy="26" r="10.5" fill="#1e293b" stroke="#64748b" stroke-width="1.4"/>
+            <circle cx="126" cy="26" r="7" fill="#0f172a" stroke="#334155" stroke-width="0.8"/>
+            <line id="stirrer-dial-indicator" x1="126" y1="26" x2="126" y2="17" stroke="#38b2ac" stroke-width="2.4" stroke-linecap="round"/>
           </g>
 
-          <!-- 3. ERLENMEYER FLASK WITH SOLUTION -->
-          <g id="erlenmeyer-assembly" transform="translate(215, 335)">
-            <!-- Flask Fluid (Dynamic Color & Height) -->
+          <!-- 3. 250 mL BOROSILICATE ERLENMEYER FLASK (Center X=325, base flush on plate at Y=468) -->
+          <g id="erlenmeyer-assembly" transform="translate(255, 340)">
+            <!-- Contact shadow on white ceramic plate -->
+            <ellipse cx="70" cy="128" rx="52" ry="4.5" fill="rgba(15, 23, 42, 0.42)"/>
+
+            <!-- Flask Inner Clip Region (local center X=70, neck X=52..88, bottom Y=128) -->
             <clipPath id="flaskClip">
-              <!-- Inner flask boundary -->
-              <path d="M 44 0 L 44 38 L 8 135 Q 6 142 14 142 L 106 142 Q 114 142 112 135 L 76 38 L 76 0 Z"/>
+              <path d="M 53 4 L 53 38 L 14 114 Q 10 127 24 127 L 116 127 Q 130 127 126 114 L 87 38 L 87 4 Z"/>
             </clipPath>
 
-            <!-- Background shadow inside flask -->
-            <path d="M 44 0 L 44 38 L 8 135 Q 6 142 14 142 L 106 142 Q 114 142 112 135 L 76 38 L 76 0 Z"
-                  fill="rgba(15, 23, 42, 0.4)"/>
+            <!-- Translucent back glass cavity -->
+            <path d="M 53 4 L 53 38 L 14 114 Q 10 127 24 127 L 116 127 Q 130 127 126 114 L 87 38 L 87 4 Z"
+                  fill="url(#flaskWallTint)"/>
 
-            <!-- Liquid in Flask -->
+            <!-- Dynamic Solution inside Flask -->
             <g clip-path="url(#flaskClip)">
-              <!-- Liquid Body -->
-              <rect id="flask-liquid-body" x="0" y="80" width="120" height="70" fill="rgba(240, 245, 255, 0.45)"/>
-              <!-- Dynamic Meniscus Curve -->
-              <path id="flask-liquid-surface" d="M 0 80 Q 60 84 120 80 L 120 90 L 0 90 Z" fill="rgba(255, 255, 255, 0.3)"/>
-              
-              <!-- Magnetic Stirring Bar -->
-              <rect id="stir-bar" x="48" y="132" width="24" height="6" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
-              
-              <!-- Vortex Animation Whirlpool (Hidden when stirrer OFF) -->
-              <path id="stir-vortex" d="M 50 82 Q 60 98 70 82" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" opacity="0"/>
+              <!-- Liquid Column -->
+              <rect id="flask-liquid-body" x="0" y="92" width="140" height="44" fill="rgba(224, 242, 254, 0.42)"/>
 
-              <!-- Concentric Liquid Ripple on Drop Impact -->
-              <ellipse id="drop-ripple" cx="60" cy="82" rx="3" ry="1.5" fill="none" stroke="#fff" stroke-width="1.5" opacity="0"/>
+              <!-- Subtle top 3D elliptical liquid meniscus -->
+              <ellipse id="flask-liquid-ellipse" cx="70" cy="92" rx="46" ry="5.5" fill="rgba(255, 255, 255, 0.28)"/>
+              <path id="flask-liquid-surface" d="M 0 92 Q 70 97 140 92 L 140 102 L 0 102 Z" fill="rgba(255, 255, 255, 0.16)"/>
+
+              <!-- Local Color Diffusion Plume (flashes at drop impact point X=70, liquidY) -->
+              <ellipse id="drop-color-plume" cx="70" cy="98" rx="18" ry="14" fill="url(#plumeGrad)" opacity="0"/>
+
+              <!-- Vortex Whirlpool Animation (anchored dynamically to liquidY) -->
+              <path id="stir-vortex" d="M 55 92 Q 70 110 85 92" fill="none" stroke="rgba(255,255,255,0.52)" stroke-width="1.8" stroke-linecap="round" opacity="0"/>
+              <path id="stir-vortex-inner" d="M 62 92 Q 70 103 78 92" fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1.2" stroke-linecap="round" opacity="0"/>
+
+              <!-- Concentric Splash Ripple on Drop Impact -->
+              <ellipse id="drop-ripple" cx="70" cy="92" rx="3" ry="1.4" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0"/>
+
+              <!-- PTFE Magnetic Stir Bar (spinning capsule at flask bottom) -->
+              <g id="stir-bar-wrap" transform="translate(70, 120)">
+                <rect id="stir-bar" x="-14" y="-3.2" width="28" height="6.4" rx="3.2" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.9"/>
+                <line x1="-8" y1="-1" x2="8" y2="-1" stroke="rgba(255,255,255,0.9)" stroke-width="1" stroke-linecap="round"/>
+              </g>
             </g>
 
-            <!-- Flask Glass Exterior Outline -->
-            <path d="M 44 0 L 44 38 L 8 135 Q 6 142 14 142 L 106 142 Q 114 142 112 135 L 76 38 L 76 0 Z"
-                  fill="url(#flaskGlassGrad)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
-            <!-- Flask Lip Ring -->
-            <ellipse cx="60" cy="0" rx="16" ry="4" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+            <!-- Glass Front Sheen & Thickened Wall Outline -->
+            <path d="M 52 2 L 52 38 L 12 114 Q 8 128 24 128 L 116 128 Q 132 128 128 114 L 88 38 L 88 2 Z"
+                  fill="url(#flaskGlassGrad)" stroke="rgba(226, 232, 240, 0.58)" stroke-width="2" stroke-linejoin="round" pointer-events="none"/>
 
-            <!-- Graduated Volume Markings (50, 100, 150 mL) -->
-            <line x1="28" y1="120" x2="38" y2="120" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
-            <text x="42" y="123" font-size="8" font-family="'Fira Code',monospace" fill="rgba(255,255,255,0.6)">50 mL</text>
-            
-            <line x1="34" y1="100" x2="44" y2="100" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
-            <text x="48" y="103" font-size="8" font-family="'Fira Code',monospace" fill="rgba(255,255,255,0.6)">100 mL</text>
+            <!-- Curved Borosilicate Specular Highlights -->
+            <path d="M 56 12 L 56 38 L 23 108 Q 20 116 26 119" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="2.6" stroke-linecap="round" pointer-events="none"/>
+            <path d="M 84 18 L 84 39 L 115 104" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.8" stroke-linecap="round" pointer-events="none"/>
 
-            <line x1="40" y1="80" x2="50" y2="80" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
-            <text x="54" y="83" font-size="8" font-family="'Fira Code',monospace" fill="rgba(255,255,255,0.6)">150 mL</text>
+            <!-- Flared Glass Neck Lip Ring -->
+            <ellipse cx="70" cy="2" rx="20" ry="4.2" fill="rgba(226,232,240,0.16)" stroke="rgba(241,245,249,0.72)" stroke-width="1.8"/>
+
+            <!-- Graduated White Enamel Volume Markings (50, 100, 150 mL) -->
+            <g stroke="rgba(241,245,249,0.55)" stroke-width="1.3" font-family="'JetBrains Mono',monospace" font-size="7.5" fill="rgba(241,245,249,0.72)">
+              <line x1="27" y1="108" x2="38" y2="108"/>
+              <text x="41" y="110.5" stroke="none">50</text>
+              <line x1="35" y1="90" x2="46" y2="90"/>
+              <text x="49" y="92.5" stroke="none">100</text>
+              <line x1="43" y1="72" x2="54" y2="72"/>
+              <text x="57" y="74.5" stroke="none">150 mL</text>
+            </g>
           </g>
 
-          <!-- 4. pH METER ELECTRODE PROBE -->
-          <g id="ph-probe" transform="translate(305, 290)" filter="url(#shadowFilter)">
-            <!-- Flexible Cable from right -->
-            <path d="M 120 40 Q 60 0 15 30" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-            <path d="M 120 40 Q 60 0 15 30" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
-            <!-- Electrode Body Holder -->
-            <rect x="10" y="30" width="10" height="90" rx="3" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
-            <!-- Glass Electrode Bulb (immersed in Erlenmeyer) -->
-            <rect x="12" y="115" width="6" height="45" rx="2" fill="rgba(148, 163, 184, 0.4)" stroke="rgba(255,255,255,0.6)"/>
-            <circle cx="15" cy="162" r="5" fill="#38bdf8" fill-opacity="0.7" stroke="#fff" stroke-width="1"/>
+          <!-- 4. pH ELECTRODE PROBE (Enters cleanly THROUGH the open Erlenmeyer neck — never pierces glass!) -->
+          <g id="ph-probe" pointer-events="none">
+            <!-- Shielded Coaxial Cable curving neatly to right panel -->
+            <path d="M 336 330 C 336 286, 445 276, 512 316 C 562 346, 588 340, 648 308" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+            <path d="M 336 330 C 336 286, 445 276, 512 316 C 562 346, 588 340, 648 308" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+            <!-- Probe Cap & Strain Relief -->
+            <rect x="331" y="328" width="10" height="12" rx="2.5" fill="#0f5c59" stroke="#38b2ac" stroke-width="1"/>
+            <!-- Epoxy Shaft descending straight inside neck right side (world X=336) -->
+            <rect x="333" y="340" width="6" height="68" rx="1.5" fill="#1e293b" stroke="#64748b" stroke-width="0.9"/>
+            <!-- Translucent Glass Stem immersed into solution -->
+            <rect x="333.5" y="408" width="5" height="34" rx="1" fill="rgba(186, 230, 253, 0.35)" stroke="rgba(255,255,255,0.65)" stroke-width="0.8"/>
+            <!-- Spherical Cyan Glass Sensing Bulb -->
+            <circle cx="336" cy="444" r="4.2" fill="#38bdf8" fill-opacity="0.72" stroke="#e0f2fe" stroke-width="1"/>
+            <circle cx="334.7" cy="442.6" r="1.2" fill="#ffffff" opacity="0.85"/>
           </g>
 
-          <!-- 5. 50 mL GLASS BURETTE APPARATUS -->
-          <g id="burette-assembly" transform="translate(265, 20)" filter="url(#shadowFilter)">
-            <!-- Burette Tube Background Clip -->
+          <!-- 5. 50 mL PRECISION GLASS BURETTE (Center X=325 -> local X=10 inside translate(315,20)) -->
+          <g id="burette-assembly" transform="translate(315, 20)" filter="url(#shadowFilter)">
+            <!-- Flared Top Funnel Rim -->
+            <path d="M -2 0 L 22 0 L 18 8 L 2 8 Z" fill="rgba(226,232,240,0.22)" stroke="rgba(241,245,249,0.65)" stroke-width="1.4"/>
+
+            <!-- Burette Glass Barrel Clip -->
             <clipPath id="buretteClip">
-              <rect x="4" y="0" width="12" height="310"/>
+              <rect x="2.5" y="8" width="15" height="276"/>
             </clipPath>
 
-            <!-- Burette Tube Outline -->
-            <rect x="4" y="0" width="12" height="310" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
-
-            <!-- Liquid Column in Burette -->
+            <!-- Titrant Fluid Column -->
             <g clip-path="url(#buretteClip)">
-              <!-- Air space (drained portion) is transparent -->
-              <!-- Liquid rect starts from current meniscus down to stopcock -->
-              <rect id="burette-liquid" x="4" y="0" width="12" height="310" fill="url(#liquidBuretteGrad)"/>
-              <!-- Meniscus Curve at top of liquid -->
-              <path id="burette-meniscus" d="M 4 0 Q 10 4 16 0" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"/>
+              <rect id="burette-liquid" x="2.5" y="16" width="15" height="268" fill="url(#liquidBuretteGrad)"/>
+              <path id="burette-meniscus" d="M 2.5 16 Q 10 21 17.5 16" fill="none" stroke="rgba(240,249,255,0.95)" stroke-width="1.6"/>
             </g>
 
-            <!-- Burette Front Glass Highlight -->
-            <rect x="4" y="0" width="12" height="310" fill="url(#buretteGlassGrad)" pointer-events="none"/>
+            <!-- Burette Barrel Outer Glass -->
+            <rect x="2.5" y="8" width="15" height="276" fill="url(#buretteGlassGrad)" stroke="rgba(226,232,240,0.55)" stroke-width="1.4" pointer-events="none"/>
+            <!-- Crisp left specular reflection line -->
+            <line x1="5" y1="10" x2="5" y2="282" stroke="rgba(255,255,255,0.48)" stroke-width="1.4" pointer-events="none"/>
 
-            <!-- Volumetric Scale Marks (Every 10 mL labeled) -->
-            <g id="burette-ticks" stroke="rgba(255,255,255,0.6)" stroke-width="1">
-              <!-- 0 mL -->
-              <line x1="16" y1="10" x2="22" y2="10"/><text x="25" y="13" font-size="8" fill="#cbd5e1" font-family="'Fira Code',monospace">0</text>
-              <line x1="16" y1="36" x2="19" y2="36"/>
-              <line x1="16" y1="62" x2="19" y2="62"/>
-              <!-- 10 mL -->
-              <line x1="16" y1="70" x2="22" y2="70"/><text x="25" y="73" font-size="8" fill="#cbd5e1" font-family="'Fira Code',monospace">10</text>
-              <line x1="16" y1="96" x2="19" y2="96"/>
-              <line x1="16" y1="122" x2="19" y2="122"/>
-              <!-- 20 mL -->
-              <line x1="16" y1="130" x2="22" y2="130"/><text x="25" y="133" font-size="8" fill="#cbd5e1" font-family="'Fira Code',monospace">20</text>
-              <line x1="16" y1="156" x2="19" y2="156"/>
-              <line x1="16" y1="182" x2="19" y2="182"/>
-              <!-- 30 mL -->
-              <line x1="16" y1="190" x2="22" y2="190"/><text x="25" y="193" font-size="8" fill="#cbd5e1" font-family="'Fira Code',monospace">30</text>
-              <line x1="16" y1="216" x2="19" y2="216"/>
-              <line x1="16" y1="242" x2="19" y2="242"/>
-              <!-- 40 mL -->
-              <line x1="16" y1="250" x2="22" y2="250"/><text x="25" y="253" font-size="8" fill="#cbd5e1" font-family="'Fira Code',monospace">40</text>
-              <line x1="16" y1="276" x2="19" y2="276"/>
-              <!-- 50 mL -->
-              <line x1="16" y1="305" x2="22" y2="305"/><text x="25" y="308" font-size="8" fill="#cbd5e1" font-family="'Fira Code',monospace">50</text>
+            <!-- Volumetric Scale Marks (0 mL at Y=16 to 50 mL at Y=276 -> 5.2 px/mL) -->
+            <g id="burette-ticks" stroke="rgba(226,232,240,0.72)" stroke-width="1" font-family="'JetBrains Mono',monospace" font-size="8.2" fill="#cbd5e1">
+              <line x1="17.5" y1="16" x2="25" y2="16"/><text x="28" y="19" stroke="none">0</text>
+              <line x1="17.5" y1="42" x2="21.5" y2="42"/>
+              <line x1="17.5" y1="68" x2="25" y2="68"/><text x="28" y="71" stroke="none">10</text>
+              <line x1="17.5" y1="94" x2="21.5" y2="94"/>
+              <line x1="17.5" y1="120" x2="25" y2="120"/><text x="28" y="123" stroke="none">20</text>
+              <line x1="17.5" y1="146" x2="21.5" y2="146"/>
+              <line x1="17.5" y1="172" x2="25" y2="172"/><text x="28" y="175" stroke="none">30</text>
+              <line x1="17.5" y1="198" x2="21.5" y2="198"/>
+              <line x1="17.5" y1="224" x2="25" y2="224"/><text x="28" y="227" stroke="none">40</text>
+              <line x1="17.5" y1="250" x2="21.5" y2="250"/>
+              <line x1="17.5" y1="276" x2="25" y2="276"/><text x="28" y="279" stroke="none">50</text>
             </g>
 
-            <!-- Stopcock Valve Assembly -->
-            <g id="stopcock-group" transform="translate(10, 316)">
-              <!-- Stopcock Glass Barrel -->
-              <circle cx="0" cy="0" r="8" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
-              <!-- Rotating Handle (Rotates 90 deg when open) -->
-              <g id="stopcock-handle" transform="rotate(0)">
-                <rect x="-14" y="-3.5" width="28" height="7" rx="3.5" fill="#f43f5e" stroke="#fff" stroke-width="1"/>
-                <circle cx="0" cy="0" r="3" fill="#fff"/>
+            <!-- Tapered Glass Shoulder to Stopcock -->
+            <path d="M 2.5 284 L 6.5 294 L 13.5 294 L 17.5 284 Z" fill="rgba(186,230,253,0.28)" stroke="rgba(226,232,240,0.58)" stroke-width="1.2"/>
+
+            <!-- PTFE Stopcock Valve Assembly (Center local X=10, Y=302) -->
+            <g id="stopcock-group" transform="translate(10, 302)">
+              <!-- Glass Barrel -->
+              <rect x="-10" y="-6.5" width="20" height="13" rx="3" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+              <!-- Right PTFE Retaining Nut -->
+              <rect x="10" y="-4.5" width="4" height="9" rx="1" fill="#e2e8f0" stroke="#64748b" stroke-width="0.6"/>
+              <!-- Rotating Ergonomic Valve Handle (0° Closed horizontal, 45° Drip, 90° Fast Stream) -->
+              <g id="stopcock-handle" transform="rotate(0)" style="transition: transform 0.16s ease;">
+                <rect x="-17" y="-3.6" width="34" height="7.2" rx="3.6" fill="url(#ptfeHandleGrad)" stroke="#e0f2fe" stroke-width="0.9"/>
+                <circle cx="0" cy="0" r="4.2" fill="#e2e8f0" stroke="#0369a1" stroke-width="1"/>
+                <circle cx="0" cy="0" r="1.5" fill="#0369a1"/>
               </g>
-              <!-- Fine Tip of Burette -->
-              <path d="M -3 8 L -1 30 L 1 30 L 3 8 Z" fill="rgba(255,255,255,0.4)" stroke="rgba(255,255,255,0.6)" stroke-width="1"/>
+              <!-- Fine Capillary Delivery Tip (ends at local Y=336 -> world Y=356, cleanly inside Erlenmeyer neck!) -->
+              <path d="M -3.5 6.5 L -1.2 34 L 1.2 34 L 3.5 6.5 Z" fill="rgba(224,242,254,0.34)" stroke="rgba(241,245,249,0.68)" stroke-width="1"/>
+              <line x1="-1.2" y1="34" x2="1.2" y2="34" stroke="rgba(255,255,255,0.85)" stroke-width="1.2"/>
             </g>
 
-            <!-- Falling Liquid Droplet (Dynamic Animation) -->
-            <g id="falling-drop-group" transform="translate(10, 348)" opacity="0">
-              <path d="M 0 0 C -2.5 3, -3.5 6, -3.5 8.5 A 3.5 3.5 0 0 0 3.5 8.5 C 3.5 6, 2.5 3, 0 0 Z" fill="#67e8f9"/>
+            <!-- Continuous Fast Stream Jet (spans dynamically from tip Y=336 down to liquid surface) -->
+            <line id="burette-stream" x1="10" y1="336" x2="10" y2="412" stroke="rgba(125, 211, 252, 0.85)" stroke-width="2.4" stroke-linecap="round" opacity="0" stroke-dasharray="10 3"/>
+
+            <!-- Falling Liquid Droplet (exact axis local X=10 = world X=325!) -->
+            <g id="falling-drop-group" transform="translate(10, 336)" opacity="0">
+              <path d="M 0 0 C -2.4 3.2, -3.4 6.2, -3.4 8.6 A 3.4 3.4 0 0 0 3.4 8.6 C 3.4 6.2, 2.4 3.2, 0 0 Z" fill="#7dd3fc" stroke="#e0f2fe" stroke-width="0.6"/>
+              <ellipse cx="-1.1" cy="7.5" rx="0.8" ry="1.8" fill="#ffffff" opacity="0.75"/>
             </g>
           </g>
         </svg>
@@ -1411,7 +1556,7 @@
         <!-- Real-Time Titration Curve Chart -->
         <div class="chart-box">
           <div class="chart-header">
-            <span class="chart-title">Kurva Titrasi (pH vs V_titran)</span>
+            <span class="chart-title">Kurva Titrasi (pH vs <i>V</i><sub>titran</sub>)</span>
             <div class="chart-toggles">
               <button class="btn-toggle-sm active" id="btn-toggle-curve">Kurva pH</button>
               <button class="btn-toggle-sm" id="btn-toggle-deriv">Turunan (dpH/dV)</button>
@@ -1611,6 +1756,7 @@
       flowMode: 'stop',         // stop, auto, stream
       flowInterval: null,
       stirrerOn: true,
+      showCurve: true,
       showDerivative: false,
       history: [],              // Data points { v, ph, color, note }
       mysteryRealMolarity: 0.125
@@ -1621,7 +1767,7 @@
       sa_sb: {
         titrantName: 'Natrium Hidroksida',
         titrantFormula: 'NaOH',
-        titrantType: 'Basa Kuat Standar (0.100 M)',
+        titrantType: 'Basa Kuat Standar',
         titrantIsBase: true,
         analyteName: 'Asam Klorida',
         analyteFormula: 'HCl',
@@ -1646,7 +1792,7 @@
       wa_sb: {
         titrantName: 'Natrium Hidroksida',
         titrantFormula: 'NaOH',
-        titrantType: 'Basa Kuat Standar (0.100 M)',
+        titrantType: 'Basa Kuat Standar',
         titrantIsBase: true,
         analyteName: 'Asam Asetat',
         analyteFormula: 'CH₃COOH (Ka = 1.8×10⁻⁵)',
@@ -1682,7 +1828,7 @@
       wb_sa: {
         titrantName: 'Asam Klorida',
         titrantFormula: 'HCl',
-        titrantType: 'Asam Kuat Standar (0.100 M)',
+        titrantType: 'Asam Kuat Standar',
         titrantIsBase: false,
         analyteName: 'Amonia',
         analyteFormula: 'NH₃ (Kb = 1.8×10⁻⁵)',
@@ -1718,7 +1864,7 @@
       poly_sb: {
         titrantName: 'Natrium Hidroksida',
         titrantFormula: 'NaOH',
-        titrantType: 'Basa Kuat Standar (0.100 M)',
+        titrantType: 'Basa Kuat Standar',
         titrantIsBase: true,
         analyteName: 'Asam Oksalat (Diprotik)',
         analyteFormula: 'H₂C₂O₄ (Ka₁=5.9×10⁻², Ka₂=6.4×10⁻⁵)',
@@ -1764,7 +1910,7 @@
       blind_mystery: {
         titrantName: 'Natrium Hidroksida',
         titrantFormula: 'NaOH',
-        titrantType: 'Basa Kuat Standar (0.100 M)',
+        titrantType: 'Basa Kuat Standar',
         titrantIsBase: true,
         analyteName: 'Sampel Asam Misterius',
         analyteFormula: 'HX (Asam Monoprotik)',
@@ -1834,6 +1980,12 @@
       buretteMeniscus: document.getElementById('burette-meniscus'),
       stopcockHandle: document.getElementById('stopcock-handle'),
       fallingDrop: document.getElementById('falling-drop-group'),
+      buretteStream: document.getElementById('burette-stream'),
+      dropPlume: document.getElementById('drop-color-plume'),
+      plumeStopInner: document.getElementById('plume-stop-inner'),
+      plumeStopMid: document.getElementById('plume-stop-mid'),
+      flaskLiquidEllipse: document.getElementById('flask-liquid-ellipse'),
+      stirVortexInner: document.getElementById('stir-vortex-inner'),
       flaskLiquidBody: document.getElementById('flask-liquid-body'),
       flaskLiquidSurface: document.getElementById('flask-liquid-surface'),
       stirBar: document.getElementById('stir-bar'),
@@ -1852,11 +2004,14 @@
       badgeAnalyteVol: document.getElementById('badge-analyte-vol'),
       sliderAnalyteMol: document.getElementById('slider-analyte-mol'),
       badgeAnalyteMol: document.getElementById('badge-analyte-mol'),
+      sliderTitrantMol: document.getElementById('slider-titrant-mol'),
+      badgeTitrantMol: document.getElementById('badge-titrant-mol'),
       groupAnalyteMol: document.getElementById('group-analyte-molarity'),
       btnDrop: document.getElementById('btn-drop'),
       btnAutoDrip: document.getElementById('btn-auto-drip'),
       btnStream: document.getElementById('btn-stream'),
       btnStop: document.getElementById('btn-stop'),
+      btnRefillBurette: document.getElementById('btn-refill-burette'),
       btnStirrer: document.getElementById('btn-toggle-stirrer'),
       btnAudio: document.getElementById('btn-audio'),
       audioLabel: document.getElementById('audio-label'),
@@ -1898,7 +2053,7 @@
       for (let i = -15; i <= 15; i++) {
         const valTick = (Math.round((v + i * 0.1) * 10) / 10);
         if (valTick < 0 || valTick > 50) continue;
-        const tickY = yCenter - i * 6;
+        const tickY = yCenter + i * 6;
 
         const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
         line.setAttribute('y1', tickY);
@@ -1919,7 +2074,7 @@
           text.setAttribute('text-anchor', 'end');
           text.setAttribute('fill', '#93c5fd');
           text.setAttribute('font-size', '9');
-          text.setAttribute('font-family', "'Fira Code', monospace");
+          text.setAttribute('font-family', "'JetBrains Mono', monospace");
           text.textContent = Math.round(valTick);
           svg.appendChild(text);
         } else if (isHalf) {
@@ -1939,70 +2094,176 @@
       dom.loupeText.textContent = `${v.toFixed(2)} mL`;
     }
 
-    /* Animate Single Droplet Falling & Splash */
+    function getFlaskLiquidY() {
+      const totalVol = state.analyteVolume + state.buretteVolumeAdded;
+      // Maps 10 mL -> Y=114 down to 100 mL -> Y=56 inside Erlenmeyer local space (base=128)
+      return Math.max(118 - (totalVol / 100) * 62, 56);
+    }
+
+    function getFlaskHalfWidthAt(y) {
+      // Matches Erlenmeyer inner clip geometry: neck (53..87 -> half=17 at y<=38) tapering to y=114 (half=56)
+      if (y <= 38) return 17;
+      if (y >= 114) return 56;
+      const t = (y - 38) / (114 - 38);
+      return 17 + t * (56 - 17);
+    }
+
+    function getImpactPlumeColor() {
+      if (state.indicator === 'pp') return 'rgba(244, 114, 182, 0.92)';
+      if (state.indicator === 'btb') return state.currentPH > 6.8 ? 'rgba(56, 189, 248, 0.90)' : 'rgba(74, 222, 128, 0.88)';
+      if (state.indicator === 'mm') return 'rgba(250, 204, 21, 0.88)';
+      if (state.indicator === 'cabbage') return 'rgba(52, 211, 153, 0.88)';
+      return 'rgba(186, 230, 253, 0.72)';
+    }
+
+    let plumeRaf = null;
+    let rippleRaf = null;
+    let dropRaf = null;
+    let streamPhase = 0;
+
+    function triggerSurfaceImpact(liquidY) {
+      const ripple = dom.dropRipple;
+      const plume = dom.dropPlume;
+      ripple.setAttribute('cx', '70');
+      ripple.setAttribute('cy', liquidY);
+
+      if (rippleRaf) cancelAnimationFrame(rippleRaf);
+      let ripStart = null;
+      function ripStep(rt) {
+        if (!ripStart) ripStart = rt;
+        const rp = Math.min((rt - ripStart) / 280, 1);
+        const maxRx = Math.min(26, getFlaskHalfWidthAt(liquidY) - 6);
+        ripple.setAttribute('rx', (3 + rp * maxRx).toFixed(1));
+        ripple.setAttribute('ry', (1.2 + rp * 4.5).toFixed(1));
+        ripple.setAttribute('opacity', String((0.92 * (1 - rp)).toFixed(2)));
+        if (rp < 1) rippleRaf = requestAnimationFrame(ripStep);
+      }
+      rippleRaf = requestAnimationFrame(ripStep);
+
+      // Local indicator swirl plume on impact (lingers longer near equivalence point!)
+      if (plume && state.indicator !== 'none') {
+        const pCol = getImpactPlumeColor();
+        if (dom.plumeStopInner) dom.plumeStopInner.setAttribute('stop-color', pCol);
+        if (dom.plumeStopMid) dom.plumeStopMid.setAttribute('stop-color', pCol.replace(/0\.[0-9]+\)$/, '0.32)'));
+        plume.setAttribute('cx', '70');
+        plume.setAttribute('cy', (liquidY + 7).toFixed(1));
+        if (plumeRaf) cancelAnimationFrame(plumeRaf);
+        const lingerMs = state.stirrerOn ? 380 : 900;
+        let pStart = null;
+        function pStep(pt) {
+          if (!pStart) pStart = pt;
+          const p = Math.min((pt - pStart) / lingerMs, 1);
+          plume.setAttribute('rx', (8 + p * 26).toFixed(1));
+          plume.setAttribute('ry', (6 + p * 18).toFixed(1));
+          plume.setAttribute('opacity', String((0.88 * (1 - p)).toFixed(2)));
+          if (p < 1) plumeRaf = requestAnimationFrame(pStep);
+        }
+        plumeRaf = requestAnimationFrame(pStep);
+      }
+    }
+
+    /* Animate Single Droplet Falling with Gravity straight to EXACT liquid surface */
     function triggerDropAnimation() {
       sound.playDripSound();
-
       const drop = dom.fallingDrop;
-      const ripple = dom.dropRipple;
+      const liquidY = getFlaskLiquidY();
+      // Burette assembly is at world Y=20; Erlenmeyer assembly is at world Y=340.
+      // Tip ends at burette local Y=336 (world Y=356). Target surface = (340 + liquidY) - 20 = 320 + liquidY.
+      const startY = 336;
+      const targetLocalY = Math.max(startY + 6, 320 + liquidY - 8);
 
-      drop.style.transition = 'none';
-      drop.setAttribute('transform', 'translate(10, 348)');
+      if (dropRaf) cancelAnimationFrame(dropRaf);
+      drop.setAttribute('transform', 'translate(10, ' + startY + ') scale(0.45)');
       drop.style.opacity = '1';
 
-      // Fall animation (348 to 415 in 140ms)
       let start = null;
-      function step(timestamp) {
-        if (!start) start = timestamp;
-        const progress = Math.min((timestamp - start) / 130, 1);
-        const curY = 348 + progress * 67;
-        drop.setAttribute('transform', `translate(10, ${curY})`);
-
-        if (progress < 1) {
-          requestAnimationFrame(step);
+      const swellMs = 36;
+      const fallMs = 150;
+      function step(ts) {
+        if (!start) start = ts;
+        const elapsed = ts - start;
+        if (elapsed < swellMs) {
+          const sp = elapsed / swellMs;
+          const sc = (0.45 + 0.55 * sp).toFixed(2);
+          drop.setAttribute('transform', 'translate(10, ' + startY + ') scale(' + sc + ')');
+          dropRaf = requestAnimationFrame(step);
         } else {
-          drop.style.opacity = '0';
-          // Ripple on surface
-          ripple.setAttribute('opacity', '0.9');
-          ripple.setAttribute('rx', '3');
-          ripple.setAttribute('ry', '1.5');
-          
-          let ripStart = null;
-          function ripStep(rt) {
-            if (!ripStart) ripStart = rt;
-            const rp = Math.min((rt - ripStart) / 220, 1);
-            ripple.setAttribute('rx', 3 + rp * 24);
-            ripple.setAttribute('ry', 1.5 + rp * 6);
-            ripple.setAttribute('opacity', String(0.9 * (1 - rp)));
-            if (rp < 1) requestAnimationFrame(ripStep);
+          const fp = Math.min((elapsed - swellMs) / fallMs, 1);
+          const curY = startY + (targetLocalY - startY) * (fp * fp);
+          drop.setAttribute('transform', 'translate(10, ' + curY.toFixed(1) + ') scale(1)');
+          if (fp < 1) {
+            dropRaf = requestAnimationFrame(step);
+          } else {
+            drop.style.opacity = '0';
+            triggerSurfaceImpact(liquidY);
           }
-          requestAnimationFrame(ripStep);
         }
       }
-      requestAnimationFrame(step);
+      dropRaf = requestAnimationFrame(step);
+    }
+
+    /* Continuous 60fps Stir Bar Rotation + Vortex Shimmer + Fast Stream Jet */
+    let animAngle = 0;
+    function runApparatusLoop() {
+      if (state.stirrerOn) {
+        animAngle += 0.28;
+        const scaleX = Math.max(0.28, Math.abs(Math.cos(animAngle)));
+        if (dom.stirBar) {
+          dom.stirBar.setAttribute('transform', 'scale(' + scaleX.toFixed(3) + ', 1)');
+        }
+        const ly = getFlaskLiquidY();
+        const wobble = Math.sin(animAngle * 0.7) * 2.5;
+        if (dom.stirVortex) {
+          dom.stirVortex.setAttribute('d', 'M ' + (56 + wobble).toFixed(1) + ' ' + ly.toFixed(1) + ' Q 70 ' + (ly + 16).toFixed(1) + ' ' + (84 + wobble).toFixed(1) + ' ' + ly.toFixed(1));
+          dom.stirVortex.setAttribute('opacity', '0.52');
+        }
+        if (dom.stirVortexInner) {
+          dom.stirVortexInner.setAttribute('d', 'M ' + (63 - wobble * 0.6).toFixed(1) + ' ' + ly.toFixed(1) + ' Q 70 ' + (ly + 9).toFixed(1) + ' ' + (77 - wobble * 0.6).toFixed(1) + ' ' + ly.toFixed(1));
+          dom.stirVortexInner.setAttribute('opacity', '0.32');
+        }
+      } else {
+        if (dom.stirVortex) dom.stirVortex.setAttribute('opacity', '0');
+        if (dom.stirVortexInner) dom.stirVortexInner.setAttribute('opacity', '0');
+      }
+
+      if (dom.buretteStream) {
+        if (state.flowMode === 'stream' && state.buretteVolumeAdded < 50.0) {
+          const ly = getFlaskLiquidY();
+          const targetLocalY = 320 + ly;
+          streamPhase -= 1.8;
+          dom.buretteStream.setAttribute('y2', targetLocalY.toFixed(1));
+          dom.buretteStream.setAttribute('stroke-dashoffset', streamPhase.toFixed(1));
+          dom.buretteStream.setAttribute('opacity', '0.88');
+        } else {
+          dom.buretteStream.setAttribute('opacity', '0');
+        }
+      }
+      requestAnimationFrame(runApparatusLoop);
     }
 
     /* Update All Apparatus Visuals */
     function updateApparatus() {
       const v = state.buretteVolumeAdded;
 
-      // 1. Burette Column (Height 0 to 305px corresponds to 0 to 50 mL)
-      // Meniscus y starts at 10 (0 mL) and goes down to 305 (50 mL)
-      const meniscusY = 10 + (v / 50) * 295;
-      dom.buretteLiquid.setAttribute('y', meniscusY);
-      dom.buretteLiquid.setAttribute('height', 310 - meniscusY);
-      dom.buretteMeniscus.setAttribute('d', `M 4 ${meniscusY} Q 10 ${meniscusY + 3.5} 16 ${meniscusY}`);
+      // 1. Burette liquid column (0 mL -> Y=16, 50 mL -> Y=276; height span = 260px, bottom clip at Y=284)
+      const meniscusY = 16 + (v / 50) * 260;
+      dom.buretteLiquid.setAttribute('y', meniscusY.toFixed(1));
+      dom.buretteLiquid.setAttribute('height', Math.max(0, 284 - meniscusY).toFixed(1));
+      dom.buretteMeniscus.setAttribute('d', 'M 2.5 ' + meniscusY.toFixed(1) + ' Q 10 ' + (meniscusY + 4.2).toFixed(1) + ' 17.5 ' + meniscusY.toFixed(1));
 
-      // 2. Erlenmeyer Liquid Level (rises with total volume)
-      const totalVol = state.analyteVolume + v; // e.g. 25 + v (25 to 75 mL)
-      // Level Y: 120 (for 10 mL) down to 60 (for 100 mL)
-      const liquidY = Math.max(125 - (totalVol / 100) * 65, 55);
-      dom.flaskLiquidBody.setAttribute('y', liquidY);
-      dom.flaskLiquidBody.setAttribute('height', 145 - liquidY);
-      dom.flaskLiquidSurface.setAttribute('d', `M 0 ${liquidY} Q 60 ${liquidY + 4} 120 ${liquidY} L 120 ${liquidY + 10} L 0 ${liquidY + 10} Z`);
-      dom.dropRipple.setAttribute('cy', liquidY + 2);
+      // 2. Erlenmeyer liquid level & elliptical 3D top surface
+      const liquidY = getFlaskLiquidY();
+      const halfW = getFlaskHalfWidthAt(liquidY);
+      dom.flaskLiquidBody.setAttribute('y', liquidY.toFixed(1));
+      dom.flaskLiquidBody.setAttribute('height', Math.max(0, 128 - liquidY).toFixed(1));
+      dom.flaskLiquidSurface.setAttribute('d', 'M 0 ' + liquidY.toFixed(1) + ' Q 70 ' + (liquidY + 4.5).toFixed(1) + ' 140 ' + liquidY.toFixed(1) + ' L 140 ' + (liquidY + 10).toFixed(1) + ' L 0 ' + (liquidY + 10).toFixed(1) + ' Z');
+      if (dom.flaskLiquidEllipse) {
+        dom.flaskLiquidEllipse.setAttribute('cy', liquidY.toFixed(1));
+        dom.flaskLiquidEllipse.setAttribute('rx', halfW.toFixed(1));
+      }
+      dom.dropRipple.setAttribute('cy', liquidY.toFixed(1));
 
-      // 3. Solution Color
+      // 3. Solution Color (smoothly updates with indicator pH)
       const col = getIndicatorColor(state.currentPH, state.indicator);
       dom.flaskLiquidBody.setAttribute('fill', col);
       dom.flaskLiquidSurface.setAttribute('fill', col);
@@ -2013,7 +2274,7 @@
       // 5. Digital LCD pH Meter
       dom.lcdPhVal.textContent = state.currentPH.toFixed(2);
 
-      // State Badge Update
+      // 6. State Badge Update
       updateStateBadge(state.currentPH);
     }
 
@@ -2057,9 +2318,10 @@
       resize() {
         const dpr = window.devicePixelRatio || 1;
         const rect = this.canvas.getBoundingClientRect();
+        if (rect.width < 10) return;
         this.canvas.width = rect.width * dpr;
         this.canvas.height = (rect.height || 195) * dpr;
-        this.ctx.scale(dpr, dpr);
+        this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         this.width = rect.width;
         this.height = rect.height || 195;
         this.render();
@@ -2132,6 +2394,7 @@
         if (state.history.length === 0) return;
 
         // Plot Titration Curve Line
+        if (state.showCurve) {
         ctx.beginPath();
         ctx.lineWidth = 2.5;
         ctx.strokeStyle = '#6366f1';
@@ -2146,6 +2409,7 @@
         });
         ctx.stroke();
         ctx.shadowBlur = 0;
+        }
 
         // Plot First Derivative (dpH/dV) if toggled
         if (state.showDerivative && state.history.length > 2) {
@@ -2215,7 +2479,7 @@
         v: state.buretteVolumeAdded,
         ph: state.currentPH,
         color: getIndicatorColor(state.currentPH, state.indicator),
-        note: state.stateBadge || 'Titrasi'
+        note: getStatusNote(state.currentPH)
       };
       state.history.push(pt);
 
@@ -2276,8 +2540,8 @@
       stopFlow();
       state.flowMode = 'auto';
       dom.btnAutoDrip.classList.add('active');
-      // Open stopcock 90 deg
-      dom.stopcockHandle.setAttribute('transform', 'rotate(90)');
+      // Half-open stopcock 45 deg for slow drip
+      dom.stopcockHandle.setAttribute('transform', 'rotate(45)');
       sound.playClickSound();
 
       state.flowInterval = setInterval(() => {
@@ -2367,7 +2631,7 @@
           dom.stirrerLed.setAttribute('fill', '#10b981');
           dom.stirrerLed.style.filter = 'drop-shadow(0 0 6px #10b981)';
           dom.stirVortex.setAttribute('opacity', '0.7');
-          dom.stirrerDial.setAttribute('transform', 'rotate(45 108 24)');
+          dom.stirrerDial.setAttribute('transform', 'rotate(45 126 26)');
           document.getElementById('stirrer-btn-text').textContent = 'Stirrer ON';
           dom.btnStirrer.classList.add('active');
           sound.startStirrerHum();
@@ -2375,7 +2639,7 @@
           dom.stirrerLed.setAttribute('fill', '#ef4444');
           dom.stirrerLed.style.filter = 'drop-shadow(0 0 6px #ef4444)';
           dom.stirVortex.setAttribute('opacity', '0');
-          dom.stirrerDial.setAttribute('transform', 'rotate(0 108 24)');
+          dom.stirrerDial.setAttribute('transform', 'rotate(0 126 26)');
           document.getElementById('stirrer-btn-text').textContent = 'Stirrer OFF';
           dom.btnStirrer.classList.remove('active');
           sound.stopStirrerHum();
@@ -2407,6 +2671,13 @@
         resetWorkbench();
       });
 
+      // Titrant Molarity Slider
+      dom.sliderTitrantMol.addEventListener('input', (e) => {
+        state.titrantMolarity = Number(e.target.value);
+        dom.badgeTitrantMol.textContent = `${state.titrantMolarity.toFixed(3)} M`;
+        resetWorkbench();
+      });
+
       // Analyte Volume Slider
       dom.sliderAnalyteVol.addEventListener('input', (e) => {
         state.analyteVolume = Number(e.target.value);
@@ -2434,7 +2705,8 @@
 
       // Chart Toggles
       document.getElementById('btn-toggle-curve').addEventListener('click', function() {
-        this.classList.toggle('active');
+        state.showCurve = !state.showCurve;
+        this.classList.toggle('active', state.showCurve);
         if (chart) chart.render();
       });
 
@@ -2494,8 +2766,9 @@
       dom.stirrerLed.setAttribute('fill', '#10b981');
       dom.stirrerLed.style.filter = 'drop-shadow(0 0 6px #10b981)';
       dom.stirVortex.setAttribute('opacity', '0.7');
-      dom.stirrerDial.setAttribute('transform', 'rotate(45 108 24)');
+      dom.stirrerDial.setAttribute('transform', 'rotate(45 126 26)');
       dom.btnStirrer.classList.add('active');
+      requestAnimationFrame(runApparatusLoop);
     });
   
     function handlePortalBack(e, target) {
@@ -2508,5 +2781,814 @@
     }
 
   </script>
+<!-- PK-LAB-UX-START -->
+<style id="pk-lab-ux-style">
+  :root {
+    --pk-ux-bg: rgba(15, 21, 28, 0.94);
+    --pk-ux-surface: #181f27;
+    --pk-ux-subtle: #202934;
+    --pk-ux-border: rgba(148, 163, 184, 0.22);
+    --pk-ux-ink: #f1f5f9;
+    --pk-ux-muted: #94a3b8;
+    --pk-ux-accent: #38b2ac;
+    --pk-ux-accent-deep: #0f5c59;
+    --pk-ux-accent-soft: rgba(56, 178, 172, 0.16);
+    --pk-ux-accent-border: rgba(56, 178, 172, 0.45);
+    --pk-ux-font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --pk-ux-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Formula helpers matching PortalKimia Media */
+  .pk-frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 0.22em;
+    line-height: 1.15;
+  }
+  .pk-frac-num {
+    padding: 0 0.3em 0.14em;
+    border-bottom: 1.5px solid currentColor;
+    font-size: 0.92em;
+  }
+  .pk-frac-den {
+    padding: 0.14em 0.3em 0;
+    font-size: 0.92em;
+  }
+  .pk-formula-block {
+    margin: 0.65rem 0;
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(56, 178, 172, 0.30);
+    text-align: center;
+    font-family: var(--pk-ux-mono);
+    font-size: 0.92rem;
+    color: #e2e8f0;
+    overflow-x: auto;
+  }
+
+  /* Keep lab header non-sticky so #pk-guide-bar is NEVER occluded when scrolling */
+  header, header.lab-header {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  /* Guided Stepper Bar */
+  #pk-guide-bar {
+    position: sticky;
+    top: 0;
+    z-index: 48;
+    width: 100%;
+    background: var(--pk-ux-bg);
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 8px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--pk-ux-font);
+    color: var(--pk-ux-ink);
+  }
+  @media (max-width: 1023px) {
+    #pk-guide-bar {
+      position: relative;
+      top: auto;
+    }
+  }
+  #pk-guide-bar.pk-collapsed {
+    display: none !important;
+  }
+  .pk-guide-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1 1 380px;
+  }
+  .pk-step-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .pk-step-pill {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .pk-step-pill:hover {
+    border-color: var(--pk-ux-accent);
+    color: var(--pk-ux-ink);
+  }
+  .pk-step-pill.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(56, 178, 172, 0.28);
+  }
+  .pk-step-pill.done {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent-border);
+    color: #5eead4;
+  }
+  .pk-step-copy {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .pk-step-title {
+    font-weight: 700;
+    color: #5eead4;
+    white-space: nowrap;
+  }
+  .pk-step-text {
+    color: #e2e8f0;
+  }
+  .pk-guide-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+  }
+  .pk-ux-btn {
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: #cbd5e1;
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+  .pk-ux-btn:hover {
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary:hover {
+    background: #13746f;
+  }
+  .pk-ux-btn.active {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent);
+    color: #5eead4;
+  }
+  .pk-ux-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Collapsible Related Modules Popover */
+  .pk-rel-wrap { position: relative; }
+  #pk-rel-popover {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: min(360px, 88vw);
+    padding: 10px;
+    border-radius: 12px;
+    background: #161d26;
+    border: 1px solid var(--pk-ux-accent-border);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+    z-index: 95;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+  }
+  #pk-rel-popover.open { display: flex; }
+  .pk-rel-head {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #5eead4;
+    font-weight: 700;
+    padding: 2px 4px;
+  }
+  .pk-rel-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    text-decoration: none;
+    color: #f1f5f9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+    transition: all 0.15s ease;
+  }
+  .pk-rel-item:hover {
+    border-color: var(--pk-ux-accent);
+    background: var(--pk-ux-accent-soft);
+    color: #99f6e4;
+  }
+  .pk-rel-item small {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    font-weight: 500;
+    color: #94a3b8;
+  }
+
+  /* Restore Guide Pill when collapsed */
+  #pk-guide-reopen {
+    position: fixed;
+    bottom: 14px;
+    left: 14px;
+    z-index: 80;
+    display: none;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--pk-ux-accent);
+    background: var(--pk-ux-accent-deep);
+    color: #ffffff;
+    font-family: var(--pk-ux-font);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    align-items: center;
+    gap: 6px;
+  }
+  #pk-guide-reopen.visible { display: inline-flex; }
+
+  /* Focus Mode */
+  @media (min-width: 961px) {
+    body.pk-focus-hide-data .lab-container {
+      grid-template-columns: 290px 1fr !important;
+    }
+    body.pk-focus-hide-data [data-pk-panel="data"] {
+      display: none !important;
+    }
+  }
+
+  /* Mobile/Tablet Tab Switcher (< 1024px) */
+  #pk-mobile-tabs {
+    display: none;
+    position: sticky;
+    top: 0;
+    z-index: 44;
+    background: #10161e;
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .pk-mob-tab {
+    flex: 1;
+    height: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pk-mob-tab.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  @media (max-width: 1023px) {
+    #pk-mobile-tabs { display: flex; }
+    body.pk-mob-tab-control [data-pk-panel="stage"],
+    body.pk-mob-tab-control [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-stage [data-pk-panel="control"],
+    body.pk-mob-tab-stage [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-data [data-pk-panel="control"],
+    body.pk-mob-tab-data [data-pk-panel="stage"] { display: none !important; }
+  }
+
+  /* Pulse highlight for active step target */
+  @keyframes pkSpotPulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(56, 178, 172, 0.78), 0 0 0 3px rgba(56, 178, 172, 0.92);
+    }
+    50% {
+      box-shadow: 0 0 0 9px rgba(56, 178, 172, 0), 0 0 0 3px rgba(94, 234, 212, 1);
+    }
+  }
+  .pk-spot-highlight {
+    position: relative;
+    z-index: 40;
+    animation: pkSpotPulse 0.95s ease-in-out 3 !important;
+    outline: 2px solid #5eead4 !important;
+    outline-offset: 2px !important;
+  }
+
+  /* Quick-Start Welcome Modal */
+  #pk-quickstart-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(7, 10, 15, 0.74);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: var(--pk-ux-font);
+  }
+  #pk-quickstart-modal.open { display: flex; }
+  .pk-qs-card {
+    width: 100%;
+    max-width: 560px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: #151c24;
+    border: 1px solid rgba(56, 178, 172, 0.42);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    color: #f1f5f9;
+  }
+  .pk-qs-head {
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--pk-ux-border);
+    background: linear-gradient(135deg, rgba(15, 92, 89, 0.35), rgba(21, 28, 36, 0.95));
+  }
+  .pk-qs-kicker {
+    display: inline-block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 6px;
+  }
+  .pk-qs-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #ffffff;
+  }
+  .pk-qs-head p {
+    margin: 6px 0 0;
+    font-size: 12.8px;
+    line-height: 1.55;
+    color: #cbd5e1;
+  }
+  .pk-qs-body {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .pk-qs-zones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 520px) {
+    .pk-qs-zones { grid-template-columns: 1fr; }
+  }
+  .pk-qs-zone {
+    padding: 9px 10px;
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid var(--pk-ux-border);
+    font-size: 11.5px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .pk-qs-zone strong {
+    display: block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 2px;
+  }
+  .pk-qs-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pk-qs-steps li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .pk-qs-num {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--pk-ux-accent-deep);
+    border: 1px solid var(--pk-ux-accent);
+    color: #ffffff;
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .pk-qs-steps strong { color: #ffffff; display: block; font-size: 12.5px; }
+  .pk-qs-steps span { color: #cbd5e1; font-size: 12px; }
+  .pk-qs-foot {
+    padding: 13px 20px;
+    border-top: 1px solid var(--pk-ux-border);
+    background: #10161e;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pk-qs-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #94a3b8;
+    cursor: pointer;
+  }
+  .pk-qs-check input { accent-color: var(--pk-ux-accent); }
+</style>
+
+<script id="pk-lab-ux-script">
+(function () {
+  'use strict';
+  var CFG = {"labId":"lab-titrasi-01","title":"Virtual Lab Titrasi Asam–Basa & pH-Metri","summary":"Teteskan larutan dari buret ke labu Erlenmeyer sedikit demi sedikit hingga warna indikator berubah dan kurva pH melonjak pada titik ekuivalen.","zones":[{"label":"Kiri · Kontrol","desc":"Pilih sistem titrasi, volume/konsentrasi analit, dan indikator warna."},{"label":"Tengah · Meja Alat","desc":"Buret 50 mL, zoom meniskus, Erlenmeyer, stirrer, dan tombol tetes."},{"label":"Kanan · Data","desc":"pH-meter digital, kurva titrasi real-time, turunan dpH/dV, & jurnal CSV."}],"steps":[{"title":"Pilih Sistem & Indikator","instruction":"Pilih pasangan asam–basa, atur volume/molaritas analit, lalu pilih indikator (mis. Fenolftalein).","target":"aside.glass-panel:first-of-type","tab":"control"},{"title":"Teteskan Titran dari Buret","instruction":"Pastikan Stirrer ON, lalu klik \"+ 0.05 mL Tetes\", \"Tetes Lambat\", atau \"Alirkan Cepat\".","target":".bench-control-bar","tab":"stage"},{"title":"Amati Meniskus & Warna Larutan","instruction":"Pantau lensa zoom meniskus buret dan perubahan warna cairan di Erlenmeyer saat mendekati ekuivalen.","target":".stage-panel","tab":"stage"},{"title":"Analisis Kurva & Ekspor CSV","instruction":"Aktifkan turunan dpH/dV untuk memastikan titik ekuivalen, lalu klik Ekspor CSV untuk laporan.","target":"aside.glass-panel:last-of-type","tab":"data"}],"relatedModules":[{"file":"Teori_Asam_Basa_dan_pH_11_Fase_F.html","id":"teori-asam-basa-ph-11","title":"Teori Asam-Basa (Arrhenius, Brønsted-Lowry, Lewis) dan Perhitungan pH Larutan","grade":"Kelas 11"},{"file":"Titrasi_Asam_Basa_dan_Indikator_11_Fase_F.html","id":"titrasi-asam-basa-indikator-11","title":"Titrasi Asam-Basa, Kurva Titrasi, dan Pemilihan Indikator","grade":"Kelas 11"}],"panels":{"control":"aside.glass-panel:first-of-type","stage":".stage-panel","data":"aside.glass-panel:last-of-type"},"gridSelector":".lab-container"};
+  var STORAGE_SEEN = 'pk_lab_qs_seen_' + CFG.labId;
+  var currentStep = 0;
+  var maxVisited = 0;
+  var focusMode = false;
+  var mobileTab = 'stage';
+  var spotTimer = null;
+
+  function resolveModuleHref(mod) {
+    var baseName = String(mod.file || '').replace(/\.html$/i, '');
+    var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
+    if (isGas) {
+      var base = window.location.href.split('?')[0];
+      return base + '?page=' + encodeURIComponent(baseName);
+    }
+    if (mod.id) {
+      return './reader.html?id=' + encodeURIComponent(mod.id) + '&media=' + encodeURIComponent(mod.id) + '&title=' + encodeURIComponent(mod.title || '');
+    }
+    return './index.html?materi=' + encodeURIComponent(baseName);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function tagPanels() {
+    if (CFG.panels.control) {
+      var c = document.querySelector(CFG.panels.control);
+      if (c) c.setAttribute('data-pk-panel', 'control');
+    }
+    if (CFG.panels.stage) {
+      var s = document.querySelector(CFG.panels.stage);
+      if (s) s.setAttribute('data-pk-panel', 'stage');
+    }
+    if (CFG.panels.data) {
+      var d = document.querySelector(CFG.panels.data);
+      if (d) d.setAttribute('data-pk-panel', 'data');
+    }
+  }
+
+  function triggerResize() {
+    window.requestAnimationFrame(function () {
+      window.dispatchEvent(new Event('resize'));
+    });
+  }
+
+  function applyFocusState() {
+    var hideData = focusMode && currentStep < 2;
+    document.body.classList.toggle('pk-focus-hide-data', hideData);
+    var btn = document.getElementById('pk-ux-focus-btn');
+    if (btn) {
+      btn.classList.toggle('active', focusMode);
+      btn.textContent = focusMode ? 'Mode Fokus: ON' : 'Mode Fokus';
+    }
+    triggerResize();
+  }
+
+  function applyMobileTab(tab) {
+    mobileTab = tab;
+    document.body.classList.remove('pk-mob-tab-control', 'pk-mob-tab-stage', 'pk-mob-tab-data');
+    document.body.classList.add('pk-mob-tab-' + tab);
+    var btns = document.querySelectorAll('.pk-mob-tab');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', btns[i].getAttribute('data-pk-tab') === tab);
+    }
+    triggerResize();
+  }
+
+  function highlightStepTarget(stepIdx) {
+    var step = CFG.steps[stepIdx];
+    if (!step) return;
+    if (window.innerWidth < 1024 && step.tab) {
+      applyMobileTab(step.tab);
+    }
+    if (focusMode && step.tab === 'data') {
+      document.body.classList.remove('pk-focus-hide-data');
+      triggerResize();
+    }
+    var target = step.target ? document.querySelector(step.target) : null;
+    if (!target) return;
+    var prev = document.querySelectorAll('.pk-spot-highlight');
+    for (var i = 0; i < prev.length; i++) prev[i].classList.remove('pk-spot-highlight');
+    if (spotTimer) clearTimeout(spotTimer);
+    var rect = target.getBoundingClientRect();
+    var isMobile = window.innerWidth < 1024;
+    if (isMobile && (rect.top < 80 || rect.bottom > window.innerHeight)) { target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); } else if (!isMobile && (rect.top < 0 || rect.top > window.innerHeight - 100)) { target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); }
+    target.classList.add('pk-spot-highlight');
+    spotTimer = setTimeout(function () {
+      target.classList.remove('pk-spot-highlight');
+    }, 2800);
+  }
+
+  function renderStepper() {
+    var pills = document.getElementById('pk-step-pills');
+    var titleEl = document.getElementById('pk-step-title');
+    var textEl = document.getElementById('pk-step-text');
+    var prevBtn = document.getElementById('pk-ux-prev');
+    var nextBtn = document.getElementById('pk-ux-next');
+    if (!pills || !titleEl || !textEl) return;
+
+    pills.innerHTML = CFG.steps.map(function (st, idx) {
+      var cls = 'pk-step-pill';
+      if (idx === currentStep) cls += ' active';
+      else if (idx <= maxVisited && idx < currentStep) cls += ' done';
+      var label = (idx < currentStep && idx <= maxVisited) ? '&#10003;' : String(idx + 1);
+      return '<button type="button" class="' + cls + '" data-pk-step="' + idx + '" title="Langkah ' + (idx + 1) + ': ' + esc(st.title) + '">' + label + '</button>';
+    }).join('');
+
+    var cur = CFG.steps[currentStep];
+    titleEl.textContent = 'Langkah ' + (currentStep + 1) + '/' + CFG.steps.length + ': ' + cur.title;
+    textEl.textContent = cur.instruction;
+
+    if (prevBtn) prevBtn.disabled = currentStep === 0;
+    if (nextBtn) {
+      nextBtn.textContent = currentStep >= CFG.steps.length - 1 ? 'Selesai ✓' : 'Lanjut →';
+    }
+    applyFocusState();
+  }
+
+  function goToStep(idx, shouldHighlight) {
+    if (idx < 0) idx = 0;
+    if (idx >= CFG.steps.length) idx = CFG.steps.length - 1;
+    currentStep = idx;
+    if (idx > maxVisited) maxVisited = idx;
+    renderStepper();
+    if (shouldHighlight) highlightStepTarget(idx);
+  }
+
+  function mount() {
+    tagPanels();
+    var header = document.querySelector('header');
+    if (!header) return;
+
+    // 1. Build Guide Bar
+    var bar = document.createElement('div');
+    bar.id = 'pk-guide-bar';
+    var relCount = CFG.relatedModules.length;
+    var relHtml = '';
+    if (relCount > 0) {
+      relHtml =
+        '<div class="pk-rel-wrap">' +
+          '<button type="button" id="pk-rel-toggle" class="pk-ux-btn" aria-expanded="false">Materi Terkait (' + relCount + ') ▾</button>' +
+          '<div id="pk-rel-popover" role="menu">' +
+            '<div class="pk-rel-head">Bacaan PortalKimia Media</div>' +
+            CFG.relatedModules.map(function (m) {
+              return '<a class="pk-rel-item" href="' + esc(resolveModuleHref(m)) + '">' +
+                esc(m.title) +
+                (m.grade ? '<small>' + esc(m.grade) + ' &middot; Buka di Reader →</small>' : '<small>Buka di Reader →</small>') +
+              '</a>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+    }
+
+    bar.innerHTML =
+      '<div class="pk-guide-left">' +
+        '<div class="pk-step-pills" id="pk-step-pills"></div>' +
+        '<div class="pk-step-copy">' +
+          '<span class="pk-step-title" id="pk-step-title"></span>' +
+          '<span class="pk-step-text" id="pk-step-text"></span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pk-guide-actions">' +
+        '<button type="button" id="pk-ux-spot" class="pk-ux-btn" title="Sorot area kerja untuk langkah ini">Tunjukkan Area</button>' +
+        '<button type="button" id="pk-ux-prev" class="pk-ux-btn" title="Langkah sebelumnya">←</button>' +
+        '<button type="button" id="pk-ux-next" class="pk-ux-btn primary">Lanjut →</button>' +
+        '<button type="button" id="pk-ux-focus-btn" class="pk-ux-btn" title="Sembunyikan panel kanan pada Langkah 1-2 agar layar lebih lega">Mode Fokus</button>' +
+        relHtml +
+        '<button type="button" id="pk-ux-qs-btn" class="pk-ux-btn" title="Buka ringkasan awal praktikum">? Mulai dari Awal</button>' +
+        '<button type="button" id="pk-ux-hide" class="pk-ux-btn" title="Sembunyikan bar panduan">Sembunyikan</button>' +
+      '</div>';
+
+    // 2. Build Mobile Tabs
+    var mobTabs = document.createElement('div');
+    mobTabs.id = 'pk-mobile-tabs';
+    mobTabs.innerHTML =
+      '<button type="button" class="pk-mob-tab" data-pk-tab="control">1. Kontrol</button>' +
+      '<button type="button" class="pk-mob-tab active" data-pk-tab="stage">2. Simulasi</button>' +
+      '<button type="button" class="pk-mob-tab" data-pk-tab="data">3. Data &amp; Grafik</button>';
+
+    header.insertAdjacentElement('afterend', mobTabs);
+    header.insertAdjacentElement('afterend', bar);
+
+    // 3. Restore Pill
+    var reopen = document.createElement('button');
+    reopen.id = 'pk-guide-reopen';
+    reopen.type = 'button';
+    reopen.innerHTML = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+    document.body.appendChild(reopen);
+
+    // 4. Quick-Start Modal
+    var modal = document.createElement('div');
+    modal.id = 'pk-quickstart-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.innerHTML =
+      '<div class="pk-qs-card">' +
+        '<div class="pk-qs-head">' +
+          '<span class="pk-qs-kicker">Panduan Memulai Praktikum</span>' +
+          '<h2>' + esc(CFG.title) + '</h2>' +
+          '<p>' + esc(CFG.summary) + '</p>' +
+        '</div>' +
+        '<div class="pk-qs-body">' +
+          '<div class="pk-qs-zones">' +
+            CFG.zones.map(function (z) {
+              return '<div class="pk-qs-zone"><strong>' + esc(z.label) + '</strong>' + esc(z.desc) + '</div>';
+            }).join('') +
+          '</div>' +
+          '<ol class="pk-qs-steps">' +
+            CFG.steps.map(function (st, i) {
+              return '<li><span class="pk-qs-num">' + (i + 1) + '</span><div><strong>' + esc(st.title) + '</strong><span>' + esc(st.instruction) + '</span></div></li>';
+            }).join('') +
+          '</ol>' +
+        '</div>' +
+        '<div class="pk-qs-foot">' +
+          '<label class="pk-qs-check"><input type="checkbox" id="pk-qs-dont-show" /> Jangan tampilkan otomatis lagi</label>' +
+          '<div style="display:flex;gap:8px;">' +
+            '<button type="button" id="pk-qs-close" class="pk-ux-btn">Tutup</button>' +
+            '<button type="button" id="pk-qs-start" class="pk-ux-btn primary">Mulai Langkah 1 →</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(modal);
+
+    function openQs() {
+      modal.classList.add('open');
+    }
+    function closeQs() {
+      var cb = document.getElementById('pk-qs-dont-show');
+      if (cb && cb.checked) {
+        try { localStorage.setItem(STORAGE_SEEN, '1'); } catch (e) {}
+      }
+      modal.classList.remove('open');
+    }
+
+    // Event bindings
+    bar.addEventListener('click', function (e) {
+      var pill = e.target.closest('[data-pk-step]');
+      if (pill) {
+        goToStep(parseInt(pill.getAttribute('data-pk-step'), 10), true);
+      }
+    });
+    document.getElementById('pk-ux-spot').addEventListener('click', function () {
+      highlightStepTarget(currentStep);
+    });
+    document.getElementById('pk-ux-prev').addEventListener('click', function () {
+      goToStep(currentStep - 1, true);
+    });
+    document.getElementById('pk-ux-next').addEventListener('click', function () {
+      if (currentStep < CFG.steps.length - 1) {
+        goToStep(currentStep + 1, true);
+      } else {
+        bar.classList.add('pk-collapsed');
+        reopen.textContent = 'Panduan Selesai ✓ (Buka)';
+        reopen.classList.add('visible');
+      }
+    });
+    document.getElementById('pk-ux-focus-btn').addEventListener('click', function () {
+      focusMode = !focusMode;
+      applyFocusState();
+    });
+    document.getElementById('pk-ux-qs-btn').addEventListener('click', openQs);
+    document.getElementById('pk-ux-hide').addEventListener('click', function () {
+      bar.classList.add('pk-collapsed');
+      reopen.textContent = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+      reopen.classList.add('visible');
+      triggerResize();
+    });
+    reopen.addEventListener('click', function () {
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      triggerResize();
+    });
+
+    var relToggle = document.getElementById('pk-rel-toggle');
+    var relPop = document.getElementById('pk-rel-popover');
+    if (relToggle && relPop) {
+      relToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = relPop.classList.toggle('open');
+        relToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function (e) {
+        if (!relPop.contains(e.target) && e.target !== relToggle) {
+          relPop.classList.remove('open');
+          relToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    mobTabs.addEventListener('click', function (e) {
+      var tabBtn = e.target.closest('[data-pk-tab]');
+      if (tabBtn) applyMobileTab(tabBtn.getAttribute('data-pk-tab'));
+    });
+
+    document.getElementById('pk-qs-close').addEventListener('click', closeQs);
+    document.getElementById('pk-qs-start').addEventListener('click', function () {
+      closeQs();
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      goToStep(0, true);
+    });
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeQs();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeQs();
+    });
+
+    // Initial render
+    applyMobileTab('stage');
+    renderStepper();
+
+    var seen = false;
+    try { seen = localStorage.getItem(STORAGE_SEEN) === '1'; } catch (e) {}
+    if (!seen) {
+      openQs();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+})();
+</script>
+<!-- PK-LAB-UX-END -->
 </body>
 </html>

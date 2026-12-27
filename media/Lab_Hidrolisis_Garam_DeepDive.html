@@ -6,7 +6,7 @@
   <title>Virtual Lab: Hidrolisis Garam & Derajat Keasaman • PortalKimia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-space: #0a0e17;
@@ -29,7 +29,7 @@
       --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
       --shadow-lg: 0 20px 35px -8px rgba(0, 0, 0, 0.6);
       --font-ui: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --font-mono: 'Fira Code', monospace;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
     }
 
     * {
@@ -195,12 +195,12 @@
     }
 
     .panel-body {
-      padding: 16px;
+      padding: 13px 14px;
       overflow-y: auto;
       flex: 1;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 11px;
     }
 
     .section-title {
@@ -230,7 +230,7 @@
       gap: 4px;
       transition: all 0.2s ease;
       position: relative;
-    }
+     overflow-wrap: anywhere; min-width: 0; }
 
     .salt-card::before {
       content: '';
@@ -326,12 +326,13 @@
     /* === CENTER STAGE: WORKBENCH CANVAS & APPARATUS === */
     .stage-panel {
       position: relative;
-      background: radial-gradient(circle at 50% 25%, #182333 0%, #0e1522 65%, #070c14 100%);
-      border: 1px solid var(--border-glass);
+      background: radial-gradient(ellipse at 52% 28%, #1f2a3a 0%, #121824 58%, #0b0f17 100%);
+      border: 1px solid rgba(56, 178, 172, 0.22);
       border-radius: 16px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      min-height: 520px;
     }
 
     .lab-stage-backdrop {
@@ -346,14 +347,15 @@
 
     .benchtop-surface {
       position: absolute;
-      bottom: 0;
+      bottom: 62px;
       left: 0;
       right: 0;
-      height: 145px;
-      background: linear-gradient(to bottom, #1e2636 0%, #131924 35%, #0b0f16 100%);
-      border-top: 3px solid #2d374d;
-      box-shadow: inset 0 3px 12px rgba(255, 255, 255, 0.08);
+      height: 88px;
+      background: linear-gradient(to bottom, #243040 0%, #171f2b 45%, #0e131b 100%);
+      border-top: 2px solid #3a495f;
+      box-shadow: inset 0 3px 14px rgba(255, 255, 255, 0.08);
       z-index: 1;
+      pointer-events: none;
     }
 
     .apparatus-viewport {
@@ -368,27 +370,24 @@
     svg#lab-apparatus-svg {
       width: 100%;
       height: 100%;
-      min-height: 520px;
+      max-height: 500px;
+      min-height: 410px;
+      display: block;
     }
 
     /* Floating Workbench Control Bar (Bottom Stage) */
     .bench-control-bar {
-      position: absolute;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: rgba(15, 20, 31, 0.94);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 14px;
-      padding: 8px 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: var(--shadow-lg), 0 0 20px rgba(0, 0, 0, 0.5);
+      position: relative;
       z-index: 25;
+      width: 100%;
+      background: rgba(13, 18, 26, 0.96);
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 10px 14px;
+      display: flex;
       flex-wrap: wrap;
+      align-items: center;
       justify-content: center;
+      gap: 7px;
     }
 
     .btn-act {
@@ -427,12 +426,7 @@
       background: rgba(56, 189, 248, 0.3);
     }
 
-    .control-divider {
-      width: 1px;
-      height: 22px;
-      background: rgba(255, 255, 255, 0.12);
-      margin: 0 4px;
-    }
+    .control-divider { display: none; }
 
     /* === RIGHT PANEL: pH METER & MOLECULAR REACTION BOARD === */
     .lcd-ph-device {
@@ -628,12 +622,12 @@
     /* Toast Notification */
     .toast {
       position: fixed;
-      top: 20px;
-      right: 20px;
-      background: #1e293b;
+      bottom: 18px;
+      right: 18px;
+      background: #161f2b;
       color: #f8fafc;
-      border: 1px solid var(--border-bright);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(56, 178, 172, 0.45);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
       border-radius: 10px;
       padding: 10px 16px;
       font-size: 12px;
@@ -643,9 +637,9 @@
       gap: 8px;
       z-index: 100;
       opacity: 0;
-      transform: translateY(-10px);
+      transform: translateY(10px);
       pointer-events: none;
-      transition: all 0.25s ease;
+      transition: all 0.22s ease;
     }
 
     .toast.show {
@@ -771,6 +765,11 @@
       .nav-back-group { margin-right: 6px; }
     }
 
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0d131c; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
   </style>
 </head>
 <body>
@@ -830,43 +829,7 @@
     </div>
   </header>
 <!-- PK-RELATED-MODULES-BAR-START -->
-<div id="pk-related-modules-bar" style="background:linear-gradient(90deg,rgba(6,78,59,0.55),rgba(15,23,42,0.92));border-bottom:1px solid rgba(16,185,129,0.28);padding:8px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;z-index:45;position:relative;">
-  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
-    <span style="font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.05em;margin-right:4px;">🔗 Modul Materi Terkait:</span>
-    <a href="Media_Pembelajaran_Kimia_Drive/Hidrolisis_Garam_dan_pH_11_Fase_F.html" data-pk-modfile="Hidrolisis_Garam_dan_pH_11_Fase_F.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Hidrolisis Garam, Jenis-Jenis Garam, dan Perhitungan pH <span style="opacity:0.75;font-weight:500;">(Kelas 11)</span></a>
-  </div>
-  <a href="LaboratoriumVirtual.html" id="pk-back-hub-link" style="font-size:11px;font-weight:700;color:#cbd5e1;text-decoration:none;padding:4px 10px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(30,41,59,0.7);">← Semua 26 Lab Virtual</a>
-</div>
-<script>
-(function(){
-  var inDriveSubdir = window.location.pathname.indexOf('/Media_Pembelajaran_Kimia_Drive/') !== -1;
-  var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
-  var isLocal = window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname === '';
-  var links = document.querySelectorAll('#pk-related-modules-bar .pk-relmod-link');
-  for (var i = 0; i < links.length; i++) {
-    var mf = links[i].getAttribute('data-pk-modfile');
-    if (!mf) continue;
-    if (isGas) {
-      var base = window.location.href.split('?')[0];
-      links[i].href = base + '?page=' + encodeURIComponent(mf.replace(/\.html$/i, ''));
-    } else if (isLocal) {
-      if (inDriveSubdir) {
-        links[i].href = mf;
-      } else {
-        links[i].href = 'Media_Pembelajaran_Kimia_Drive/' + mf;
-      }
-    } else {
-      // Di GitHub Pages / hosting online: arahkan ke index.html?materi= agar ditarik langsung dari Google Drive
-      var baseStem = mf.replace(/\.html$/i, '');
-      links[i].href = 'index.html?materi=' + encodeURIComponent(baseStem);
-    }
-  }
-  var hubLink = document.getElementById('pk-back-hub-link');
-  if (hubLink && isGas) {
-    hubLink.href = window.location.href.split('?')[0] + '?page=LaboratoriumVirtual';
-  }
-})();
-</script>
+<!-- Digabungkan rapi ke popover Materi Terkait di dalam #pk-guide-bar -->
 <!-- PK-RELATED-MODULES-BAR-END -->
 
 
@@ -961,69 +924,140 @@
 
       <!-- Main Apparatus Viewport -->
       <div class="apparatus-viewport">
-        <svg id="lab-apparatus-svg" viewBox="0 0 650 620" preserveAspectRatio="xMidYMid meet">
+        <svg id="lab-apparatus-svg" viewBox="0 0 650 600" preserveAspectRatio="xMidYMid meet">
           <defs>
+            <radialGradient id="benchHalo" cx="48%" cy="62%" r="48%">
+              <stop offset="0%" stop-color="rgba(56, 178, 172, 0.14)"/>
+              <stop offset="60%" stop-color="rgba(56, 189, 248, 0.04)"/>
+              <stop offset="100%" stop-color="rgba(0, 0, 0, 0)"/>
+            </radialGradient>
             <linearGradient id="beakerGlassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="rgba(255,255,255,0.4)"/>
-              <stop offset="12%" stop-color="rgba(255,255,255,0.06)"/>
-              <stop offset="88%" stop-color="rgba(255,255,255,0.03)"/>
-              <stop offset="100%" stop-color="rgba(255,255,255,0.3)"/>
+              <stop offset="0%" stop-color="rgba(255,255,255,0.42)"/>
+              <stop offset="22%" stop-color="rgba(241,245,249,0.12)"/>
+              <stop offset="52%" stop-color="rgba(255,255,255,0.02)"/>
+              <stop offset="82%" stop-color="rgba(186,230,253,0.10)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0.34)"/>
             </linearGradient>
-
+            <linearGradient id="rackWoodGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#475569"/>
+              <stop offset="40%" stop-color="#334155"/>
+              <stop offset="100%" stop-color="#1e293b"/>
+            </linearGradient>
+            <linearGradient id="metalPostGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#334155"/>
+              <stop offset="30%" stop-color="#cbd5e1"/>
+              <stop offset="60%" stop-color="#94a3b8"/>
+              <stop offset="100%" stop-color="#1e293b"/>
+            </linearGradient>
+            <linearGradient id="porcelainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f8fafc"/>
+              <stop offset="65%" stop-color="#e2e8f0"/>
+              <stop offset="100%" stop-color="#cbd5e1"/>
+            </linearGradient>
             <filter id="shadowFilter" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.45"/>
+              <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.44"/>
             </filter>
           </defs>
 
-          <!-- 1. TEST TUBE RACK & TUBE -->
-          <g id="test-tube-assembly" transform="translate(245, 120)" filter="url(#shadowFilter)">
-            <!-- Wooden/Metal Rack Legs -->
-            <rect x="15" y="320" width="130" height="24" rx="4" fill="#334155" stroke="#475569" stroke-width="1.5"/>
-            <rect x="25" y="160" width="110" height="12" rx="2" fill="#1e293b"/>
+          <!-- Ambient glow & bench horizon -->
+          <ellipse cx="325" cy="390" rx="275" ry="200" fill="url(#benchHalo)" pointer-events="none"/>
+          <rect x="0" y="534" width="650" height="66" fill="rgba(15, 23, 42, 0.35)" pointer-events="none"/>
+          <line x1="0" y1="534" x2="650" y2="534" stroke="rgba(148, 163, 184, 0.25)" stroke-width="1"/>
+          <ellipse cx="265" cy="544" rx="140" ry="9" fill="rgba(0,0,0,0.5)"/>
+          <ellipse cx="505" cy="542" rx="95" ry="8" fill="rgba(0,0,0,0.45)"/>
 
-            <!-- Large Glass Test Tube -->
+          <!-- 1. UNIVERSAL INDICATOR DROPPER (Centered above test tube X=265) -->
+          <g id="uni-dropper" transform="translate(265, 42)" filter="url(#shadowFilter)">
+            <rect x="-12" y="0" width="24" height="30" rx="10" fill="#0f5c59" stroke="#38b2ac" stroke-width="1.2"/>
+            <rect x="-14" y="28" width="28" height="8" rx="2" fill="#334155" stroke="#64748b"/>
+            <path d="M -7 36 L -5 92 L -1.8 118 L 1.8 118 L 5 92 L 7 36 Z" fill="rgba(226,238,255,0.34)" stroke="rgba(241,245,249,0.66)" stroke-width="1.1"/>
+            <path d="M -4 72 L -3 94 L 3 94 L 4 72 Z" fill="rgba(52, 211, 153, 0.72)"/>
+            <text x="0" y="18" font-size="6.5" font-family="'JetBrains Mono',monospace" font-weight="700" fill="#99f6e4" text-anchor="middle">UNI</text>
+            <circle id="uni-drop" cx="0" cy="122" r="3.4" fill="#34d399" stroke="#d1fae5" stroke-width="0.6" opacity="0"/>
+          </g>
+
+          <!-- 2. ANODIZED TEST TUBE RACK & BOROSILICATE TUBE (Tube center X=265, X=235..295) -->
+          <g id="test-tube-assembly" filter="url(#shadowFilter)">
+            <!-- Rack Back Pillars -->
+            <rect x="165" y="288" width="12" height="236" rx="2" fill="url(#metalPostGrad)"/>
+            <rect x="353" y="288" width="12" height="236" rx="2" fill="url(#metalPostGrad)"/>
+            <!-- Rack Upper Crossbar (behind tube) -->
+            <rect x="155" y="294" width="220" height="14" rx="4" fill="url(#rackWoodGrad)" stroke="#64748b" stroke-width="1"/>
+            <!-- Rack Base seated flush on bench Y=540 -->
+            <rect x="145" y="518" width="240" height="24" rx="5" fill="url(#rackWoodGrad)" stroke="#64748b" stroke-width="1.2"/>
+            <line x1="150" y1="521" x2="380" y2="521" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <!-- Rubber Cushion Pad under tube -->
+            <ellipse cx="265" cy="518" rx="28" ry="4" fill="#0f172a"/>
+
+            <!-- Side Decorative Reference Tubes (smaller, clearly passive) -->
+            <g opacity="0.42">
+              <path d="M 192 268 L 192 468 A 14 14 0 0 0 220 468 L 220 268 Z" fill="rgba(186,230,253,0.08)" stroke="rgba(226,232,240,0.35)" stroke-width="1.2"/>
+              <path d="M 310 268 L 310 468 A 14 14 0 0 0 338 468 L 338 268 Z" fill="rgba(186,230,253,0.08)" stroke="rgba(226,232,240,0.35)" stroke-width="1.2"/>
+            </g>
+
+            <!-- Main Active Borosilicate Test Tube (X=235..295, lip Y=198, bottom Y=502) -->
             <clipPath id="tubeClip">
-              <!-- Rounded bottom tube -->
-              <path d="M 60 40 L 60 280 A 20 20 0 0 0 100 280 L 100 40 Z"/>
+              <path d="M 237 202 L 237 472 A 28 28 0 0 0 293 472 L 293 202 Z"/>
             </clipPath>
+            <path d="M 237 202 L 237 472 A 28 28 0 0 0 293 472 L 293 202 Z" fill="rgba(15, 23, 42, 0.34)"/>
 
-            <!-- Tube Liquid -->
             <g clip-path="url(#tubeClip)">
-              <rect id="tube-liquid-body" x="60" y="140" width="40" height="160" fill="rgba(2, 132, 199, 0.4)"/>
-              <path id="tube-liquid-meniscus" d="M 60 140 Q 80 144 100 140 L 100 148 L 60 148 Z" fill="rgba(255, 255, 255, 0.3)"/>
+              <!-- Salt Solution -->
+              <rect id="tube-liquid-body" x="235" y="332" width="60" height="172" fill="rgba(186, 230, 253, 0.42)"/>
+              <ellipse id="tube-liquid-ellipse" cx="265" cy="332" rx="28" ry="5" fill="rgba(255, 255, 255, 0.25)"/>
+              <path id="tube-liquid-meniscus" d="M 235 332 Q 265 337 295 332 L 295 342 L 235 342 Z" fill="rgba(255, 255, 255, 0.18)"/>
+              <ellipse id="tube-ripple" cx="265" cy="332" rx="4" ry="1.8" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0"/>
             </g>
 
-            <!-- Tube Glass Outline -->
-            <path d="M 60 40 L 60 280 A 20 20 0 0 0 100 280 L 100 40 Z" fill="url(#beakerGlassGrad)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
-            <ellipse cx="80" cy="40" rx="20" ry="5" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
-
-            <!-- Dipped Litmus Paper Strips Animation inside Tube -->
-            <g id="dipped-litmus-group" transform="translate(68, 80)">
-              <!-- Red Paper Strip -->
-              <rect id="svg-litmus-red" x="2" y="0" width="8" height="90" rx="1" fill="#ef4444" stroke="rgba(0,0,0,0.3)"/>
-              <!-- Blue Paper Strip -->
-              <rect id="svg-litmus-blue" x="14" y="0" width="8" height="90" rx="1" fill="#0284c7" stroke="rgba(0,0,0,0.3)"/>
+            <!-- Dipped Litmus Paper Strips (Forceps-held; animate smoothly down into liquid; ONLY dipped lower tip changes color!) -->
+            <g id="dipped-litmus-group" transform="translate(248, 178)" style="transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);">
+              <!-- Red strip: dry top stays red, dipped bottom updates -->
+              <rect x="0" y="0" width="10" height="106" rx="1.5" fill="#ef4444" stroke="rgba(0,0,0,0.28)" stroke-width="0.6"/>
+              <rect id="svg-litmus-red" x="0" y="54" width="10" height="52" rx="1" fill="#ef4444" style="transition: fill 0.45s ease;"/>
+              <!-- Blue strip: dry top stays blue, dipped bottom updates -->
+              <rect x="16" y="0" width="10" height="106" rx="1.5" fill="#0284c7" stroke="rgba(0,0,0,0.28)" stroke-width="0.6"/>
+              <rect id="svg-litmus-blue" x="16" y="54" width="10" height="52" rx="1" fill="#0284c7" style="transition: fill 0.45s ease;"/>
+              <!-- Metal holder clips -->
+              <rect x="-2" y="-6" width="14" height="8" rx="1.5" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
+              <rect x="14" y="-6" width="14" height="8" rx="1.5" fill="#94a3b8" stroke="#334155" stroke-width="0.8"/>
             </g>
+
+            <!-- Test Tube Outer Borosilicate Glass & Lip -->
+            <path d="M 235 200 L 235 472 A 30 30 0 0 0 295 472 L 295 200 Z" fill="url(#beakerGlassGrad)" stroke="rgba(226, 232, 240, 0.65)" stroke-width="2.1" pointer-events="none"/>
+            <ellipse cx="265" cy="200" rx="32" ry="6" fill="rgba(226,232,240,0.12)" stroke="rgba(241,245,249,0.75)" stroke-width="1.8" pointer-events="none"/>
+            <line x1="244" y1="216" x2="244" y2="465" stroke="rgba(255,255,255,0.44)" stroke-width="2.6" stroke-linecap="round" pointer-events="none"/>
+            <!-- Front rack collar ring around tube -->
+            <path d="M 233 300 Q 265 308 297 300" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M 233 300 Q 265 308 297 300" fill="none" stroke="#38b2ac" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/>
           </g>
 
-          <!-- 2. DIGITAL pH PROBE DIPPED IN TUBE -->
-          <g id="ph-probe" transform="translate(340, 160)" filter="url(#shadowFilter)">
-            <path d="M 110 30 Q 60 -10 15 20" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-            <rect x="10" y="20" width="10" height="130" rx="3" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
-            <rect x="12" y="150" width="6" height="55" rx="2" fill="rgba(148, 163, 184, 0.4)" stroke="rgba(255,255,255,0.6)"/>
-            <circle cx="15" cy="207" r="5" fill="#10f2a7" fill-opacity="0.8" stroke="#fff" stroke-width="1"/>
+          <!-- 3. ARTICULATED DIGITAL pH PROBE (Moves from docked right position X=422 INTO test tube X=280!) -->
+          <g id="ph-probe" transform="translate(422, 175)" style="transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);" filter="url(#shadowFilter)">
+            <path d="M 8 -14 C 24 -70, 120 -58, 170 -20" fill="none" stroke="#0f172a" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M 8 -14 C 24 -70, 120 -58, 170 -20" fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round"/>
+            <rect x="0" y="-12" width="12" height="16" rx="2.5" fill="#0f5c59" stroke="#38b2ac" stroke-width="1"/>
+            <rect x="2.5" y="4" width="7" height="142" rx="1.5" fill="#1e293b" stroke="#64748b" stroke-width="0.9"/>
+            <rect x="3" y="146" width="6" height="58" rx="1" fill="rgba(186,230,253,0.34)" stroke="rgba(255,255,255,0.65)" stroke-width="0.8"/>
+            <circle cx="6" cy="206" r="4.5" fill="#10f2a7" fill-opacity="0.8" stroke="#e0f2fe" stroke-width="1"/>
           </g>
 
-          <!-- 3. SPOT PLATE (PELAT TETES) ON BENCH -->
-          <g id="spot-plate" transform="translate(140, 470)" filter="url(#shadowFilter)">
-            <rect x="0" y="0" width="150" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-            <!-- 3 Wells -->
-            <ellipse cx="35" cy="21" rx="18" ry="12" fill="#e2e8f0" stroke="#94a3b8"/>
-            <ellipse id="well-liquid-1" cx="35" cy="21" rx="15" ry="9" fill="rgba(235, 245, 255, 0.4)"/>
-            <ellipse cx="75" cy="21" rx="18" ry="12" fill="#e2e8f0" stroke="#94a3b8"/>
-            <ellipse id="well-liquid-2" cx="75" cy="21" rx="15" ry="9" fill="rgba(235, 245, 255, 0.4)"/>
-            <ellipse cx="115" cy="21" rx="18" ry="12" fill="#e2e8f0" stroke="#94a3b8"/>
-            <ellipse id="well-liquid-3" cx="115" cy="21" rx="15" ry="9" fill="rgba(235, 245, 255, 0.4)"/>
+          <!-- Probe Dock Stand on Right -->
+          <g transform="translate(415, 360)" opacity="0.85">
+            <rect x="0" y="156" width="54" height="14" rx="3" fill="#334155" stroke="#64748b"/>
+            <rect x="22" y="-140" width="6" height="296" rx="2" fill="url(#metalPostGrad)"/>
+            <text x="25" y="-146" font-size="7.5" font-family="'JetBrains Mono',monospace" font-weight="700" fill="#94a3b8" text-anchor="middle">DOCK pH</text>
+          </g>
+
+          <!-- 4. PORCELAIN 3-WELL SPOT PLATE (Seated cleanly on right bench) -->
+          <g id="spot-plate" transform="translate(432, 488)" filter="url(#shadowFilter)">
+            <rect x="0" y="0" width="156" height="46" rx="9" fill="url(#porcelainGrad)" stroke="#cbd5e1" stroke-width="1.6"/>
+            <text x="78" y="11" font-size="6.8" font-family="'JetBrains Mono',monospace" font-weight="700" fill="#475569" text-anchor="middle" letter-spacing="0.5">PELAT TETES</text>
+            <ellipse cx="32" cy="27" rx="17" ry="11" fill="#cbd5e1" stroke="#94a3b8"/>
+            <ellipse id="well-liquid-1" cx="32" cy="27" rx="14" ry="8.5" fill="rgba(186, 230, 253, 0.45)"/>
+            <ellipse cx="78" cy="27" rx="17" ry="11" fill="#cbd5e1" stroke="#94a3b8"/>
+            <ellipse id="well-liquid-2" cx="78" cy="27" rx="14" ry="8.5" fill="rgba(186, 230, 253, 0.45)"/>
+            <ellipse cx="124" cy="27" rx="17" ry="11" fill="#cbd5e1" stroke="#94a3b8"/>
+            <ellipse id="well-liquid-3" cx="124" cy="27" rx="14" ry="8.5" fill="rgba(186, 230, 253, 0.45)"/>
           </g>
         </svg>
       </div>
@@ -1156,10 +1190,10 @@
       <h3>🔬 Panduan Praktikum Hidrolisis Garam</h3>
       <p>Praktikum ini mensimulasikan reaksi ion-ion garam dengan molekul air serta dampaknya terhadap pH:</p>
       <ul>
-        <li><b>Asam Kuat + Basa Kuat (misal NaCl):</b> Kation dan anion tidak terhidrolisis. Larutan bersifat netral ($pH = 7.00$).</li>
-        <li><b>Asam Lemah + Basa Kuat (misal CH₃COONa, KCN):</b> Anion terhidrolisis menghasilkan ion $OH^-$, larutan bersifat basa ($pH > 7$). Lakmus merah berubah menjadi biru!</li>
-        <li><b>Asam Kuat + Basa Lemah (misal NH₄Cl):</b> Kation terhidrolisis menghasilkan ion $H_3O^+$, larutan bersifat asam ($pH < 7$). Lakmus biru berubah menjadi merah!</li>
-        <li><b>Asam Lemah + Basa Lemah (misal CH₃COONH₄):</b> Terhidrolisis total. Sifat larutan ditentukan oleh perbandingan nilai $Ka$ dan $Kb$.</li>
+        <li><b>Asam Kuat + Basa Kuat (misal NaCl):</b> Kation dan anion tidak terhidrolisis. Larutan bersifat netral (pH = 7.00).</li>
+        <li><b>Asam Lemah + Basa Kuat (misal CH₃COONa, KCN):</b> Anion terhidrolisis menghasilkan ion OH<sup>−</sup>, larutan bersifat basa (pH &gt; 7). Lakmus merah berubah menjadi biru!</li>
+        <li><b>Asam Kuat + Basa Lemah (misal NH₄Cl):</b> Kation terhidrolisis menghasilkan ion H<sub>3</sub>O<sup>+</sup>, larutan bersifat asam (pH &lt; 7). Lakmus biru berubah menjadi merah!</li>
+        <li><b>Asam Lemah + Basa Lemah (misal CH₃COONH₄):</b> Terhidrolisis total. Sifat larutan ditentukan oleh perbandingan nilai <i>K</i><sub>a</sub> dan <i>K</i><sub>b</sub>.</li>
         <li><b>Uji Sampel Misterius:</b> Coba pilih <i>Garam X</i> untuk menguji sampel tak berlabel dan tebak jenis hidrolisisnya berdasarkan data eksperimen Anda!</li>
       </ul>
       <div style="display: flex; justify-content: flex-end; margin-top: 16px;">
@@ -1364,6 +1398,7 @@
       currentPH: 7.00,
       litmusTested: false,
       indicatorUniAdded: false,
+      probeDipped: false,
       history: []
     };
 
@@ -1380,6 +1415,9 @@
       stripBluePart: document.getElementById('strip-blue-part'),
       labelRedResult: document.getElementById('label-red-result'),
       labelBlueResult: document.getElementById('label-blue-result'),
+      phProbe: document.getElementById('ph-probe'),
+      uniDrop: document.getElementById('uni-drop'),
+      tubeRipple: document.getElementById('tube-ripple'),
       wellLiquid1: document.getElementById('well-liquid-1'),
       wellLiquid2: document.getElementById('well-liquid-2'),
       wellLiquid3: document.getElementById('well-liquid-3'),
@@ -1425,6 +1463,13 @@
         dom.wellLiquid3.setAttribute('fill', 'rgba(235, 245, 255, 0.4)');
       }
 
+      // Animate litmus group & pH probe dipping INTO the open test tube
+      if (dom.dippedLitmusGroup) {
+        dom.dippedLitmusGroup.setAttribute('transform', state.litmusTested ? 'translate(248, 290)' : 'translate(248, 178)');
+      }
+      if (dom.phProbe) {
+        dom.phProbe.setAttribute('transform', state.probeDipped ? 'translate(274, 212)' : 'translate(422, 175)');
+      }
       // Litmus Strips Update
       if (state.litmusTested) {
         const redRes = salt.litmusRed;   // 'red' or 'blue'
@@ -1490,6 +1535,7 @@
     function resetTest() {
       state.litmusTested = false;
       state.indicatorUniAdded = false;
+      state.probeDipped = false;
       updateSimulation();
       showToast('Tabung reaksi telah dibilas bersih.');
     }
@@ -1539,18 +1585,51 @@
         showToast('Kertas lakmus merah & biru telah dicelupkan!');
       });
 
-      // Dip pH Probe Button
+      // Dip pH Probe Button (physically lowers probe INTO the test tube!)
       document.getElementById('btn-dip-ph').addEventListener('click', () => {
+        state.probeDipped = !state.probeDipped;
         sound.playSuccessSound();
-        showToast(`pH Meter terbaca: ${state.currentPH.toFixed(2)}`);
+        updateSimulation();
+        showToast(state.probeDipped ? `Probe dicelupkan — pH Meter: ${state.currentPH.toFixed(2)}` : 'Probe pH ditarik kembali ke dock.');
       });
 
-      // Universal Indicator Button
+      // Universal Indicator Button (animates live droplet from overhead dropper into test tube!)
       document.getElementById('btn-add-indicator-uni').addEventListener('click', () => {
-        state.indicatorUniAdded = true;
         sound.playDipSound();
-        updateSimulation();
-        showToast('Indikator universal diteteskan!');
+        const drop = dom.uniDrop;
+        if (drop) {
+          drop.setAttribute('cy', '122');
+          drop.setAttribute('opacity', '1');
+          const start = performance.now();
+          function step(now) {
+            const p = Math.min((now - start) / 210, 1);
+            drop.setAttribute('cy', (122 + (288 - 122) * (p * p)).toFixed(1));
+            if (p < 1) {
+              requestAnimationFrame(step);
+            } else {
+              drop.setAttribute('opacity', '0');
+              state.indicatorUniAdded = true;
+              updateSimulation();
+              if (dom.tubeRipple) {
+                dom.tubeRipple.setAttribute('opacity', '0.9');
+                const rs = performance.now();
+                function rStep(rn) {
+                  const rp = Math.min((rn - rs) / 260, 1);
+                  dom.tubeRipple.setAttribute('rx', (4 + rp * 20).toFixed(1));
+                  dom.tubeRipple.setAttribute('ry', (1.5 + rp * 3).toFixed(1));
+                  dom.tubeRipple.setAttribute('opacity', String((0.9 * (1 - rp)).toFixed(2)));
+                  if (rp < 1) requestAnimationFrame(rStep);
+                }
+                requestAnimationFrame(rStep);
+              }
+            }
+          }
+          requestAnimationFrame(step);
+        } else {
+          state.indicatorUniAdded = true;
+          updateSimulation();
+        }
+        showToast('Indikator universal diteteskan ke tabung reaksi & pelat tetes!');
       });
 
       // Reset Button
@@ -1606,5 +1685,814 @@
     }
 
   </script>
+<!-- PK-LAB-UX-START -->
+<style id="pk-lab-ux-style">
+  :root {
+    --pk-ux-bg: rgba(15, 21, 28, 0.94);
+    --pk-ux-surface: #181f27;
+    --pk-ux-subtle: #202934;
+    --pk-ux-border: rgba(148, 163, 184, 0.22);
+    --pk-ux-ink: #f1f5f9;
+    --pk-ux-muted: #94a3b8;
+    --pk-ux-accent: #38b2ac;
+    --pk-ux-accent-deep: #0f5c59;
+    --pk-ux-accent-soft: rgba(56, 178, 172, 0.16);
+    --pk-ux-accent-border: rgba(56, 178, 172, 0.45);
+    --pk-ux-font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --pk-ux-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Formula helpers matching PortalKimia Media */
+  .pk-frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 0.22em;
+    line-height: 1.15;
+  }
+  .pk-frac-num {
+    padding: 0 0.3em 0.14em;
+    border-bottom: 1.5px solid currentColor;
+    font-size: 0.92em;
+  }
+  .pk-frac-den {
+    padding: 0.14em 0.3em 0;
+    font-size: 0.92em;
+  }
+  .pk-formula-block {
+    margin: 0.65rem 0;
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(56, 178, 172, 0.30);
+    text-align: center;
+    font-family: var(--pk-ux-mono);
+    font-size: 0.92rem;
+    color: #e2e8f0;
+    overflow-x: auto;
+  }
+
+  /* Keep lab header non-sticky so #pk-guide-bar is NEVER occluded when scrolling */
+  header, header.lab-header {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  /* Guided Stepper Bar */
+  #pk-guide-bar {
+    position: sticky;
+    top: 0;
+    z-index: 48;
+    width: 100%;
+    background: var(--pk-ux-bg);
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 8px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--pk-ux-font);
+    color: var(--pk-ux-ink);
+  }
+  @media (max-width: 1023px) {
+    #pk-guide-bar {
+      position: relative;
+      top: auto;
+    }
+  }
+  #pk-guide-bar.pk-collapsed {
+    display: none !important;
+  }
+  .pk-guide-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1 1 380px;
+  }
+  .pk-step-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .pk-step-pill {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .pk-step-pill:hover {
+    border-color: var(--pk-ux-accent);
+    color: var(--pk-ux-ink);
+  }
+  .pk-step-pill.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(56, 178, 172, 0.28);
+  }
+  .pk-step-pill.done {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent-border);
+    color: #5eead4;
+  }
+  .pk-step-copy {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .pk-step-title {
+    font-weight: 700;
+    color: #5eead4;
+    white-space: nowrap;
+  }
+  .pk-step-text {
+    color: #e2e8f0;
+  }
+  .pk-guide-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+  }
+  .pk-ux-btn {
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: #cbd5e1;
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+  .pk-ux-btn:hover {
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary:hover {
+    background: #13746f;
+  }
+  .pk-ux-btn.active {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent);
+    color: #5eead4;
+  }
+  .pk-ux-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Collapsible Related Modules Popover */
+  .pk-rel-wrap { position: relative; }
+  #pk-rel-popover {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: min(360px, 88vw);
+    padding: 10px;
+    border-radius: 12px;
+    background: #161d26;
+    border: 1px solid var(--pk-ux-accent-border);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+    z-index: 95;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+  }
+  #pk-rel-popover.open { display: flex; }
+  .pk-rel-head {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #5eead4;
+    font-weight: 700;
+    padding: 2px 4px;
+  }
+  .pk-rel-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    text-decoration: none;
+    color: #f1f5f9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+    transition: all 0.15s ease;
+  }
+  .pk-rel-item:hover {
+    border-color: var(--pk-ux-accent);
+    background: var(--pk-ux-accent-soft);
+    color: #99f6e4;
+  }
+  .pk-rel-item small {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    font-weight: 500;
+    color: #94a3b8;
+  }
+
+  /* Restore Guide Pill when collapsed */
+  #pk-guide-reopen {
+    position: fixed;
+    bottom: 14px;
+    left: 14px;
+    z-index: 80;
+    display: none;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--pk-ux-accent);
+    background: var(--pk-ux-accent-deep);
+    color: #ffffff;
+    font-family: var(--pk-ux-font);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    align-items: center;
+    gap: 6px;
+  }
+  #pk-guide-reopen.visible { display: inline-flex; }
+
+  /* Focus Mode */
+  @media (min-width: 961px) {
+    body.pk-focus-hide-data .lab-container {
+      grid-template-columns: 290px 1fr !important;
+    }
+    body.pk-focus-hide-data [data-pk-panel="data"] {
+      display: none !important;
+    }
+  }
+
+  /* Mobile/Tablet Tab Switcher (< 1024px) */
+  #pk-mobile-tabs {
+    display: none;
+    position: sticky;
+    top: 0;
+    z-index: 44;
+    background: #10161e;
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .pk-mob-tab {
+    flex: 1;
+    height: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pk-mob-tab.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  @media (max-width: 1023px) {
+    #pk-mobile-tabs { display: flex; }
+    body.pk-mob-tab-control [data-pk-panel="stage"],
+    body.pk-mob-tab-control [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-stage [data-pk-panel="control"],
+    body.pk-mob-tab-stage [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-data [data-pk-panel="control"],
+    body.pk-mob-tab-data [data-pk-panel="stage"] { display: none !important; }
+  }
+
+  /* Pulse highlight for active step target */
+  @keyframes pkSpotPulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(56, 178, 172, 0.78), 0 0 0 3px rgba(56, 178, 172, 0.92);
+    }
+    50% {
+      box-shadow: 0 0 0 9px rgba(56, 178, 172, 0), 0 0 0 3px rgba(94, 234, 212, 1);
+    }
+  }
+  .pk-spot-highlight {
+    position: relative;
+    z-index: 40;
+    animation: pkSpotPulse 0.95s ease-in-out 3 !important;
+    outline: 2px solid #5eead4 !important;
+    outline-offset: 2px !important;
+  }
+
+  /* Quick-Start Welcome Modal */
+  #pk-quickstart-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(7, 10, 15, 0.74);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: var(--pk-ux-font);
+  }
+  #pk-quickstart-modal.open { display: flex; }
+  .pk-qs-card {
+    width: 100%;
+    max-width: 560px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: #151c24;
+    border: 1px solid rgba(56, 178, 172, 0.42);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    color: #f1f5f9;
+  }
+  .pk-qs-head {
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--pk-ux-border);
+    background: linear-gradient(135deg, rgba(15, 92, 89, 0.35), rgba(21, 28, 36, 0.95));
+  }
+  .pk-qs-kicker {
+    display: inline-block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 6px;
+  }
+  .pk-qs-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #ffffff;
+  }
+  .pk-qs-head p {
+    margin: 6px 0 0;
+    font-size: 12.8px;
+    line-height: 1.55;
+    color: #cbd5e1;
+  }
+  .pk-qs-body {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .pk-qs-zones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 520px) {
+    .pk-qs-zones { grid-template-columns: 1fr; }
+  }
+  .pk-qs-zone {
+    padding: 9px 10px;
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid var(--pk-ux-border);
+    font-size: 11.5px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .pk-qs-zone strong {
+    display: block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 2px;
+  }
+  .pk-qs-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pk-qs-steps li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .pk-qs-num {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--pk-ux-accent-deep);
+    border: 1px solid var(--pk-ux-accent);
+    color: #ffffff;
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .pk-qs-steps strong { color: #ffffff; display: block; font-size: 12.5px; }
+  .pk-qs-steps span { color: #cbd5e1; font-size: 12px; }
+  .pk-qs-foot {
+    padding: 13px 20px;
+    border-top: 1px solid var(--pk-ux-border);
+    background: #10161e;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pk-qs-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #94a3b8;
+    cursor: pointer;
+  }
+  .pk-qs-check input { accent-color: var(--pk-ux-accent); }
+</style>
+
+<script id="pk-lab-ux-script">
+(function () {
+  'use strict';
+  var CFG = {"labId":"lab-hidrolisis-03","title":"Virtual Lab Hidrolisis Garam & pH Larutan","summary":"Identifikasi sifat asam, basa, atau netral berbagai sampel garam menggunakan kertas lakmus, indikator universal, dan probe pH digital.","zones":[{"label":"Kiri · Kontrol","desc":"Pilih sampel garam (NaCl, CH₃COONa, NH₄Cl, misterius) & molaritas."},{"label":"Tengah · Meja Alat","desc":"Tabung reaksi, dropper indikator universal, probe pH, & pelat tetes."},{"label":"Kanan · Data","desc":"pH digital, perubahan lakmus, persamaan hidrolisis, & jurnal CSV."}],"steps":[{"title":"Pilih Sampel Garam & Konsentrasi","instruction":"Pilih salah satu kartu garam di panel kiri lalu sesuaikan konsentrasi molaritasnya.","target":"aside.glass-panel:first-of-type","tab":"control"},{"title":"Uji Kertas Lakmus & Indikator","instruction":"Klik \"Uji Kertas Lakmus\" untuk mencelupkan strip dan \"+ Indikator Universal\" untuk melihat warna pH.","target":".bench-control-bar","tab":"stage"},{"title":"Celupkan Probe pH Digital","instruction":"Klik \"Celupkan Probe pH\" untuk menurunkan elektroda langsung ke dalam tabung reaksi.","target":".stage-panel","tab":"stage"},{"title":"Analisis Persamaan & Ekspor Data","instruction":"Periksa reaksi ionisasi/hidrolisis dan catat sifat larutan dari jurnal pengujian.","target":"aside.glass-panel:last-of-type","tab":"data"}],"relatedModules":[{"file":"Hidrolisis_Garam_dan_pH_11_Fase_F.html","id":"hidrolisis-garam-ph-11","title":"Hidrolisis Garam, Jenis-Jenis Garam, dan Perhitungan pH","grade":"Kelas 11"}],"panels":{"control":"aside.glass-panel:first-of-type","stage":".stage-panel","data":"aside.glass-panel:last-of-type"},"gridSelector":".lab-container"};
+  var STORAGE_SEEN = 'pk_lab_qs_seen_' + CFG.labId;
+  var currentStep = 0;
+  var maxVisited = 0;
+  var focusMode = false;
+  var mobileTab = 'stage';
+  var spotTimer = null;
+
+  function resolveModuleHref(mod) {
+    var baseName = String(mod.file || '').replace(/\.html$/i, '');
+    var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
+    if (isGas) {
+      var base = window.location.href.split('?')[0];
+      return base + '?page=' + encodeURIComponent(baseName);
+    }
+    if (mod.id) {
+      return './reader.html?id=' + encodeURIComponent(mod.id) + '&media=' + encodeURIComponent(mod.id) + '&title=' + encodeURIComponent(mod.title || '');
+    }
+    return './index.html?materi=' + encodeURIComponent(baseName);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function tagPanels() {
+    if (CFG.panels.control) {
+      var c = document.querySelector(CFG.panels.control);
+      if (c) c.setAttribute('data-pk-panel', 'control');
+    }
+    if (CFG.panels.stage) {
+      var s = document.querySelector(CFG.panels.stage);
+      if (s) s.setAttribute('data-pk-panel', 'stage');
+    }
+    if (CFG.panels.data) {
+      var d = document.querySelector(CFG.panels.data);
+      if (d) d.setAttribute('data-pk-panel', 'data');
+    }
+  }
+
+  function triggerResize() {
+    window.requestAnimationFrame(function () {
+      window.dispatchEvent(new Event('resize'));
+    });
+  }
+
+  function applyFocusState() {
+    var hideData = focusMode && currentStep < 2;
+    document.body.classList.toggle('pk-focus-hide-data', hideData);
+    var btn = document.getElementById('pk-ux-focus-btn');
+    if (btn) {
+      btn.classList.toggle('active', focusMode);
+      btn.textContent = focusMode ? 'Mode Fokus: ON' : 'Mode Fokus';
+    }
+    triggerResize();
+  }
+
+  function applyMobileTab(tab) {
+    mobileTab = tab;
+    document.body.classList.remove('pk-mob-tab-control', 'pk-mob-tab-stage', 'pk-mob-tab-data');
+    document.body.classList.add('pk-mob-tab-' + tab);
+    var btns = document.querySelectorAll('.pk-mob-tab');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', btns[i].getAttribute('data-pk-tab') === tab);
+    }
+    triggerResize();
+  }
+
+  function highlightStepTarget(stepIdx) {
+    var step = CFG.steps[stepIdx];
+    if (!step) return;
+    if (window.innerWidth < 1024 && step.tab) {
+      applyMobileTab(step.tab);
+    }
+    if (focusMode && step.tab === 'data') {
+      document.body.classList.remove('pk-focus-hide-data');
+      triggerResize();
+    }
+    var target = step.target ? document.querySelector(step.target) : null;
+    if (!target) return;
+    var prev = document.querySelectorAll('.pk-spot-highlight');
+    for (var i = 0; i < prev.length; i++) prev[i].classList.remove('pk-spot-highlight');
+    if (spotTimer) clearTimeout(spotTimer);
+    var rect = target.getBoundingClientRect();
+    var isMobile = window.innerWidth < 1024;
+    if (isMobile && (rect.top < 80 || rect.bottom > window.innerHeight)) { target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); } else if (!isMobile && (rect.top < 0 || rect.top > window.innerHeight - 100)) { target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); }
+    target.classList.add('pk-spot-highlight');
+    spotTimer = setTimeout(function () {
+      target.classList.remove('pk-spot-highlight');
+    }, 2800);
+  }
+
+  function renderStepper() {
+    var pills = document.getElementById('pk-step-pills');
+    var titleEl = document.getElementById('pk-step-title');
+    var textEl = document.getElementById('pk-step-text');
+    var prevBtn = document.getElementById('pk-ux-prev');
+    var nextBtn = document.getElementById('pk-ux-next');
+    if (!pills || !titleEl || !textEl) return;
+
+    pills.innerHTML = CFG.steps.map(function (st, idx) {
+      var cls = 'pk-step-pill';
+      if (idx === currentStep) cls += ' active';
+      else if (idx <= maxVisited && idx < currentStep) cls += ' done';
+      var label = (idx < currentStep && idx <= maxVisited) ? '&#10003;' : String(idx + 1);
+      return '<button type="button" class="' + cls + '" data-pk-step="' + idx + '" title="Langkah ' + (idx + 1) + ': ' + esc(st.title) + '">' + label + '</button>';
+    }).join('');
+
+    var cur = CFG.steps[currentStep];
+    titleEl.textContent = 'Langkah ' + (currentStep + 1) + '/' + CFG.steps.length + ': ' + cur.title;
+    textEl.textContent = cur.instruction;
+
+    if (prevBtn) prevBtn.disabled = currentStep === 0;
+    if (nextBtn) {
+      nextBtn.textContent = currentStep >= CFG.steps.length - 1 ? 'Selesai ✓' : 'Lanjut →';
+    }
+    applyFocusState();
+  }
+
+  function goToStep(idx, shouldHighlight) {
+    if (idx < 0) idx = 0;
+    if (idx >= CFG.steps.length) idx = CFG.steps.length - 1;
+    currentStep = idx;
+    if (idx > maxVisited) maxVisited = idx;
+    renderStepper();
+    if (shouldHighlight) highlightStepTarget(idx);
+  }
+
+  function mount() {
+    tagPanels();
+    var header = document.querySelector('header');
+    if (!header) return;
+
+    // 1. Build Guide Bar
+    var bar = document.createElement('div');
+    bar.id = 'pk-guide-bar';
+    var relCount = CFG.relatedModules.length;
+    var relHtml = '';
+    if (relCount > 0) {
+      relHtml =
+        '<div class="pk-rel-wrap">' +
+          '<button type="button" id="pk-rel-toggle" class="pk-ux-btn" aria-expanded="false">Materi Terkait (' + relCount + ') ▾</button>' +
+          '<div id="pk-rel-popover" role="menu">' +
+            '<div class="pk-rel-head">Bacaan PortalKimia Media</div>' +
+            CFG.relatedModules.map(function (m) {
+              return '<a class="pk-rel-item" href="' + esc(resolveModuleHref(m)) + '">' +
+                esc(m.title) +
+                (m.grade ? '<small>' + esc(m.grade) + ' &middot; Buka di Reader →</small>' : '<small>Buka di Reader →</small>') +
+              '</a>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+    }
+
+    bar.innerHTML =
+      '<div class="pk-guide-left">' +
+        '<div class="pk-step-pills" id="pk-step-pills"></div>' +
+        '<div class="pk-step-copy">' +
+          '<span class="pk-step-title" id="pk-step-title"></span>' +
+          '<span class="pk-step-text" id="pk-step-text"></span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pk-guide-actions">' +
+        '<button type="button" id="pk-ux-spot" class="pk-ux-btn" title="Sorot area kerja untuk langkah ini">Tunjukkan Area</button>' +
+        '<button type="button" id="pk-ux-prev" class="pk-ux-btn" title="Langkah sebelumnya">←</button>' +
+        '<button type="button" id="pk-ux-next" class="pk-ux-btn primary">Lanjut →</button>' +
+        '<button type="button" id="pk-ux-focus-btn" class="pk-ux-btn" title="Sembunyikan panel kanan pada Langkah 1-2 agar layar lebih lega">Mode Fokus</button>' +
+        relHtml +
+        '<button type="button" id="pk-ux-qs-btn" class="pk-ux-btn" title="Buka ringkasan awal praktikum">? Mulai dari Awal</button>' +
+        '<button type="button" id="pk-ux-hide" class="pk-ux-btn" title="Sembunyikan bar panduan">Sembunyikan</button>' +
+      '</div>';
+
+    // 2. Build Mobile Tabs
+    var mobTabs = document.createElement('div');
+    mobTabs.id = 'pk-mobile-tabs';
+    mobTabs.innerHTML =
+      '<button type="button" class="pk-mob-tab" data-pk-tab="control">1. Kontrol</button>' +
+      '<button type="button" class="pk-mob-tab active" data-pk-tab="stage">2. Simulasi</button>' +
+      '<button type="button" class="pk-mob-tab" data-pk-tab="data">3. Data &amp; Grafik</button>';
+
+    header.insertAdjacentElement('afterend', mobTabs);
+    header.insertAdjacentElement('afterend', bar);
+
+    // 3. Restore Pill
+    var reopen = document.createElement('button');
+    reopen.id = 'pk-guide-reopen';
+    reopen.type = 'button';
+    reopen.innerHTML = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+    document.body.appendChild(reopen);
+
+    // 4. Quick-Start Modal
+    var modal = document.createElement('div');
+    modal.id = 'pk-quickstart-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.innerHTML =
+      '<div class="pk-qs-card">' +
+        '<div class="pk-qs-head">' +
+          '<span class="pk-qs-kicker">Panduan Memulai Praktikum</span>' +
+          '<h2>' + esc(CFG.title) + '</h2>' +
+          '<p>' + esc(CFG.summary) + '</p>' +
+        '</div>' +
+        '<div class="pk-qs-body">' +
+          '<div class="pk-qs-zones">' +
+            CFG.zones.map(function (z) {
+              return '<div class="pk-qs-zone"><strong>' + esc(z.label) + '</strong>' + esc(z.desc) + '</div>';
+            }).join('') +
+          '</div>' +
+          '<ol class="pk-qs-steps">' +
+            CFG.steps.map(function (st, i) {
+              return '<li><span class="pk-qs-num">' + (i + 1) + '</span><div><strong>' + esc(st.title) + '</strong><span>' + esc(st.instruction) + '</span></div></li>';
+            }).join('') +
+          '</ol>' +
+        '</div>' +
+        '<div class="pk-qs-foot">' +
+          '<label class="pk-qs-check"><input type="checkbox" id="pk-qs-dont-show" /> Jangan tampilkan otomatis lagi</label>' +
+          '<div style="display:flex;gap:8px;">' +
+            '<button type="button" id="pk-qs-close" class="pk-ux-btn">Tutup</button>' +
+            '<button type="button" id="pk-qs-start" class="pk-ux-btn primary">Mulai Langkah 1 →</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(modal);
+
+    function openQs() {
+      modal.classList.add('open');
+    }
+    function closeQs() {
+      var cb = document.getElementById('pk-qs-dont-show');
+      if (cb && cb.checked) {
+        try { localStorage.setItem(STORAGE_SEEN, '1'); } catch (e) {}
+      }
+      modal.classList.remove('open');
+    }
+
+    // Event bindings
+    bar.addEventListener('click', function (e) {
+      var pill = e.target.closest('[data-pk-step]');
+      if (pill) {
+        goToStep(parseInt(pill.getAttribute('data-pk-step'), 10), true);
+      }
+    });
+    document.getElementById('pk-ux-spot').addEventListener('click', function () {
+      highlightStepTarget(currentStep);
+    });
+    document.getElementById('pk-ux-prev').addEventListener('click', function () {
+      goToStep(currentStep - 1, true);
+    });
+    document.getElementById('pk-ux-next').addEventListener('click', function () {
+      if (currentStep < CFG.steps.length - 1) {
+        goToStep(currentStep + 1, true);
+      } else {
+        bar.classList.add('pk-collapsed');
+        reopen.textContent = 'Panduan Selesai ✓ (Buka)';
+        reopen.classList.add('visible');
+      }
+    });
+    document.getElementById('pk-ux-focus-btn').addEventListener('click', function () {
+      focusMode = !focusMode;
+      applyFocusState();
+    });
+    document.getElementById('pk-ux-qs-btn').addEventListener('click', openQs);
+    document.getElementById('pk-ux-hide').addEventListener('click', function () {
+      bar.classList.add('pk-collapsed');
+      reopen.textContent = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+      reopen.classList.add('visible');
+      triggerResize();
+    });
+    reopen.addEventListener('click', function () {
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      triggerResize();
+    });
+
+    var relToggle = document.getElementById('pk-rel-toggle');
+    var relPop = document.getElementById('pk-rel-popover');
+    if (relToggle && relPop) {
+      relToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = relPop.classList.toggle('open');
+        relToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function (e) {
+        if (!relPop.contains(e.target) && e.target !== relToggle) {
+          relPop.classList.remove('open');
+          relToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    mobTabs.addEventListener('click', function (e) {
+      var tabBtn = e.target.closest('[data-pk-tab]');
+      if (tabBtn) applyMobileTab(tabBtn.getAttribute('data-pk-tab'));
+    });
+
+    document.getElementById('pk-qs-close').addEventListener('click', closeQs);
+    document.getElementById('pk-qs-start').addEventListener('click', function () {
+      closeQs();
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      goToStep(0, true);
+    });
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeQs();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeQs();
+    });
+
+    // Initial render
+    applyMobileTab('stage');
+    renderStepper();
+
+    var seen = false;
+    try { seen = localStorage.getItem(STORAGE_SEEN) === '1'; } catch (e) {}
+    if (!seen) {
+      openQs();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+})();
+</script>
+<!-- PK-LAB-UX-END -->
 </body>
 </html>

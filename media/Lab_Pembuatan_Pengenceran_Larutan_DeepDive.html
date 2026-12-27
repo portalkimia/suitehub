@@ -20,7 +20,29 @@
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: #0f172a; }
     ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
-  </style>
+  
+    /* PK Wave 4 Polish: Tailwind 3-col height fit, Mode Fokus collapse, passive formulaBox */
+    @media (min-width: 1024px) {
+      .lab-workbench { height: calc(100vh - 116px) !important; min-height: 520px; overflow: hidden; }
+      body.pk-focus-hide-data .lab-workbench { grid-template-columns: 320px 1fr !important; }
+      body.pk-focus-hide-data .lab-workbench > [data-pk-panel="control"],
+      body.pk-focus-hide-data .lab-workbench > [data-pk-panel="stage"] { grid-column: auto !important; }
+    }
+    #formulaBox {
+      background: rgba(15, 23, 42, 0.48) !important;
+      border: 1px dashed rgba(56, 178, 172, 0.42) !important;
+      cursor: default !important;
+      user-select: text;
+    }
+    #presetDesc {
+      cursor: default;
+    }
+    #param1Val, #param2Val {
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-left: 8px;
+    }
+</style>
 </head>
 <body class="min-h-screen flex flex-col bg-[#090d16] text-slate-100">
 
@@ -51,43 +73,7 @@
     </div>
   </header>
 <!-- PK-RELATED-MODULES-BAR-START -->
-<div id="pk-related-modules-bar" style="background:linear-gradient(90deg,rgba(6,78,59,0.55),rgba(15,23,42,0.92));border-bottom:1px solid rgba(16,185,129,0.28);padding:8px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;z-index:45;position:relative;">
-  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
-    <span style="font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.05em;margin-right:4px;">🔗 Modul Materi Terkait:</span>
-    <a href="Media_Pembelajaran_Kimia_Drive/Konsentrasi_dan_Pembuatan_Larutan_11_Fase_F.html" data-pk-modfile="Konsentrasi_dan_Pembuatan_Larutan_11_Fase_F.html" class="pk-relmod-link" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);color:#6ee7b7;font-size:11px;font-weight:700;text-decoration:none;transition:all 0.2s;">📖 Konsentrasi Larutan, Pengenceran, dan Teknik Pembuatan Larutan Standar <span style="opacity:0.75;font-weight:500;">(Kelas 11)</span></a>
-  </div>
-  <a href="LaboratoriumVirtual.html" id="pk-back-hub-link" style="font-size:11px;font-weight:700;color:#cbd5e1;text-decoration:none;padding:4px 10px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(30,41,59,0.7);">← Semua 26 Lab Virtual</a>
-</div>
-<script>
-(function(){
-  var inDriveSubdir = window.location.pathname.indexOf('/Media_Pembelajaran_Kimia_Drive/') !== -1;
-  var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
-  var isLocal = window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname === '';
-  var links = document.querySelectorAll('#pk-related-modules-bar .pk-relmod-link');
-  for (var i = 0; i < links.length; i++) {
-    var mf = links[i].getAttribute('data-pk-modfile');
-    if (!mf) continue;
-    if (isGas) {
-      var base = window.location.href.split('?')[0];
-      links[i].href = base + '?page=' + encodeURIComponent(mf.replace(/\.html$/i, ''));
-    } else if (isLocal) {
-      if (inDriveSubdir) {
-        links[i].href = mf;
-      } else {
-        links[i].href = 'Media_Pembelajaran_Kimia_Drive/' + mf;
-      }
-    } else {
-      // Di GitHub Pages / hosting online: arahkan ke index.html?materi= agar ditarik langsung dari Google Drive
-      var baseStem = mf.replace(/\.html$/i, '');
-      links[i].href = 'index.html?materi=' + encodeURIComponent(baseStem);
-    }
-  }
-  var hubLink = document.getElementById('pk-back-hub-link');
-  if (hubLink && isGas) {
-    hubLink.href = window.location.href.split('?')[0] + '?page=LaboratoriumVirtual';
-  }
-})();
-</script>
+<!-- Digabungkan rapi ke popover Materi Terkait di dalam #pk-guide-bar -->
 <!-- PK-RELATED-MODULES-BAR-END -->
 
 
@@ -700,6 +686,228 @@
       a.click();
     }
 
+    function _pkDrawGlassGlow(ctx, x, y, w, h) {
+      const g = ctx.createLinearGradient(x, y, x + w, y);
+      g.addColorStop(0, 'rgba(255,255,255,0.22)');
+      g.addColorStop(0.14, 'rgba(255,255,255,0.06)');
+      g.addColorStop(0.55, 'rgba(255,255,255,0.0)');
+      g.addColorStop(0.88, 'rgba(186,230,253,0.08)');
+      g.addColorStop(1, 'rgba(255,255,255,0.20)');
+      ctx.fillStyle = g;
+      ctx.fillRect(x, y, w, h);
+    }
+
+    function _pkDrawPill(ctx, x, y, text, color, align) {
+      if (!text) return;
+      ctx.save();
+      ctx.font = '600 10.5px "JetBrains Mono", monospace';
+      const padX = 9;
+      const w = Math.min(262, ctx.measureText(text).width + padX * 2);
+      const bx = align === 'right' ? x - w : align === 'center' ? x - w / 2 : x;
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.86)';
+      ctx.strokeStyle = 'rgba(56, 178, 172, 0.38)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.roundRect(bx, y, w, 22, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = color || '#e2e8f0';
+      ctx.textBaseline = 'middle';
+      ctx.textAlign = 'left';
+      ctx.fillText(text.length > 34 ? text.slice(0, 33) + '…' : text, bx + padX, y + 11.5);
+      ctx.restore();
+    }
+
+    function _pkDrawBeaker(ctx, x, y, w, h, fillRatio, liquidColor, opts) {
+      const o = opts || {};
+      const r = o.radius || 14;
+      const top = y + h * (1 - Math.max(0.05, Math.min(0.92, fillRatio)));
+      // Shadow
+      ctx.save();
+      ctx.fillStyle = 'rgba(0,0,0,0.38)';
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h + 5, w * 0.48, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Liquid clipped inside beaker
+      ctx.beginPath();
+      ctx.roundRect(x + 2, y + 2, w - 4, h - 4, [0, 0, r - 1, r - 1]);
+      ctx.save();
+      ctx.clip();
+      const lg = ctx.createLinearGradient(x, top, x, y + h);
+      lg.addColorStop(0, liquidColor || '#38bdf8');
+      lg.addColorStop(1, 'rgba(15, 23, 42, 0.45)');
+      ctx.globalAlpha = o.alpha != null ? o.alpha : 0.65;
+      ctx.fillStyle = liquidColor || '#38bdf8';
+      ctx.beginPath();
+      ctx.moveTo(x, top);
+      ctx.quadraticCurveTo(x + w / 2, top + (o.meniscus != null ? o.meniscus : 6), x + w, top);
+      ctx.lineTo(x + w, y + h);
+      ctx.lineTo(x, y + h);
+      ctx.closePath();
+      ctx.fill();
+      ctx.globalAlpha = 0.25;
+      ctx.fillStyle = lg;
+      ctx.fillRect(x, top, w, y + h - top);
+
+      if (o.precipColor) {
+        ctx.globalAlpha = 0.92;
+        ctx.fillStyle = o.precipColor;
+        const ph = o.precipHeight || 16;
+        ctx.beginPath();
+        ctx.moveTo(x + 4, y + h);
+        ctx.quadraticCurveTo(x + w * 0.5, y + h - ph * 1.45, x + w - 4, y + h);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
+
+      // Specular highlight & meniscus rim
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.moveTo(x + 4, top);
+      ctx.quadraticCurveTo(x + w / 2, top + (o.meniscus != null ? o.meniscus : 6), x + w - 4, top);
+      ctx.stroke();
+
+      _pkDrawGlassGlow(ctx, x + 2, y + 4, w - 4, h - 8);
+
+      // Glass outer wall + flared lip
+      ctx.strokeStyle = 'rgba(226, 232, 240, 0.72)';
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(x - 6, y);
+      ctx.lineTo(x + 2, y + 5);
+      ctx.lineTo(x + 2, y + h - r);
+      ctx.quadraticCurveTo(x + 2, y + h, x + 2 + r, y + h);
+      ctx.lineTo(x + w - 2 - r, y + h);
+      ctx.quadraticCurveTo(x + w - 2, y + h, x + w - 2, y + h - r);
+      ctx.lineTo(x + w - 2, y + 5);
+      ctx.lineTo(x + w + 6, y);
+      ctx.stroke();
+
+      // Crisp graduations
+      if (o.ticks !== false) {
+        ctx.strokeStyle = 'rgba(226, 232, 240, 0.42)';
+        ctx.lineWidth = 1;
+        for (let i = 1; i <= 5; i++) {
+          const ty = y + h - (h * 0.78 * i) / 5;
+          ctx.beginPath();
+          ctx.moveTo(x + w - 16, ty);
+          ctx.lineTo(x + w - 5, ty);
+          ctx.stroke();
+        }
+      }
+      ctx.restore();
+      return { surfaceY: top };
+    }
+
+    function _pkDrawErlenmeyer(ctx, cx, bottomY, fillRatio, liquidColor, opts) {
+      const o = opts || {};
+      const neckW = o.neckW || 34;
+      const baseW = o.baseW || 118;
+      const neckH = o.neckH || 48;
+      const bodyH = o.bodyH || 96;
+      const topY = bottomY - neckH - bodyH;
+      const shoulderY = topY + neckH;
+
+      ctx.save();
+      ctx.fillStyle = 'rgba(0,0,0,0.4)';
+      ctx.beginPath();
+      ctx.ellipse(cx, bottomY + 5, baseW * 0.48, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      const buildPath = () => {
+        ctx.beginPath();
+        ctx.moveTo(cx - neckW / 2, topY);
+        ctx.lineTo(cx - neckW / 2, shoulderY);
+        ctx.lineTo(cx - baseW / 2, bottomY - 12);
+        ctx.quadraticCurveTo(cx - baseW / 2 - 2, bottomY, cx - baseW / 2 + 12, bottomY);
+        ctx.lineTo(cx + baseW / 2 - 12, bottomY);
+        ctx.quadraticCurveTo(cx + baseW / 2 + 2, bottomY, cx + baseW / 2, bottomY - 12);
+        ctx.lineTo(cx + neckW / 2, shoulderY);
+        ctx.lineTo(cx + neckW / 2, topY);
+        ctx.closePath();
+      };
+
+      const liqY = bottomY - bodyH * Math.max(0.12, Math.min(0.88, fillRatio));
+      ctx.save();
+      buildPath();
+      ctx.clip();
+      ctx.fillStyle = liquidColor || '#38bdf8';
+      ctx.globalAlpha = 0.68;
+      ctx.fillRect(cx - baseW, liqY, baseW * 2, bottomY - liqY + 4);
+      ctx.globalAlpha = 0.9;
+      ctx.strokeStyle = 'rgba(255,255,255,0.48)';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.moveTo(cx - baseW, liqY);
+      ctx.lineTo(cx + baseW, liqY);
+      ctx.stroke();
+      ctx.restore();
+
+      // Specular streak
+      ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(cx - neckW / 2 + 5, topY + 6);
+      ctx.lineTo(cx - neckW / 2 + 5, shoulderY);
+      ctx.lineTo(cx - baseW / 2 + 14, bottomY - 14);
+      ctx.stroke();
+
+      // Glass outline
+      ctx.strokeStyle = 'rgba(226, 232, 240, 0.78)';
+      ctx.lineWidth = 2.2;
+      buildPath();
+      ctx.stroke();
+
+      // Rim ellipse
+      ctx.beginPath();
+      ctx.ellipse(cx, topY, neckW / 2 + 2, 4, 0, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(241, 245, 249, 0.85)';
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+      ctx.restore();
+      return { topY, shoulderY, surfaceY: liqY };
+    }
+
+    function _pkDrawFunnel(ctx, cx, rimY, rimW, coneH, stemH, filterPaper, residueColor) {
+      ctx.save();
+      const stemW = 12;
+      const tipY = rimY + coneH + stemH;
+      if (filterPaper) {
+        ctx.fillStyle = 'rgba(241, 245, 249, 0.88)';
+        ctx.beginPath();
+        ctx.moveTo(cx - rimW * 0.42, rimY + 6);
+        ctx.lineTo(cx + rimW * 0.42, rimY + 6);
+        ctx.lineTo(cx, rimY + coneH - 2);
+        ctx.closePath();
+        ctx.fill();
+        if (residueColor) {
+          ctx.fillStyle = residueColor;
+          ctx.beginPath();
+          ctx.ellipse(cx, rimY + coneH * 0.62, rimW * 0.2, 8, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+      ctx.strokeStyle = 'rgba(226, 232, 240, 0.82)';
+      ctx.lineWidth = 2.1;
+      ctx.beginPath();
+      ctx.moveTo(cx - rimW / 2, rimY);
+      ctx.lineTo(cx - stemW / 2, rimY + coneH);
+      ctx.lineTo(cx - stemW / 2, tipY);
+      ctx.moveTo(cx + rimW / 2, rimY);
+      ctx.lineTo(cx + stemW / 2, rimY + coneH);
+      ctx.lineTo(cx + stemW / 2, tipY - 8);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.ellipse(cx, rimY, rimW / 2, 5, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+      return { tipY };
+    }
+
     function drawCanvas() {
       const canvas = document.getElementById('simCanvas');
       if (!canvas) return;
@@ -708,67 +916,581 @@
       ctx.clearRect(0, 0, W, H);
       animTick++;
 
-      // Lab bench background
-      ctx.fillStyle = '#090d16';
+      // 1. Deep Studio Backdrop & Subtle Grid
+      const bg = ctx.createRadialGradient(W * 0.5, H * 0.42, 20, W * 0.5, H * 0.5, W * 0.7);
+      bg.addColorStop(0, '#122033');
+      bg.addColorStop(1, '#070b14');
+      ctx.fillStyle = bg;
       ctx.fillRect(0, 0, W, H);
-      ctx.fillStyle = '#1e293b';
-      ctx.fillRect(40, 260, W - 80, 12);
 
-      const res = lastResult ? lastResult.res : { liquidColor: '#38bdf8', m1: ['', ''], m2: ['', ''] };
-
-      // Draw central vessel / apparatus
-      ctx.strokeStyle = '#94a3b8';
-      ctx.lineWidth = 3;
-      ctx.beginPath();
-      ctx.roundRect(145, 55, 270, 200, [0, 0, 18, 18]);
-      ctx.stroke();
-
-      // Liquid fill
-      ctx.fillStyle = res.liquidColor || '#38bdf8';
-      ctx.globalAlpha = 0.42;
-      ctx.fillRect(148, 110, 264, 142);
-      ctx.globalAlpha = 1.0;
-
-      if (res.topLayerColor) {
-        ctx.fillStyle = res.topLayerColor;
-        ctx.globalAlpha = 0.38;
-        ctx.fillRect(148, 82, 264, 30);
-        ctx.globalAlpha = 1.0;
-      }
-
-      if (res.precipColor) {
-        ctx.fillStyle = res.precipColor;
-        ctx.beginPath();
-        ctx.roundRect(152, 232, 256, 20, 8);
-        ctx.fill();
-      }
-
-      // Graduation marks
-      ctx.strokeStyle = 'rgba(226,232,240,0.45)';
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.06)';
       ctx.lineWidth = 1;
-      for (let y = 80; y <= 230; y += 25) {
+      for (let gx = 40; gx < W; gx += 40) {
+        ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H - 38); ctx.stroke();
+      }
+      for (let gy = 40; gy < H - 38; gy += 40) {
+        ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
+      }
+
+      // 2. 3D Lab Bench Surface
+      const benchY = H - 38;
+      const benchGrad = ctx.createLinearGradient(0, benchY, 0, H);
+      benchGrad.addColorStop(0, '#273549');
+      benchGrad.addColorStop(0.28, '#1b2535');
+      benchGrad.addColorStop(1, '#0f172a');
+      ctx.fillStyle = benchGrad;
+      ctx.fillRect(0, benchY, W, H - benchY);
+      ctx.fillStyle = 'rgba(56, 178, 172, 0.45)';
+      ctx.fillRect(0, benchY, W, 1.5);
+
+      // Safe lookup of current preset, sliders, and computed result
+      const preset = (typeof PRESETS !== 'undefined' && PRESETS[currentPresetIdx]) || {};
+      const ct = preset.calcType || '';
+      const subOpt = document.getElementById('subOptionSelect')?.value || '';
+      const p1 = Number(document.getElementById('param1Slider')?.value || 0);
+      const p2 = Number(document.getElementById('param2Slider')?.value || 0);
+      const res = lastResult && lastResult.res ? lastResult.res : { liquidColor: '#38bdf8', m1: ['', ''], m2: ['', ''] };
+      const t = animTick * 0.05;
+
+      // Advance shared particles gently
+      if (Array.isArray(particles)) {
+        for (const pt of particles) {
+          pt.x += pt.vx * 0.8;
+          pt.y += pt.vy * 0.8;
+          if (pt.x < 170 || pt.x > 390) pt.vx *= -1;
+          if (pt.y < 120 || pt.y > 235) pt.vy *= -1;
+        }
+      }
+
+      // 3. Dedicated Borosilicate Apparatus per calcType
+      if (ct === 'biomolekul_uji') {
+        // Heated waterbath beaker + immersed borosilicate test tube
+        const hot = p1 >= 60;
+        // Hotplate base
+        ctx.fillStyle = '#334155';
+        ctx.beginPath(); ctx.roundRect(175, benchY - 14, 210, 14, 4); ctx.fill();
+        ctx.fillStyle = hot ? 'rgba(249,115,22,0.85)' : '#475569';
+        ctx.beginPath(); ctx.roundRect(205, benchY - 17, 150, 4, 2); ctx.fill();
+        // Waterbath beaker
+        _pkDrawBeaker(ctx, 192, 126, 176, 118, 0.72, '#38bdf8', { alpha: 0.24, meniscus: 3, ticks: true });
+        if (hot) {
+          ctx.strokeStyle = 'rgba(251,146,60,0.45)';
+          ctx.lineWidth = 1.6;
+          for (let i = 0; i < 4; i++) {
+            const wx = 215 + i * 42;
+            ctx.beginPath();
+            ctx.moveTo(wx, benchY - 22);
+            ctx.quadraticCurveTo(wx + Math.sin(t * 2 + i) * 6, benchY - 40, wx, benchY - 58);
+            ctx.stroke();
+          }
+        }
+        // Central test tube with reagent color + Cu2O precipitate
+        const tx = 258, tw = 44, ty = 62, th = 166;
+        ctx.save();
         ctx.beginPath();
-        ctx.moveTo(395, y);
-        ctx.lineTo(412, y);
+        ctx.roundRect(tx, ty, tw, th, [0, 0, 22, 22]);
+        ctx.clip();
+        ctx.fillStyle = res.liquidColor || '#2563eb';
+        ctx.globalAlpha = 0.86;
+        ctx.fillRect(tx, 118, tw, th - 56);
+        if (res.precipColor) {
+          ctx.fillStyle = res.precipColor;
+          ctx.globalAlpha = 0.95;
+          ctx.beginPath();
+          ctx.ellipse(tx + tw / 2, ty + th - 6, tw * 0.44, 14, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        if (hot) {
+          ctx.fillStyle = 'rgba(255,255,255,0.6)';
+          for (let b = 0; b < 7; b++) {
+            const by = 214 - ((animTick * 1.4 + b * 24) % 92);
+            const bx = tx + 10 + ((b * 13) % 24) + Math.sin(t + b) * 2;
+            ctx.beginPath(); ctx.arc(bx, by, 2 + (b % 2), 0, Math.PI * 2); ctx.fill();
+          }
+        }
+        ctx.restore();
+        _pkDrawGlassGlow(ctx, tx, ty, tw, th);
+        ctx.strokeStyle = 'rgba(226,232,240,0.85)';
+        ctx.lineWidth = 2.2;
+        ctx.beginPath(); ctx.roundRect(tx, ty, tw, th, [0, 0, 22, 22]); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(tx + tw / 2, ty, tw / 2 + 4, 4.5, 0, 0, Math.PI * 2); ctx.stroke();
+        ctx.fillStyle = '#94a3b8'; ctx.font = '600 10px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText('Waterbath ' + p1 + '°C • ' + p2 + ' mnt', W / 2, 46);
+        ctx.textAlign = 'left';
+
+      } else if (ct === 'enzim') {
+        // Temperature-jacketed enzymatic reactor vessel
+        ctx.fillStyle = 'rgba(56,189,248,0.10)';
+        ctx.strokeStyle = 'rgba(56,189,248,0.45)';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.roundRect(148, 72, 264, 174, 24); ctx.fill(); ctx.stroke();
+        _pkDrawBeaker(ctx, 176, 86, 208, 152, 0.78, res.liquidColor || '#10b981', { alpha: 0.34, meniscus: 4 });
+        // Animated enzyme (teal C-shape) & substrate/inhibitor dots
+        const speed = subOpt === 'suboptimal' ? 0.45 : 1.0 + Math.min(2.2, p1 / 10);
+        const enzCount = 4;
+        for (let i = 0; i < enzCount; i++) {
+          const ex = 215 + (i % 2) * 115 + Math.sin(t * speed + i * 1.9) * 18;
+          const ey = 148 + Math.floor(i / 2) * 52 + Math.cos(t * speed * 0.8 + i) * 10;
+          ctx.fillStyle = '#14b8a6';
+          ctx.beginPath();
+          ctx.arc(ex, ey, 12, 0.4 + Math.sin(t + i) * 0.25, Math.PI * 2 - 0.4);
+          ctx.lineTo(ex, ey); ctx.closePath(); ctx.fill();
+        }
+        const subCount = Math.min(18, Math.max(4, Math.round(p1)));
+        for (let s = 0; s < subCount; s++) {
+          const sx = 195 + ((s * 37 + animTick * (0.9 * speed)) % 170);
+          const sy = 128 + ((s * 29 + Math.sin(t * 2 + s) * 20) % 92);
+          ctx.fillStyle = '#fbbf24';
+          ctx.beginPath(); ctx.arc(sx, sy, 4, 0, Math.PI * 2); ctx.fill();
+        }
+        const inhCount = Math.round(p2 * 2);
+        for (let k = 0; k < inhCount; k++) {
+          const ix = 198 + ((k * 47 + 200 - animTick * 0.6) % 164);
+          const iy = 132 + ((k * 31) % 86);
+          ctx.fillStyle = '#f43f5e';
+          ctx.fillRect(ix - 4, iy - 4, 8, 8);
+        }
+        // Legend bottom
+        ctx.font = '600 9.5px "JetBrains Mono", monospace';
+        ctx.fillStyle = '#2dd4bf'; ctx.fillText('● Enzim', 178, 254);
+        ctx.fillStyle = '#fbbf24'; ctx.fillText('● Substrat [S]', 248, 254);
+        ctx.fillStyle = '#fb7185'; ctx.fillText('■ Inhibitor [I]', 344, 254);
+
+      } else if (ct === 'gravimetri_cl' || ct === 'gravimetri_so4') {
+        // Precipitation beaker (left) + Glass Funnel & drying crucible (right)
+        const precipH = 12 + Math.min(26, (p1 || 0.4) * 28);
+        _pkDrawBeaker(ctx, 102, 114, 134, 140, 0.72, res.liquidColor || '#38bdf8', {
+          alpha: 0.42, precipColor: ct === 'gravimetri_cl' ? '#f8fafc' : '#e2e8f0', precipHeight: precipH
+        });
+        ctx.fillStyle = '#cbd5e1'; ctx.font = '600 10px "JetBrains Mono", monospace'; ctx.textAlign = 'center';
+        ctx.fillText(ct === 'gravimetri_cl' ? 'Endapan AgCl↓' : 'Endapan BaSO₄↓', 169, 104);
+        // Falling crystalline flecks
+        ctx.fillStyle = 'rgba(248,250,252,0.75)';
+        for (let i = 0; i < 10; i++) {
+          const py = 152 + ((animTick * 0.9 + i * 19) % 86);
+          const px = 118 + ((i * 23) % 100);
+          ctx.fillRect(px, py, 2.5, 2.5);
+        }
+        // Right: Filtration funnel over Erlenmeyer + Oven badge
+        const fTip = _pkDrawFunnel(ctx, 372, 74, 88, 66, 36, true, '#f1f5f9');
+        _pkDrawErlenmeyer(ctx, 372, benchY - 6, 0.42, '#bae6fd', { neckW: 28, baseW: 102, neckH: 36, bodyH: 70 });
+        // Drop falling from funnel tip
+        const dropY = fTip.tipY + ((animTick * 2.2) % 44);
+        ctx.fillStyle = '#bae6fd';
+        ctx.beginPath(); ctx.ellipse(372, dropY, 2.6, 4.2, 0, 0, Math.PI * 2); ctx.fill();
+        // Oven dry indicator
+        const isDry = subOpt === 'dry' || subOpt === 'clean';
+        ctx.fillStyle = isDry ? 'rgba(16,185,129,0.2)' : 'rgba(245,158,11,0.2)';
+        ctx.strokeStyle = isDry ? '#10b981' : '#f59e0b';
+        ctx.beginPath(); ctx.roundRect(244, 152, 74, 24, 6); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = isDry ? '#6ee7b7' : '#fcd34d';
+        ctx.font = '700 8.5px "JetBrains Mono", monospace';
+        ctx.fillText(isDry ? 'OVEN: KERING' : 'LEMBAB', 281, 167);
+        ctx.textAlign = 'left';
+
+      } else if (ct === 'meniskus') {
+        // Tall graduated cylinder + concave meniscus + eye-level parallax sightline
+        const cx = 250, cw = 64, topY = 58, ch = 194;
+        const fill = Math.max(0.18, Math.min(0.84, (p1 || 25) / 50));
+        const liqY = topY + ch * (1 - fill);
+        ctx.save();
+        // Cylinder base
+        ctx.fillStyle = '#475569';
+        ctx.beginPath(); ctx.roundRect(cx - 18, benchY - 12, cw + 36, 12, 4); ctx.fill();
+        // Liquid
+        ctx.beginPath(); ctx.rect(cx + 2, topY + 2, cw - 4, ch - 6); ctx.clip();
+        ctx.fillStyle = 'rgba(56, 189, 248, 0.58)';
+        ctx.beginPath();
+        ctx.moveTo(cx, liqY - 8);
+        ctx.quadraticCurveTo(cx + cw / 2, liqY + 8, cx + cw, liqY - 8);
+        ctx.lineTo(cx + cw, topY + ch);
+        ctx.lineTo(cx, topY + ch);
+        ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = '#e0f2fe'; ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(cx + 2, liqY - 8);
+        ctx.quadraticCurveTo(cx + cw / 2, liqY + 8, cx + cw - 2, liqY - 8);
         ctx.stroke();
-      }
+        ctx.restore();
+        _pkDrawGlassGlow(ctx, cx, topY, cw, ch);
+        ctx.strokeStyle = 'rgba(226,232,240,0.82)'; ctx.lineWidth = 2.2;
+        ctx.beginPath(); ctx.roundRect(cx, topY, cw, ch, [2, 2, 4, 4]); ctx.stroke();
+        // Crisp graduation marks
+        ctx.font = '600 9px "JetBrains Mono", monospace';
+        for (let i = 1; i <= 5; i++) {
+          const gy = topY + ch - (ch * i * 0.16);
+          ctx.strokeStyle = 'rgba(226,232,240,0.6)'; ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.moveTo(cx + 4, gy); ctx.lineTo(cx + 18, gy); ctx.stroke();
+          ctx.fillStyle = '#cbd5e1'; ctx.fillText(String(i * 10), cx + 22, gy + 3);
+        }
+        // Eye-level parallax sightline (derived from p2 angle)
+        const angleOff = Math.abs(p2) > 5 ? p2 * 1.4 : 0;
+        const ok = Math.abs(p2) <= 2;
+        const eyeX = 415, eyeY = Math.max(54, Math.min(242, liqY + angleOff));
+        ctx.save();
+        ctx.setLineDash([6, 4]);
+        ctx.strokeStyle = ok ? '#34d399' : '#fb7185';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(eyeX - 18, eyeY); ctx.lineTo(cx + cw / 2, liqY); ctx.stroke();
+        ctx.setLineDash([]);
+        // Eye icon
+        ctx.strokeStyle = ok ? '#34d399' : '#fb7185';
+        ctx.fillStyle = ok ? 'rgba(16,185,129,0.2)' : 'rgba(244,63,94,0.2)';
+        ctx.beginPath(); ctx.ellipse(eyeX, eyeY, 16, 9, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = ok ? '#34d399' : '#fb7185';
+        ctx.beginPath(); ctx.arc(eyeX - 4, eyeY, 4, 0, Math.PI * 2); ctx.fill();
+        ctx.font = '700 9.5px "JetBrains Mono", monospace';
+        ctx.fillText(ok ? 'SEJAJAR ✓' : 'PARALAKS!', eyeX - 24, eyeY - 14);
+        ctx.restore();
 
-      // Animated particles inside vessel
-      for (const pt of particles) {
-        pt.x += pt.vx;
-        pt.y += pt.vy;
-        if (pt.x < 160 || pt.x > 400) pt.vx *= -1;
-        if (pt.y < 118 || pt.y > 240) pt.vy *= -1;
+      } else if (ct === 'neraca') {
+        // Digital analytical balance with glass draft shield
+        const tareOn = subOpt === 'tare_on';
+        // Glass draft shield cabinet
+        ctx.fillStyle = 'rgba(148,163,184,0.06)';
+        ctx.strokeStyle = 'rgba(226,232,240,0.45)';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.roundRect(170, 62, 220, 128, 6); ctx.fill(); ctx.stroke();
+        // Side frame bars
+        ctx.fillStyle = '#475569';
+        ctx.fillRect(166, 62, 6, 128);
+        ctx.fillRect(388, 62, 6, 128);
+        ctx.fillRect(166, 58, 228, 6);
+        // Stainless weighing pan
+        ctx.fillStyle = '#94a3b8';
+        ctx.fillRect(272, 166, 16, 24);
+        ctx.fillStyle = '#cbd5e1';
+        ctx.beginPath(); ctx.ellipse(280, 166, 54, 7, 0, 0, Math.PI * 2); ctx.fill();
+        // Watchglass & crystal pile
+        ctx.fillStyle = 'rgba(226,232,240,0.35)';
+        ctx.beginPath(); ctx.ellipse(280, 160, 32, 6, 0, 0, Math.PI); ctx.fill();
+        const mound = Math.min(26, 8 + (p1 || 10) * 0.45);
+        ctx.fillStyle = '#f8fafc';
+        ctx.beginPath(); ctx.moveTo(256, 160); ctx.quadraticCurveTo(280, 160 - mound * 1.4, 304, 160); ctx.closePath(); ctx.fill();
+        // Balance body & glowing LCD
+        const bodyG = ctx.createLinearGradient(0, 190, 0, benchY);
+        bodyG.addColorStop(0, '#334155'); bodyG.addColorStop(1, '#1e293b');
+        ctx.fillStyle = bodyG;
+        ctx.beginPath(); ctx.roundRect(145, 190, 270, benchY - 190, [8, 8, 2, 2]); ctx.fill();
+        ctx.strokeStyle = '#64748b'; ctx.lineWidth = 1.5; ctx.stroke();
+        // LCD Screen
+        ctx.fillStyle = '#041b17';
+        ctx.beginPath(); ctx.roundRect(175, 206, 152, 36, 5); ctx.fill();
+        ctx.strokeStyle = '#0f766e'; ctx.stroke();
+        ctx.fillStyle = '#2dd4bf';
+        ctx.font = '700 15px "JetBrains Mono", monospace';
+        ctx.textAlign = 'right';
+        ctx.fillText((res.m1 && res.m1[1] ? res.m1[1] : '0.000 g'), 318, 229);
+        ctx.textAlign = 'left';
+        // TARE LED button indicator
+        ctx.fillStyle = tareOn ? '#10b981' : '#f59e0b';
+        ctx.beginPath(); ctx.roundRect(344, 210, 52, 26, 5); ctx.fill();
+        ctx.fillStyle = '#0f172a'; ctx.font = '700 9.5px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(tareOn ? 'TARE ON' : 'RAW', 370, 227);
+        ctx.textAlign = 'left';
+
+      } else if (ct === 'k3') {
+        const safe = subOpt === 'safe';
+        // Dilution beaker + pouring bottle
+        const surf = _pkDrawBeaker(ctx, 210, 128, 140, 124, 0.56, safe ? '#38bdf8' : '#f97316', { alpha: 0.55 });
+        // Tilted acid bottle pouring stream (safe) or splashing water into acid (unsafe)
+        ctx.save();
+        ctx.translate(safe ? 348 : 210, 92);
+        ctx.rotate(safe ? -0.75 : 0.72);
+        ctx.fillStyle = safe ? 'rgba(250,204,21,0.75)' : 'rgba(56,189,248,0.75)';
+        ctx.beginPath(); ctx.roundRect(-18, -28, 36, 46, 6); ctx.fill();
+        ctx.strokeStyle = '#e2e8f0'; ctx.lineWidth = 1.8; ctx.stroke();
+        ctx.fillStyle = '#0f172a'; ctx.font = '700 8px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center'; ctx.fillText(safe ? 'H₂SO₄' : 'H₂O', 0, 2);
+        ctx.restore();
+        // Pouring stream
+        ctx.strokeStyle = safe ? 'rgba(250,204,21,0.85)' : 'rgba(248,113,113,0.9)';
+        ctx.lineWidth = 3.5;
+        ctx.beginPath(); ctx.moveTo(safe ? 320 : 240, 108); ctx.lineTo(280, surf.surfaceY); ctx.stroke();
+        if (!safe) {
+          // Exothermic splash warning burst
+          const pulse = 1 + Math.sin(t * 4) * 0.25;
+          ctx.fillStyle = 'rgba(244,63,94,0.35)';
+          ctx.beginPath(); ctx.arc(280, surf.surfaceY, 34 * pulse, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#fb7185'; ctx.lineWidth = 2;
+          for (let i = 0; i < 6; i++) {
+            const ang = -Math.PI + (i + 0.5) * (Math.PI / 6);
+            ctx.beginPath();
+            ctx.moveTo(280 + Math.cos(ang) * 14, surf.surfaceY + Math.sin(ang) * 14);
+            ctx.lineTo(280 + Math.cos(ang) * (28 + (animTick % 12)), surf.surfaceY + Math.sin(ang) * (28 + (animTick % 12)));
+            ctx.stroke();
+          }
+        }
+        // Status shield badge
+        ctx.fillStyle = safe ? 'rgba(16,185,129,0.22)' : 'rgba(244,63,94,0.25)';
+        ctx.strokeStyle = safe ? '#10b981' : '#f43f5e';
+        ctx.beginPath(); ctx.roundRect(198, 266, 164, 24, 6); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = safe ? '#6ee7b7' : '#fda4af';
+        ctx.font = '700 10px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(safe ? '✓ PROSEDUR K3 AMAN' : '⚠ BAHAYA CIPRATAN!', 280, 282);
+        ctx.textAlign = 'left';
+
+      } else if (ct === 'halogen') {
+        // Two-phase immiscible extraction tube (aqueous + CCl4 organic layer)
+        const tx = 236, tw = 88, ty = 64, th = 190;
+        ctx.save();
+        ctx.beginPath(); ctx.roundRect(tx, ty, tw, th, [0, 0, 44, 44]); ctx.clip();
+        // Upper organic CCl4 layer
+        ctx.fillStyle = res.topLayerColor || '#a855f7';
+        ctx.globalAlpha = 0.78;
+        ctx.fillRect(tx, 114, tw, 64);
+        // Lower aqueous layer
+        ctx.fillStyle = res.liquidColor || '#38bdf8';
+        ctx.globalAlpha = 0.45;
+        ctx.fillRect(tx, 178, tw, 82);
+        // Curved interface
+        ctx.globalAlpha = 1;
+        ctx.strokeStyle = 'rgba(255,255,255,0.75)';
+        ctx.lineWidth = 1.6;
         ctx.beginPath();
-        ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
-        ctx.fillStyle = pt.kind === 0 ? '#34d399' : '#fbbf24';
-        ctx.fill();
+        ctx.moveTo(tx, 178);
+        ctx.quadraticCurveTo(tx + tw / 2, 184, tx + tw, 178);
+        ctx.stroke();
+        // Rising extraction bubbles
+        ctx.fillStyle = 'rgba(255,255,255,0.55)';
+        for (let b = 0; b < 8; b++) {
+          const by = 240 - ((animTick * 1.1 + b * 22) % 120);
+          const bx = tx + 16 + ((b * 17) % 56);
+          ctx.beginPath(); ctx.arc(bx, by, 2.2, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+        _pkDrawGlassGlow(ctx, tx, ty, tw, th);
+        ctx.strokeStyle = 'rgba(226,232,240,0.85)'; ctx.lineWidth = 2.4;
+        ctx.beginPath(); ctx.roundRect(tx, ty, tw, th, [0, 0, 44, 44]); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(tx + tw / 2, ty, tw / 2 + 4, 5, 0, 0, Math.PI * 2); ctx.stroke();
+        // Layer pointer labels
+        ctx.font = '600 10px "JetBrains Mono", monospace';
+        ctx.fillStyle = '#e9d5ff'; ctx.fillText('← Fase CCl₄ (Nonpolar)', tx + tw + 12, 148);
+        ctx.fillStyle = '#bae6fd'; ctx.fillText('← Fase Air (Halida)', tx + tw + 12, 214);
+
+      } else if (ct === 'periode3' || ct === 'kompleks') {
+        const surf = _pkDrawBeaker(ctx, 185, 92, 190, 160, 0.72, res.liquidColor || '#3b82f6', { alpha: 0.62 });
+        if (ct === 'kompleks') {
+          // Orbital ligand rings swirling around central metal ion
+          const mx = 280, my = 186;
+          ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+          ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.arc(mx, my, 42, 0, Math.PI * 2); ctx.stroke();
+          ctx.fillStyle = '#f59e0b';
+          ctx.beginPath(); ctx.arc(mx, my, 12, 0, Math.PI * 2); ctx.fill();
+          for (let i = 0; i < 6; i++) {
+            const a = t * 0.9 + (i * Math.PI) / 3;
+            const lx = mx + Math.cos(a) * 42, ly = my + Math.sin(a) * 42;
+            ctx.fillStyle = '#38bdf8';
+            ctx.beginPath(); ctx.arc(lx, ly, 6, 0, Math.PI * 2); ctx.fill();
+          }
+        } else {
+          // Bubbling oxide reaction
+          ctx.fillStyle = 'rgba(248,250,252,0.72)';
+          for (let i = 0; i < 10; i++) {
+            const by = 238 - ((animTick * 1.4 + i * 21) % (238 - surf.surfaceY));
+            const bx = 212 + ((i * 23) % 136);
+            ctx.beginPath(); ctx.arc(bx, by, 2.5 + (i % 2), 0, Math.PI * 2); ctx.fill();
+          }
+        }
+
+      } else if (ct === 'edta') {
+        // Overhead burette dripping EDTA into Erlenmeyer flask
+        ctx.fillStyle = 'rgba(226,232,240,0.16)';
+        ctx.strokeStyle = 'rgba(226,232,240,0.8)';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.roundRect(271, 40, 18, 66, 2); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = '#e0f2fe'; ctx.fillRect(273, 56, 14, 48);
+        ctx.beginPath(); ctx.moveTo(276, 106); ctx.lineTo(284, 106); ctx.lineTo(280, 120); ctx.closePath(); ctx.fill();
+        const f = _pkDrawErlenmeyer(ctx, 280, benchY - 4, 0.56, res.liquidColor || '#e11d48');
+        const dropY = 122 + ((animTick * 3.1) % Math.max(20, f.surfaceY - 122));
+        ctx.fillStyle = '#bae6fd';
+        ctx.beginPath(); ctx.ellipse(280, dropY, 2.5, 4.2, 0, 0, Math.PI * 2); ctx.fill();
+        // Expanding surface ripple
+        const ripR = (animTick * 0.9) % 28;
+        ctx.strokeStyle = 'rgba(255,255,255,' + (0.6 - ripR / 50).toFixed(2) + ')';
+        ctx.lineWidth = 1.3;
+        ctx.beginPath(); ctx.ellipse(280, f.surfaceY, 4 + ripR, 2 + ripR * 0.14, 0, 0, Math.PI * 2); ctx.stroke();
+
+      } else if (ct === 'koagulasi') {
+        // Jar-test beaker with rotating impeller & settling floc
+        const surf = _pkDrawBeaker(ctx, 188, 96, 184, 156, 0.78, res.liquidColor || '#92400e', { alpha: 0.5, precipColor: '#78350f', precipHeight: 18 });
+        // Impeller shaft & spinning blades
+        ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 4;
+        ctx.beginPath(); ctx.moveTo(280, 56); ctx.lineTo(280, 212); ctx.stroke();
+        const bw = Math.cos(t * 2.6) * 44;
+        ctx.fillStyle = '#94a3b8';
+        ctx.fillRect(280 - Math.abs(bw), 192, Math.abs(bw) * 2, 10);
+        // Settling floc dots
+        ctx.fillStyle = '#d6d3d1';
+        for (let i = 0; i < 16; i++) {
+          const fy = surf.surfaceY + 12 + ((animTick * 0.5 + i * 17) % 100);
+          const fx = 204 + ((i * 29 + Math.sin(t + i) * 8) % 152);
+          ctx.beginPath(); ctx.arc(fx, fy, 2.2 + (i % 3) * 0.8, 0, Math.PI * 2); ctx.fill();
+        }
+
+      } else if (ct === 'ekonomi_atom') {
+        // Dual side-by-side Product vs Waste comparison flasks
+        const green = subOpt === 'rute_hijau';
+        _pkDrawErlenmeyer(ctx, 185, benchY - 6, green ? 0.82 : 0.44, '#10b981', { baseW: 112, bodyH: 96 });
+        _pkDrawErlenmeyer(ctx, 375, benchY - 6, green ? 0.18 : 0.72, '#ef4444', { baseW: 112, bodyH: 96 });
+        ctx.font = '700 10.5px "JetBrains Mono", monospace'; ctx.textAlign = 'center';
+        ctx.fillStyle = '#6ee7b7'; ctx.fillText('PRODUK UTAMA', 185, 92);
+        ctx.fillStyle = '#fca5a5'; ctx.fillText('LIMBAH (E-FACTOR)', 375, 92);
+        ctx.textAlign = 'left';
+
+      } else if (ct === 'padatan' || ct === 'pengenceran') {
+        // Pear-shaped Volumetric Flask (Labu Ukur) with etched calibration mark
+        const cx = 280, neckW = 24, bottomY = benchY - 6, bulbR = 68, bulbCy = bottomY - 58;
+        const neckTop = 58, markY = 98;
+        ctx.save();
+        ctx.fillStyle = 'rgba(0,0,0,0.4)';
+        ctx.beginPath(); ctx.ellipse(cx, bottomY + 5, 58, 6, 0, 0, Math.PI * 2); ctx.fill();
+        const buildFlask = () => {
+          ctx.beginPath();
+          ctx.moveTo(cx - neckW / 2, neckTop);
+          ctx.lineTo(cx - neckW / 2, bulbCy - bulbR * 0.78);
+          ctx.bezierCurveTo(cx - bulbR * 1.15, bulbCy - 20, cx - bulbR * 1.15, bottomY - 4, cx - 44, bottomY);
+          ctx.lineTo(cx + 44, bottomY);
+          ctx.bezierCurveTo(cx + bulbR * 1.15, bottomY - 4, cx + bulbR * 1.15, bulbCy - 20, cx + neckW / 2, bulbCy - bulbR * 0.78);
+          ctx.lineTo(cx + neckW / 2, neckTop);
+          ctx.closePath();
+        };
+        const liqY = markY + Math.sin(t * 0.8) * 1.5;
+        ctx.save();
+        buildFlask(); ctx.clip();
+        ctx.fillStyle = res.liquidColor || '#38bdf8';
+        ctx.globalAlpha = 0.72;
+        ctx.fillRect(cx - bulbR * 1.2, liqY, bulbR * 2.4, bottomY - liqY + 4);
+        // Subtle swirling solute particles
+        ctx.fillStyle = 'rgba(255,255,255,0.45)';
+        for (let i = 0; i < 12; i++) {
+          const px = cx + Math.cos(t + i * 0.6) * (18 + (i % 4) * 10);
+          const py = bulbCy + Math.sin(t * 0.8 + i) * 28;
+          ctx.beginPath(); ctx.arc(px, py, 2.2, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+        ctx.strokeStyle = 'rgba(226,232,240,0.85)'; ctx.lineWidth = 2.2;
+        buildFlask(); ctx.stroke();
+        // Etched white calibration ring
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(cx - neckW / 2 - 4, markY); ctx.lineTo(cx + neckW / 2 + 4, markY); ctx.stroke();
+        ctx.fillStyle = '#5eead4'; ctx.font = '700 9.5px "JetBrains Mono", monospace';
+        ctx.fillText('← Tanda Batas Meniskus', cx + neckW / 2 + 12, markY + 3);
+        // Rim ellipse
+        ctx.strokeStyle = 'rgba(241,245,249,0.85)'; ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.ellipse(cx, neckTop, neckW / 2 + 2, 3.5, 0, 0, Math.PI * 2); ctx.stroke();
+        ctx.restore();
+
+      } else if (ct === 'kromatografi') {
+        // Glass TLC/Chromatography Chamber with rising eluent front & separated pigment spots
+        const jx = 186, jw = 188, jy = 58, jh = 196;
+        // Chamber lid
+        ctx.fillStyle = '#475569';
+        ctx.beginPath(); ctx.roundRect(jx - 6, jy - 8, jw + 12, 10, 3); ctx.fill();
+        // Chamber glass
+        ctx.strokeStyle = 'rgba(226,232,240,0.78)'; ctx.lineWidth = 2.2;
+        ctx.fillStyle = 'rgba(148,163,184,0.06)';
+        ctx.beginPath(); ctx.roundRect(jx, jy, jw, jh, [0, 0, 12, 12]); ctx.fill(); ctx.stroke();
+        // Eluent pool at bottom
+        ctx.fillStyle = 'rgba(56,189,248,0.34)';
+        ctx.fillRect(jx + 2, jy + jh - 32, jw - 4, 30);
+        // Suspended chromatography paper strip
+        const px = 224, pw = 112, py = jy + 10, ph = jh - 18;
+        ctx.fillStyle = '#f8fafc';
+        ctx.fillRect(px, py, pw, ph);
+        // Rising translucent eluent front
+        const frac = Math.min(0.84, Math.max(0.2, (p1 || 8) / 11));
+        const baseY = jy + jh - 46;
+        const frontY = baseY - (baseY - (py + 14)) * frac;
+        ctx.fillStyle = 'rgba(56,189,248,0.18)';
+        ctx.fillRect(px, frontY, pw, (jy + jh - 8) - frontY);
+        ctx.strokeStyle = '#0284c7'; ctx.setLineDash([4, 3]); ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(px, frontY); ctx.lineTo(px + pw, frontY); ctx.stroke();
+        ctx.setLineDash([]);
+        // Baseline
+        ctx.strokeStyle = '#475569'; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(px + 8, baseY); ctx.lineTo(px + pw - 8, baseY); ctx.stroke();
+        if (subOpt === 'submerged') {
+          // Error: pigment smudged into bottom eluent!
+          ctx.fillStyle = 'rgba(239,68,68,0.55)';
+          ctx.beginPath(); ctx.ellipse(px + pw / 2, jy + jh - 18, 34, 14, 0, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#dc2626'; ctx.font = '700 9.5px "JetBrains Mono", monospace';
+          ctx.textAlign = 'center'; ctx.fillText('TERENDAM!', px + pw / 2, baseY - 12);
+          ctx.textAlign = 'left';
+        } else {
+          // Separated colored spots
+          const rf1 = subOpt === 'eluen2' ? 0.36 : 0.48;
+          const rf2 = subOpt === 'eluen2' ? 0.78 : 0.82;
+          const s1y = baseY - (baseY - frontY) * rf1;
+          const s2y = baseY - (baseY - frontY) * rf2;
+          ctx.fillStyle = '#f59e0b';
+          ctx.beginPath(); ctx.ellipse(px + 38, s1y, 11, 7, 0, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#06b6d4';
+          ctx.beginPath(); ctx.ellipse(px + 74, s2y, 10, 6.5, 0, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = '#7dd3fc'; ctx.font = '600 9px "JetBrains Mono", monospace';
+        ctx.fillText('Front Eluen', px + pw + 8, frontY + 3);
+        ctx.fillStyle = '#cbd5e1'; ctx.fillText('Garis Awal', px + pw + 8, baseY + 3);
+
+      } else if (ct === 'distilasi') {
+        // Heating mantle + Round-bottom flask + Liebig condenser + receiving Erlenmeyer
+        ctx.fillStyle = '#334155';
+        ctx.beginPath(); ctx.roundRect(96, benchY - 24, 108, 24, 6); ctx.fill();
+        ctx.fillStyle = p1 >= 78 ? 'rgba(249,115,22,0.78)' : '#475569';
+        ctx.beginPath(); ctx.roundRect(108, benchY - 28, 84, 6, 3); ctx.fill();
+        if (p1 >= 78) { ctx.fillStyle = 'rgba(251,146,60,0.28)'; ctx.beginPath(); ctx.arc(150, 198, 48, 0.25, Math.PI - 0.25); ctx.fill(); }
+        // Round-bottom boiling flask
+        ctx.save();
+        ctx.beginPath(); ctx.arc(150, 198, 42, 0, Math.PI * 2); ctx.clip();
+        ctx.fillStyle = res.liquidColor || '#f59e0b'; ctx.globalAlpha = 0.65;
+        ctx.fillRect(104, 196, 92, 48);
+        ctx.restore();
+        ctx.strokeStyle = 'rgba(226,232,240,0.85)'; ctx.lineWidth = 2.2;
+        ctx.beginPath(); ctx.arc(150, 198, 42, 0, Math.PI * 2); ctx.stroke();
+        // Fractionating neck
+        ctx.strokeRect(140, 88, 20, 70);
+        // Angled Liebig condenser jacket
+        ctx.strokeStyle = 'rgba(56,189,248,0.55)'; ctx.lineWidth = 18; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(168, 96); ctx.lineTo(362, 162); ctx.stroke();
+        ctx.strokeStyle = 'rgba(226,232,240,0.85)'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.moveTo(156, 92); ctx.lineTo(382, 168); ctx.stroke();
+        ctx.lineCap = 'butt';
+        // Rising vapor & falling distillate drop
+        const f = _pkDrawErlenmeyer(ctx, 396, benchY - 6, 0.35, '#bae6fd', { neckW: 26, baseW: 94, neckH: 34, bodyH: 64 });
+        if (p1 >= 78) {
+          ctx.fillStyle = 'rgba(255,255,255,0.65)';
+          const vy = 190 - ((animTick * 1.8) % 94);
+          ctx.beginPath(); ctx.arc(150 + Math.sin(t * 2) * 3, vy, 3, 0, Math.PI * 2); ctx.fill();
+          const dy = 172 + ((animTick * 2.4) % Math.max(16, f.surfaceY - 172));
+          ctx.fillStyle = '#7dd3fc';
+          ctx.beginPath(); ctx.ellipse(394, dy, 2.5, 4, 0, 0, Math.PI * 2); ctx.fill();
+        }
+
+      } else if (ct === 'filtrasi') {
+        // Glass funnel with folded filter paper retaining sand + clear filtrate Erlenmeyer
+        const fTip = _pkDrawFunnel(ctx, 280, 62, 118, 78, 34, true, '#d97706');
+        const er = _pkDrawErlenmeyer(ctx, 280, benchY - 6, 0.45, '#7dd3fc', { baseW: 126, bodyH: 88, neckH: 34 });
+        const dropY = fTip.tipY + ((animTick * 2.6) % Math.max(18, er.surfaceY - fTip.tipY));
+        ctx.fillStyle = '#bae6fd';
+        ctx.beginPath(); ctx.ellipse(280, dropY, 2.8, 4.6, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#fcd34d'; ctx.font = '600 9.5px "JetBrains Mono", monospace';
+        ctx.fillText('← Residu Pasir', 348, 108);
+        ctx.fillStyle = '#7dd3fc'; ctx.fillText('← Filtrat Garam', 348, 224);
+
+      } else {
+        // Fallback high-craft beaker
+        _pkDrawBeaker(ctx, 195, 92, 170, 160, 0.72, res.liquidColor || '#38bdf8', { precipColor: res.precipColor });
       }
 
-      // Live readout overlay on canvas
-      ctx.fillStyle = '#e2e8f0';
-      ctx.font = 'bold 12px "JetBrains Mono", monospace';
-      ctx.fillText((res.m1[0] || '') + ': ' + (res.m1[1] || ''), 155, 42);
+      // 4. Clean non-overlapping top HUD readout pills
+      _pkDrawPill(ctx, 14, 12, (res.m1 && res.m1[0] ? res.m1[0] + ': ' : '') + (res.m1 && res.m1[1] ? res.m1[1] : ''), '#5eead4', 'left');
+      if (res.m2 && res.m2[0]) {
+        _pkDrawPill(ctx, W - 14, 12, res.m2[0] + ': ' + (res.m2[1] || ''), '#fcd34d', 'right');
+      }
 
       requestAnimationFrame(drawCanvas);
     }
@@ -781,5 +1503,822 @@
       requestAnimationFrame(drawCanvas);
     });
   </script>
+<!-- PK-LAB-UX-START -->
+<style id="pk-lab-ux-style">
+  :root {
+    --pk-ux-bg: rgba(15, 21, 28, 0.94);
+    --pk-ux-surface: #181f27;
+    --pk-ux-subtle: #202934;
+    --pk-ux-border: rgba(148, 163, 184, 0.22);
+    --pk-ux-ink: #f1f5f9;
+    --pk-ux-muted: #94a3b8;
+    --pk-ux-accent: #38b2ac;
+    --pk-ux-accent-deep: #0f5c59;
+    --pk-ux-accent-soft: rgba(56, 178, 172, 0.16);
+    --pk-ux-accent-border: rgba(56, 178, 172, 0.45);
+    --pk-ux-font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --pk-ux-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Formula helpers matching PortalKimia Media */
+  .pk-frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 0.22em;
+    line-height: 1.15;
+  }
+  .pk-frac-num {
+    padding: 0 0.3em 0.14em;
+    border-bottom: 1.5px solid currentColor;
+    font-size: 0.92em;
+  }
+  .pk-frac-den {
+    padding: 0.14em 0.3em 0;
+    font-size: 0.92em;
+  }
+  .pk-formula-block {
+    margin: 0.65rem 0;
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(56, 178, 172, 0.30);
+    text-align: center;
+    font-family: var(--pk-ux-mono);
+    font-size: 0.92rem;
+    color: #e2e8f0;
+    overflow-x: auto;
+  }
+
+  /* Keep lab header non-sticky so #pk-guide-bar is NEVER occluded when scrolling */
+  header, header.lab-header {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  /* Guided Stepper Bar */
+  #pk-guide-bar {
+    position: sticky;
+    top: 0;
+    z-index: 48;
+    width: 100%;
+    background: var(--pk-ux-bg);
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 8px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: var(--pk-ux-font);
+    color: var(--pk-ux-ink);
+  }
+  @media (max-width: 1023px) {
+    #pk-guide-bar {
+      position: relative;
+      top: auto;
+    }
+  }
+  #pk-guide-bar.pk-collapsed {
+    display: none !important;
+  }
+  .pk-guide-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1 1 380px;
+  }
+  .pk-step-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .pk-step-pill {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .pk-step-pill:hover {
+    border-color: var(--pk-ux-accent);
+    color: var(--pk-ux-ink);
+  }
+  .pk-step-pill.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(56, 178, 172, 0.28);
+  }
+  .pk-step-pill.done {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent-border);
+    color: #5eead4;
+  }
+  .pk-step-copy {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .pk-step-title {
+    font-weight: 700;
+    color: #5eead4;
+    white-space: nowrap;
+  }
+  .pk-step-text {
+    color: #e2e8f0;
+  }
+  .pk-guide-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+  }
+  .pk-ux-btn {
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 7px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: #cbd5e1;
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+  .pk-ux-btn:hover {
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  .pk-ux-btn.primary:hover {
+    background: #13746f;
+  }
+  .pk-ux-btn.active {
+    background: var(--pk-ux-accent-soft);
+    border-color: var(--pk-ux-accent);
+    color: #5eead4;
+  }
+  .pk-ux-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Collapsible Related Modules Popover */
+  .pk-rel-wrap { position: relative; }
+  #pk-rel-popover {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: min(360px, 88vw);
+    padding: 10px;
+    border-radius: 12px;
+    background: #161d26;
+    border: 1px solid var(--pk-ux-accent-border);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+    z-index: 95;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+  }
+  #pk-rel-popover.open { display: flex; }
+  .pk-rel-head {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #5eead4;
+    font-weight: 700;
+    padding: 2px 4px;
+  }
+  .pk-rel-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    text-decoration: none;
+    color: #f1f5f9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+    transition: all 0.15s ease;
+  }
+  .pk-rel-item:hover {
+    border-color: var(--pk-ux-accent);
+    background: var(--pk-ux-accent-soft);
+    color: #99f6e4;
+  }
+  .pk-rel-item small {
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    font-weight: 500;
+    color: #94a3b8;
+  }
+
+  /* Restore Guide Pill when collapsed */
+  #pk-guide-reopen {
+    position: fixed;
+    bottom: 14px;
+    left: 14px;
+    z-index: 80;
+    display: none;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--pk-ux-accent);
+    background: var(--pk-ux-accent-deep);
+    color: #ffffff;
+    font-family: var(--pk-ux-font);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    align-items: center;
+    gap: 6px;
+  }
+  #pk-guide-reopen.visible { display: inline-flex; }
+
+  /* Focus Mode */
+  @media (min-width: 961px) {
+    body.pk-focus-hide-data .lab-workbench {
+      grid-template-columns: 320px 1fr !important;
+    }
+    body.pk-focus-hide-data [data-pk-panel="data"] {
+      display: none !important;
+    }
+  }
+
+  /* Mobile/Tablet Tab Switcher (< 1024px) */
+  #pk-mobile-tabs {
+    display: none;
+    position: sticky;
+    top: 0;
+    z-index: 44;
+    background: #10161e;
+    border-bottom: 1px solid var(--pk-ux-border);
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .pk-mob-tab {
+    flex: 1;
+    height: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--pk-ux-border);
+    background: var(--pk-ux-surface);
+    color: var(--pk-ux-muted);
+    font-family: var(--pk-ux-font);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .pk-mob-tab.active {
+    background: var(--pk-ux-accent-deep);
+    border-color: var(--pk-ux-accent);
+    color: #ffffff;
+  }
+  @media (max-width: 1023px) {
+    #pk-mobile-tabs { display: flex; }
+    body.pk-mob-tab-control [data-pk-panel="stage"],
+    body.pk-mob-tab-control [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-stage [data-pk-panel="control"],
+    body.pk-mob-tab-stage [data-pk-panel="data"] { display: none !important; }
+    body.pk-mob-tab-data [data-pk-panel="control"],
+    body.pk-mob-tab-data [data-pk-panel="stage"] { display: none !important; }
+  }
+
+  /* Pulse highlight for active step target */
+  [data-pk-panel] {
+    scroll-margin-top: 96px;
+  }
+  @keyframes pkSpotPulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(56, 178, 172, 0.78), 0 0 0 3px rgba(56, 178, 172, 0.92);
+    }
+    50% {
+      box-shadow: 0 0 0 9px rgba(56, 178, 172, 0), 0 0 0 3px rgba(94, 234, 212, 1);
+    }
+  }
+  .pk-spot-highlight {
+    position: relative;
+    z-index: 40;
+    animation: pkSpotPulse 0.95s ease-in-out 3 !important;
+    outline: 2px solid #5eead4 !important;
+    outline-offset: 2px !important;
+  }
+
+  /* Quick-Start Welcome Modal */
+  #pk-quickstart-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(7, 10, 15, 0.74);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: var(--pk-ux-font);
+  }
+  #pk-quickstart-modal.open { display: flex; }
+  .pk-qs-card {
+    width: 100%;
+    max-width: 560px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: #151c24;
+    border: 1px solid rgba(56, 178, 172, 0.42);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    color: #f1f5f9;
+  }
+  .pk-qs-head {
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--pk-ux-border);
+    background: linear-gradient(135deg, rgba(15, 92, 89, 0.35), rgba(21, 28, 36, 0.95));
+  }
+  .pk-qs-kicker {
+    display: inline-block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 6px;
+  }
+  .pk-qs-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #ffffff;
+  }
+  .pk-qs-head p {
+    margin: 6px 0 0;
+    font-size: 12.8px;
+    line-height: 1.55;
+    color: #cbd5e1;
+  }
+  .pk-qs-body {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .pk-qs-zones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 520px) {
+    .pk-qs-zones { grid-template-columns: 1fr; }
+  }
+  .pk-qs-zone {
+    padding: 9px 10px;
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid var(--pk-ux-border);
+    font-size: 11.5px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .pk-qs-zone strong {
+    display: block;
+    font-family: var(--pk-ux-mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #5eead4;
+    margin-bottom: 2px;
+  }
+  .pk-qs-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pk-qs-steps li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .pk-qs-num {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--pk-ux-accent-deep);
+    border: 1px solid var(--pk-ux-accent);
+    color: #ffffff;
+    font-family: var(--pk-ux-mono);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .pk-qs-steps strong { color: #ffffff; display: block; font-size: 12.5px; }
+  .pk-qs-steps span { color: #cbd5e1; font-size: 12px; }
+  .pk-qs-foot {
+    padding: 13px 20px;
+    border-top: 1px solid var(--pk-ux-border);
+    background: #10161e;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .pk-qs-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #94a3b8;
+    cursor: pointer;
+  }
+  .pk-qs-check input { accent-color: var(--pk-ux-accent); }
+</style>
+
+<script id="pk-lab-ux-script">
+(function () {
+  'use strict';
+  var CFG = {"labId":"pembuatan-pengenceran-larutan","title":"Lab Virtual: Pembuatan & Pengenceran Larutan","summary":"Hitung massa zat padat murni untuk labu ukur dan terapkan rumus pengenceran M₁·V₁ = M₂·V₂ dari larutan stok secara presisi.","zones":[{"label":"Kiri · Kalkulator","desc":"Pilih mode padatan/pengenceran, zat terlarut, M target, dan volume."},{"label":"Tengah · Labu Ukur","desc":"Amati labu ukur dengan garis tanda batas meniskus & warna larutan."},{"label":"Kanan · Prosedur","desc":"Lihat massa timbang/V₁ stok dan rincian langkah pengenceran."}],"steps":[{"title":"Pilih Mode Preparasi","instruction":"Pilih Pembuatan dari Zat Padat atau Pengenceran Larutan Induk (M₁V₁ = M₂V₂).","target":"#presetSelect","tab":"control"},{"title":"Atur Molaritas & Volume","instruction":"Geser slider konsentrasi target dan volume labu ukur yang diinginkan.","target":"#param1Slider","tab":"control"},{"title":"Perhatikan Tanda Batas","instruction":"Amati posisi meniskus terhadap garis kalibrasi di leher labu ukur tengah.","target":"#simCanvas","tab":"stage"},{"title":"Ikuti Tabel Rincian","instruction":"Catat massa zat padat (g) atau volume larutan induk V₁ (mL) di panel kanan.","target":"#detailTableBody","tab":"data"}],"relatedModules":[{"file":"Konsentrasi_dan_Pembuatan_Larutan_11_Fase_F.html","id":"konsentrasi-pembuatan-larutan-11","title":"Konsentrasi Larutan, Pengenceran, dan Teknik Pembuatan Larutan Standar","grade":"Kelas 11"}],"panels":{"control":"main.lab-workbench > aside:first-of-type","stage":"main.lab-workbench > section","data":"main.lab-workbench > aside:last-of-type"},"gridSelector":".lab-workbench"};
+  var STORAGE_SEEN = 'pk_lab_qs_seen_' + CFG.labId;
+  var currentStep = 0;
+  var maxVisited = 0;
+  var focusMode = false;
+  var mobileTab = 'stage';
+  var spotTimer = null;
+
+  function resolveModuleHref(mod) {
+    var baseName = String(mod.file || '').replace(/\.html$/i, '');
+    var isGas = window.location.hostname.indexOf('script.google.com') !== -1 || window.location.href.indexOf('/exec') !== -1;
+    if (isGas) {
+      var base = window.location.href.split('?')[0];
+      return base + '?page=' + encodeURIComponent(baseName);
+    }
+    if (mod.id) {
+      return './reader.html?id=' + encodeURIComponent(mod.id) + '&media=' + encodeURIComponent(mod.id) + '&title=' + encodeURIComponent(mod.title || '');
+    }
+    return './index.html?materi=' + encodeURIComponent(baseName);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function tagPanels() {
+    if (CFG.panels.control) {
+      var c = document.querySelector(CFG.panels.control);
+      if (c) c.setAttribute('data-pk-panel', 'control');
+    }
+    if (CFG.panels.stage) {
+      var s = document.querySelector(CFG.panels.stage);
+      if (s) s.setAttribute('data-pk-panel', 'stage');
+    }
+    if (CFG.panels.data) {
+      var d = document.querySelector(CFG.panels.data);
+      if (d) d.setAttribute('data-pk-panel', 'data');
+    }
+  }
+
+  function triggerResize() {
+    window.requestAnimationFrame(function () {
+      window.dispatchEvent(new Event('resize'));
+    });
+  }
+
+  function applyFocusState() {
+    var hideData = focusMode && currentStep < 2;
+    document.body.classList.toggle('pk-focus-hide-data', hideData);
+    var btn = document.getElementById('pk-ux-focus-btn');
+    if (btn) {
+      btn.classList.toggle('active', focusMode);
+      btn.textContent = focusMode ? 'Mode Fokus: ON' : 'Mode Fokus';
+    }
+    triggerResize();
+  }
+
+  function applyMobileTab(tab) {
+    mobileTab = tab;
+    document.body.classList.remove('pk-mob-tab-control', 'pk-mob-tab-stage', 'pk-mob-tab-data');
+    document.body.classList.add('pk-mob-tab-' + tab);
+    var btns = document.querySelectorAll('.pk-mob-tab');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('active', btns[i].getAttribute('data-pk-tab') === tab);
+    }
+    triggerResize();
+  }
+
+  function highlightStepTarget(stepIdx) {
+    var step = CFG.steps[stepIdx];
+    if (!step) return;
+    if (window.innerWidth < 1024 && step.tab) {
+      applyMobileTab(step.tab);
+    }
+    if (focusMode && step.tab === 'data') {
+      document.body.classList.remove('pk-focus-hide-data');
+      triggerResize();
+    }
+    var target = step.target ? document.querySelector(step.target) : null;
+    if (!target) return;
+    var prev = document.querySelectorAll('.pk-spot-highlight');
+    for (var i = 0; i < prev.length; i++) prev[i].classList.remove('pk-spot-highlight');
+    if (spotTimer) clearTimeout(spotTimer);
+    var rect = target.getBoundingClientRect();
+    var isMobile = window.innerWidth < 1024;
+    // On desktop, only scroll if the target's top is completely out of view so #pk-guide-bar stays visible
+    if (isMobile && (rect.top < 80 || rect.bottom > window.innerHeight)) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+    } else if (!isMobile && (rect.top < 0 || rect.top > window.innerHeight - 100)) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+    }
+    target.classList.add('pk-spot-highlight');
+    spotTimer = setTimeout(function () {
+      target.classList.remove('pk-spot-highlight');
+    }, 2800);
+  }
+
+  function renderStepper() {
+    var pills = document.getElementById('pk-step-pills');
+    var titleEl = document.getElementById('pk-step-title');
+    var textEl = document.getElementById('pk-step-text');
+    var prevBtn = document.getElementById('pk-ux-prev');
+    var nextBtn = document.getElementById('pk-ux-next');
+    if (!pills || !titleEl || !textEl) return;
+
+    pills.innerHTML = CFG.steps.map(function (st, idx) {
+      var cls = 'pk-step-pill';
+      if (idx === currentStep) cls += ' active';
+      else if (idx <= maxVisited && idx < currentStep) cls += ' done';
+      var label = (idx < currentStep && idx <= maxVisited) ? '&#10003;' : String(idx + 1);
+      return '<button type="button" class="' + cls + '" data-pk-step="' + idx + '" title="Langkah ' + (idx + 1) + ': ' + esc(st.title) + '">' + label + '</button>';
+    }).join('');
+
+    var cur = CFG.steps[currentStep];
+    titleEl.textContent = 'Langkah ' + (currentStep + 1) + '/' + CFG.steps.length + ': ' + cur.title;
+    textEl.textContent = cur.instruction;
+
+    if (prevBtn) prevBtn.disabled = currentStep === 0;
+    if (nextBtn) {
+      nextBtn.textContent = currentStep >= CFG.steps.length - 1 ? 'Selesai ✓' : 'Lanjut →';
+    }
+    applyFocusState();
+  }
+
+  function goToStep(idx, shouldHighlight) {
+    if (idx < 0) idx = 0;
+    if (idx >= CFG.steps.length) idx = CFG.steps.length - 1;
+    currentStep = idx;
+    if (idx > maxVisited) maxVisited = idx;
+    renderStepper();
+    if (shouldHighlight) highlightStepTarget(idx);
+  }
+
+  function mount() {
+    tagPanels();
+    var header = document.querySelector('header');
+    if (!header) return;
+
+    // 1. Build Guide Bar
+    var bar = document.createElement('div');
+    bar.id = 'pk-guide-bar';
+    var relCount = CFG.relatedModules.length;
+    var relHtml = '';
+    if (relCount > 0) {
+      relHtml =
+        '<div class="pk-rel-wrap">' +
+          '<button type="button" id="pk-rel-toggle" class="pk-ux-btn" aria-expanded="false">Materi Terkait (' + relCount + ') ▾</button>' +
+          '<div id="pk-rel-popover" role="menu">' +
+            '<div class="pk-rel-head">Bacaan PortalKimia Media</div>' +
+            CFG.relatedModules.map(function (m) {
+              return '<a class="pk-rel-item" href="' + esc(resolveModuleHref(m)) + '">' +
+                esc(m.title) +
+                (m.grade ? '<small>' + esc(m.grade) + ' &middot; Buka di Reader →</small>' : '<small>Buka di Reader →</small>') +
+              '</a>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+    }
+
+    bar.innerHTML =
+      '<div class="pk-guide-left">' +
+        '<div class="pk-step-pills" id="pk-step-pills"></div>' +
+        '<div class="pk-step-copy">' +
+          '<span class="pk-step-title" id="pk-step-title"></span>' +
+          '<span class="pk-step-text" id="pk-step-text"></span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pk-guide-actions">' +
+        '<button type="button" id="pk-ux-spot" class="pk-ux-btn" title="Sorot area kerja untuk langkah ini">Tunjukkan Area</button>' +
+        '<button type="button" id="pk-ux-prev" class="pk-ux-btn" title="Langkah sebelumnya">←</button>' +
+        '<button type="button" id="pk-ux-next" class="pk-ux-btn primary">Lanjut →</button>' +
+        '<button type="button" id="pk-ux-focus-btn" class="pk-ux-btn" title="Sembunyikan panel kanan pada Langkah 1-2 agar layar lebih lega">Mode Fokus</button>' +
+        relHtml +
+        '<button type="button" id="pk-ux-qs-btn" class="pk-ux-btn" title="Buka ringkasan awal praktikum">? Mulai dari Awal</button>' +
+        '<button type="button" id="pk-ux-hide" class="pk-ux-btn" title="Sembunyikan bar panduan">Sembunyikan</button>' +
+      '</div>';
+
+    // 2. Build Mobile Tabs
+    var mobTabs = document.createElement('div');
+    mobTabs.id = 'pk-mobile-tabs';
+    mobTabs.innerHTML =
+      '<button type="button" class="pk-mob-tab" data-pk-tab="control">1. Kontrol</button>' +
+      '<button type="button" class="pk-mob-tab active" data-pk-tab="stage">2. Simulasi</button>' +
+      '<button type="button" class="pk-mob-tab" data-pk-tab="data">3. Data &amp; Grafik</button>';
+
+    header.insertAdjacentElement('afterend', mobTabs);
+    header.insertAdjacentElement('afterend', bar);
+
+    // 3. Restore Pill
+    var reopen = document.createElement('button');
+    reopen.id = 'pk-guide-reopen';
+    reopen.type = 'button';
+    reopen.innerHTML = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+    document.body.appendChild(reopen);
+
+    // 4. Quick-Start Modal
+    var modal = document.createElement('div');
+    modal.id = 'pk-quickstart-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.innerHTML =
+      '<div class="pk-qs-card">' +
+        '<div class="pk-qs-head">' +
+          '<span class="pk-qs-kicker">Panduan Memulai Praktikum</span>' +
+          '<h2>' + esc(CFG.title) + '</h2>' +
+          '<p>' + esc(CFG.summary) + '</p>' +
+        '</div>' +
+        '<div class="pk-qs-body">' +
+          '<div class="pk-qs-zones">' +
+            CFG.zones.map(function (z) {
+              return '<div class="pk-qs-zone"><strong>' + esc(z.label) + '</strong>' + esc(z.desc) + '</div>';
+            }).join('') +
+          '</div>' +
+          '<ol class="pk-qs-steps">' +
+            CFG.steps.map(function (st, i) {
+              return '<li><span class="pk-qs-num">' + (i + 1) + '</span><div><strong>' + esc(st.title) + '</strong><span>' + esc(st.instruction) + '</span></div></li>';
+            }).join('') +
+          '</ol>' +
+        '</div>' +
+        '<div class="pk-qs-foot">' +
+          '<label class="pk-qs-check"><input type="checkbox" id="pk-qs-dont-show" /> Jangan tampilkan otomatis lagi</label>' +
+          '<div style="display:flex;gap:8px;">' +
+            '<button type="button" id="pk-qs-close" class="pk-ux-btn">Tutup</button>' +
+            '<button type="button" id="pk-qs-start" class="pk-ux-btn primary">Mulai Langkah 1 →</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(modal);
+
+    function openQs() {
+      modal.classList.add('open');
+    }
+    function closeQs() {
+      var cb = document.getElementById('pk-qs-dont-show');
+      if (cb && cb.checked) {
+        try { localStorage.setItem(STORAGE_SEEN, '1'); } catch (e) {}
+      }
+      modal.classList.remove('open');
+    }
+
+    // Event bindings
+    bar.addEventListener('click', function (e) {
+      var pill = e.target.closest('[data-pk-step]');
+      if (pill) {
+        goToStep(parseInt(pill.getAttribute('data-pk-step'), 10), true);
+      }
+    });
+    document.getElementById('pk-ux-spot').addEventListener('click', function () {
+      highlightStepTarget(currentStep);
+    });
+    document.getElementById('pk-ux-prev').addEventListener('click', function () {
+      goToStep(currentStep - 1, true);
+    });
+    document.getElementById('pk-ux-next').addEventListener('click', function () {
+      if (currentStep < CFG.steps.length - 1) {
+        goToStep(currentStep + 1, true);
+      } else {
+        bar.classList.add('pk-collapsed');
+        reopen.textContent = 'Panduan Selesai ✓ (Buka)';
+        reopen.classList.add('visible');
+      }
+    });
+    document.getElementById('pk-ux-focus-btn').addEventListener('click', function () {
+      focusMode = !focusMode;
+      applyFocusState();
+    });
+    document.getElementById('pk-ux-qs-btn').addEventListener('click', openQs);
+    document.getElementById('pk-ux-hide').addEventListener('click', function () {
+      bar.classList.add('pk-collapsed');
+      reopen.textContent = 'Panduan Langkah (' + (currentStep + 1) + '/' + CFG.steps.length + ')';
+      reopen.classList.add('visible');
+      triggerResize();
+    });
+    reopen.addEventListener('click', function () {
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      triggerResize();
+    });
+
+    var relToggle = document.getElementById('pk-rel-toggle');
+    var relPop = document.getElementById('pk-rel-popover');
+    if (relToggle && relPop) {
+      relToggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = relPop.classList.toggle('open');
+        relToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function (e) {
+        if (!relPop.contains(e.target) && e.target !== relToggle) {
+          relPop.classList.remove('open');
+          relToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    mobTabs.addEventListener('click', function (e) {
+      var tabBtn = e.target.closest('[data-pk-tab]');
+      if (tabBtn) applyMobileTab(tabBtn.getAttribute('data-pk-tab'));
+    });
+
+    document.getElementById('pk-qs-close').addEventListener('click', closeQs);
+    document.getElementById('pk-qs-start').addEventListener('click', function () {
+      closeQs();
+      bar.classList.remove('pk-collapsed');
+      reopen.classList.remove('visible');
+      goToStep(0, true);
+    });
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeQs();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeQs();
+    });
+
+    // Initial render
+    applyMobileTab('stage');
+    renderStepper();
+
+    var seen = false;
+    try { seen = localStorage.getItem(STORAGE_SEEN) === '1'; } catch (e) {}
+    if (!seen) {
+      openQs();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+})();
+</script>
+<!-- PK-LAB-UX-END -->
 </body>
 </html>
