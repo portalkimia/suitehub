@@ -44,7 +44,7 @@ var GeneratorCore = (function () {
   function validateManifest(items) {
     if(!Array.isArray(items)||!items.length) throw Error('Katalog harus berupa daftar.');
     var ids=new Set(); items.forEach(function(m){if(!m||typeof m.id!=='string'||ids.has(m.id)||typeof m.title!=='string'||!m.title.trim()) throw Error('ID/judul katalog tidak valid atau duplikat.'); ids.add(m.id);
-      if(typeof m.url!=='string'||!/^\.\.\/media\/[A-Za-z0-9_./-]+\.html$/.test(m.url)||m.url.slice(9).includes('..')) throw Error('URL katalog tidak aman.');
+      if(typeof m.url!=='string'||!/^\.\.\/media\/[A-Za-z0-9_./-]+\.html(?:\?[A-Za-z0-9_=&%.+-]+)?$/.test(m.url)||m.url.slice(9).includes('..')) throw Error('URL katalog tidak aman.');
       if(['10','11','12','Umum'].indexOf(m.grade)<0||['Media Pembelajaran','Praktikum Virtual'].indexOf(m.category)<0) throw Error('Kategori katalog tidak valid.');
     }); return items;
   }
