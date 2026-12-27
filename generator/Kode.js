@@ -8,12 +8,10 @@
  * Pengembang : Tito Vanzal, S.Pd.
  * Arsitektur : Multi-Model Fallback Chain + Exponential Backoff
  * Urutan Model :
- *   1. Utama      : gemini-3.8-flash
- *   2. Cadangan 1 : gemini-3.5-flash
- *   3. Cadangan 2 : gemini-3.1-flash-lite
- *   4. Cadangan 3 : gemini-3.5-flash-lite
- *   5. Cadangan 4 : gemini-3.6-flash
- *   6. Cadangan 5 : gemini-3.7-flash
+ *   1. Utama      : gemini-helium
+ *   2. Cadangan 1 : gemini-3.5-flash-lite
+ *   3. Cadangan 2 : gemini-3.8-flash
+ *   4. Cadangan 3 : gemini-3.6-flash
  * 
  * Fitur Terpadu:
  *   - Perancangan Otomatis Kurikulum Merdeka (Modul Ajar & Lesson Plan)
@@ -936,7 +934,19 @@ function bersihkanResponNonAyat_(raw) {
 function panggilDenganProvider_(payload,provider,daftarGemini,accessToken,dataInput) {
   provider=String(provider||'auto').toLowerCase();
   var raw;
-  if(provider==='deepseek') {
+  var hasNonImageAttachment = false;
+  var hasUsableText = false;
+  ((payload && payload.contents) || []).forEach(function(content) {
+    ((content && content.parts) || []).forEach(function(part) {
+      if (part && part.text && String(part.text).trim().length > 20) hasUsableText = true;
+      if (part && part.inline_data) {
+        var mime = String(part.inline_data.mime_type || '').toLowerCase();
+        if (!/^image\/(?:jpeg|png|gif|webp)$/.test(mime)) hasNonImageAttachment = true;
+      }
+    });
+  });
+
+  if (provider === 'deepseek') {
     if (accessToken && !isMasterToken_(accessToken)) {
       var akun = cariAkunByToken_(accessToken);
       if (!akun) return JSON.stringify({ error: 'Akses ditolak. Token guru tidak valid.' });
@@ -945,23 +955,52 @@ function panggilDenganProvider_(payload,provider,daftarGemini,accessToken,dataIn
       }
     }
     raw = panggilDeepSeek_(payload);
+  } else if (provider === 'gemini') {
+    try { raw = kirimKeGeminiMultiModel_(payload, daftarGemini); }
+    catch (e) { raw = JSON.stringify({ error: String(e.message || e) }); }
   } else {
-    var hasilGemini;
-    try{hasilGemini=kirimKeGeminiMultiModel_(payload,daftarGemini);}catch(e){hasilGemini=JSON.stringify({error:String(e.message||e)});}
-    var gagalGemini=providerError_(hasilGemini);
-    if(!gagalGemini||provider==='gemini'||!providerCanFallback_(gagalGemini)) raw = hasilGemini;
-    else {
+    // Mode Otomatis: DeepSeek V4.1 Flash (utama) -> Gemini Helium chain (cadangan)
+    var preferGeminiOnly = hasNonImageAttachment && !hasUsableText;
+    if (preferGeminiOnly) {
+      try { raw = kirimKeGeminiMultiModel_(payload, daftarGemini); }
+      catch (e) { raw = JSON.stringify({ error: String(e.message || e) }); }
+    } else {
+      var skipDeepSeek = false;
+      var deepSeekSkipReason = '';
       if (accessToken && !isMasterToken_(accessToken)) {
-        var akunFB = cariAkunByToken_(accessToken);
-        if (!akunFB || Number(akunFB.saldo || 0) <= 0) {
-          return JSON.stringify({ error: PESAN_TOKEN_DEEPSEEK_HABIS });
+        var akunAuto = cariAkunByToken_(accessToken);
+        if (!akunAuto) return JSON.stringify({ error: 'Akses ditolak. Token guru tidak valid.' });
+        if (Number(akunAuto.saldo || 0) <= 0) {
+          skipDeepSeek = true;
+          deepSeekSkipReason = PESAN_TOKEN_DEEPSEEK_HABIS;
         }
       }
-      try{
-        var hasilDeepSeek=panggilDeepSeek_(payload),gagalDeepSeek=providerError_(hasilDeepSeek);
-        if(gagalDeepSeek)return JSON.stringify({error:'Gemini gagal: '+gagalGemini+' | DeepSeek fallback gagal: '+gagalDeepSeek});
+      var hasilDeepSeek = '';
+      var gagalDeepSeek = deepSeekSkipReason;
+      if (!skipDeepSeek) {
+        try {
+          hasilDeepSeek = panggilDeepSeek_(payload);
+          gagalDeepSeek = providerError_(hasilDeepSeek);
+        } catch (e) {
+          gagalDeepSeek = String(e.message || e);
+          hasilDeepSeek = JSON.stringify({ error: gagalDeepSeek });
+        }
+      }
+      if (!gagalDeepSeek) {
         raw = hasilDeepSeek;
-      }catch(e){return JSON.stringify({error:'Gemini gagal: '+gagalGemini+' | DeepSeek fallback gagal: '+String(e.message||e)});}
+      } else {
+        Logger.log('DeepSeek gagal pada mode otomatis, beralih ke cadangan Gemini: ' + gagalDeepSeek);
+        try {
+          var hasilGemini = kirimKeGeminiMultiModel_(payload, daftarGemini);
+          var gagalGemini = providerError_(hasilGemini);
+          if (gagalGemini) {
+            return JSON.stringify({ error: 'DeepSeek gagal: ' + gagalDeepSeek + ' | Gemini cadangan gagal: ' + gagalGemini });
+          }
+          raw = hasilGemini;
+        } catch (eG) {
+          return JSON.stringify({ error: 'DeepSeek gagal: ' + gagalDeepSeek + ' | Gemini cadangan gagal: ' + String(eG.message || eG) });
+        }
+      }
     }
   }
   var jmlPertemuan = (payload && payload.generationConfig && payload.generationConfig.jmlPertemuan) || 9;
@@ -1836,12 +1875,10 @@ function normalisasiFormatTeksDokumen_(doc) {
  */
 function kirimKeGeminiMultiModel_(payloadUtama, daftarModel) {
   var DAFTAR_MODEL = daftarModel || [
-    "gemini-3.8-flash",          // 1. Utama
-    "gemini-3.5-flash",          // 2. Cadangan 1
-    "gemini-3.1-flash-lite",     // 3. Cadangan 2
-    "gemini-3.5-flash-lite",     // 4. Cadangan 3
-    "gemini-3.6-flash",          // 5. Cadangan 4
-    "gemini-3.7-flash"           // 6. Cadangan 5
+    "gemini-helium",          // 1. Utama Gemini (terbaru, cepat & hemat token)
+    "gemini-3.5-flash-lite",  // 2. Cadangan 1 (ringan & cepat)
+    "gemini-3.8-flash",       // 3. Cadangan 2 (active legacy)
+    "gemini-3.6-flash"        // 4. Cadangan 3 (active legacy)
   ];
   
   var MAKS_PERCOBAAN_PER_MODEL = 2;
@@ -1941,12 +1978,10 @@ function panggilGeminiImpl_(dataInstruksi, accessToken) {
   var authError = pesanAksesTidakSah_(accessToken);
   if (authError) return JSON.stringify({ error: authError });
   var DAFTAR_MODEL = [
-    "gemini-3.8-flash",          // 1. Utama
-    "gemini-3.5-flash",          // 2. Cadangan 1
-    "gemini-3.1-flash-lite",     // 3. Cadangan 2
-    "gemini-3.5-flash-lite",     // 4. Cadangan 3
-    "gemini-3.6-flash",          // 5. Cadangan 4
-    "gemini-3.7-flash"           // 6. Cadangan 5
+    "gemini-helium",          // 1. Utama Gemini (terbaru, cepat & hemat token)
+    "gemini-3.5-flash-lite",  // 2. Cadangan 1 (ringan & cepat)
+    "gemini-3.8-flash",       // 3. Cadangan 2 (active legacy)
+    "gemini-3.6-flash"        // 4. Cadangan 3 (active legacy)
   ];
 
   var pedomanModelPembelajaran = "";
@@ -2070,7 +2105,7 @@ function panggilGeminiImpl_(dataInstruksi, accessToken) {
   }
 
   var jmlPertemuan = parseInt(dataInstruksi.pertemuan) || 1;
-  var maxTokens = jmlPertemuan <= 2 ? 16384 : (jmlPertemuan <= 5 ? 32768 : 65536);
+  var maxTokens = jmlPertemuan <= 2 ? 32768 : (jmlPertemuan <= 5 ? 32768 : 65536);
 
   var tools = dataInstruksi.mediaSelected ? [{google_search:{}}] : null;
   var generationConfig = {"maxOutputTokens":maxTokens, "jmlPertemuan":jmlPertemuan};
@@ -2094,12 +2129,10 @@ function polesBagianImpl_(dataPoles, accessToken) {
   var authError = pesanAksesTidakSah_(accessToken);
   if (authError) return JSON.stringify({ error: authError });
   var DAFTAR_MODEL = [
-    "gemini-3.8-flash",          // 1. Utama
-    "gemini-3.5-flash",          // 2. Cadangan 1
-    "gemini-3.1-flash-lite",     // 3. Cadangan 2
-    "gemini-3.5-flash-lite",     // 4. Cadangan 3
-    "gemini-3.6-flash",          // 5. Cadangan 4
-    "gemini-3.7-flash"           // 6. Cadangan 5
+    "gemini-helium",          // 1. Utama Gemini (terbaru, cepat & hemat token)
+    "gemini-3.5-flash-lite",  // 2. Cadangan 1 (ringan & cepat)
+    "gemini-3.8-flash",       // 3. Cadangan 2 (active legacy)
+    "gemini-3.6-flash"        // 4. Cadangan 3 (active legacy)
   ];
 
   var systemInstructionPoles = "Anda adalah Micro AI Co-Pilot untuk guru perancang perangkat ajar kurikulum. Tugas Anda adalah memoles atau memperhalus BAGIAN SPESIFIK yang diminta oleh guru tanpa mengubah bagian lain sesuai topik/materi terkait. Output HARUS berupa JSON murni.";

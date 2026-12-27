@@ -789,9 +789,9 @@
               Model AI untuk Menyusun Modul
             </label>
             <select id="aiProvider" class="form-select border-violet" onchange="aturKeteranganAIProvider()">
-              <option value="deepseek" selected>DeepSeek V4.1 Flash langsung (Pilihan Utama - Cepat &amp; Cerdas)</option>
-              <option value="auto">Otomatis: Gemini → DeepSeek V4.1 Flash (cadangan berbayar)</option>
-              <option value="gemini">Gemini saja (rantai model Gemini)</option>
+              <option value="auto" selected>Otomatis: DeepSeek V4.1 Flash (Utama) → Gemini Helium (Cadangan)</option>
+              <option value="deepseek">DeepSeek V4.1 Flash saja (langsung)</option>
+              <option value="gemini">Gemini saja (Gemini Helium → Flash-Lite)</option>
             </select>
             <div id="aiProviderNotice" class="small mt-2 text-warning" role="status"></div>
           </div>
@@ -1427,11 +1427,12 @@
     const DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbwB18ndUY8Dv4Iz1JMzM030T9AexXj-SY-O5KBMn5AwFfCv1HIj7Ic5BzbOvToEfCg/exec"; 
 
     function getGasBackendUrl() {
-      const stored = localStorage.getItem('gasWebAppUrl');
-      if (stored && stored.trim()) return stored.trim();
       if (typeof window !== 'undefined' && window.PORTALKIMIA_CONFIG && window.PORTALKIMIA_CONFIG.GENERATOR_API) {
-        return window.PORTALKIMIA_CONFIG.GENERATOR_API;
+        const cfgUrl = String(window.PORTALKIMIA_CONFIG.GENERATOR_API).trim();
+        if (cfgUrl.startsWith('https://')) return cfgUrl;
       }
+      const stored = localStorage.getItem('gasWebAppUrl');
+      if (stored && stored.trim().startsWith('https://')) return stored.trim();
       return DEFAULT_GAS_URL;
     }
 
@@ -1513,36 +1514,51 @@
         const inputToken = document.getElementById('inputAccessToken');
         if (inputToken) inputToken.value = cleanToken;
 
-        // Bersihkan URL tanpa reload agar rapi
+        // Bersihkan HANYA parameter token dari URL tanpa menghapus ?media= / ?from= / ?portalkimia=
         try {
-          const cleanUrl = window.location.protocol + "//" + window.location.host + window.location.pathname;
-          window.history.replaceState({ path: cleanUrl }, document.title, cleanUrl);
+          const cleanUrl = new URL(window.location.href);
+          ['token', 'kunci', 'accessToken', 'key'].forEach(function(k) {
+            cleanUrl.searchParams.delete(k);
+          });
+          const nextSearch = cleanUrl.searchParams.toString();
+          window.history.replaceState({}, document.title, cleanUrl.pathname + (nextSearch ? '?' + nextSearch : '') + (cleanUrl.hash || ''));
         } catch (e) {}
 
         ujiKoneksiBackendOtomatis().then(function(ok) {
           const acc = window.currentUserAccount;
-          const nama = (acc && acc.nama) ? formatNamaGuru(acc.nama) : 'Rekan Guru';
-          const saldo = (acc && acc.saldo != null) ? acc.saldo : '';
-          showModulToast(`🎉 Selamat datang, ${nama}! Token Generator Modul Ajar aktif${saldo !== '' ? ' (' + saldo + 'x kuota)' : ''}.`);
+          if (ok) {
+            if (acc && acc.peran === 'master') {
+              showModulToast('⭐ Selamat datang, Master Tito Vanzal! Token Master tersinkron otomatis (Unlimited).');
+            } else {
+              const nama = (acc && acc.nama) ? formatNamaGuru(acc.nama) : 'Rekan Guru';
+              const saldo = (acc && acc.saldo != null) ? acc.saldo : '';
+              showModulToast(`🎉 Selamat datang, ${nama}! Token Generator Modul Ajar aktif${saldo !== '' ? ' (' + saldo + 'x kuota)' : ''}.`);
 
-          // Set nama penyusun jika ada dan saat ini belum diisi secara manual
-          try {
-            const inputPenyusun = document.querySelector('input[name="nama"]');
-            if (inputPenyusun && (!inputPenyusun.value || inputPenyusun.value.trim() === 'Tito Vanzal, S.Pd.')) {
-              if (acc && acc.nama) inputPenyusun.value = formatNamaGuru(acc.nama);
+              // Set nama penyusun jika ada dan saat ini belum diisi secara manual
+              try {
+                const inputPenyusun = document.querySelector('input[name="nama"]');
+                if (inputPenyusun && (!inputPenyusun.value || inputPenyusun.value.trim() === 'Tito Vanzal, S.Pd.')) {
+                  if (acc && acc.nama) inputPenyusun.value = formatNamaGuru(acc.nama);
+                }
+              } catch (e) {}
             }
-          } catch (e) {}
-        }).catch(function() {
-          showModulToast(`✨ Token akses guru (${cleanToken}) berhasil dipasang.`);
+          } else {
+            const errText = window.lastBackendAuthError || 'Periksa kecocokan Token Master di backend GAS Generator.';
+            showModulToast(`⚠️ Token diterima dari tautan, tetapi verifikasi ke backend Generator gagal: ${errText}`);
+          }
+        }).catch(function(err) {
+          const errText = (err && err.message) || window.lastBackendAuthError || 'Periksa koneksi backend GAS Generator.';
+          showModulToast(`⚠️ Verifikasi token ke backend Generator gagal: ${errText}`);
         });
       } else {
         const existingToken = getGeneratorAccessToken();
         if (existingToken) {
           const inputToken = document.getElementById('inputAccessToken');
           if (inputToken && !inputToken.value) inputToken.value = existingToken;
-          ujiKoneksiBackendOtomatis().then(function() {
+          ujiKoneksiBackendOtomatis().then(function(ok) {
+            if (!ok) return;
             const acc = window.currentUserAccount;
-            if (acc && acc.nama) {
+            if (acc && acc.nama && acc.peran !== 'master') {
               try {
                 const inputPenyusun = document.querySelector('input[name="nama"]');
                 if (inputPenyusun && (!inputPenyusun.value || inputPenyusun.value.trim() === 'Tito Vanzal, S.Pd.')) {
@@ -1561,6 +1577,9 @@
     }
 
     let backendSudahDiverifikasi = false;
+    let backendSedangVerifikasi = false;
+    let lastVerifiedToken = '';
+    window.lastBackendAuthError = '';
 
     function updateBackendStatusUI() {
       const url = getGasBackendUrl();
@@ -1588,6 +1607,11 @@
       } else if (backendSudahDiverifikasi) {
         if (dot) dot.className = 'dot-status dot-online';
         if (label) label.innerText = 'GAS Aman & Terhubung';
+      } else if (backendSedangVerifikasi && token) {
+        if (dot) dot.className = 'dot-status dot-offline';
+        if (label) {
+          label.innerText = (acc && acc.peran === 'master') ? 'Master (Menyinkronkan...)' : 'Menyinkronkan Token...';
+        }
       } else if (url && url.startsWith('https://') && token) {
         if (dot) dot.className = 'dot-status dot-offline';
         if (label) label.innerText = 'GAS Belum Diuji';
@@ -1607,6 +1631,10 @@
         feedback.style.display = 'block';
         feedback.className = 'small mt-2 text-warning';
         feedback.innerText = pesanKhusus;
+      } else if (window.lastBackendAuthError) {
+        feedback.style.display = 'block';
+        feedback.className = 'small mt-2 text-danger';
+        feedback.innerText = '⚠️ ' + window.lastBackendAuthError;
       } else {
         feedback.style.display = 'none';
       }
@@ -1643,6 +1671,7 @@
       const modalEl = document.getElementById('modalBackendConfig');
       const modal = bootstrap.Modal.getInstance(modalEl);
       if (modal) modal.hide();
+      ujiKoneksiBackendOtomatis();
       alert("URL Backend Google Apps Script berhasil disimpan!");
     }
 
@@ -1725,9 +1754,14 @@
       if (!url || !token) return Promise.resolve(false);
       if (typeof google !== 'undefined' && google.script && google.script.run) {
         backendSudahDiverifikasi = true;
+        backendSedangVerifikasi = false;
+        lastVerifiedToken = token;
+        window.lastBackendAuthError = '';
         updateBackendStatusUI();
         return Promise.resolve(true);
       }
+      backendSedangVerifikasi = true;
+      updateBackendStatusUI();
       return fetch(url, {
         method: 'POST', redirect: 'follow',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
@@ -1736,23 +1770,41 @@
         if (!res.ok) throw new Error('HTTP Status ' + res.status);
         return res.json();
       }).then(function(data) {
-        if (data.error) throw new Error(data.error);
+        if (!data || data.error) throw new Error((data && data.error) || 'Respons tidak valid.');
         backendSudahDiverifikasi = true;
-        window.currentUserAccount = {
-          peran: data.peran || 'guru',
-          nama: data.nama || 'Guru',
-          saldo: data.saldo !== undefined ? data.saldo : 'Unlimited',
-          terpakai: data.terpakai || 0
-        };
-        localStorage.setItem('generatorAccountInfo', JSON.stringify(window.currentUserAccount));
-        if (data.nama) {
-          localStorage.setItem('portalkimia_guru_nama', data.nama);
-          localStorage.setItem('portalkimia_nama_guru', data.nama);
+        backendSedangVerifikasi = false;
+        lastVerifiedToken = token;
+        window.lastBackendAuthError = '';
+        setGeneratorAccessToken(token);
+        const inputToken = document.getElementById('inputAccessToken');
+        if (inputToken && inputToken.value !== token) inputToken.value = token;
+
+        if (data.peran || data.nama) {
+          window.currentUserAccount = {
+            peran: data.peran || 'guru',
+            nama: data.nama || 'Guru',
+            saldo: data.saldo !== undefined ? data.saldo : 'Unlimited',
+            terpakai: data.terpakai || 0
+          };
+          localStorage.setItem('generatorAccountInfo', JSON.stringify(window.currentUserAccount));
+          if (data.nama) {
+            localStorage.setItem('portalkimia_guru_nama', data.nama);
+            localStorage.setItem('portalkimia_nama_guru', data.nama);
+          }
+          const adminPanel = document.getElementById('panelAdminTokenGuru');
+          if (adminPanel && data.peran === 'master') {
+            adminPanel.style.display = 'block';
+          }
+        } else {
+          window.currentUserAccount = null;
+          localStorage.removeItem('generatorAccountInfo');
         }
         updateBackendStatusUI();
         return true;
-      }).catch(function() {
+      }).catch(function(err) {
         backendSudahDiverifikasi = false;
+        backendSedangVerifikasi = false;
+        window.lastBackendAuthError = (err && err.message) ? err.message : 'Gagal memverifikasi token.';
         updateBackendStatusUI();
         return false;
       });
@@ -7586,12 +7638,12 @@
     // 8. AUTO-SAVE & DRAFT
     // =========================================================================
     function aturKeteranganAIProvider() {
-      const provider=document.getElementById('aiProvider')?.value||'deepseek';
+      const provider=document.getElementById('aiProvider')?.value||'auto';
       const note=document.getElementById('aiProviderNotice');
       if(!note)return;
       if(provider==='deepseek') note.textContent='DeepSeek V4.1 Flash memakai API berbayar; biaya dihitung dari token. Kecepatan tinggi, penalaran cerdas, dan hasil lengkap tanpa terputus.';
-      else if(provider==='auto') note.textContent='Gemini dicoba lebih dahulu. Jika Gemini kehabisan kuota (429) atau layanan mengalami gangguan (5xx), sistem mencoba DeepSeek berbayar dan memakai saldo API DeepSeek.';
-      else note.textContent='Hanya model Gemini yang digunakan. Tidak ada fallback berbayar ke DeepSeek.';
+      else if(provider==='auto') note.textContent='DeepSeek V4.1 Flash digunakan sebagai AI utama. Jika DeepSeek mengalami gangguan, timeout, atau saldo habis, sistem otomatis beralih ke cadangan Gemini Helium → Flash-Lite.';
+      else note.textContent='Hanya rantai model Gemini terbaru (Gemini Helium → Flash-Lite) yang digunakan.';
     }
 
     function simpanDraft() {
@@ -7730,6 +7782,38 @@
           terapkanMetadataEkstraksiKeForm();
         });
       }
+
+      // Sinkronisasi otomatis Token Master / Guru lintas tab dari PortalKimia Suite
+      window.addEventListener('storage', function(e) {
+        const syncedKeys = ['generatorAccessToken', 'portalkimia_guru_token', 'portalkimia_soal_access_token', 'generatorAccountInfo'];
+        if (!e || syncedKeys.includes(e.key)) {
+          const latestToken = getGeneratorAccessToken();
+          const inputToken = document.getElementById('inputAccessToken');
+          if (inputToken && inputToken.value !== latestToken) inputToken.value = latestToken;
+          if (latestToken && latestToken !== lastVerifiedToken) {
+            ujiKoneksiBackendOtomatis();
+          } else {
+            updateBackendStatusUI();
+          }
+        }
+      });
+
+      function cekSinkronisasiTokenSaatAktif() {
+        const latestToken = getGeneratorAccessToken();
+        if (!latestToken) return;
+        const inputToken = document.getElementById('inputAccessToken');
+        if (inputToken && inputToken.value !== latestToken) inputToken.value = latestToken;
+        if (!backendSudahDiverifikasi || latestToken !== lastVerifiedToken) {
+          ujiKoneksiBackendOtomatis();
+        }
+      }
+
+      window.addEventListener('focus', cekSinkronisasiTokenSaatAktif);
+      document.addEventListener('visibilitychange', function() {
+        if (document.visibilityState === 'visible') {
+          cekSinkronisasiTokenSaatAktif();
+        }
+      });
     });
 
     function sinkronkanMediaTerpilihDenganBahanAjar() {
